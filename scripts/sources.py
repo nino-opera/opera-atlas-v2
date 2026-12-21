@@ -13,25 +13,20 @@ import json
 def sample(k):
  try:
   s=get('https://'+urls[k])
-  sel=dict(tbs='a[href*="playbillinner"]',reg='time',wso='a[href*="calendar/detail"]',sca='a[href*="/opera/"]',eno='a[href*="/events/"]',oa='a[href*="/productions/"]',tre='a[href*="/show/"]')
-  nodes=s.select(sel.get(k,'a[href]'))
-  if k not in sel:
-   print('OTHER',k,' '.join(s.stripped_strings)[580:1020],str([n['href'] for n in nodes if len(n.get_text(strip=True))>10][10:24])[:550])
-   print('SCRIPT',k,[(n.get('id'),len(n.text),n.text.strip()[:55]) for n in s.select('script') if len(n.text)>1000][:7])
-  if nodes:
-   n=nodes[len(nodes)//2]
-   for i in range(5):
-    print('NODE',k,i,n.name,n.get('class'),n.get('href','')[:95],n.get('datetime',''),' '.join(' '.join(n.stripped_strings).split())[:145])
-    n=n.parent
- except Exception as e:print('ERR',k,str(e)[:150])
-def photos():
- names=[n for a in json.load(open('scripts/halls.json')).values() for n in a]
- r=requests.get('https://commons.wikimedia.org/w/api.php',params=dict(action='query',titles='|'.join('File:'+n for n in names),prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=960,format='json'),headers=headers,timeout=30)
- print('COMMONS',r.status_code,r.text[:100])
- for p in r.json()['query']['pages'].values():
-  info=p.get('imageinfo',[{}])[0]
-  md=info.get('extmetadata',{})
-  print('PHOTO',p['title'],*[bs4.BeautifulSoup(md.get(key,{}).get('value',''),'html.parser').get_text(strip=True)[:110] for key in ['Artist','LicenseShortName','ImageDescription']])
+  sel=dict(tbs='.tab-pane-block',reg='.view-group',wso='a[href*="calendar/detail"]',sca='a[href*="/opera/"]',eno='article.card--event',oa='.production.row',tre='a[href*="/show/"]',rgb='a[href*="ID_Vorstellung"]',roh='a[href*="tickets-and-events/"]')
+  if k in sel:
+   n=s.select(sel[k])[0]
+   if k=='sca':n=n.find_parent('article')
+   print('ITEM',k,str(list(n.stripped_strings))[:220],str(n)[:530].replace('\n',' '))
+   if k=='rgb':
+    for p in list(n.parents)[:5]:print('RGB',p.name,p.get('class'),' '.join(p.stripped_strings)[:110])
+   if k=='tbs':
+    for p in list(n.parents)[:4]:print('TBS',p.get('id'),p.get('class'),' '.join(p.stripped_strings)[:115])
+    print('YEARS',[(e.name,e.get('class'),e.get_text(strip=True)[:55]) for e in s.find_all(string=re.compile('2026')).__iter__() for e in [e.parent]][:8])
+   if k=='roh':print('ROH',[(a.get('href',''),a.get('class')) for a in s.select('a[href*="/tickets-and-events/"]')][:4])
+  if k in ['orw','onp','car','met','roh']:
+   print('MORE',k,' '.join(s.stripped_strings)[1200:1580],str([a.get('href') for a in s.select('a[href]') if re.search('opera/|/events/|opera-|/evenement|season-26-27/',a['href'])][-9:])[:410])
+   print('DATA',k,[x[:110] for x in re.findall('.{0,50}(?:2027-|2026-12|2027/01|Jan 2027).{0,65}',str(s))[:4]])
+ except Exception as e:print('ERR',k,str(e)[:120])
 if __name__=='__main__':
- with cf.ThreadPoolExecutor(6) as pool:list(pool.map(sample,urls))
- photos()
+ for k in urls:sample(k)
