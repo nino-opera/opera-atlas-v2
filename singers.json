@@ -1,851 +1,869 @@
 {
- "updated": "2026-10-23",
- "singers": [
-  {
-   "id": "cecilia-bartoli",
-   "name": {
-    "en": "Cecilia Bartoli",
-    "it": "Cecilia Bartoli",
-    "ka": "ჩეჩილია ბარტოლი"
-   },
-   "sort": "Bartoli",
-   "aliases": [
-    "Chechilia",
-    "Cecilia",
-    "Bartoli",
-    "ბარტოლი",
-    "ჩეჩილია",
-    "ჩეჩილია ბარტოლი",
-    "ბარტოლი ჩეჩილია"
-   ],
-   "voice": "mezzo",
-   "era": "contemporary",
-   "born": 1966,
-   "died": null,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Roman mezzo-soprano known for Rossini and Mozart, Baroque rediscoveries and artistic leadership in Salzburg and Monte-Carlo.",
-    "it": "Mezzosoprano romana nota per Rossini e Mozart, le riscoperte barocche e la direzione artistica a Salisburgo e Monte-Carlo.",
-    "ka": "რომაელი მეცოსოპრანო; ცნობილია როსინისა და მოცარტის რეპერტუარით, ბაროკოს აღმოჩენებითა და ზალცბურგისა და მონტე-კარლოს ხელმძღვანელობით."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cecilia_Bartoli_2008.jpg/500px-Cecilia_Bartoli_2008.jpg",
-    "w": 500,
-    "h": 516,
-    "pos": "50% 22%",
-    "author": "Andreas Praefcke",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Cecilia_Bartoli_2008.jpg",
-    "file": "https://commons.wikimedia.org/wiki/File:Cecilia_Bartoli_2008.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cecilia_Bartoli_2008.jpg/250px-Cecilia_Bartoli_2008.jpg",
-    "smw": 250,
-    "smh": 258
-   }
-  },
-  {
-   "id": "maria-callas",
-   "name": {
-    "en": "Maria Callas",
-    "it": "Maria Callas",
-    "ka": "მარია კალასი"
-   },
-   "sort": "Callas",
-   "aliases": [
-    "Kallas",
-    "Kalogeropoulos",
-    "La Divina",
-    "კალასი",
-    "მარია",
-    "Μαρία Κάλλας"
-   ],
-   "voice": "soprano",
-   "era": "historic",
-   "born": 1923,
-   "died": 1977,
-   "country": {
-    "en": "USA / Greece",
-    "it": "USA / Grecia",
-    "ka": "აშშ / საბერძნეთი"
-   },
-   "blurb": {
-    "en": "American-born Greek soprano, remembered for her dramatic intensity and for reviving bel canto roles in the mid-20th century.",
-    "it": "Soprano greca nata negli Stati Uniti, ricordata per l'intensità drammatica e per aver riportato in scena i ruoli del belcanto a metà Novecento.",
-    "ka": "ამერიკაში დაბადებული ბერძენი სოპრანო; დასამახსოვრებელია დრამატული ძალით და XX საუკუნის შუა ხანებში ბელკანტოს როლების აღორძინებით."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maria_Callas_1957_Milano.jpg",
-    "w": 595,
-    "h": 600,
-    "pos": "50% 20%",
-    "author": "Federico Patellani",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Maria_Callas_1957_Milano.jpg",
-    "file": "https://commons.wikimedia.org/wiki/File:Maria_Callas_1957_Milano.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Maria_Callas_1957_Milano.jpg/250px-Maria_Callas_1957_Milano.jpg",
-    "smw": 250,
-    "smh": 252
-   }
-  },
-  {
-   "id": "luciano-pavarotti",
-   "name": {
-    "en": "Luciano Pavarotti",
-    "it": "Luciano Pavarotti",
-    "ka": "ლუჩანო პავაროტი"
-   },
-   "sort": "Pavarotti",
-   "aliases": [
-    "Pavaroti",
-    "პავაროტი",
-    "ლუჩანო",
-    "Lučano"
-   ],
-   "voice": "tenor",
-   "era": "historic",
-   "born": 1935,
-   "died": 2007,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Lyric tenor from Modena, known as the \"King of the High Cs\" and as one of the Three Tenors.",
-    "it": "Tenore lirico di Modena, noto come il \"re dei do di petto\" e come uno dei Tre Tenori.",
-    "ka": "მოდენელი ლირიკული ტენორი; ცნობილია, როგორც „მაღალი დოების მეფე“ და „სამი ტენორის“ ერთ-ერთი წევრი."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Luciano_Pavarotti_2004.jpg/500px-Luciano_Pavarotti_2004.jpg",
-    "w": 500,
-    "h": 714,
-    "pos": "50% 18%",
-    "author": "Kingkongphoto & www.celebrity-photos.com",
-    "lic": "CC BY-SA 2.0",
-    "lic_u": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Luciano_Pavarotti_2004.jpg/250px-Luciano_Pavarotti_2004.jpg",
-    "smw": 250,
-    "smh": 357
-   }
-  },
-  {
-   "id": "nino-surguladze",
-   "to": "nino",
-   "name": {
-    "en": "Nino Surguladze",
-    "it": "Nino Surguladze",
-    "ka": "ნინო სურგულაძე"
-   },
-   "sort": "Surguladze",
-   "aliases": [
-    "სურგულაძე",
-    "ნინო",
-    "Surgulatze",
-    "Surguladse"
-   ],
-   "voice": "mezzo",
-   "era": "contemporary",
-   "born": null,
-   "died": null,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Georgian mezzo-soprano born in Tbilisi. Her biography, roles, photos and reviews have a page of their own on this site.",
-    "it": "Mezzosoprano georgiana nata a Tbilisi. Biografia, ruoli, foto e recensioni hanno una pagina dedicata in questo sito.",
-    "ka": "თბილისში დაბადებული ქართველი მეცოსოპრანო. მისი ბიოგრაფია, როლები, ფოტოები და რეცენზიები ამ საიტზე ცალკე გვერდზეა."
-   },
-   "img": {
-    "src": "images/nino/ns-portrait.jpg",
-    "w": 560,
-    "h": 700,
-    "pos": "50% 20%"
-   }
-  },
-  {
-   "id": "enrico-caruso",
-   "name": {
-    "en": "Enrico Caruso",
-    "it": "Enrico Caruso",
-    "ka": "ენრიკო კარუზო"
-   },
-   "sort": "Caruso",
-   "aliases": [
-    "Caruso",
-    "Enrico",
-    "კარუზო",
-    "ენრიკო",
-    "Карузо",
-    "Errico Caruso"
-   ],
-   "voice": "tenor",
-   "era": "historic",
-   "born": 1873,
-   "died": 1921,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Neapolitan tenor, the Met's leading star for 17 seasons and one of the first singers to document his voice on records.",
-    "it": "Tenore napoletano, stella del Metropolitan per 17 stagioni e tra i primi cantanti a documentare la propria voce su disco.",
-    "ka": "ნეაპოლელი ტენორი; 17 სეზონის განმავლობაში მეტროპოლიტენ-ოპერის მთავარი ვარსკვლავი და ერთ-ერთი პირველი მომღერალი, ვინც ხმა ფირფიტებზე ჩაწერა."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Enrico_Caruso_tenor.jpg/500px-Enrico_Caruso_tenor.jpg",
-    "w": 500,
-    "h": 646,
-    "pos": "50% 25%",
-    "author": "Laveccha Studio, Chicago (1910)",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Enrico_Caruso_tenor.jpg",
-    "file": "https://commons.wikimedia.org/wiki/File:Enrico_Caruso_tenor.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Enrico_Caruso_tenor.jpg/250px-Enrico_Caruso_tenor.jpg",
-    "smw": 250,
-    "smh": 323
-   }
-  },
-  {
-   "id": "beniamino-gigli",
-   "name": {
-    "en": "Beniamino Gigli",
-    "it": "Beniamino Gigli",
-    "ka": "ბენიამინო ჯილი"
-   },
-   "sort": "Gigli",
-   "aliases": [
-    "Gigli",
-    "Beniamino",
-    "ჯილი",
-    "ბენიამინო",
-    "Джильи",
-    "Džili",
-    "Jilli"
-   ],
-   "voice": "tenor",
-   "era": "historic",
-   "born": 1890,
-   "died": 1957,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Lyric tenor from Recanati, admired for the smoothness of his voice; a Met favourite in the 1920s and a popular film star.",
-    "it": "Tenore lirico di Recanati, celebre per la morbidezza della voce; beniamino del Metropolitan negli anni Venti e popolare divo del cinema.",
-    "ka": "რეკანატელი ლირიკული ტენორი, ცნობილი ხმის სირბილით; 1920-იან წლებში მეტროპოლიტენ-ოპერის საყვარელი მომღერალი და პოპულარული კინოვარსკვლავი."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Beniamino_Gigli_1.jpg",
-    "w": 433,
-    "h": 608,
-    "pos": "45% 18%",
-    "author": "Bain News Service",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Beniamino_Gigli_1.jpg",
-    "file": "https://commons.wikimedia.org/wiki/File:Beniamino_Gigli_1.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Beniamino_Gigli_1.jpg/250px-Beniamino_Gigli_1.jpg",
-    "smw": 250,
-    "smh": 351
-   }
-  },
-  {
-   "id": "aureliano-pertile",
-   "name": {
-    "en": "Aureliano Pertile",
-    "it": "Aureliano Pertile",
-    "ka": "აურელიანო პერტილე"
-   },
-   "sort": "Pertile",
-   "aliases": [
-    "Pertile",
-    "Aureliano",
-    "პერტილე",
-    "აურელიანო",
-    "Пертиле"
-   ],
-   "voice": "tenor",
-   "era": "historic",
-   "born": 1885,
-   "died": 1952,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Tenor from Montagnana, Toscanini's favourite at La Scala in the 1920s; famed for intelligence and phrasing rather than sheer beauty of tone.",
-    "it": "Tenore di Montagnana, prediletto di Toscanini alla Scala negli anni Venti; celebre per intelligenza e fraseggio più che per bellezza di timbro.",
-    "ka": "მონტანიანელი ტენორი, 1920-იან წლებში ლა სკალაში ტოსკანინის რჩეული; განთქმული იყო ინტელექტითა და ფრაზირებით უფრო, ვიდრე ტემბრის სილამაზით."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Pertile_LCCN2014713714.jpg/500px-Pertile_LCCN2014713714.jpg",
-    "w": 500,
-    "h": 683,
-    "pos": "60% 15%",
-    "author": "Bain News Service",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Pertile_LCCN2014713714.jpg",
-    "file": "https://commons.wikimedia.org/wiki/File:Pertile_LCCN2014713714.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Pertile_LCCN2014713714.jpg/250px-Pertile_LCCN2014713714.jpg",
-    "smw": 250,
-    "smh": 341
-   }
-  },
-  {
-   "id": "joan-sutherland",
-   "name": {
-    "en": "Joan Sutherland",
-    "it": "Joan Sutherland",
-    "ka": "ჯოან საზერლენდი"
-   },
-   "sort": "Sutherland",
-   "aliases": [
-    "Sutherland",
-    "Joan",
-    "La Stupenda",
-    "საზერლენდი",
-    "ჯოანი",
-    "Сазерленд",
-    "Dame Joan Sutherland"
-   ],
-   "voice": "soprano",
-   "era": "historic",
-   "born": 1926,
-   "died": 2010,
-   "country": {
-    "en": "Australia",
-    "it": "Australia",
-    "ka": "ავსტრალია"
-   },
-   "blurb": {
-    "en": "Australian soprano, “La Stupenda”, regarded as the leading coloratura of the 20th century and celebrated in the bel canto repertoire.",
-    "it": "Soprano australiana, “La Stupenda”, considerata la massima coloratura del Novecento e celebre nel repertorio belcantistico.",
-    "ka": "ავსტრალიელი სოპრანო, „ლა სტუპენდა“; XX საუკუნის წამყვან კოლორატურად მიიჩნევა და განსაკუთრებით ცნობილია ბელკანტოს რეპერტუარით."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dame_Joan_Sutherland_21_Allan_Warren.jpg/500px-Dame_Joan_Sutherland_21_Allan_Warren.jpg",
-    "w": 500,
-    "h": 659,
-    "pos": "50% 30%",
-    "author": "Allan Warren (1975)",
-    "lic": "CC BY-SA 3.0",
-    "lic_u": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Dame_Joan_Sutherland_21_Allan_Warren.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dame_Joan_Sutherland_21_Allan_Warren.jpg/250px-Dame_Joan_Sutherland_21_Allan_Warren.jpg",
-    "smw": 250,
-    "smh": 330
-   }
-  },
-  {
-   "id": "franco-corelli",
-   "name": {
-    "en": "Franco Corelli",
-    "it": "Franco Corelli",
-    "ka": "ფრანკო კორელი"
-   },
-   "sort": "Corelli",
-   "aliases": [
-    "Corelli",
-    "Franco",
-    "Dario Franco Corelli",
-    "კორელი",
-    "ფრანკო",
-    "Корелли"
-   ],
-   "voice": "tenor",
-   "era": "historic",
-   "born": 1921,
-   "died": 2003,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Tenor from Ancona with a large, dark voice and brilliant top; a celebrated Calaf, Manrico and Pollione at La Scala and the Met.",
-    "it": "Tenore di Ancona dalla voce ampia e scura e dagli acuti squillanti; celebre Calaf, Manrico e Pollione alla Scala e al Metropolitan.",
-    "ka": "ანკონელი ტენორი დიდი, მუქი ხმითა და ბრწყინვალე მაღალი რეგისტრით; ცნობილი კალაფი, მანრიკო და პოლიონე ლა სკალასა და Met-ში."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg/500px-thumbnail.jpg",
-    "w": 500,
-    "h": 698,
-    "pos": "55% 22%",
-    "author": "Touring Club Italiano (photographer unknown, 1956)",
-    "lic": "CC BY-SA 4.0",
-    "lic_u": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg/250px-thumbnail.jpg",
-    "smw": 250,
-    "smh": 349
-   }
-  },
-  {
-   "id": "renata-scotto",
-   "name": {
-    "en": "Renata Scotto",
-    "it": "Renata Scotto",
-    "ka": "რენატა სკოტო"
-   },
-   "sort": "Scotto",
-   "aliases": [
-    "Scotto",
-    "Renata",
-    "სკოტო",
-    "რენატა",
-    "Скотто"
-   ],
-   "voice": "soprano",
-   "era": "historic",
-   "born": 1934,
-   "died": 2023,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Soprano from Savona, a great singing actress: Butterfly, Violetta and the bel canto heroines; later an opera director and teacher.",
-    "it": "Soprano di Savona, grande attrice-cantante: Butterfly, Violetta e le eroine del belcanto; in seguito regista d'opera e insegnante.",
-    "ka": "სავონელი სოპრანო, დიდი მომღერალი-მსახიობი: ბატერფლაი, ვიოლეტა და ბელკანტოს გმირი ქალები; მოგვიანებით ოპერის რეჟისორი და პედაგოგი."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg/500px-Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg",
-    "w": 500,
-    "h": 379,
-    "pos": "88% 35%",
-    "author": "Touring Club Italiano (photographer unknown, 1960)",
-    "lic": "CC BY-SA 4.0",
-    "lic_u": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg/250px-Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg",
-    "smw": 250,
-    "smh": 189
-   }
-  },
-  {
-   "id": "nicolai-ghiaurov",
-   "name": {
-    "en": "Nicolai Ghiaurov",
-    "it": "Nicolai Ghiaurov",
-    "ka": "ნიკოლაი გიაუროვი"
-   },
-   "sort": "Ghiaurov",
-   "aliases": [
-    "Ghiaurov",
-    "Gyaurov",
-    "Gjaurov",
-    "Nikolaj Ghiaurov",
-    "Nicolai",
-    "გიაუროვი",
-    "ნიკოლაი",
-    "Гяуров",
-    "Николай Гяуров"
-   ],
-   "voice": "bass",
-   "era": "historic",
-   "born": 1929,
-   "died": 2004,
-   "country": {
-    "en": "Bulgaria",
-    "it": "Bulgaria",
-    "ka": "ბულგარეთი"
-   },
-   "blurb": {
-    "en": "Bulgarian bass with a broad, velvety voice; a defining Boris Godunov and Philip II, and one of the great basses of the 20th century.",
-    "it": "Basso bulgaro dal timbro ampio e vellutato; Boris Godunov e Filippo II di riferimento, tra i grandi bassi del Novecento.",
-    "ka": "ბულგარელი ბასი ფართო, ხავერდოვანი ხმით; ბორის გოდუნოვისა და ფილიპე II-ის ეტალონური შემსრულებელი, XX საუკუნის ერთ-ერთი დიდი ბასი."
-   },
-   "img": {
-    "src": "images/stars/nicolai-ghiaurov-1960-500.jpg",
-    "w": 500,
-    "h": 724,
-    "pos": "50% 22%",
-    "author": "Unknown photographer (Tino Barindelli collection, 1960)",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Nicolai_Ghiaurov,_1960_-_collezione_Tino_Barindelli.tif",
-    "file": "https://commons.wikimedia.org/wiki/File:Nicolai_Ghiaurov,_1960_-_collezione_Tino_Barindelli.tif",
-    "sm": "images/stars/nicolai-ghiaurov-1960-250.jpg",
-    "smw": 250,
-    "smh": 362
-   }
-  },
-  {
-   "id": "dmitri-hvorostovsky",
-   "name": {
-    "en": "Dmitri Hvorostovsky",
-    "it": "Dmitrij Chvorostovskij",
-    "ka": "დიმიტრი ხვოროსტოვსკი"
-   },
-   "sort": "Hvorostovsky",
-   "aliases": [
-    "Hvorostovsky",
-    "Khvorostovsky",
-    "Chvorostovskij",
-    "Dmitry",
-    "Dmitri",
-    "ხვოროსტოვსკი",
-    "დიმიტრი",
-    "Хворостовский",
-    "Дмитрий Хворостовский"
-   ],
-   "voice": "baritone",
-   "era": "historic",
-   "born": 1962,
-   "died": 2017,
-   "country": {
-    "en": "Russia",
-    "it": "Russia",
-    "ka": "რუსეთი"
-   },
-   "blurb": {
-    "en": "Siberian baritone with a dark, seamless legato; winner of Cardiff Singer of the World 1989 and a celebrated Onegin and Verdi baritone.",
-    "it": "Baritono siberiano dal legato scuro e omogeneo; vincitore del Cardiff Singer of the World 1989, celebre Onegin e baritono verdiano.",
-    "ka": "ციმბირელი ბარიტონი მუქი, უწყვეტი ლეგატოთი; 1989 წლის „კარდიფის მსოფლიო მომღერლის“ გამარჯვებული, ცნობილი ონეგინი და ვერდის ბარიტონი."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hvorostovsky_%28cropped%29.jpeg/500px-Hvorostovsky_%28cropped%29.jpeg",
-    "w": 500,
-    "h": 665,
-    "pos": "50% 25%",
-    "author": "Kremlin.ru (2011)",
-    "lic": "CC BY 4.0",
-    "lic_u": "https://creativecommons.org/licenses/by/4.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Hvorostovsky_%28cropped%29.jpeg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hvorostovsky_%28cropped%29.jpeg/250px-Hvorostovsky_%28cropped%29.jpeg",
-    "smw": 250,
-    "smh": 333
-   }
-  },
-  {
-   "id": "tito-gobbi",
-   "name": {
-    "en": "Tito Gobbi",
-    "it": "Tito Gobbi",
-    "ka": "ტიტო გობი"
-   },
-   "sort": "Gobbi",
-   "aliases": [
-    "Gobbi",
-    "Tito",
-    "გობი",
-    "ტიტო",
-    "Гобби"
-   ],
-   "voice": "baritone",
-   "era": "historic",
-   "born": 1913,
-   "died": 1984,
-   "country": {
-    "en": "Italy",
-    "it": "Italia",
-    "ka": "იტალია"
-   },
-   "blurb": {
-    "en": "Baritone from Bassano del Grappa, the great singing actor of his generation: Scarpia, Falstaff, Iago and Simon Boccanegra.",
-    "it": "Baritono di Bassano del Grappa, grande cantante-attore della sua generazione: Scarpia, Falstaff, Jago e Simon Boccanegra.",
-    "ka": "ბასანო-დელ-გრაპელი ბარიტონი, თავისი თაობის დიდი მომღერალი-მსახიობი: სკარპია, ფალსტაფი, იაგო და სიმონ ბოკანეგრა."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Tito_Gobbi_Allan_Warren.jpg/500px-Tito_Gobbi_Allan_Warren.jpg",
-    "w": 500,
-    "h": 524,
-    "pos": "50% 25%",
-    "author": "Allan Warren (1973)",
-    "lic": "CC BY-SA 3.0",
-    "lic_u": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Tito_Gobbi_Allan_Warren.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Tito_Gobbi_Allan_Warren.jpg/250px-Tito_Gobbi_Allan_Warren.jpg",
-    "smw": 250,
-    "smh": 262
-   }
-  },
-  {
-   "id": "montserrat-caballe",
-   "name": {
-    "en": "Montserrat Caballé",
-    "it": "Montserrat Caballé",
-    "ka": "მონსერატ კაბალიე"
-   },
-   "sort": "Caballe",
-   "aliases": [
-    "Caballé",
-    "Caballe",
-    "Montserrat",
-    "კაბალიე",
-    "მონსერატ",
-    "Кабалье",
-    "Montserrat Caballé i Folch"
-   ],
-   "voice": "soprano",
-   "era": "historic",
-   "born": 1933,
-   "died": 2018,
-   "country": {
-    "en": "Spain",
-    "it": "Spagna",
-    "ka": "ესპანეთი"
-   },
-   "blurb": {
-    "en": "Catalan soprano admired for her versatility and phrasing in Verdi, Donizetti and Strauss; famed for her pianissimo and for “Barcelona” with Freddie Mercury.",
-    "it": "Soprano catalano ammirato per versatilità e fraseggio in Verdi, Donizetti e Strauss; celebre per i pianissimi e per “Barcelona” con Freddie Mercury.",
-    "ka": "კატალონიელი სოპრანო, ცნობილი მრავალმხრივობითა და ფრაზირებით ვერდის, დონიცეტისა და შტრაუსის ოპერებში; განთქმული იყო პიანისიმოთი და ფრედი მერკურისთან ერთად შესრულებული „ბარსელონათი“."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg/500px-Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg",
-    "w": 500,
-    "h": 625,
-    "pos": "50% 25%",
-    "author": "Generalitat de Catalunya, Departament de la Presidència (1982)",
-    "lic": "Attribution (Generalitat de Catalunya)",
-    "lic_u": "https://commons.wikimedia.org/wiki/Template:Attribution-gencat",
-    "file": "https://commons.wikimedia.org/wiki/File:Montserrat_Caball%C3%A9_i_Folch_cropped_(1982).jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg/250px-Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg",
-    "smw": 250,
-    "smh": 313
-   }
-  },
-  {
-   "id": "tsisana-tatishvili",
-   "name": {
-    "en": "Tsisana Tatishvili",
-    "it": "Tsisana Tatishvili",
-    "ka": "ცისანა ტატიშვილი"
-   },
-   "sort": "Tatishvili",
-   "aliases": [
-    "Tatishvili",
-    "Tsisana",
-    "ტატიშვილი",
-    "ცისანა",
-    "Татишвили",
-    "Цисана Татишвили"
-   ],
-   "voice": "soprano",
-   "era": "historic",
-   "born": 1939,
-   "died": 2017,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Lyric-dramatic soprano of the Tbilisi Opera, a celebrated Eteri, Tosca and Salome; People's Artist of the USSR.",
-    "it": "Soprano lirico-drammatico dell'Opera di Tbilisi, celebre Eteri, Tosca e Salome; Artista del popolo dell'URSS.",
-    "ka": "თბილისის ოპერის ლირიკულ-დრამატული სოპრანო, ცნობილი ეთერი, ტოსკა და სალომეა; სსრკ სახალხო არტისტი."
-   }
-  },
-  {
-   "id": "david-gamrekeli",
-   "name": {
-    "en": "David Gamrekeli",
-    "it": "David Gamrekeli",
-    "ka": "დავით გამრეკელი"
-   },
-   "sort": "Gamrekeli",
-   "aliases": [
-    "Gamrekeli",
-    "David",
-    "Davit Gamrekeli",
-    "გამრეკელი",
-    "დავით",
-    "Гамрекели"
-   ],
-   "voice": "baritone",
-   "era": "historic",
-   "born": 1911,
-   "died": 1977,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Georgian baritone with a velvety voice, a famous Kiazo in Daisi; soloist of the Tbilisi Opera and of the Bolshoi (1944–1952).",
-    "it": "Baritono georgiano dalla voce vellutata, celebre Kiazo in Daisi; solista dell'Opera di Tbilisi e del Bol'šoj (1944–1952).",
-    "ka": "ხავერდოვანი ხმის ქართველი ბარიტონი, განთქმული კიაზო „დაისში“; თბილისის ოპერისა და მოსკოვის დიდი თეატრის (1944–1952) სოლისტი."
-   }
-  },
-  {
-   "id": "vano-sarajishvili",
-   "name": {
-    "en": "Vano Sarajishvili",
-    "it": "Vano Sarajishvili",
-    "ka": "ვანო სარაჯიშვილი"
-   },
-   "sort": "Sarajishvili",
-   "aliases": [
-    "Sarajishvili",
-    "Vano",
-    "Ivane Sarajishvili",
-    "სარაჯიშვილი",
-    "ვანო",
-    "ივანე სარაჯიშვილი",
-    "Сараджишвили"
-   ],
-   "voice": "tenor",
-   "era": "historic",
-   "born": 1879,
-   "died": 1924,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Lyric-dramatic tenor, one of the founders of Georgian professional singing, known as the “Nightingale of Georgia”.",
-    "it": "Tenore lirico-drammatico, tra i fondatori del canto professionale georgiano, noto come “l'usignolo della Georgia”.",
-    "ka": "ლირიკულ-დრამატული ტენორი, ქართული პროფესიული ვოკალური ხელოვნების ერთ-ერთი ფუძემდებელი, „საქართველოს ბულბული“."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Georgian_singer_Vano_Sarajishvili_in_1901.jpg/500px-Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
-    "w": 500,
-    "h": 707,
-    "pos": "50% 25%",
-    "author": "Unknown photographer (1901; National Parliamentary Library of Georgia)",
-    "lic": "Public domain",
-    "lic_u": "https://commons.wikimedia.org/wiki/File:Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
-    "file": "https://commons.wikimedia.org/wiki/File:Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Georgian_singer_Vano_Sarajishvili_in_1901.jpg/250px-Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
-    "smw": 250,
-    "smh": 354
-   }
-  },
-  {
-   "id": "lado-ataneli",
-   "name": {
-    "en": "Lado Ataneli",
-    "it": "Lado Ataneli",
-    "ka": "ლადო ათანელი"
-   },
-   "sort": "Ataneli",
-   "aliases": [
-    "Ataneli",
-    "Lado",
-    "Vladimer Atanelishvili",
-    "ათანელი",
-    "ლადო",
-    "ვლადიმერ ათანელიშვილი",
-    "Атанели"
-   ],
-   "voice": "baritone",
-   "era": "contemporary",
-   "born": 1964,
-   "died": null,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Georgian baritone, winner of the Francesc Viñas Competition (1991), heard in Verdi roles at the Met, La Scala and Covent Garden.",
-    "it": "Baritono georgiano, vincitore del Concorso Francesc Viñas (1991), interprete verdiano al Metropolitan, alla Scala e al Covent Garden.",
-    "ka": "ქართველი ბარიტონი, ფრანსესკ ვინიასის კონკურსის გამარჯვებული (1991), ვერდის პარტიების შემსრულებელი Met-ში, ლა სკალასა და კოვენ-გარდენში."
-   }
-  },
-  {
-   "id": "paata-burchuladze",
-   "name": {
-    "en": "Paata Burchuladze",
-    "it": "Paata Burchuladze",
-    "ka": "პაატა ბურჭულაძე"
-   },
-   "sort": "Burchuladze",
-   "aliases": [
-    "Burchuladze",
-    "Burčuladze",
-    "Paata",
-    "ბურჭულაძე",
-    "პაატა",
-    "Бурчуладзе",
-    "Паата Бурчуладзе"
-   ],
-   "voice": "bass",
-   "era": "contemporary",
-   "born": 1955,
-   "died": null,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Georgian bass with a dark, powerful voice, Tchaikovsky Competition winner (1982), heard at La Scala, Covent Garden and the Met.",
-    "it": "Basso georgiano dalla voce scura e potente, vincitore del Concorso Čajkovskij (1982), ascoltato alla Scala, al Covent Garden e al Metropolitan.",
-    "ka": "ქართველი ბანი მუქი, ძლიერი ხმით, ჩაიკოვსკის კონკურსის გამარჯვებული (1982), გამოდიოდა ლა სკალაში, კოვენ-გარდენსა და Met-ში."
-   },
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Paata_Burchuladze_2022.jpg/500px-Paata_Burchuladze_2022.jpg",
-    "w": 500,
-    "h": 731,
-    "pos": "50% 20%",
-    "author": "Radio Ar Daidardo (2022, video still)",
-    "lic": "CC BY 3.0",
-    "lic_u": "https://creativecommons.org/licenses/by/3.0/",
-    "file": "https://commons.wikimedia.org/wiki/File:Paata_Burchuladze_2022.jpg",
-    "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Paata_Burchuladze_2022.jpg/250px-Paata_Burchuladze_2022.jpg",
-    "smw": 250,
-    "smh": 366
-   }
-  },
-  {
-   "id": "george-gagnidze",
-   "name": {
-    "en": "George Gagnidze",
-    "it": "George Gagnidze",
-    "ka": "გია გაგნიძე"
-   },
-   "sort": "Gagnidze",
-   "aliases": [
-    "Gagnidze",
-    "George",
-    "Giorgi Gagnidze",
-    "Gia Gagnidze",
-    "გაგნიძე",
-    "გია",
-    "გიორგი გაგნიძე",
-    "Гагнидзе"
-   ],
-   "voice": "baritone",
-   "era": "contemporary",
-   "born": 1970,
-   "died": null,
-   "country": {
-    "en": "Georgia",
-    "it": "Georgia",
-    "ka": "საქართველო"
-   },
-   "blurb": {
-    "en": "Georgian baritone in the Italian dramatic repertoire: Rigoletto, Scarpia and Macbeth at the Met and in Europe's leading houses.",
-    "it": "Baritono georgiano del repertorio drammatico italiano: Rigoletto, Scarpia e Macbeth al Metropolitan e nei grandi teatri europei.",
-    "ka": "ქართველი ბარიტონი იტალიური დრამატული რეპერტუარით: რიგოლეტო, სკარპია და მაკბეტი Met-სა და ევროპის წამყვან თეატრებში."
-   },
-   "img": {
-    "src": "images/stars/george-gagnidze-dario-acosta-500.jpg",
-    "w": 500,
-    "h": 625,
-    "pos": "50% 20%",
-    "author": "Dario Acosta",
-    "lic": "Used with permission",
-    "sm": "images/stars/george-gagnidze-dario-acosta-250.jpg",
-    "smw": 250,
-    "smh": 312,
-    "alt": {
-     "en": "Portrait of the baritone George Gagnidze in a dark velvet jacket",
-     "it": "Ritratto del baritono George Gagnidze con una giacca di velluto scuro",
-     "ka": "ბარიტონ გია გაგნიძის პორტრეტი მუქ ხავერდის პიჯაკში"
+  "updated": "2026-10-23",
+  "singers": [
+    {
+      "id": "cecilia-bartoli",
+      "name": {
+        "en": "Cecilia Bartoli",
+        "it": "Cecilia Bartoli",
+        "ka": "ჩეჩილია ბარტოლი"
+      },
+      "sort": "Bartoli",
+      "aliases": [
+        "Chechilia",
+        "Cecilia",
+        "Bartoli",
+        "ბარტოლი",
+        "ჩეჩილია",
+        "ჩეჩილია ბარტოლი",
+        "ბარტოლი ჩეჩილია"
+      ],
+      "voice": "mezzo",
+      "era": "contemporary",
+      "born": 1966,
+      "died": null,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Roman mezzo-soprano known for Rossini and Mozart, Baroque rediscoveries and artistic leadership in Salzburg and Monte-Carlo.",
+        "it": "Mezzosoprano romana nota per Rossini e Mozart, le riscoperte barocche e la direzione artistica a Salisburgo e Monte-Carlo.",
+        "ka": "რომაელი მეცოსოპრანო; ცნობილია როსინისა და მოცარტის რეპერტუარით, ბაროკოს აღმოჩენებითა და ზალცბურგისა და მონტე-კარლოს ხელმძღვანელობით."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cecilia_Bartoli_2008.jpg/500px-Cecilia_Bartoli_2008.jpg",
+        "w": 500,
+        "h": 516,
+        "pos": "50% 22%",
+        "author": "Andreas Praefcke",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Cecilia_Bartoli_2008.jpg",
+        "file": "https://commons.wikimedia.org/wiki/File:Cecilia_Bartoli_2008.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cecilia_Bartoli_2008.jpg/250px-Cecilia_Bartoli_2008.jpg",
+        "smw": 250,
+        "smh": 258
+      }
+    },
+    {
+      "id": "maria-callas",
+      "name": {
+        "en": "Maria Callas",
+        "it": "Maria Callas",
+        "ka": "მარია კალასი"
+      },
+      "sort": "Callas",
+      "aliases": [
+        "Kallas",
+        "Kalogeropoulos",
+        "La Divina",
+        "კალასი",
+        "მარია",
+        "Μαρία Κάλλας"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": 1923,
+      "died": 1977,
+      "country": {
+        "en": "USA / Greece",
+        "it": "USA / Grecia",
+        "ka": "აშშ / საბერძნეთი"
+      },
+      "blurb": {
+        "en": "American-born Greek soprano, remembered for her dramatic intensity and for reviving bel canto roles in the mid-20th century.",
+        "it": "Soprano greca nata negli Stati Uniti, ricordata per l'intensità drammatica e per aver riportato in scena i ruoli del belcanto a metà Novecento.",
+        "ka": "ამერიკაში დაბადებული ბერძენი სოპრანო; დასამახსოვრებელია დრამატული ძალით და XX საუკუნის შუა ხანებში ბელკანტოს როლების აღორძინებით."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Maria_Callas_1957_Milano.jpg",
+        "w": 595,
+        "h": 600,
+        "pos": "50% 20%",
+        "author": "Federico Patellani",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Maria_Callas_1957_Milano.jpg",
+        "file": "https://commons.wikimedia.org/wiki/File:Maria_Callas_1957_Milano.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Maria_Callas_1957_Milano.jpg/250px-Maria_Callas_1957_Milano.jpg",
+        "smw": 250,
+        "smh": 252
+      }
+    },
+    {
+      "id": "luciano-pavarotti",
+      "name": {
+        "en": "Luciano Pavarotti",
+        "it": "Luciano Pavarotti",
+        "ka": "ლუჩანო პავაროტი"
+      },
+      "sort": "Pavarotti",
+      "aliases": [
+        "Pavaroti",
+        "პავაროტი",
+        "ლუჩანო",
+        "Lučano"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": 1935,
+      "died": 2007,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Lyric tenor from Modena, known as the \"King of the High Cs\" and as one of the Three Tenors.",
+        "it": "Tenore lirico di Modena, noto come il \"re dei do di petto\" e come uno dei Tre Tenori.",
+        "ka": "მოდენელი ლირიკული ტენორი; ცნობილია, როგორც „მაღალი დოების მეფე“ და „სამი ტენორის“ ერთ-ერთი წევრი."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Luciano_Pavarotti_2004.jpg/500px-Luciano_Pavarotti_2004.jpg",
+        "w": 500,
+        "h": 714,
+        "pos": "50% 18%",
+        "author": "Kingkongphoto & www.celebrity-photos.com",
+        "lic": "CC BY-SA 2.0",
+        "lic_u": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Luciano_Pavarotti_2004.jpg/250px-Luciano_Pavarotti_2004.jpg",
+        "smw": 250,
+        "smh": 357
+      }
+    },
+    {
+      "id": "nino-surguladze",
+      "to": "nino",
+      "name": {
+        "en": "Nino Surguladze",
+        "it": "Nino Surguladze",
+        "ka": "ნინო სურგულაძე"
+      },
+      "sort": "Surguladze",
+      "aliases": [
+        "სურგულაძე",
+        "ნინო",
+        "Surgulatze",
+        "Surguladse"
+      ],
+      "voice": "mezzo",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Georgian mezzo-soprano born in Tbilisi. Her biography, roles, photos and reviews have a page of their own on this site.",
+        "it": "Mezzosoprano georgiana nata a Tbilisi. Biografia, ruoli, foto e recensioni hanno una pagina dedicata in questo sito.",
+        "ka": "თბილისში დაბადებული ქართველი მეცოსოპრანო. მისი ბიოგრაფია, როლები, ფოტოები და რეცენზიები ამ საიტზე ცალკე გვერდზეა."
+      },
+      "img": {
+        "src": "images/nino/ns-portrait.jpg",
+        "w": 560,
+        "h": 700,
+        "pos": "50% 20%"
+      }
+    },
+    {
+      "id": "enrico-caruso",
+      "name": {
+        "en": "Enrico Caruso",
+        "it": "Enrico Caruso",
+        "ka": "ენრიკო კარუზო"
+      },
+      "sort": "Caruso",
+      "aliases": [
+        "Caruso",
+        "Enrico",
+        "კარუზო",
+        "ენრიკო",
+        "Карузо",
+        "Errico Caruso"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": 1873,
+      "died": 1921,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Neapolitan tenor, the Met's leading star for 17 seasons and one of the first singers to document his voice on records.",
+        "it": "Tenore napoletano, stella del Metropolitan per 17 stagioni e tra i primi cantanti a documentare la propria voce su disco.",
+        "ka": "ნეაპოლელი ტენორი; 17 სეზონის განმავლობაში მეტროპოლიტენ-ოპერის მთავარი ვარსკვლავი და ერთ-ერთი პირველი მომღერალი, ვინც ხმა ფირფიტებზე ჩაწერა."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Enrico_Caruso_tenor.jpg/500px-Enrico_Caruso_tenor.jpg",
+        "w": 500,
+        "h": 646,
+        "pos": "50% 25%",
+        "author": "Laveccha Studio, Chicago (1910)",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Enrico_Caruso_tenor.jpg",
+        "file": "https://commons.wikimedia.org/wiki/File:Enrico_Caruso_tenor.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Enrico_Caruso_tenor.jpg/250px-Enrico_Caruso_tenor.jpg",
+        "smw": 250,
+        "smh": 323
+      }
+    },
+    {
+      "id": "beniamino-gigli",
+      "name": {
+        "en": "Beniamino Gigli",
+        "it": "Beniamino Gigli",
+        "ka": "ბენიამინო ჯილი"
+      },
+      "sort": "Gigli",
+      "aliases": [
+        "Gigli",
+        "Beniamino",
+        "ჯილი",
+        "ბენიამინო",
+        "Джильи",
+        "Džili",
+        "Jilli"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": 1890,
+      "died": 1957,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Lyric tenor from Recanati, admired for the smoothness of his voice; a Met favourite in the 1920s and a popular film star.",
+        "it": "Tenore lirico di Recanati, celebre per la morbidezza della voce; beniamino del Metropolitan negli anni Venti e popolare divo del cinema.",
+        "ka": "რეკანატელი ლირიკული ტენორი, ცნობილი ხმის სირბილით; 1920-იან წლებში მეტროპოლიტენ-ოპერის საყვარელი მომღერალი და პოპულარული კინოვარსკვლავი."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Beniamino_Gigli_1.jpg",
+        "w": 433,
+        "h": 608,
+        "pos": "45% 18%",
+        "author": "Bain News Service",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Beniamino_Gigli_1.jpg",
+        "file": "https://commons.wikimedia.org/wiki/File:Beniamino_Gigli_1.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Beniamino_Gigli_1.jpg/250px-Beniamino_Gigli_1.jpg",
+        "smw": 250,
+        "smh": 351
+      }
+    },
+    {
+      "id": "aureliano-pertile",
+      "name": {
+        "en": "Aureliano Pertile",
+        "it": "Aureliano Pertile",
+        "ka": "აურელიანო პერტილე"
+      },
+      "sort": "Pertile",
+      "aliases": [
+        "Pertile",
+        "Aureliano",
+        "პერტილე",
+        "აურელიანო",
+        "Пертиле"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": 1885,
+      "died": 1952,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Tenor from Montagnana, Toscanini's favourite at La Scala in the 1920s; famed for intelligence and phrasing rather than sheer beauty of tone.",
+        "it": "Tenore di Montagnana, prediletto di Toscanini alla Scala negli anni Venti; celebre per intelligenza e fraseggio più che per bellezza di timbro.",
+        "ka": "მონტანიანელი ტენორი, 1920-იან წლებში ლა სკალაში ტოსკანინის რჩეული; განთქმული იყო ინტელექტითა და ფრაზირებით უფრო, ვიდრე ტემბრის სილამაზით."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Pertile_LCCN2014713714.jpg/500px-Pertile_LCCN2014713714.jpg",
+        "w": 500,
+        "h": 683,
+        "pos": "60% 15%",
+        "author": "Bain News Service",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Pertile_LCCN2014713714.jpg",
+        "file": "https://commons.wikimedia.org/wiki/File:Pertile_LCCN2014713714.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Pertile_LCCN2014713714.jpg/250px-Pertile_LCCN2014713714.jpg",
+        "smw": 250,
+        "smh": 341
+      }
+    },
+    {
+      "id": "joan-sutherland",
+      "name": {
+        "en": "Joan Sutherland",
+        "it": "Joan Sutherland",
+        "ka": "ჯოან საზერლენდი"
+      },
+      "sort": "Sutherland",
+      "aliases": [
+        "Sutherland",
+        "Joan",
+        "La Stupenda",
+        "საზერლენდი",
+        "ჯოანი",
+        "Сазерленд",
+        "Dame Joan Sutherland"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": 1926,
+      "died": 2010,
+      "country": {
+        "en": "Australia",
+        "it": "Australia",
+        "ka": "ავსტრალია"
+      },
+      "blurb": {
+        "en": "Australian soprano, “La Stupenda”, regarded as the leading coloratura of the 20th century and celebrated in the bel canto repertoire.",
+        "it": "Soprano australiana, “La Stupenda”, considerata la massima coloratura del Novecento e celebre nel repertorio belcantistico.",
+        "ka": "ავსტრალიელი სოპრანო, „ლა სტუპენდა“; XX საუკუნის წამყვან კოლორატურად მიიჩნევა და განსაკუთრებით ცნობილია ბელკანტოს რეპერტუარით."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dame_Joan_Sutherland_21_Allan_Warren.jpg/500px-Dame_Joan_Sutherland_21_Allan_Warren.jpg",
+        "w": 500,
+        "h": 659,
+        "pos": "50% 30%",
+        "author": "Allan Warren (1975)",
+        "lic": "CC BY-SA 3.0",
+        "lic_u": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Dame_Joan_Sutherland_21_Allan_Warren.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dame_Joan_Sutherland_21_Allan_Warren.jpg/250px-Dame_Joan_Sutherland_21_Allan_Warren.jpg",
+        "smw": 250,
+        "smh": 330
+      }
+    },
+    {
+      "id": "franco-corelli",
+      "name": {
+        "en": "Franco Corelli",
+        "it": "Franco Corelli",
+        "ka": "ფრანკო კორელი"
+      },
+      "sort": "Corelli",
+      "aliases": [
+        "Corelli",
+        "Franco",
+        "Dario Franco Corelli",
+        "კორელი",
+        "ფრანკო",
+        "Корелли"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": 1921,
+      "died": 2003,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Tenor from Ancona with a large, dark voice and brilliant top; a celebrated Calaf, Manrico and Pollione at La Scala and the Met.",
+        "it": "Tenore di Ancona dalla voce ampia e scura e dagli acuti squillanti; celebre Calaf, Manrico e Pollione alla Scala e al Metropolitan.",
+        "ka": "ანკონელი ტენორი დიდი, მუქი ხმითა და ბრწყინვალე მაღალი რეგისტრით; ცნობილი კალაფი, მანრიკო და პოლიონე ლა სკალასა და Met-ში."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg/500px-thumbnail.jpg",
+        "w": 500,
+        "h": 698,
+        "pos": "55% 22%",
+        "author": "Touring Club Italiano (photographer unknown, 1956)",
+        "lic": "CC BY-SA 4.0",
+        "lic_u": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg/250px-thumbnail.jpg",
+        "smw": 250,
+        "smh": 349
+      }
+    },
+    {
+      "id": "renata-scotto",
+      "name": {
+        "en": "Renata Scotto",
+        "it": "Renata Scotto",
+        "ka": "რენატა სკოტო"
+      },
+      "sort": "Scotto",
+      "aliases": [
+        "Scotto",
+        "Renata",
+        "სკოტო",
+        "რენატა",
+        "Скотто"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": 1934,
+      "died": 2023,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Soprano from Savona, a great singing actress: Butterfly, Violetta and the bel canto heroines; later an opera director and teacher.",
+        "it": "Soprano di Savona, grande attrice-cantante: Butterfly, Violetta e le eroine del belcanto; in seguito regista d'opera e insegnante.",
+        "ka": "სავონელი სოპრანო, დიდი მომღერალი-მსახიობი: ბატერფლაი, ვიოლეტა და ბელკანტოს გმირი ქალები; მოგვიანებით ოპერის რეჟისორი და პედაგოგი."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg/500px-Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg",
+        "w": 500,
+        "h": 379,
+        "pos": "88% 35%",
+        "author": "Touring Club Italiano (photographer unknown, 1960)",
+        "lic": "CC BY-SA 4.0",
+        "lic_u": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg/250px-Photo_The_soprano_Renata_Scotto_records_Rossini%27s_opera_La_cambiale_di_matrimonio_for_Casa_Ricordi_1960_-_Touring_Club_Italiano_04_1946.jpg",
+        "smw": 250,
+        "smh": 189
+      }
+    },
+    {
+      "id": "nicolai-ghiaurov",
+      "name": {
+        "en": "Nicolai Ghiaurov",
+        "it": "Nicolai Ghiaurov",
+        "ka": "ნიკოლაი გიაუროვი"
+      },
+      "sort": "Ghiaurov",
+      "aliases": [
+        "Ghiaurov",
+        "Gyaurov",
+        "Gjaurov",
+        "Nikolaj Ghiaurov",
+        "Nicolai",
+        "გიაუროვი",
+        "ნიკოლაი",
+        "Гяуров",
+        "Николай Гяуров"
+      ],
+      "voice": "bass",
+      "era": "historic",
+      "born": 1929,
+      "died": 2004,
+      "country": {
+        "en": "Bulgaria",
+        "it": "Bulgaria",
+        "ka": "ბულგარეთი"
+      },
+      "blurb": {
+        "en": "Bulgarian bass with a broad, velvety voice; a defining Boris Godunov and Philip II, and one of the great basses of the 20th century.",
+        "it": "Basso bulgaro dal timbro ampio e vellutato; Boris Godunov e Filippo II di riferimento, tra i grandi bassi del Novecento.",
+        "ka": "ბულგარელი ბასი ფართო, ხავერდოვანი ხმით; ბორის გოდუნოვისა და ფილიპე II-ის ეტალონური შემსრულებელი, XX საუკუნის ერთ-ერთი დიდი ბასი."
+      },
+      "img": {
+        "src": "images/stars/nicolai-ghiaurov-1960-500.jpg",
+        "w": 500,
+        "h": 724,
+        "pos": "50% 22%",
+        "author": "Unknown photographer (Tino Barindelli collection, 1960)",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Nicolai_Ghiaurov,_1960_-_collezione_Tino_Barindelli.tif",
+        "file": "https://commons.wikimedia.org/wiki/File:Nicolai_Ghiaurov,_1960_-_collezione_Tino_Barindelli.tif",
+        "sm": "images/stars/nicolai-ghiaurov-1960-250.jpg",
+        "smw": 250,
+        "smh": 362
+      }
+    },
+    {
+      "id": "dmitri-hvorostovsky",
+      "name": {
+        "en": "Dmitri Hvorostovsky",
+        "it": "Dmitrij Chvorostovskij",
+        "ka": "დიმიტრი ხვოროსტოვსკი"
+      },
+      "sort": "Hvorostovsky",
+      "aliases": [
+        "Hvorostovsky",
+        "Khvorostovsky",
+        "Chvorostovskij",
+        "Dmitry",
+        "Dmitri",
+        "ხვოროსტოვსკი",
+        "დიმიტრი",
+        "Хворостовский",
+        "Дмитрий Хворостовский"
+      ],
+      "voice": "baritone",
+      "era": "historic",
+      "born": 1962,
+      "died": 2017,
+      "country": {
+        "en": "Russia",
+        "it": "Russia",
+        "ka": "რუსეთი"
+      },
+      "blurb": {
+        "en": "Siberian baritone with a dark, seamless legato; winner of Cardiff Singer of the World 1989 and a celebrated Onegin and Verdi baritone.",
+        "it": "Baritono siberiano dal legato scuro e omogeneo; vincitore del Cardiff Singer of the World 1989, celebre Onegin e baritono verdiano.",
+        "ka": "ციმბირელი ბარიტონი მუქი, უწყვეტი ლეგატოთი; 1989 წლის „კარდიფის მსოფლიო მომღერლის“ გამარჯვებული, ცნობილი ონეგინი და ვერდის ბარიტონი."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hvorostovsky_%28cropped%29.jpeg/500px-Hvorostovsky_%28cropped%29.jpeg",
+        "w": 500,
+        "h": 665,
+        "pos": "50% 25%",
+        "author": "Kremlin.ru (2011)",
+        "lic": "CC BY 4.0",
+        "lic_u": "https://creativecommons.org/licenses/by/4.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Hvorostovsky_%28cropped%29.jpeg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hvorostovsky_%28cropped%29.jpeg/250px-Hvorostovsky_%28cropped%29.jpeg",
+        "smw": 250,
+        "smh": 333
+      }
+    },
+    {
+      "id": "tito-gobbi",
+      "name": {
+        "en": "Tito Gobbi",
+        "it": "Tito Gobbi",
+        "ka": "ტიტო გობი"
+      },
+      "sort": "Gobbi",
+      "aliases": [
+        "Gobbi",
+        "Tito",
+        "გობი",
+        "ტიტო",
+        "Гобби"
+      ],
+      "voice": "baritone",
+      "era": "historic",
+      "born": 1913,
+      "died": 1984,
+      "country": {
+        "en": "Italy",
+        "it": "Italia",
+        "ka": "იტალია"
+      },
+      "blurb": {
+        "en": "Baritone from Bassano del Grappa, the great singing actor of his generation: Scarpia, Falstaff, Iago and Simon Boccanegra.",
+        "it": "Baritono di Bassano del Grappa, grande cantante-attore della sua generazione: Scarpia, Falstaff, Jago e Simon Boccanegra.",
+        "ka": "ბასანო-დელ-გრაპელი ბარიტონი, თავისი თაობის დიდი მომღერალი-მსახიობი: სკარპია, ფალსტაფი, იაგო და სიმონ ბოკანეგრა."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Tito_Gobbi_Allan_Warren.jpg/500px-Tito_Gobbi_Allan_Warren.jpg",
+        "w": 500,
+        "h": 524,
+        "pos": "50% 25%",
+        "author": "Allan Warren (1973)",
+        "lic": "CC BY-SA 3.0",
+        "lic_u": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Tito_Gobbi_Allan_Warren.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Tito_Gobbi_Allan_Warren.jpg/250px-Tito_Gobbi_Allan_Warren.jpg",
+        "smw": 250,
+        "smh": 262
+      }
+    },
+    {
+      "id": "montserrat-caballe",
+      "name": {
+        "en": "Montserrat Caballé",
+        "it": "Montserrat Caballé",
+        "ka": "მონსერატ კაბალიე"
+      },
+      "sort": "Caballe",
+      "aliases": [
+        "Caballé",
+        "Caballe",
+        "Montserrat",
+        "კაბალიე",
+        "მონსერატ",
+        "Кабалье",
+        "Montserrat Caballé i Folch"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": 1933,
+      "died": 2018,
+      "country": {
+        "en": "Spain",
+        "it": "Spagna",
+        "ka": "ესპანეთი"
+      },
+      "blurb": {
+        "en": "Catalan soprano admired for her versatility and phrasing in Verdi, Donizetti and Strauss; famed for her pianissimo and for “Barcelona” with Freddie Mercury.",
+        "it": "Soprano catalano ammirato per versatilità e fraseggio in Verdi, Donizetti e Strauss; celebre per i pianissimi e per “Barcelona” con Freddie Mercury.",
+        "ka": "კატალონიელი სოპრანო, ცნობილი მრავალმხრივობითა და ფრაზირებით ვერდის, დონიცეტისა და შტრაუსის ოპერებში; განთქმული იყო პიანისიმოთი და ფრედი მერკურისთან ერთად შესრულებული „ბარსელონათი“."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg/500px-Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg",
+        "w": 500,
+        "h": 625,
+        "pos": "50% 25%",
+        "author": "Generalitat de Catalunya, Departament de la Presidència (1982)",
+        "lic": "Attribution (Generalitat de Catalunya)",
+        "lic_u": "https://commons.wikimedia.org/wiki/Template:Attribution-gencat",
+        "file": "https://commons.wikimedia.org/wiki/File:Montserrat_Caball%C3%A9_i_Folch_cropped_(1982).jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg/250px-Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg",
+        "smw": 250,
+        "smh": 313
+      }
+    },
+    {
+      "id": "tsisana-tatishvili",
+      "name": {
+        "en": "Tsisana Tatishvili",
+        "it": "Tsisana Tatishvili",
+        "ka": "ცისანა ტატიშვილი"
+      },
+      "sort": "Tatishvili",
+      "aliases": [
+        "Tatishvili",
+        "Tsisana",
+        "ტატიშვილი",
+        "ცისანა",
+        "Татишвили",
+        "Цисана Татишвили"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": 1939,
+      "died": 2017,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Lyric-dramatic soprano of the Tbilisi Opera, a celebrated Eteri, Tosca and Salome; People's Artist of the USSR.",
+        "it": "Soprano lirico-drammatico dell'Opera di Tbilisi, celebre Eteri, Tosca e Salome; Artista del popolo dell'URSS.",
+        "ka": "თბილისის ოპერის ლირიკულ-დრამატული სოპრანო, ცნობილი ეთერი, ტოსკა და სალომეა; სსრკ სახალხო არტისტი."
+      },
+      "img": {
+        "src": "https://dspace.nplg.gov.ge/bitstream/1234/144886/1/Vokalistebi-23.jpg",
+        "file": "https://dspace.nplg.gov.ge/handle/1234/144886",
+        "author": "National Library of Georgia · Collection: Mzia Japaridze",
+        "lic": "Rights not verified"
+      }
+    },
+    {
+      "id": "david-gamrekeli",
+      "name": {
+        "en": "David Gamrekeli",
+        "it": "David Gamrekeli",
+        "ka": "დავით გამრეკელი"
+      },
+      "sort": "Gamrekeli",
+      "aliases": [
+        "Gamrekeli",
+        "David",
+        "Davit Gamrekeli",
+        "გამრეკელი",
+        "დავით",
+        "Гамрекели"
+      ],
+      "voice": "baritone",
+      "era": "historic",
+      "born": 1911,
+      "died": 1977,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Georgian baritone with a velvety voice, a famous Kiazo in Daisi; soloist of the Tbilisi Opera and of the Bolshoi (1944–1952).",
+        "it": "Baritono georgiano dalla voce vellutata, celebre Kiazo in Daisi; solista dell'Opera di Tbilisi e del Bol'šoj (1944–1952).",
+        "ka": "ხავერდოვანი ხმის ქართველი ბარიტონი, განთქმული კიაზო „დაისში“; თბილისის ოპერისა და მოსკოვის დიდი თეატრის (1944–1952) სოლისტი."
+      },
+      "img": {
+        "src": "https://dspace.nplg.gov.ge/bitstream/1234/209953/1/Saqartvelos_Parlamentis_Erovnuli_Biblioteka-15.jpg",
+        "file": "https://dspace.nplg.gov.ge/handle/1234/209953",
+        "author": "National Library of Georgia · Collection: Levan Taktakishvili",
+        "lic": "Rights not verified"
+      }
+    },
+    {
+      "id": "vano-sarajishvili",
+      "name": {
+        "en": "Vano Sarajishvili",
+        "it": "Vano Sarajishvili",
+        "ka": "ვანო სარაჯიშვილი"
+      },
+      "sort": "Sarajishvili",
+      "aliases": [
+        "Sarajishvili",
+        "Vano",
+        "Ivane Sarajishvili",
+        "სარაჯიშვილი",
+        "ვანო",
+        "ივანე სარაჯიშვილი",
+        "Сараджишвили"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": 1879,
+      "died": 1924,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Lyric-dramatic tenor, one of the founders of Georgian professional singing, known as the “Nightingale of Georgia”.",
+        "it": "Tenore lirico-drammatico, tra i fondatori del canto professionale georgiano, noto come “l'usignolo della Georgia”.",
+        "ka": "ლირიკულ-დრამატული ტენორი, ქართული პროფესიული ვოკალური ხელოვნების ერთ-ერთი ფუძემდებელი, „საქართველოს ბულბული“."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Georgian_singer_Vano_Sarajishvili_in_1901.jpg/500px-Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
+        "w": 500,
+        "h": 707,
+        "pos": "50% 25%",
+        "author": "Unknown photographer (1901; National Parliamentary Library of Georgia)",
+        "lic": "Public domain",
+        "lic_u": "https://commons.wikimedia.org/wiki/File:Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
+        "file": "https://commons.wikimedia.org/wiki/File:Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Georgian_singer_Vano_Sarajishvili_in_1901.jpg/250px-Georgian_singer_Vano_Sarajishvili_in_1901.jpg",
+        "smw": 250,
+        "smh": 354
+      }
+    },
+    {
+      "id": "lado-ataneli",
+      "name": {
+        "en": "Lado Ataneli",
+        "it": "Lado Ataneli",
+        "ka": "ლადო ათანელი"
+      },
+      "sort": "Ataneli",
+      "aliases": [
+        "Ataneli",
+        "Lado",
+        "Vladimer Atanelishvili",
+        "ათანელი",
+        "ლადო",
+        "ვლადიმერ ათანელიშვილი",
+        "Атанели"
+      ],
+      "voice": "baritone",
+      "era": "contemporary",
+      "born": 1964,
+      "died": null,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Georgian baritone, winner of the Francesc Viñas Competition (1991), heard in Verdi roles at the Met, La Scala and Covent Garden.",
+        "it": "Baritono georgiano, vincitore del Concorso Francesc Viñas (1991), interprete verdiano al Metropolitan, alla Scala e al Covent Garden.",
+        "ka": "ქართველი ბარიტონი, ფრანსესკ ვინიასის კონკურსის გამარჯვებული (1991), ვერდის პარტიების შემსრულებელი Met-ში, ლა სკალასა და კოვენ-გარდენში."
+      },
+      "img": {
+        "src": "https://dspace.nplg.gov.ge/bitstream/1234/268344/1/lado-3.jpg",
+        "file": "https://dspace.nplg.gov.ge/handle/1234/268344",
+        "author": "National Library of Georgia · Collection: National Library of Georgia",
+        "lic": "Rights not verified"
+      }
+    },
+    {
+      "id": "paata-burchuladze",
+      "name": {
+        "en": "Paata Burchuladze",
+        "it": "Paata Burchuladze",
+        "ka": "პაატა ბურჭულაძე"
+      },
+      "sort": "Burchuladze",
+      "aliases": [
+        "Burchuladze",
+        "Burčuladze",
+        "Paata",
+        "ბურჭულაძე",
+        "პაატა",
+        "Бурчуладзе",
+        "Паата Бурчуладзе"
+      ],
+      "voice": "bass",
+      "era": "contemporary",
+      "born": 1955,
+      "died": null,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Georgian bass with a dark, powerful voice, Tchaikovsky Competition winner (1982), heard at La Scala, Covent Garden and the Met.",
+        "it": "Basso georgiano dalla voce scura e potente, vincitore del Concorso Čajkovskij (1982), ascoltato alla Scala, al Covent Garden e al Metropolitan.",
+        "ka": "ქართველი ბანი მუქი, ძლიერი ხმით, ჩაიკოვსკის კონკურსის გამარჯვებული (1982), გამოდიოდა ლა სკალაში, კოვენ-გარდენსა და Met-ში."
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Paata_Burchuladze_2022.jpg/500px-Paata_Burchuladze_2022.jpg",
+        "w": 500,
+        "h": 731,
+        "pos": "50% 20%",
+        "author": "Radio Ar Daidardo (2022, video still)",
+        "lic": "CC BY 3.0",
+        "lic_u": "https://creativecommons.org/licenses/by/3.0/",
+        "file": "https://commons.wikimedia.org/wiki/File:Paata_Burchuladze_2022.jpg",
+        "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Paata_Burchuladze_2022.jpg/250px-Paata_Burchuladze_2022.jpg",
+        "smw": 250,
+        "smh": 366
+      }
+    },
+    {
+      "id": "george-gagnidze",
+      "name": {
+        "en": "George Gagnidze",
+        "it": "George Gagnidze",
+        "ka": "გია გაგნიძე"
+      },
+      "sort": "Gagnidze",
+      "aliases": [
+        "Gagnidze",
+        "George",
+        "Giorgi Gagnidze",
+        "Gia Gagnidze",
+        "გაგნიძე",
+        "გია",
+        "გიორგი გაგნიძე",
+        "Гагнидзе"
+      ],
+      "voice": "baritone",
+      "era": "contemporary",
+      "born": 1970,
+      "died": null,
+      "country": {
+        "en": "Georgia",
+        "it": "Georgia",
+        "ka": "საქართველო"
+      },
+      "blurb": {
+        "en": "Georgian baritone in the Italian dramatic repertoire: Rigoletto, Scarpia and Macbeth at the Met and in Europe's leading houses.",
+        "it": "Baritono georgiano del repertorio drammatico italiano: Rigoletto, Scarpia e Macbeth al Metropolitan e nei grandi teatri europei.",
+        "ka": "ქართველი ბარიტონი იტალიური დრამატული რეპერტუარით: რიგოლეტო, სკარპია და მაკბეტი Met-სა და ევროპის წამყვან თეატრებში."
+      },
+      "img": {
+        "src": "images/stars/george-gagnidze-dario-acosta-500.jpg",
+        "w": 500,
+        "h": 625,
+        "pos": "50% 20%",
+        "author": "Dario Acosta",
+        "lic": "Used with permission",
+        "sm": "images/stars/george-gagnidze-dario-acosta-250.jpg",
+        "smw": 250,
+        "smh": 312,
+        "alt": {
+          "en": "Portrait of the baritone George Gagnidze in a dark velvet jacket",
+          "it": "Ritratto del baritono George Gagnidze con una giacca di velluto scuro",
+          "ka": "ბარიტონ გია გაგნიძის პორტრეტი მუქ ხავერდის პიჯაკში"
+        }
+      }
     }
-   }
-  }
- ]
+  ]
 }
