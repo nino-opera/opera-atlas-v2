@@ -215,3 +215,21 @@ html:has(.photo-dialog[open]){overflow:hidden}
 @media(hover:none){
   .tile:hover,.cta:hover,.zoom-photo:hover img,.venue-card:hover img{transform:none}
 }
+
+/* Native HTML navigation stays available if the interactive archive cannot start. */
+html:not(.atlas-ready) header #menu-toggle,html:not(.atlas-ready) header #nav,
+html:not(.atlas-ready) header #langs,html:not(.atlas-ready) footer a,.atlas-ready #lite{display:none}
+html:not(.atlas-ready) main{min-height:0;animation:none}
+html:not(.atlas-ready) header{justify-content:center}
+#lite{max-width:850px;padding-top:1.5rem}
+#lite h1{font-size:clamp(1.8rem,5vw,3.2rem)}
+#lite details{border-bottom:1px solid #d6b77d50}
+#lite summary{padding:16px 0;font-size:17px;color:#f0d19e;cursor:pointer}
+#lite ul{list-style:none;margin:0;padding:0 0 12px 12px}
+#lite li{padding:10px 0;overflow-wrap:anywhere}
+#lite li details{border:none}
+#lite li summary{padding:4px 0;color:var(--paper)}
+#lite a{display:inline-block;padding-block:9px;text-underline-offset:4px}
+#lite time{color:#eee4d8}
+footer a{letter-spacing:normal;font-size:15px}
+@media(max-width:510px){footer span{float:none;display:block;margin-top:8px}}
