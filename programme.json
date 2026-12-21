@@ -19,6 +19,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "onp",
+   "s": "2026-11-27",
+   "e": "2026-12-27",
+   "t": "Turandot",
+   "c": "",
+   "u": "https://www.operadeparis.fr/en/season-26-27/opera/turandot",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "met",
    "s": "2026-12-06",
    "e": "2026-12-22",
@@ -73,6 +82,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2026-12-22",
+   "e": "2026-12-22",
+   "t": "Cancelled Christmas Night Opera Gala 2026",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/22/Cancelled-Christmas-Night-Opera-Gala-2026-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "oam",
    "s": "2026-12-22",
    "e": "2027-01-17",
@@ -118,6 +136,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2026-12-23",
+   "e": "2026-12-23",
+   "t": "The Masterwork Chorus with Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/23/The-Masterwork-Chorus-with-Orchestra-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "reg",
    "s": "2026-12-23",
    "e": "2026-12-23",
@@ -145,6 +172,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2026-12-24",
+   "e": "2026-12-24",
+   "t": "New York String Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/24/New-York-String-Orchestra-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "oa",
    "s": "2026-12-24",
    "e": "2027-03-21",
@@ -160,6 +196,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/331/cast",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -172,12 +209,22 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2026-12-26",
+   "e": "2026-12-26",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/26/American-Protege-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "tbs",
    "s": "2026-12-26",
    "e": "2026-12-26",
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/332/cast",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -199,6 +246,24 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2026-12-27",
+   "e": "2026-12-27",
+   "t": "Concert of the Future A Christmas Dream",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/27/Concert-of-the-Future-A-Christmas-Dream-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2026-12-27",
+   "e": "2026-12-27",
+   "t": "Katya Grineva Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/27/Katya-Grineva-Piano-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "reg",
    "s": "2026-12-27",
    "e": "2026-12-27",
@@ -214,6 +279,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/333/cast",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -223,6 +289,24 @@
    "t": "La Damnation de Faust",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2026-12-28",
+   "e": "2026-12-28",
+   "t": "Los Angeles Youth Philharmonic Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/28/Los-Angeles-Youth-Philharmonic-Chamber-Ensemble-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2026-12-28",
+   "e": "2026-12-28",
+   "t": "New York String Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2026/12/28/New-York-String-Orchestra-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -259,6 +343,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/334/cast",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -286,6 +371,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/335/cast",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -343,12 +429,138 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-01-09",
+   "e": "2027-01-09",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/09/Crescendo-International-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-09",
+   "e": "2027-01-09",
+   "t": "The University Glee Club of New York Citys 263rd Members Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/09/The-University-Glee-Club-of-New-York-Citys-263rd-Members-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "rgb",
    "s": "2027-01-09",
    "e": "2027-01-09",
    "t": "Polnische Hochzeit",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/polnische-hochzeit-2.html?ID_Vorstellung=4653&m=147&back=day-090127",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-10",
+   "e": "2027-01-10",
+   "t": "7th New York Global Music Competition Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/10/7th-New-York-Global-Music-Competition-Winners-Concert-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-10",
+   "e": "2027-01-10",
+   "t": "Attack on Titan Symphony from Paradis",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/10/Attack-on-Titan--Symphony-from-Paradis-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-10",
+   "e": "2027-01-10",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/10/Elite-International-Music-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-11",
+   "e": "2027-01-11",
+   "t": "On the Town in Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/11/On-the-Town-in-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-11",
+   "e": "2027-01-11",
+   "t": "SongStudio Sondra Radvanovsky Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/11/SongStudio-Sondra-Radvanovsky-Master-Class-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-11",
+   "e": "2027-01-11",
+   "t": "The Royal Gala Concert 2027",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/11/The-Royal-Gala-Concert-2027-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "met",
+   "s": "2027-01-11",
+   "e": "2027-05-01",
+   "t": "Otello",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-12",
+   "e": "2027-01-12",
+   "t": "On the Town in Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/12/On-the-Town-in-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-12",
+   "e": "2027-01-12",
+   "t": "SongStudio Mary Testa Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/12/SongStudio-Mary-Testa-Master-Class-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-13",
+   "e": "2027-01-13",
+   "t": "ChamberFest 2027",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/13/ChamberFest-2027-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-13",
+   "e": "2027-01-13",
+   "t": "Mulaney Takes Manhattan",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/13/Mulaney-Takes-Manhattan-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-13",
+   "e": "2027-01-13",
+   "t": "SongStudio Michael Heaston Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/13/SongStudio-Michael-Heaston-Master-Class-0600PM",
    "seen": "2026-12-22"
   },
   {
@@ -361,6 +573,195 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-01-15",
+   "e": "2027-01-15",
+   "t": "SongStudio Anthony Roth Costanzo Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/15/SongStudio-Anthony-Roth-Costanzo-Master-Class-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-15",
+   "e": "2027-01-15",
+   "t": "Ukrainian Music Competition Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/15/Ukrainian-Music-Competition-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-16",
+   "e": "2027-01-16",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/16/Crescendo-International-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-16",
+   "e": "2027-01-16",
+   "t": "Musical Explorers Family Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/16/Musical-Explorers-Family-Concert-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-16",
+   "e": "2027-01-16",
+   "t": "The 18th Annual Performing Arts Educators Invitational",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/16/The-18th-Annual-Performing-Arts-Educators-Invitational-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-17",
+   "e": "2027-01-17",
+   "t": "DCINY Visions of Light",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/17/DCINY-Visions-of-Light-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-17",
+   "e": "2027-01-17",
+   "t": "DIMA Texas",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/17/DIMA-Texas-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-17",
+   "e": "2027-01-17",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/17/Elite-International-Music-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-17",
+   "e": "2027-01-17",
+   "t": "Magos Herrera",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/17/Magos-Herrera-0500PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-17",
+   "e": "2027-01-17",
+   "t": "SongStudio Golden Orbit",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/17/SongStudio-Golden-Orbit-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-18",
+   "e": "2027-01-18",
+   "t": "DCINY The Music of Sir Karl Jenkins Celebrating Jonathan Griffith",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/18/DCINY-The-Music-of-Sir-Karl-Jenkins-Celebrating-Jonathan-Griffith-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-18",
+   "e": "2027-01-18",
+   "t": "YPCA Showcase",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/18/YPCA-Showcase-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-19",
+   "e": "2027-01-19",
+   "t": "American Fellowship Artist Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/19/American-Fellowship-Artist-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-19",
+   "e": "2027-01-19",
+   "t": "The Cleveland Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/19/The-Cleveland-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-20",
+   "e": "2027-01-20",
+   "t": "Joy in Singing International Art Song Competition Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/20/Joy-in-Singing-International-Art-Song-Competition-Winners-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-20",
+   "e": "2027-01-20",
+   "t": "The Cleveland Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/20/The-Cleveland-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-20",
+   "e": "2027-01-20",
+   "t": "Yulianna Avdeeva Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/20/Yulianna-Avdeeva-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-21",
+   "e": "2027-01-21",
+   "t": "The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/21/The-Met-Orchestra-Chamber-Ensemble-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-21",
+   "e": "2027-01-21",
+   "t": "When Ravel Meets Gershwin in Manhattan",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/21/When-Ravel-Meets-Gershwin-in-Manhattan-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-22",
+   "e": "2027-01-22",
+   "t": "2027 World Music Laureates Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/22/2027-World-Music-Laureates-Gala-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-22",
+   "e": "2027-01-22",
+   "t": "Yoko Shimomura 39th Anniversary Orchestra Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/22/Yoko-Shimomura-39th-Anniversary-Orchestra-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-01-22",
    "e": "2027-02-07",
@@ -370,12 +771,147 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "t": "Arkadi Dumikyan",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/23/Arkadi-Dumikyan-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/23/Elite-International-Music-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-23",
+   "e": "2027-01-23",
+   "t": "Misha Quint Cello Inna Faliks Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/23/Misha-Quint-Cello-Inna-Faliks-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-24",
+   "e": "2027-01-24",
+   "t": "Ana Maria Bottazzi In Memoriam",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Ana-Maria-Bottazzi-In-Memoriam-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-24",
+   "e": "2027-01-24",
+   "t": "Carnegie Hall Citywide Naomi Steele MezzoSoprano John Arida Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Carnegie-Hall-Citywide-Naomi-Steele-MezzoSoprano-John-Arida-Piano-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-24",
+   "e": "2027-01-24",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Elite-International-Music-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-24",
+   "e": "2027-01-24",
+   "t": "Festival of Orchestras",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Festival-of-Orchestras-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-25",
+   "e": "2027-01-25",
+   "t": "The Third Concert Star International Classical Music Competition Final Round a",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/25/The-Third-Concert-Star-International-Classical-Music-Competition-Final-Round-a-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "roh",
    "s": "2027-01-25",
    "e": "2027-03-19",
    "t": "Landmarks: Unmissable Ashton",
    "c": "",
    "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-26",
+   "e": "2027-01-26",
+   "t": "Ars Longa China Sound",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/26/Ars-Longa-China-Sound-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-27",
+   "e": "2027-01-27",
+   "t": "Cancelled Lukas Sternath Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/27/Cancelled-Lukas-Sternath-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-28",
+   "e": "2027-01-28",
+   "t": "Decoda",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/28/Decoda-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-28",
+   "e": "2027-01-28",
+   "t": "Ensemble Connect",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/28/Ensemble-Connect-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "onp",
+   "s": "2027-01-28",
+   "e": "2027-06-24",
+   "t": "Don Giovanni",
+   "c": "",
+   "u": "https://www.operadeparis.fr/en/season-26-27/opera/don-giovanni",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-29",
+   "e": "2027-01-29",
+   "t": "American Symphony Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/29/American-Symphony-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-29",
+   "e": "2027-01-29",
+   "t": "The Alice Tully Vocal Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/29/The-Alice-Tully-Vocal-Recital-0730PM",
    "seen": "2026-12-22"
   },
   {
@@ -397,6 +933,87 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-01-30",
+   "e": "2027-01-30",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/30/Elite-International-Music-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-30",
+   "e": "2027-01-30",
+   "t": "Forestella",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/30/Forestella-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-30",
+   "e": "2027-01-30",
+   "t": "Hotchkiss School Young Artist Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/30/Hotchkiss-School-Young-Artist-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-31",
+   "e": "2027-01-31",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/31/Crescendo-International-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-01-31",
+   "e": "2027-01-31",
+   "t": "Philip Glass The 90th Birthday Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/01/31/Philip-Glass-The-90th-Birthday-Concert-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-01",
+   "e": "2027-02-01",
+   "t": "Fash Fest Celebrating HFRs 20th Anniversary",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/01/Fash-Fest-Celebrating-HFRs-20th-Anniversary-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-01",
+   "e": "2027-02-01",
+   "t": "Voices Unbound Songs of Defiance and Joy",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/01/Voices-Unbound-Songs-of-Defiance-and-Joy-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-02",
+   "e": "2027-02-02",
+   "t": "The Philadelphia Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/02/The-Philadelphia-Orchestra-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-03",
+   "e": "2027-02-03",
+   "t": "Rising Artists Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/03/Rising-Artists-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "eno",
    "s": "2027-02-03",
    "e": "2027-03-13",
@@ -415,12 +1032,75 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-02-04",
+   "e": "2027-02-04",
+   "t": "Junction Trio",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/04/Junction-Trio-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-04",
+   "e": "2027-02-04",
+   "t": "The Met Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/04/The-Met-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-05",
+   "e": "2027-02-05",
+   "t": "Caroline Shaw Attacca Quartet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/05/Caroline-Shaw--Attacca-Quartet-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-05",
+   "e": "2027-02-05",
+   "t": "Concert of Ukrainian Music",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/05/Concert-of-Ukrainian-Music-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-05",
+   "e": "2027-02-05",
+   "t": "The New York Pops",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/05/The-New-York-Pops-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "oa",
    "s": "2027-02-05",
    "e": "2027-02-05",
    "t": "La Voix humaine & L’enfant et les sortilèges",
    "c": "",
    "u": "https://opera.org.au/productions/la-voix-lenfant-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-06",
+   "e": "2027-02-06",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/06/Crescendo-International-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-06",
+   "e": "2027-02-06",
+   "t": "Mitsuko Uchida Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/06/Mitsuko-Uchida-Piano-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -433,12 +1113,183 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-02-07",
+   "e": "2027-02-07",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/07/Crescendo-International-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-07",
+   "e": "2027-02-07",
+   "t": "WorldStrides Honors Performance",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/07/WorldStrides-Honors-Performance-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-08",
+   "e": "2027-02-08",
+   "t": "Diana Brekalo Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/08/Diana-Brekalo-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-08",
+   "e": "2027-02-08",
+   "t": "Falsettos 10 Year Anniversary Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/08/Falsettos-10-Year-Anniversary-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-09",
+   "e": "2027-02-09",
+   "t": "Gabriel Kahane Every love song is a protest",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/09/Gabriel-Kahane-Every-love-song-is-a-protest-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-09",
+   "e": "2027-02-09",
+   "t": "Terra String Quartet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/09/Terra-String-Quartet-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-10",
+   "e": "2027-02-10",
+   "t": "Joe De Gregorio",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Joe-De-Gregorio-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-10",
+   "e": "2027-02-10",
+   "t": "Jonathan Tetelman Nino Surguladze",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-10",
+   "e": "2027-02-10",
+   "t": "Juilliard at Zankel Hall",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Juilliard-at-Zankel-Hall-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-11",
+   "e": "2027-02-11",
+   "t": "Danish String Quartet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Danish-String-Quartet-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-11",
+   "e": "2027-02-11",
+   "t": "Estefan Iatcekiw Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Estefan-Iatcekiw-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-11",
+   "e": "2027-02-11",
+   "t": "Open Working Rehearsal Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Open-Working-Rehearsal-Orchestra-of-St-Lukes-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-11",
+   "e": "2027-02-11",
+   "t": "Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Orchestra-of-St-Lukes-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-12",
+   "e": "2027-02-12",
+   "t": "An Evening with Gregory Porter 14th Anniversary Valentines Show",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/12/An-Evening-with-Gregory-Porter-14th-Anniversary-Valentines-Show-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-12",
+   "e": "2027-02-12",
+   "t": "Justina La Cour and Dornonville Soloists",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/12/Justina-La-Cour-and-Dornonville-Soloists-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-12",
+   "e": "2027-02-12",
+   "t": "Kinan Azmeh",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/12/Kinan-Azmeh-0330PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "eno",
    "s": "2027-02-12",
    "e": "2027-02-12",
    "t": "AbracadOpera",
    "c": "",
    "u": "https://www.eno.org/events/abracadopera/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-13",
+   "e": "2027-02-13",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Crescendo-International-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-13",
+   "e": "2027-02-13",
+   "t": "Michigan State University Wind Symphony",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Michigan-State-University-Wind-Symphony-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-13",
+   "e": "2027-02-13",
+   "t": "Rumbo Tumba",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Rumbo-Tumba-0500PM",
    "seen": "2026-12-22"
   },
   {
@@ -460,12 +1311,156 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-02-14",
+   "e": "2027-02-14",
+   "t": "DCINY TUTTI",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/14/DCINY-TUTTI-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-14",
+   "e": "2027-02-14",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/14/Elite-International-Music-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-15",
+   "e": "2027-02-15",
+   "t": "Biola University Showcase",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/15/Biola-University-Showcase-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-15",
+   "e": "2027-02-15",
+   "t": "National Youth Chorus and National Masterwork Chorus",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/15/National-Youth-Chorus-and-National-Masterwork-Chorus-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-16",
+   "e": "2027-02-16",
+   "t": "Natasha Pierre and the Great Comet of 1812 in Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/16/Natasha-Pierre-and-the-Great-Comet-of-1812-in-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-16",
+   "e": "2027-02-16",
+   "t": "Youngjin Kim Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/16/Youngjin-Kim-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-02-16",
    "e": "2027-03-07",
    "t": "La bohème",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/la-boheme.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-17",
+   "e": "2027-02-17",
+   "t": "Orchestra of St Lukes Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/17/Orchestra-of-St-Lukes-Chamber-Ensemble-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-17",
+   "e": "2027-02-17",
+   "t": "Standard Time with Michael Feinstein",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/17/Standard-Time-with-Michael-Feinstein-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-18",
+   "e": "2027-02-18",
+   "t": "Festival Chamber Music",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/18/Festival-Chamber-Music-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-18",
+   "e": "2027-02-18",
+   "t": "Maxim Galkin Celebrating 50",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/18/Maxim-Galkin-Celebrating-50-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-18",
+   "e": "2027-02-18",
+   "t": "MinJung Baek Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/18/MinJung-Baek-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-19",
+   "e": "2027-02-19",
+   "t": "Munich Philharmonic",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/19/Munich-Philharmonic-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-19",
+   "e": "2027-02-19",
+   "t": "Sound Espressivo Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/19/Sound-Espressivo-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-20",
+   "e": "2027-02-20",
+   "t": "Dream Out Loud Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/20/Dream-Out-Loud-Concert-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-20",
+   "e": "2027-02-20",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/20/Elite-International-Music-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-20",
+   "e": "2027-02-20",
+   "t": "Munich Philharmonic",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/20/Munich-Philharmonic-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -505,6 +1500,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "met",
+   "s": "2027-03-09",
+   "e": "2027-06-12",
+   "t": "Aida",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "tre",
    "s": "2027-03-09",
    "e": "2027-03-14",
@@ -523,6 +1527,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "met",
+   "s": "2027-03-12",
+   "e": "2027-04-08",
+   "t": "Manon",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "wso",
    "s": "2027-03-16",
    "e": "2027-03-16",
@@ -538,6 +1551,24 @@
    "t": "Eucalyptus",
    "c": "",
    "u": "https://opera.org.au/productions/eucalyptus-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "onp",
+   "s": "2027-03-23",
+   "e": "2027-04-13",
+   "t": "L’Elisir d’amore",
+   "c": "",
+   "u": "https://www.operadeparis.fr/en/season-26-27/opera/lelisir-damore",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "met",
+   "s": "2027-03-24",
+   "e": "2027-04-10",
+   "t": "Der Rosenkavalier",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
    "seen": "2026-12-22"
   },
   {
@@ -649,6 +1680,15 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "onp",
+   "s": "2027-05-03",
+   "e": "2027-05-25",
+   "t": "Idomeneo",
+   "c": "",
+   "u": "https://www.operadeparis.fr/en/season-26-27/opera/idomeneo",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-05-04",
    "e": "2027-05-22",
@@ -727,6 +1767,15 @@
    "t": "Tannhäuser",
    "c": "Richard Wagner",
    "u": "https://www.teatroreal.es/en/show/tannhauser",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "met",
+   "s": "2027-05-20",
+   "e": "2027-06-05",
+   "t": "Parsifal",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
    "seen": "2026-12-22"
   },
   {
@@ -967,7 +2016,9 @@
   "tre": "2026-12-22",
   "orw": "2026-12-22",
   "oam": "2026-12-22",
-  "oa": "2026-12-22"
+  "oa": "2026-12-22",
+  "car": "2026-12-22",
+  "onp": "2026-12-22"
  },
  "links": {
   "met": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
