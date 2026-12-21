@@ -1,0 +1,2932 @@
+{
+ "updated": "2026-12-20",
+ "cities": {
+  "ny": {
+   "en": "New York",
+   "it": "New York",
+   "ka": "ნიუ-იორკი"
+  },
+  "ldn": {
+   "en": "London",
+   "it": "Londra",
+   "ka": "ლონდონი"
+  },
+  "vie": {
+   "en": "Vienna",
+   "it": "Vienna",
+   "ka": "ვენა"
+  },
+  "mil": {
+   "en": "Milan",
+   "it": "Milano",
+   "ka": "მილანი"
+  },
+  "tur": {
+   "en": "Turin",
+   "it": "Torino",
+   "ka": "ტურინი"
+  },
+  "reg": {
+   "en": "Regensburg",
+   "it": "Ratisbona",
+   "ka": "რეგენსბურგი"
+  },
+  "tbs": {
+   "en": "Tbilisi",
+   "it": "Tbilisi",
+   "ka": "თბილისი"
+  },
+  "par": {
+   "en": "Paris",
+   "it": "Parigi",
+   "ka": "პარიზი"
+  },
+  "mad": {
+   "en": "Madrid",
+   "it": "Madrid",
+   "ka": "მადრიდი"
+  },
+  "lge": {
+   "en": "Liège",
+   "it": "Liegi",
+   "ka": "ლიეჟი"
+  },
+  "syd": {
+   "en": "Sydney",
+   "it": "Sydney",
+   "ka": "სიდნეი"
+  },
+  "mel": {
+   "en": "Melbourne",
+   "it": "Melbourne",
+   "ka": "მელბურნი"
+  }
+ },
+ "houses": {
+  "met": {
+   "n": "Metropolitan Opera",
+   "c": "ny",
+   "w": "Metropolitan_Opera"
+  },
+  "car": {
+   "n": "Carnegie Hall",
+   "c": "ny",
+   "w": "Carnegie_Hall"
+  },
+  "roh": {
+   "n": "Royal Opera House",
+   "c": "ldn",
+   "w": "Royal_Opera_House"
+  },
+  "eno": {
+   "n": "English National Opera",
+   "c": "ldn",
+   "w": "English_National_Opera"
+  },
+  "wso": {
+   "n": "Wiener Staatsoper",
+   "c": "vie",
+   "w": "Vienna_State_Opera"
+  },
+  "sca": {
+   "n": "Teatro alla Scala",
+   "c": "mil",
+   "w": "La_Scala"
+  },
+  "reg": {
+   "n": "Teatro Regio Torino",
+   "c": "tur",
+   "w": "Teatro_Regio_(Turin)"
+  },
+  "tbs": {
+   "n": "Tbilisi Opera and Ballet State Theatre",
+   "c": "tbs",
+   "w": "Tbilisi_Opera_and_Ballet_Theatre"
+  },
+  "rgb": {
+   "n": "Theater Regensburg",
+   "c": "reg",
+   "w": "Theater_Regensburg"
+  },
+  "onp": {
+   "n": "Opéra national de Paris",
+   "c": "par",
+   "w": "Palais_Garnier"
+  },
+  "tre": {
+   "n": "Teatro Real",
+   "c": "mad",
+   "w": "Teatro_Real"
+  },
+  "orw": {
+   "n": "Opéra Royal de Wallonie-Liège",
+   "c": "lge",
+   "w": "Opéra_Royal_de_Wallonie"
+  },
+  "oa": {
+   "n": "Opera Australia (Sydney Opera House)",
+   "c": "syd",
+   "w": "Opera_Australia"
+  },
+  "oam": {
+   "n": "Opera Australia (Arts Centre Melbourne)",
+   "c": "mel",
+   "w": "Arts_Centre_Melbourne"
+  }
+ },
+ "events": [
+  {
+   "id": "met-mac",
+   "s": "2026-09-22",
+   "e": "2026-10-20",
+   "h": "met",
+   "ty": "new",
+   "t": "Macbeth",
+   "c": "Verdi",
+   "u": "https://theartsshelf.com/2026/02/22/the-metropolitan-opera-announces-2026-27-season-programme/",
+   "n": {
+    "en": "Season-opening new production by Louisa Proske, conducted by Yannick Nézet-Séguin, with Lise Davidsen and Quinn Kelsey.",
+    "it": "Nuova produzione di apertura firmata Louisa Proske, direttore Yannick Nézet-Séguin, con Lise Davidsen e Quinn Kelsey.",
+    "ka": "სეზონის გახსნის ახალი დადგმა: რეჟისორი ლუიზა პროსკე, დირიჟორი იანიკ ნეზე-სეგენი, ლიზე დავიდსენი და ქუინ კელსი."
+   }
+  },
+  {
+   "id": "met-lin",
+   "s": "2026-10-19",
+   "e": "2026-11-14",
+   "h": "met",
+   "ty": "world",
+   "t": "Lincoln in the Bardo",
+   "c": "Missy Mazzoli",
+   "u": "https://medicine-opera.com/2026/02/the-mets-26-27-season/",
+   "n": {
+    "en": "World premiere commissioned by the Met; cast includes Christine Goerke, Anthony Roth Costanzo and Peter Mattei.",
+    "it": "Prima mondiale commissionata dal Met; nel cast Christine Goerke, Anthony Roth Costanzo e Peter Mattei.",
+    "ka": "მსოფლიო პრემიერა, მეტის შეკვეთით; მონაწილეობენ კრისტინ გიორკე, ენტონი როთ კოსტანცო და პეტერ მატეი."
+   }
+  },
+  {
+   "id": "met-fan",
+   "s": "2026-12-31",
+   "e": "2027-01-30",
+   "h": "met",
+   "ty": "new",
+   "t": "La fanciulla del West",
+   "c": "Puccini",
+   "u": "https://medicine-opera.com/2026/02/the-mets-26-27-season/",
+   "n": {
+    "en": "First new Met production in over 30 years; Sondra Radvanovsky as Minnie.",
+    "it": "Prima nuova produzione al Met in oltre 30 anni; Sondra Radvanovsky è Minnie.",
+    "ka": "პირველი ახალი დადგმა მეტში 30 წელზე მეტი ხნის შემდეგ; მინის როლში სონდრა რადვანოვსკი."
+   }
+  },
+  {
+   "id": "met-sil",
+   "s": "2027-03-08",
+   "e": "2027-04-03",
+   "h": "met",
+   "ty": "cpremiere",
+   "t": "Silent Night",
+   "c": "Kevin Puts",
+   "u": "https://medicine-opera.com/2026/02/the-mets-26-27-season/",
+   "n": {
+    "en": "Met company premiere, directed by James Robinson.",
+    "it": "Prima per il Met, regia di James Robinson.",
+    "ka": "პრემიერა მეტში; რეჟისორი ჯეიმს რობინსონი."
+   }
+  },
+  {
+   "id": "roh-don",
+   "s": "2026-09-10",
+   "e": "2026-10-15",
+   "h": "roh",
+   "ty": "revival",
+   "t": "Don Giovanni",
+   "c": "Mozart",
+   "u": "https://www.broadwayworld.com/article/DON-GIOVANNI-to-Open-The-Royal-Operas-202627-Season-20260714",
+   "n": {
+    "en": "Kasper Holten's production opens the season; Gordon Bintner in the title role, Stefano Montanari conducts.",
+    "it": "La produzione di Kasper Holten apre la stagione; Gordon Bintner protagonista, direttore Stefano Montanari.",
+    "ka": "კასპერ ჰოლტენის დადგმა ხსნის სეზონს; სათაურ როლში გორდონ ბინტნერი, დირიჟორი სტეფანო მონტანარი."
+   }
+  },
+  {
+   "id": "roh-par",
+   "s": "2026-10-01",
+   "e": "2026-10-17",
+   "h": "roh",
+   "ty": "new",
+   "t": "Parsifal",
+   "c": "Wagner",
+   "u": "https://operawire.com/tag/royal-opera-house/",
+   "n": {
+    "en": "New production by Evgeny Titov (house debut), conducted by Jakub Hrůša.",
+    "it": "Nuova produzione di Evgeny Titov (debutto alla Royal Opera), direttore Jakub Hrůša.",
+    "ka": "ევგენი ტიტოვის ახალი დადგმა (დებიუტი თეატრში), დირიჟორი იაკუბ ჰრუშა."
+   }
+  },
+  {
+   "id": "eno-ang",
+   "s": "2026-10-01",
+   "e": "2026-10-31",
+   "h": "eno",
+   "ty": "cpremiere",
+   "t": "Angel's Bone",
+   "c": "Du Yun",
+   "u": "https://seatplan.com/london/news/eno-new-season-announced/",
+   "n": {
+    "en": "UK premiere opening ENO's season, directed by Kip Williams. Exact dates: see ENO.",
+    "it": "Prima britannica che apre la stagione ENO, regia di Kip Williams. Date esatte: sul sito ENO.",
+    "ka": "დიდი ბრიტანეთის პრემიერა, ENO-ს სეზონის გახსნა; რეჟისორი კიპ უილიამსი. ზუსტი თარიღები იხილეთ ENO-ს საიტზე."
+   }
+  },
+  {
+   "id": "vie-geh",
+   "s": "2026-10-10",
+   "e": "2026-10-10",
+   "h": "wso",
+   "ty": "world",
+   "t": "Geheimmission Zauberflöte",
+   "c": "Mozart / Gerald Resch",
+   "u": "https://www.broadwayworld.com/bwwopera/article/Vienna-State-Opera-Unveils-202627-Season-Featuring-Six-Opera-Premieres-Two-Ballet-Premieres-More-20260414",
+   "n": {
+    "en": "Children's opera, world premiere, directed by Nina Blum.",
+    "it": "Opera per ragazzi, prima assoluta, regia di Nina Blum.",
+    "ka": "საბავშვო ოპერა, მსოფლიო პრემიერა; რეჟისორი ნინა ბლუმი."
+   }
+  },
+  {
+   "id": "vie-orf",
+   "s": "2026-10-25",
+   "e": "2026-10-25",
+   "h": "wso",
+   "ty": "revival",
+   "t": "L'Orfeo",
+   "c": "Monteverdi",
+   "u": "https://www.broadwayworld.com/bwwopera/article/Vienna-State-Opera-Unveils-202627-Season-Featuring-Six-Opera-Premieres-Two-Ballet-Premieres-More-20260414",
+   "n": {
+    "en": "Rolando Villazón features in this Vienna revival.",
+    "it": "Rolando Villazón nella ripresa viennese.",
+    "ka": "ვენის აღდგენილ დადგმაში მონაწილეობს როლანდო ვილასონი."
+   }
+  },
+  {
+   "id": "eno-iph",
+   "s": "2026-11-06",
+   "e": "2026-11-14",
+   "h": "eno",
+   "ty": "new",
+   "t": "Iphigénie en Tauride",
+   "c": "Gluck",
+   "u": "https://www.eno.org/press/english-national-opera-announces-2026-27-season/",
+   "n": {
+    "en": "ENO premiere of a new production of Gluck's rarely performed masterpiece.",
+    "it": "Nuova produzione per l'ENO di un capolavoro di Gluck raramente eseguito.",
+    "ka": "გლუკის იშვიათად შესრულებული შედევრის ახალი დადგმა ENO-ში."
+   }
+  },
+  {
+   "id": "reg-cav",
+   "s": "2026-10-15",
+   "e": "2026-11-21",
+   "h": "reg",
+   "ty": "new",
+   "t": "Cavalleria rusticana / Pagliacci",
+   "c": "Mascagni / Leoncavallo",
+   "u": "https://www.broadwayworld.com/article/Teatro-Regio-Torino-Will-Open-Season-in-October-20260925",
+   "n": {
+    "en": "Verismo Festival opens the Regio season; Andrea Battistoni conducts.",
+    "it": "Il Festival Verismo apre la stagione del Regio; direttore Andrea Battistoni.",
+    "ka": "ვერიზმოს ფესტივალი ხსნის რეჯოს სეზონს; დირიჟორი ანდრეა ბატისტონი."
+   }
+  },
+  {
+   "id": "reg2",
+   "s": "2026-12-05",
+   "e": "2027-05-09",
+   "h": "rgb",
+   "ty": "world",
+   "t": "The Secret Garden",
+   "c": "Jonathan Dove",
+   "u": "https://www.wisemusicclassical.com/features/2026/02/opera-season-highlights-2026-27/",
+   "n": {
+    "en": "New opera by Jonathan Dove and Peter Lund after Frances Hodgson Burnett.",
+    "it": "Nuova opera di Jonathan Dove e Peter Lund dal romanzo di Frances Hodgson Burnett.",
+    "ka": "ჯონათან დოუვისა და პიტერ ლუნდის ახალი ოპერა ფრენსის ჰოჯსონ ბერნეტის რომანის მიხედვით."
+   }
+  },
+  {
+   "id": "sca-ote",
+   "s": "2026-12-07",
+   "e": "2027-01-05",
+   "h": "sca",
+   "ty": "new",
+   "t": "Otello",
+   "c": "Verdi",
+   "u": "https://en.ilsole24ore.com/art/la-scala-presents-season-debuts-myung-whun-chung-AI9F0EMD",
+   "n": {
+    "en": "Prima della Scala, 7 December: Myung-Whun Chung's first season as music director, staging by Damiano Michieletto, with Brian Jagde, Luca Salsi and Eleonora Buratto.",
+    "it": "Prima della Scala, 7 dicembre: prima stagione di Myung-Whun Chung come direttore musicale, regia di Damiano Michieletto, con Brian Jagde, Luca Salsi ed Eleonora Buratto.",
+    "ka": "სკალას პრემიერა, 7 დეკემბერი: მიუნგ-ვუნ ჩუნგის პირველი სეზონი მუსიკალურ დირექტორად; დადგმა დამიანო მიკელეტო, ბრაიან ჯეგდი, ლუკა სალსი და ელეონორა ბურატო."
+   }
+  },
+  {
+   "id": "eno-btw",
+   "s": "2027-02-13",
+   "e": "2027-02-27",
+   "h": "eno",
+   "ty": "new",
+   "t": "Breaking the Waves",
+   "c": "Missy Mazzoli",
+   "u": "https://www.wisemusicclassical.com/features/2026/02/opera-season-highlights-2026-27/",
+   "n": {
+    "en": "New production by Tinuke Craig closes ENO's season.",
+    "it": "Nuova produzione di Tinuke Craig.",
+    "ka": "ტინუკე კრეიგის ახალი დადგმა."
+   }
+  },
+  {
+   "id": "sca-bol",
+   "s": "2027-04-17",
+   "e": "2027-04-30",
+   "h": "sca",
+   "ty": "revival",
+   "t": "Anna Bolena",
+   "c": "Donizetti",
+   "u": "https://www.gramilano.com/2026/05/la-scala-2026-2027-opera-season/",
+   "n": {
+    "en": "Francesco Ivan Ciampa makes his La Scala debut; staged by Chiara Muti.",
+    "it": "Debutto alla Scala di Francesco Ivan Ciampa; regia di Chiara Muti.",
+    "ka": "ფრანჩესკო ივან ჩამპას დებიუტი სკალაში; რეჟისორი კიარა მუტი."
+   }
+  },
+  {
+   "id": "vie-cap",
+   "s": "2027-06-11",
+   "e": "2027-06-11",
+   "h": "wso",
+   "ty": "new",
+   "t": "I Capuleti e i Montecchi",
+   "c": "Bellini",
+   "u": "https://www.broadwayworld.com/bwwopera/article/Vienna-State-Opera-Unveils-202627-Season-Featuring-Six-Opera-Premieres-Two-Ballet-Premieres-More-20260414",
+   "n": {
+    "en": "Premiere with Lisette Oropesa and Emily D'Angelo, directed by Tatjana Gürbaca.",
+    "it": "Prima con Lisette Oropesa ed Emily D'Angelo, regia di Tatjana Gürbaca.",
+    "ka": "პრემიერა ლიზეტ ოროპესასა და ემილი დანჯელოს მონაწილეობით; რეჟისორი ტატიანა გიურბაჩა."
+   }
+  },
+  {
+   "id": "tbs-abesalom-2609",
+   "s": "2026-09-19",
+   "e": "2026-09-20",
+   "h": "tbs",
+   "ty": "run",
+   "t": "Abesalom and Eteri",
+   "c": "Paliashvili",
+   "u": "https://www.opera.ge/geo/playbillinner/305/cast",
+   "n": {
+    "en": "Opera, 19 and 20 September 2026, 19:00.",
+    "it": "Opera, 19 e 20 settembre 2026, ore 19:00.",
+    "ka": "ოპერა, 2026 წლის 19 და 20 სექტემბერი, 19:00."
+   }
+  },
+  {
+   "id": "tbs-raymonda-2609",
+   "s": "2026-09-25",
+   "e": "2026-09-27",
+   "h": "tbs",
+   "ty": "run",
+   "t": "Raymonda / Leah",
+   "c": "",
+   "u": "https://www.opera.ge/geo/playbillinner/307/cast",
+   "n": {
+    "en": "Ballet double bill, 25–27 September 2026 (19:00; 27 September at 15:00).",
+    "it": "Balletto, 25–27 settembre 2026 (ore 19:00; il 27 settembre ore 15:00).",
+    "ka": "ბალეტი, 2026 წლის 25–27 სექტემბერი (19:00; 27 სექტემბერს 15:00 საათზე)."
+   }
+  },
+  {
+   "id": "tbs-donquixote-2610",
+   "s": "2026-10-02",
+   "e": "2026-10-04",
+   "h": "tbs",
+   "ty": "run",
+   "t": "Don Quixote",
+   "c": "",
+   "u": "https://www.opera.ge/geo/playbillinner/311/cast",
+   "n": {
+    "en": "Ballet, 2–4 October 2026 (19:00; 4 October at 15:00).",
+    "it": "Balletto, 2–4 ottobre 2026 (ore 19:00; il 4 ottobre ore 15:00).",
+    "ka": "ბალეტი, 2026 წლის 2–4 ოქტომბერი (19:00; 4 ოქტომბერს 15:00 საათზე)."
+   }
+  },
+  {
+   "id": "tbs-elisir-2610",
+   "s": "2026-10-22",
+   "e": "2026-10-25",
+   "h": "tbs",
+   "ty": "run",
+   "t": "L'elisir d'amore",
+   "c": "Donizetti",
+   "u": "https://www.opera.ge/geo/playbillinner/317/cast",
+   "n": {
+    "en": "Opera, 22–25 October 2026, 19:00. Conducted by Zaza Azmaiparashvili, directed by Víctor García Sierra, sets and costumes inspired by Fernando Botero's «Circus» paintings.",
+    "it": "Opera, 22–25 ottobre 2026, ore 19:00. Direttore Zaza Azmaiparashvili, regia di Víctor García Sierra, scene e costumi ispirati ai dipinti «Circo» di Fernando Botero.",
+    "ka": "ოპერა, 2026 წლის 22–25 ოქტომბერი, 19:00. დირიჟორი ზაზა აზმაიფარაშვილი, რეჟისორი ვიქტორ გარსია სიერა, დეკორაცია და კოსტიუმები ფერნანდო ბოტეროს „ცირკის\" ნახატებზეა დაფუძნებული."
+   }
+  },
+  {
+   "id": "tbs-sleeping-2610",
+   "s": "2026-10-30",
+   "e": "2026-11-03",
+   "h": "tbs",
+   "ty": "run",
+   "t": "The Sleeping Beauty",
+   "c": "Tchaikovsky",
+   "u": "https://www.opera.ge/geo/playbillinner/313/cast",
+   "n": {
+    "en": "Ballet in three acts, 30 October–3 November 2026 (19:00; 1 November at 15:00). Staging by Alexei Fadeechev and Nino Ananiashvili; conductor Levan Jagaev. Tickets via tkt.ge.",
+    "it": "Balletto in tre atti, 30 ottobre–3 novembre 2026 (ore 19:00; l'1 novembre ore 15:00). Messa in scena di Alexei Fadeechev e Nino Ananiashvili; direttore Levan Jagaev. Biglietti su tkt.ge.",
+    "ka": "ბალეტი სამ მოქმედებად, 2026 წლის 30 ოქტომბერი – 3 ნოემბერი (19:00; 1 ნოემბერს 15:00 საათზე). დადგმა: ალექსეი ფადეეჩევი და ნინო ანანიაშვილი; დირიჟორი ლევან ჯაგაევი. ბილეთები — tkt.ge-ზე."
+   }
+  },
+  {
+   "id": "par-ring",
+   "s": "2026-11-06",
+   "e": "2026-11-22",
+   "h": "onp",
+   "ty": "run",
+   "t": "Der Ring des Nibelungen",
+   "c": "Wagner",
+   "u": "https://www.operadeparis.fr/en/season-26-27/opera/das-rheingold",
+   "n": {
+    "en": "Ring Festival at the Bastille: two cycles, 6–15 and 13–22 Nov (Rheingold, Walküre, Siegfried, Götterdämmerung). Calixto Bieito directs, Pablo Heras-Casado conducts.",
+    "it": "Ring Festival alla Bastille: due cicli, 6–15 e 13–22 nov. Regia di Calixto Bieito, direzione di Pablo Heras-Casado.",
+    "ka": "რინგის ფესტივალი ბასტილიაზე: ორი ციკლი, 6–15 და 13–22 ნოემბერი. რეჟისორი კალიქსტო ბიეიტო, დირიჟორი პაბლო ერას-კასადო."
+   },
+   "src": {
+    "n": "Opéra national de Paris (Rheingold 6–15 Nov); later dates via sortiraparis.com",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "par-don",
+   "s": "2027-01-28",
+   "e": "2027-06-24",
+   "h": "onp",
+   "ty": "new",
+   "t": "Don Giovanni",
+   "c": "Mozart",
+   "u": "https://www.operadeparis.fr/en/season-26-27/opera/don-giovanni",
+   "n": {
+    "en": "New production at the Bastille, directed by Louisa Proske (Paris Opera debut). Conductors: Finnegan Downie Dear (Jan–Feb), Stephanie Childress (May–Jun).",
+    "it": "Nuova produzione alla Bastille, regia di Louisa Proske (debutto a Parigi). Direttori: Finnegan Downie Dear (gen–feb), Stephanie Childress (mag–giu).",
+    "ka": "ახალი დადგმა ბასტილიაზე; რეჟისორი ლუიზა პროსკე (პარიზის ოპერაში დებიუტი). დირიჟორები: ფინეგან დაუნი დირი (იან–თებ), სტეფანი ჩაილდრესი (მაი–ივნ)."
+   },
+   "src": {
+    "n": "Opéra national de Paris",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "mad-ric",
+   "s": "2026-10-21",
+   "e": "2026-10-21",
+   "h": "tre",
+   "ty": "run",
+   "t": "Riccardo Primo",
+   "c": "Handel",
+   "u": "https://www.teatroreal.es/en/temporada/proxima-temporada",
+   "n": {
+    "en": "Single performance, 21 Oct 2026.",
+    "it": "Recita unica, 21 ott 2026.",
+    "ka": "ერთი წარმოდგენა, 21 ოქტომბერი, 2026."
+   },
+   "src": {
+    "n": "Teatro Real",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "mad-nozze",
+   "s": "2026-11-10",
+   "e": "2026-11-27",
+   "h": "tre",
+   "ty": "run",
+   "t": "Le nozze di Figaro",
+   "c": "Mozart",
+   "u": "https://www.teatroreal.es/en/temporada/proxima-temporada",
+   "n": {
+    "en": "Performances 10–27 Nov 2026.",
+    "it": "Recite dal 10 al 27 nov 2026.",
+    "ka": "წარმოდგენები 10–27 ნოემბერი, 2026."
+   },
+   "src": {
+    "n": "Teatro Real",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "mad-sim",
+   "s": "2026-12-16",
+   "e": "2027-01-09",
+   "h": "tre",
+   "ty": "run",
+   "t": "Simon Boccanegra",
+   "c": "Verdi",
+   "u": "https://www.teatroreal.es/en/show/simon-boccanegra",
+   "n": {
+    "en": "Twelve performances, 16 Dec 2026 – 9 Jan 2027.",
+    "it": "Dodici recite, dal 16 dic 2026 al 9 gen 2027.",
+    "ka": "თორმეტი წარმოდგენა, 16 დეკემბერი, 2026 – 9 იანვარი, 2027."
+   },
+   "src": {
+    "n": "Teatro Real",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "mad-fed",
+   "s": "2027-01-07",
+   "e": "2027-01-10",
+   "h": "tre",
+   "ty": "run",
+   "t": "Fedora",
+   "c": "Giordano",
+   "u": "https://www.teatroreal.es/en/show/fedora",
+   "n": {
+    "en": "Concert version, 7 and 10 Jan 2027.",
+    "it": "Versione in concerto, 7 e 10 gen 2027.",
+    "ka": "საკონცერტო ვერსია, 7 და 10 იანვარი, 2027."
+   },
+   "src": {
+    "n": "Teatro Real",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "mad-kat",
+   "s": "2027-02-13",
+   "e": "2027-03-05",
+   "h": "tre",
+   "ty": "run",
+   "t": "Káťa Kabanová",
+   "c": "Janáček",
+   "u": "https://www.teatroreal.es/en/show/katia-kabanova",
+   "n": {
+    "en": "Eight performances, 13 Feb – 5 Mar 2027.",
+    "it": "Otto recite, dal 13 feb al 5 mar 2027.",
+    "ka": "რვა წარმოდგენა, 13 თებერვალი – 5 მარტი, 2027."
+   },
+   "src": {
+    "n": "Teatro Real",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "lge-rav",
+   "s": "2026-10-29",
+   "e": "2026-11-08",
+   "h": "orw",
+   "ty": "run",
+   "t": "Ravel double bill",
+   "c": "Ravel",
+   "u": "https://www.operaliege.be",
+   "n": {
+    "en": "Performances 29 Oct – 8 Nov 2026.",
+    "it": "Recite dal 29 ott all’8 nov 2026.",
+    "ka": "წარმოდგენები 29 ოქტომბერი – 8 ნოემბერი, 2026."
+   },
+   "src": {
+    "n": "Opéra Royal de Wallonie-Liège",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "lge-zom",
+   "s": "2026-11-21",
+   "e": "2026-11-26",
+   "h": "orw",
+   "ty": "run",
+   "t": "Zombie Opera",
+   "c": "",
+   "u": "https://www.operaliege.be",
+   "n": {
+    "en": "Performances 21–26 Nov 2026.",
+    "it": "Recite dal 21 al 26 nov 2026.",
+    "ka": "წარმოდგენები 21–26 ნოემბერი, 2026."
+   },
+   "src": {
+    "n": "Opéra Royal de Wallonie-Liège",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "lge-tha",
+   "s": "2026-12-17",
+   "e": "2026-12-31",
+   "h": "orw",
+   "ty": "run",
+   "t": "Thaïs",
+   "c": "Massenet",
+   "u": "https://www.operaliege.be",
+   "n": {
+    "en": "Performances 17–31 Dec 2026.",
+    "it": "Recite dal 17 al 31 dic 2026.",
+    "ka": "წარმოდგენები 17–31 დეკემბერი, 2026."
+   },
+   "src": {
+    "n": "Opéra Royal de Wallonie-Liège",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "lge-loh",
+   "s": "2027-01-29",
+   "e": "2027-02-06",
+   "h": "orw",
+   "ty": "run",
+   "t": "Lohengrin",
+   "c": "Wagner",
+   "u": "https://www.music-opera.com/en/theatre-royal-belgique-liege/lohengrin-wagner-2436967.html",
+   "n": {
+    "en": "Performances 29 Jan – 6 Feb 2027 (29, 31 Jan; 2, 4, 6 Feb). Conductor Giampaolo Bisanti, director Jean-Claude Berutti.",
+    "it": "Recite 29 gen – 6 feb 2027 (29, 31 gen; 2, 4, 6 feb). Direttore Giampaolo Bisanti, regia di Jean-Claude Berutti.",
+    "ka": "წარმოდგენები 29 იანვარი – 6 თებერვალი, 2027 (29, 31 იანვ.; 2, 4, 6 თებ.). დირიჟორი ჯამპაოლო ბიზანტი, რეჟისორი ჟან-კლოდ ბერიუტი."
+   },
+   "src": {
+    "n": "music-opera.com ticket listing (not yet on the house page)",
+    "v": "third-party",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "oa-tann",
+   "s": "2027-11-05",
+   "e": "2027-11-14",
+   "h": "oam",
+   "ty": "run",
+   "t": "Tannhäuser",
+   "c": "Wagner",
+   "u": "https://www.opera.org.au/productions/tannhauser-melbourne/",
+   "n": {
+    "en": "Ian Potter State Theatre, Arts Centre Melbourne: 5, 8, 11 and 14 Nov 2027. Conductor Andrea Battistoni, director Sir David McVicar. Venus: Nino Surguladze.",
+    "it": "Ian Potter State Theatre, Arts Centre Melbourne: 5, 8, 11 e 14 nov 2027. Direttore Andrea Battistoni, regia di Sir David McVicar. Venere: Nino Surguladze.",
+    "ka": "Ian Potter State Theatre, Arts Centre Melbourne: 5, 8, 11 და 14 ნოემბერი, 2027. დირიჟორი ანდრეა ბატისტონი, რეჟისორი სერ დევიდ მაკვიქარი. ვენერა — ნინო სურგულაძე."
+   },
+   "src": {
+    "n": "Opera Australia",
+    "v": "official",
+    "d": "2026-10-20"
+   }
+  },
+  {
+   "id": "car-tos",
+   "s": "2026-11-13",
+   "e": "2026-11-15",
+   "h": "car",
+   "ty": "concert",
+   "t": "Tosca",
+   "c": "Puccini",
+   "u": "https://www.carnegiehall.org/Calendar/2026/11/13/New-York-Philharmonic-0730PM",
+   "n": {
+    "en": "Opera in concert, 13 and 15 Nov. Gustavo Dudamel conducts the New York Philharmonic; Marina Rebeka (Tosca), Jonas Kaufmann (Cavaradossi), Ludovic Tézier (Scarpia).",
+    "it": "Opera in forma di concerto, 13 e 15 nov. Gustavo Dudamel dirige la New York Philharmonic; Marina Rebeka (Tosca), Jonas Kaufmann (Cavaradossi), Ludovic Tézier (Scarpia).",
+    "ka": "ოპერა საკონცერტო შესრულებით, 13 და 15 ნოემბერი. ნიუ-იორკის ფილარმონიის ორკესტრს დირიჟორობს გუსტავო დუდამელი; მარინა რებეკა (ტოსკა), იონას კაუფმანი (კავარადოსი), ლუდოვიკ ტეზიე (სკარპია)."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  },
+  {
+   "id": "car-nino",
+   "s": "2027-02-10",
+   "e": "2027-02-10",
+   "h": "car",
+   "ty": "concert",
+   "t": "Nino Surguladze & Jonathan Tetelman",
+   "c": "Valentine's Gala",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM",
+   "n": {
+    "en": "Opera arias at Stern Auditorium / Perelman Stage, 8 pm. Nino Surguladze (mezzo-soprano), Jonathan Tetelman (tenor), members of the Chamber Orchestra of New York; conductor Constantine Orbelian. Presented by EMOLAS Corporation.",
+    "it": "Arie d'opera allo Stern Auditorium / Perelman Stage, ore 20. Nino Surguladze (mezzosoprano), Jonathan Tetelman (tenore), membri della Chamber Orchestra of New York; direttore Constantine Orbelian. Organizza EMOLAS Corporation.",
+    "ka": "საოპერო არიები, Stern Auditorium / Perelman Stage, 20:00. ნინო სურგულაძე (მეცოსოპრანო), ჯონათან ტეტელმანი (ტენორი), ნიუ-იორკის კამერული ორკესტრის წევრები; დირიჟორი კონსტანტინე ორბელიანი. ორგანიზატორი EMOLAS Corporation."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  },
+  {
+   "id": "car-ring",
+   "s": "2027-03-18",
+   "e": "2027-03-23",
+   "h": "car",
+   "ty": "concert",
+   "t": "Der Ring des Nibelungen",
+   "c": "Wagner",
+   "u": "https://www.carnegiehall.org/Subscribe/Subscriptions/2026-2027/Wagners-Ring-Cycle-in-Concert",
+   "n": {
+    "en": "Opera in concert: Das Rheingold 18 Mar, Die Walküre 19 Mar, Siegfried 21 Mar, Götterdämmerung 23 Mar. Gianandrea Noseda conducts the Orchestra of the Zurich Opera House. The hall's first complete Ring in concert.",
+    "it": "Opera in forma di concerto: Das Rheingold 18 mar, Die Walküre 19 mar, Siegfried 21 mar, Götterdämmerung 23 mar. Gianandrea Noseda dirige l'Orchestra dell'Opera di Zurigo. Primo Ring completo in concerto nella storia della sala.",
+    "ka": "ოპერა საკონცერტო შესრულებით: „Das Rheingold“ 18 მარტს, „Die Walküre“ 19 მარტს, „Siegfried“ 21 მარტს, „Götterdämmerung“ 23 მარტს. ციურიხის ოპერის ორკესტრს დირიჟორობს ჯანანდრეა ნოზედა. დარბაზის ისტორიაში სრული „ბეჭედი“ საკონცერტო შესრულებით პირველად სრულდება."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  },
+  {
+   "id": "car-ale",
+   "s": "2027-05-02",
+   "e": "2027-05-02",
+   "h": "car",
+   "ty": "concert",
+   "t": "Alessandro",
+   "c": "Handel",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/02/The-English-Concert-0200PM",
+   "n": {
+    "en": "Opera in concert, 2 pm. The English Concert under Harry Bicket; Christophe Dumaux in the title role, with Xenia Puskarz Thomas (Rossane) and Joélle Harvey (Lisaura).",
+    "it": "Opera in forma di concerto, ore 14. The English Concert diretto da Harry Bicket; Christophe Dumaux nel ruolo del titolo, con Xenia Puskarz Thomas (Rossane) e Joélle Harvey (Lisaura).",
+    "ka": "ოპერა საკონცერტო შესრულებით, 14:00. ანსამბლი The English Concert, დირიჟორი ჰარი ბიკეტი; მთავარ პარტიაში კრისტოფ დიუმო, მონაწილეობენ ქსენია პუსკარზ თომასი (როსანე) და ჟოელ ჰარვი (ლიზაურა)."
+   },
+   "src": {
+    "n": "Carnegie Hall",
+    "v": "official",
+    "d": "2026-12-18"
+   }
+  }
+ ],
+ "news": [
+  {
+   "d": "2027-02-10",
+   "h": "car",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM",
+   "t": {
+    "en": "Nino Surguladze sings at Carnegie Hall on 10 February 2027 at 8 pm: a Valentine's Gala of opera arias with tenor Jonathan Tetelman and conductor Constantine Orbelian.",
+    "it": "Nino Surguladze canta alla Carnegie Hall il 10 febbraio 2027 alle ore 20: un gala di San Valentino con arie d'opera, insieme al tenore Jonathan Tetelman e al direttore Constantine Orbelian.",
+    "ka": "ნინო სურგულაძე კარნეგი ჰოლში 2027 წლის 10 თებერვალს, 20:00 საათზე იმღერებს. ვალენტინობის გალაკონცერტზე საოპერო არიებს მასთან ერთად ტენორი ჯონათან ტეტელმანი შეასრულებს, დირიჟორია კონსტანტინე ორბელიანი."
+   }
+  },
+  {
+   "d": "2026-04-22",
+   "h": "eno",
+   "u": "https://www.eno.org/press/english-national-opera-announces-2026-27-season/",
+   "t": {
+    "en": "ENO announces nine operas for 2026/27, six of them new productions, including Tosca and Adriana Mater as a connected pair.",
+    "it": "L'ENO annuncia nove opere per il 2026/27, sei nuove produzioni, tra cui Tosca e Adriana Mater come dittico collegato.",
+    "ka": "ENO აცხადებს 2026/27 სეზონს: ცხრა ოპერა, მათ შორის ექვსი ახალი დადგმა; Tosca და Adriana Mater ერთმანეთთან დაკავშირებული წყვილია."
+   }
+  },
+  {
+   "d": "2026-04-14",
+   "h": "roh",
+   "u": "https://www.rbo.org.uk/latest-news/royal-ballet-and-opera-2627-season",
+   "t": {
+    "en": "Royal Opera 2026/27: ten new productions, among them Parsifal, Un ballo in maschera, the final part of Kosky's Ring (Götterdämmerung), La Gioconda and Hercules.",
+    "it": "Royal Opera 2026/27: dieci nuove produzioni, tra cui Parsifal, Un ballo in maschera, Götterdämmerung (ultimo capitolo del Ring di Kosky), La Gioconda ed Hercules.",
+    "ka": "Royal Opera 2026/27: ათი ახალი დადგმა, მათ შორის Parsifal, Un ballo in maschera, Götterdämmerung (კოსკის „რინგის“ დასკვნითი ნაწილი), La Gioconda და Hercules."
+   }
+  },
+  {
+   "d": "2026-04-14",
+   "h": "wso",
+   "u": "https://www.broadwayworld.com/bwwopera/article/Vienna-State-Opera-Unveils-202627-Season-Featuring-Six-Opera-Premieres-Two-Ballet-Premieres-More-20260414",
+   "t": {
+    "en": "Vienna State Opera unveils six opera premieres and two ballet premieres for 2026/27.",
+    "it": "La Staatsoper di Vienna presenta sei prime d'opera e due di balletto per il 2026/27.",
+    "ka": "ვენის სახელმწიფო ოპერა 2026/27-ისთვის ექვს საოპერო და ორ საბალეტო პრემიერას გვთავაზობს."
+   }
+  },
+  {
+   "d": "2026-05",
+   "h": "sca",
+   "u": "https://operawire.com/teatro-alla-scala-announces-operas-for-2026-27-season/",
+   "t": {
+    "en": "La Scala 2026/27: 13 operas, with Nixon in China, Leonora by Paër, I Puritani after 55 years, Don Quichotte and a new Macbeth by Barrie Kosky.",
+    "it": "Scala 2026/27: 13 titoli, tra cui Nixon in China, Leonora di Paër, I Puritani dopo 55 anni, Don Quichotte e un nuovo Macbeth di Barrie Kosky.",
+    "ka": "ლა სკალა 2026/27: 13 ოპერა, მათ შორის Nixon in China, პაერის Leonora, I Puritani 55 წლის შემდეგ, Don Quichotte და ბარი კოსკის ახალი Macbeth."
+   }
+  },
+  {
+   "d": "2026-02-19",
+   "h": "met",
+   "u": "https://myscena.org/newswire/newswire-the-metropolitan-opera-announces-2026-27-season-including-five-new-productions/",
+   "t": {
+    "en": "The Met announces five new productions, twelve revivals and a 60th-anniversary gala for 2026/27.",
+    "it": "Il Met annuncia cinque nuove produzioni, dodici riprese e un gala per il 60° anniversario nel 2026/27.",
+    "ka": "მეტი 2026/27 სეზონისთვის აცხადებს ხუთ ახალ დადგმას, თორმეტ აღდგენას და 60 წლისთავის გალას."
+   }
+  }
+ ],
+ "reviews": [
+  {
+   "id": "r-met",
+   "d": "2026-10",
+   "h": "met",
+   "w": "Macbeth",
+   "src": "Bachtrack",
+   "u": "https://bachtrack.com/22/296/view/31466",
+   "t": {
+    "en": "A grim, psychologically driven post-apocalyptic staging. Quinn Kelsey is singled out for authority in the title role, the chorus is praised, and Lise Davidsen's much-awaited Lady Macbeth debut is judged somewhat disappointing.",
+    "it": "Allestimento cupo e post-apocalittico. Quinn Kelsey spicca per autorevolezza, il coro è lodato, mentre il debutto di Lise Davidsen come Lady Macbeth, molto atteso, delude in parte.",
+    "ka": "პირქუში, ფსიქოლოგიური, პოსტაპოკალიფსური დადგმა. კრიტიკოსი გამოარჩევს კუინ კელსის ავტორიტეტულ მაკბეტს და გუნდს; ლიზე დავიდსენის ლედი მაკბეტის დებიუტი ნაწილობრივ იმედგაცრუებად მიიჩნევა."
+   }
+  },
+  {
+   "id": "r-nz",
+   "d": "2017-06",
+   "h": null,
+   "place": "New Zealand Opera, Auckland",
+   "w": "Carmen",
+   "src": "Bachtrack",
+   "u": "https://bachtrack.com/opera-event/carmen-new-zealand-opera-kiri-te-kanawa-theatre-22-june-2017/270367",
+   "nino": true,
+   "t": {
+    "en": "Lindy Hume's staging strips away clichés. The reviewer calls Nino Surguladze a marvel in the title role, praising her subtle acting and her phrasing in the Habanera and the duet with Don José.",
+    "it": "La regia di Lindy Hume elimina i cliché. Per il recensore Nino Surguladze è una meraviglia nel ruolo del titolo, con recitazione sottile e fraseggio notevole nell'Habanera e nel duetto con Don José.",
+    "ka": "ლინდი ჰიუმის დადგმა კლიშეებს ერიდება. რეცენზენტისთვის ნინო სურგულაძე სათაურ როლში საოცრებაა: დახვეწილი მსახიობობა და ფრაზირება ჰაბანერასა და დონ ხოსესთან დუეტში."
+   }
+  },
+  {
+   "id": "r-hk",
+   "d": "2017-10",
+   "h": null,
+   "place": "Opera Hong Kong",
+   "w": "Aida",
+   "src": "Asian Review of Books",
+   "u": "https://asianreviewofbooks.com/aida-opera-hong-kong-10-15-october-2017/",
+   "nino": true,
+   "t": {
+    "en": "Review of a strong double casting. Nino Surguladze appears as Amneris alongside Violeta Urmana in the same role.",
+    "it": "Recensione di un doppio cast di alto livello. Nino Surguladze è Amneris, alternandosi con Violeta Urmana.",
+    "ka": "რეცენზია ძლიერ ორმაგ შემადგენლობაზე. ნინო სურგულაძე ამნერისის პარტიას ასრულებს ვიოლეტა ურმანასთან ერთად."
+   }
+  },
+  {
+   "id": "r-bgn",
+   "d": "2017",
+   "h": null,
+   "place": "Bergen National Opera",
+   "w": "I Capuleti e i Montecchi",
+   "src": "Opernwelt (Gerhard Persché), via Bergen National Opera",
+   "u": "https://bno.no/eng/news/2017/svaert-flott-kritikk-i-opernwelt",
+   "nino": true,
+   "t": {
+    "en": "Opernwelt calls her Romeo extraordinary, fully committed and sung with a warm, dramatic, velvety voice, and praises the bel canto of the whole production.",
+    "it": "Opernwelt definisce straordinario il suo Romeo: totale dedizione scenica, voce calda, drammatica e vellutata; lodato il belcanto dell'intera produzione.",
+    "ka": "Opernwelt მის რომეოს არაჩვეულებრივს უწოდებს: სრული თავდადება სცენაზე, თბილი, დრამატული, ხავერდოვანი ხმა; მთელი დადგმის ბელკანტოც შექებულია."
+   }
+  },
+  {
+   "id": "r-nyt",
+   "d": "2010-10",
+   "h": null,
+   "place": "Rigoletto a Mantova (filmed)",
+   "w": "Rigoletto",
+   "src": "The New York Times",
+   "u": "https://www.nytimes.com/2010/10/04/arts/music/04rigoletto.html",
+   "nino": true,
+   "t": {
+    "en": "The New York Times reviewed the live television production filmed in Mantua with Plácido Domingo. Nino Surguladze sang Maddalena.",
+    "it": "Il New York Times ha recensito la produzione televisiva in diretta girata a Mantova con Plácido Domingo. Nino Surguladze era Maddalena.",
+    "ka": "The New York Times-მა მანტუაში გადაღებული ცოცხალი სატელევიზიო წარმოდგენა განიხილა პლასიდო დომინგოს მონაწილეობით. ნინო სურგულაძე მადალენას ასრულებდა."
+   }
+  }
+ ],
+ "nino": {
+  "awards": [
+   {
+    "en": "Presidential Order of Excellence (Georgia)",
+    "it": "Presidential Order of Excellence (Georgia)",
+    "ka": "საქართველოს პრეზიდენტის ბრწყინვალების ორდენი"
+   },
+   {
+    "en": "Cavaliere della Stella d'Italia",
+    "it": "Cavaliere della Stella d'Italia",
+    "ka": "იტალიის ვარსკვლავის კავალერი"
+   },
+   {
+    "en": "GBOSCAR 2014–15, best mezzo-soprano (Fenena, Arena di Verona)",
+    "it": "GBOSCAR 2014–15, miglior mezzosoprano (Fenena, Arena di Verona)",
+    "ka": "GBOSCAR 2014–15, საუკეთესო მეცოსოპრანო (ფენენა, ვერონას არენა)"
+   },
+   {
+    "en": "Gold Medal of the Dante Alighieri Society (Italy), 2026",
+    "it": "Medaglia d'oro della Società Dante Alighieri, 2026",
+    "ka": "დანტე ალიგიერის საზოგადოების ოქროს მედალი (იტალია), 2026"
+   }
+  ],
+  "timeline": [
+   {
+    "y": "1977",
+    "t": {
+     "en": "Born in Tbilisi on 12 October. Studied journalism, then voice at the Tbilisi Conservatory with Guliko Kariauli.",
+     "it": "Nasce a Tbilisi il 12 ottobre. Studia giornalismo, poi canto al Conservatorio di Tbilisi con Guliko Kariauli.",
+     "ka": "დაიბადა თბილისში, 12 ოქტომბერს. სწავლობდა ჟურნალისტიკას, შემდეგ თბილისის კონსერვატორიაში გულიკო კარიაულთან ვოკალს."
+    },
+    "l": [
+     [
+      "Wikipedia",
+      "https://en.wikipedia.org/wiki/Nino_Surguladze"
+     ]
+    ]
+   },
+   {
+    "y": "≈1999–2003",
+    "t": {
+     "en": "Prizes at the Toulouse and Francisco Viñas competitions; takes part in BBC Cardiff Singer of the World (2003). Debuts at the Liceu in Barcelona aged 22 as Sonyetka (Lady Macbeth of Mtsensk).",
+     "it": "Premi ai concorsi di Tolosa e Francisco Viñas; partecipa al BBC Cardiff Singer of the World (2003). Debutta al Liceu di Barcellona a 22 anni come Sonjetka (Lady Macbeth del distretto di Mcensk).",
+     "ka": "პრიზები ტულუზის და ფრანსისკო ვინიასის კონკურსებზე; მონაწილეობს BBC Cardiff Singer of the World-ში (2003). 22 წლის ასაკში დებიუტი ბარსელონას ლისეუში სონეტკას როლით („მცენსკის ლედი მაკბეტი“)."
+    },
+    "l": [
+     [
+      "BBC Cardiff Singer 2003",
+      "https://www.bbc.co.uk/wales/cardiffsinger/sites/2003/pages/georgia.shtml"
+     ],
+     [
+      "IMDb bio",
+      "https://www.imdb.com/name/nm0839620/"
+     ]
+    ]
+   },
+   {
+    "y": "2002",
+    "t": {
+     "en": "Milan debut as Cuniza (Oberto) and Zulma (L'italiana in Algeri). Completes her training at the La Scala Academy under Leyla Gencer, Luciana Serra and Luigi Alva.",
+     "it": "Debutto a Milano come Cuniza (Oberto) e Zulma (L'italiana in Algeri). Completa gli studi all'Accademia della Scala con Leyla Gencer, Luciana Serra e Luigi Alva.",
+     "ka": "მილანში დებიუტი კუნიცას (Oberto) და ზულმას (L'italiana in Algeri) როლებით. სკალას დახელოვნების აკადემიაში დაასრულა სწავლა ლეილა გენჯერთან, ლუჩანა სერასა და ლუიჯი ალვასთან."
+    },
+    "l": [
+     [
+      "Georgia Today",
+      "https://gtarchive.georgiatoday.ge/news/1179/Internationally-Renowned-Georgian-Opera-Star-to-Perform-Charity-Concert-in-Tbilisi"
+     ],
+     [
+      "Opera Australia bio",
+      "https://opera.org.au/artist/nino-surguladze/"
+     ]
+    ]
+   },
+   {
+    "y": "≈2003",
+    "t": {
+     "en": "La Scala debut aged 23 as Marie in Moïse et Pharaon under Riccardo Muti, at a season opening. Later at La Scala: Meg (Falstaff), Olga, Idamante, Fenena, Siebel, Valencienne, Fyodor, Cuniza, Louis V, Mother's voice and more.",
+     "it": "Debutto alla Scala a 23 anni come Marie in Moïse et Pharaon con Riccardo Muti, in un'inaugurazione di stagione. Poi alla Scala: Meg, Olga, Idamante, Fenena, Siebel, Valencienne, Fëdor, Cuniza, Luigi V, la voce della madre e altre.",
+     "ka": "სკალაში დებიუტი 23 წლის ასაკში: მარი (Moïse et Pharaon), რიკარდო მუტის დირიჟორობით, სეზონის გახსნაზე. შემდგომ სკალაში: მეგი (Falstaff), ოლგა, იდამანტე, ფენენა, ზიბელი, ვალანსიენი, ფიოდორი, კუნიძა, ლუიჯი V, დედის ხმა და სხვ."
+    },
+    "l": [
+     [
+      "Follow Your Dream podcast",
+      "https://www.followyourdreampodcast.com/episodes/nino-surguladze-acclaimed-georgian-operatic-mezzo-soprano-debut-at-la-scala-performed-at-many-prestigious-opera-houses-in-us-europe-new-zealand-and-asia"
+     ],
+     [
+      "Opera Australia bio",
+      "https://opera.org.au/artist/nino-surguladze/"
+     ]
+    ]
+   },
+   {
+    "y": "2009",
+    "t": {
+     "en": "Salzburg Festival debut as Sinaide in Moïse et Pharaon.",
+     "it": "Debutto al Festival di Salisburgo come Sinaide in Moïse et Pharaon.",
+     "ka": "დებიუტი ზალცბურგის ფესტივალზე: ზინაიდა (Moïse et Pharaon)."
+    },
+    "l": [
+     [
+      "IMDb bio",
+      "https://www.imdb.com/name/nm0839620/"
+     ]
+    ]
+   },
+   {
+    "y": "2010",
+    "t": {
+     "en": "Maddalena in the live television film Rigoletto a Mantova with Plácido Domingo, Ruggero Raimondi and Vittorio Grigolo.",
+     "it": "Maddalena nel film televisivo in diretta Rigoletto a Mantova con Plácido Domingo, Ruggero Raimondi e Vittorio Grigolo.",
+     "ka": "მადალენა ცოცხალ სატელევიზიო ფილმში Rigoletto a Mantova პლასიდო დომინგოს, რუჯერო რაიმონდისა და ვიტორიო გრიგოლოს მონაწილეობით."
+    },
+    "l": [
+     [
+      "The New York Times",
+      "https://www.nytimes.com/2010/10/04/arts/music/04rigoletto.html"
+     ],
+     [
+      "Georgia Today",
+      "https://gtarchive.georgiatoday.ge/news/1179/Internationally-Renowned-Georgian-Opera-Star-to-Perform-Charity-Concert-in-Tbilisi"
+     ]
+    ]
+   },
+   {
+    "y": "2015",
+    "t": {
+     "en": "13 September: charity concert at Tbilisi Concert Hall with international colleagues, for her foundation Desire Tree, which helps children needing medical care.",
+     "it": "13 settembre: concerto benefico alla Tbilisi Concert Hall con colleghi internazionali per la sua fondazione Desire Tree, che aiuta bambini bisognosi di cure.",
+     "ka": "13 სექტემბერი: საქველმოქმედო კონცერტი თბილისის საკონცერტო დარბაზში საერთაშორისო კოლეგებთან ერთად მისი ფონდის „ნატვრის ხე“ სასარგებლოდ, რომელიც სამედიცინო დახმარებას უწევს ბავშვებს."
+    },
+    "l": [
+     [
+      "Georgia Today",
+      "https://gtarchive.georgiatoday.ge/news/1179/Internationally-Renowned-Georgian-Opera-Star-to-Perform-Charity-Concert-in-Tbilisi"
+     ]
+    ]
+   },
+   {
+    "y": "2016",
+    "t": {
+     "en": "GBOSCAR for best mezzo-soprano of the 2014–15 season for Fenena in Nabucco at the Arena di Verona.",
+     "it": "GBOSCAR come miglior mezzosoprano della stagione 2014–15 per Fenena in Nabucco all'Arena di Verona.",
+     "ka": "GBOSCAR 2014–15 სეზონის საუკეთესო მეცოსოპრანოდ: ფენენა, Nabucco, ვერონას არენა."
+    },
+    "l": [
+     [
+      "Only Stage bio",
+      "https://onlystage.co.uk/?p=14047"
+     ]
+    ]
+   },
+   {
+    "y": "2017",
+    "t": {
+     "en": "Carmen with New Zealand Opera (June), Amneris at Opera Hong Kong (October), a part in the Netflix series The Alienist.",
+     "it": "Carmen alla New Zealand Opera (giugno), Amneris all'Opera Hong Kong (ottobre), una parte nella serie Netflix The Alienist.",
+     "ka": "კარმენი New Zealand Opera-ში (ივნისი), ამნერისი Opera Hong Kong-ში (ოქტომბერი), როლი Netflix-ის სერიალში The Alienist."
+    },
+    "l": [
+     [
+      "NZ Carmen review",
+      "https://bachtrack.com/opera-event/carmen-new-zealand-opera-kiri-te-kanawa-theatre-22-june-2017/270367"
+     ],
+     [
+      "Hong Kong Aida review",
+      "https://asianreviewofbooks.com/aida-opera-hong-kong-10-15-october-2017/"
+     ],
+     [
+      "RNZ interview",
+      "https://www.rnz.co.nz/tags/Tbilisi"
+     ]
+    ]
+   },
+   {
+    "y": "2018",
+    "t": {
+     "en": "Title role in a video-recorded Carmen at the Opéra Royal de Wallonie, Liège.",
+     "it": "Ruolo del titolo in una Carmen registrata in video all'Opéra Royal de Wallonie di Liegi.",
+     "ka": "სათაურ როლი ვიდეოჩანაწერში Carmen, ლიეჟის ვალონიის სამეფო ოპერა."
+    },
+    "l": [
+     [
+      "Wikipedia",
+      "https://en.wikipedia.org/wiki/Nino_Surguladze"
+     ]
+    ]
+   },
+   {
+    "y": "2018",
+    "t": {
+     "en": "Azucena in Il trovatore at the Teatro Regio di Parma; Alceste (Gluck) at Maggio Musicale Fiorentino, her debut there (March); Carmen at the Opéra Royal de Wallonie (conductor Speranza Scappucci).",
+     "it": "Azucena ne Il trovatore al Teatro Regio di Parma; Alceste (Gluck) al Maggio Musicale Fiorentino, suo debutto (marzo); Carmen all'Opéra Royal de Wallonie (direttore Speranza Scappucci).",
+     "ka": "აძუჩენა „ტრუბადურში\" Teatro Regio di Parma-ში; გლუკის „ალკესტი\" Maggio Musicale Fiorentino-ზე, დებიუტი (მარტი); კარმენი Opéra Royal de Wallonie-ში (დირიჟორი სპერანცა სკაპუჩი)."
+    }
+   },
+   {
+    "y": "2019",
+    "t": {
+     "en": "Amneris in Aida at the Opéra Royal de Wallonie, Liège; Maddalena in Rigoletto at the Palau de les Arts Reina Sofía, Valencia (May); Azucena in Il trovatore at the Teatro Comunale di Bologna; Rigoletto in Beijing.",
+     "it": "Amneris in Aida all'Opéra Royal de Wallonie di Liegi; Maddalena in Rigoletto al Palau de les Arts Reina Sofía di Valencia (maggio); Azucena ne Il trovatore al Teatro Comunale di Bologna; Rigoletto a Pechino.",
+     "ka": "ამნერისი „აიდაში\" Opéra Royal de Wallonie-ში, ლიეჟი; მადალენა „რიგოლეტოში\" Palau de les Arts Reina Sofía-ში, ვალენსია (მაისი); აძუჩენა „ტრუბადურში\" ბოლონიის Teatro Comunale-ში; „რიგოლეტო\" პეკინში."
+    }
+   },
+   {
+    "y": "2020",
+    "t": {
+     "en": "International gala concerts and special cultural projects during the pandemic; active charitable work through the Desire Tree Foundation.",
+     "it": "Concerti di gala internazionali e progetti culturali speciali durante la pandemia; intensa attività benefica con la Fondazione Desire Tree.",
+     "ka": "საერთაშორისო გალა-კონცერტები და განსაკუთრებული კულტურული პროექტები პანდემიის პერიოდში; აქტიური საქველმოქმედო საქმიანობა ფონდ „ნატვრის ხის\" ფარგლებში."
+    }
+   },
+   {
+    "y": "2021",
+    "t": {
+     "en": "Preziosilla in La forza del destino in Liège; Fenena in Nabucco in Bari (October); Maddalena in Rigoletto at the Liceu (November–December).",
+     "it": "Preziosilla ne La forza del destino a Liegi; Fenena in Nabucco a Bari (ottobre); Maddalena in Rigoletto al Liceu (novembre–dicembre).",
+     "ka": "Პრეციოზილა „ბედისწერის ძალაში\" ლიეჟში; ფენენა „ნაბუკოში\" ბარიში (ოქტომბერი); მადალენა „რიგოლეტოში\" Liceu-ში (ნოემბერი–დეკემბერი)."
+    }
+   },
+   {
+    "y": "2022",
+    "t": {
+     "en": "The Innkeeper in Prokofiev's The Fiery Angel at the Teatro Real, Madrid.",
+     "it": "L'Ostessa ne L'angelo di fuoco di Prokof'ev al Teatro Real di Madrid.",
+     "ka": "მეპატრონე პროკოფიევის „ცეცხლოვან ანგელოზში\" მადრიდის Teatro Real-ში."
+    }
+   },
+   {
+    "y": "2024",
+    "t": {
+     "en": "Suzuki in Madama Butterfly at the Teatro Real; Kabanicha in Káťa Kabanová at the Opéra Royal de Wallonie.",
+     "it": "Suzuki in Madama Butterfly al Teatro Real; Kabanicha in Káťa Kabanová all'Opéra Royal de Wallonie.",
+     "ka": "სუძუკი „მადამა ბატერფლაიში\" Teatro Real-ში; კაბანიხა „კატია კაბანოვაში\" Opéra Royal de Wallonie-ში."
+    }
+   },
+   {
+    "y": "2026",
+    "t": {
+     "en": "20–28 January: Amneris in a new Aida production at Teatro Massimo Bellini, Catania, alternating with Irene Savignano (season opening, conductor Fabrizio Maria Carminati).",
+     "it": "20–28 gennaio: Amneris in una nuova Aida al Teatro Massimo Bellini di Catania, in alternanza con Irene Savignano (apertura di stagione, direttore Fabrizio Maria Carminati).",
+     "ka": "20–28 იანვარი: ამნერისი ახალ Aida-ში, კატანიის ბელინის თეატრი, ირენე სავინიანოსთან ერთად (სეზონის გახსნა, დირიჟორი ფაბრიციო მარია კარმინატი)."
+    },
+    "l": [
+     [
+      "La Sicilia",
+      "https://www.lasicilia.it/evento/eventi/3013631/aida-al-teatro-massimo-bellini-amore-potere-e-tragedia-in-scena-dal-20-al-28-gennaio.html"
+     ]
+    ]
+   },
+   {
+    "y": "2026",
+    "t": {
+     "en": "Verdi's Messa da Requiem at the Teatro Politeama Garibaldi, Palermo (conductor Stefano Ranzani) and Symphony No. 9 in Palermo.",
+     "it": "Messa da Requiem di Verdi al Teatro Politeama Garibaldi di Palermo (direttore Stefano Ranzani) e Sinfonia n. 9 a Palermo.",
+     "ka": "ვერდის „Messa da Requiem\" პალერმოს Teatro Politeama Garibaldi-ში (დირიჟორი სტეფანო რანძანი) და მე-9 სიმფონია პალერმოში."
+    }
+   },
+   {
+    "y": "2026",
+    "t": {
+     "en": "Received the Gold Medal of Italy's international Dante Alighieri Society and a diploma as a distinguished figure.",
+     "it": "Riceve la Medaglia d'oro della Società Dante Alighieri internazionale e un diploma di benemerenza.",
+     "ka": "მიიღო იტალიის საერთაშორისო დანტე ალიგიერის საზოგადოების ოქროს მედალი და დამსახურებული მოღვაწის წოდების დიპლომი."
+    }
+   }
+  ],
+  "roles": {
+   "en": "Roles named in official biographies: Carmen, Amneris, Maddalena, Dorabella, Romeo (Capuleti), Adalgisa, Santuzza, Suzuki, Azucena, Preziosilla, Marfa (Káťa Kabanová), Ježibaba (Rusalka), Olga, Fenena, Idamante. Houses include the Met, Covent Garden, Opéra de Paris, Teatro Real, Lyric Opera of Chicago, Glyndebourne, Mariinsky, San Carlo, Arena di Verona.",
+   "it": "Ruoli indicati nelle biografie ufficiali: Carmen, Amneris, Maddalena, Dorabella, Romeo (Capuleti), Adalgisa, Santuzza, Suzuki, Azucena, Preziosilla, Marfa (Káťa Kabanová), Ježibaba (Rusalka), Olga, Fenena, Idamante. Teatri: Met, Covent Garden, Opéra de Paris, Teatro Real, Lyric Opera di Chicago, Glyndebourne, Mariinskij, San Carlo, Arena di Verona.",
+   "ka": "ოფიციალურ ბიოგრაფიებში დასახელებული პარტიები: კარმენი, ამნერისი, მადალენა, დორაბელა, რომეო (Capuleti), ადალჯიზა, სანტუცა, სუძუკი, აძუჩენა, პრეციოზილა, მარფა (Káťa Kabanová), ეზიბაბა (Rusalka), ოლგა, ფენენა, იდამანტე. თეატრები: მეტროპოლიტენი, კოვენტ-გარდენი, პარიზის ოპერა, ტეატრო რეალი, ჩიკაგოს ლირიკული ოპერა, გლაინდბორნი, მარიინსკი, სან კარლო, ვერონას არენა."
+  },
+  "upcoming": [
+   {
+    "t": {
+     "en": "Valentine's Gala at Carnegie Hall, New York (Stern Auditorium / Perelman Stage), 10 February 2027, 8 pm: opera arias with tenor Jonathan Tetelman and members of the Chamber Orchestra of New York, conductor Constantine Orbelian.",
+     "it": "Gala di San Valentino alla Carnegie Hall di New York (Stern Auditorium / Perelman Stage), 10 febbraio 2027, ore 20: arie d'opera con il tenore Jonathan Tetelman e membri della Chamber Orchestra of New York, direttore Constantine Orbelian.",
+     "ka": "ვალენტინობის გალაკონცერტი კარნეგი ჰოლში, ნიუ-იორკი (Stern Auditorium / Perelman Stage), 2027 წლის 10 თებერვალი, 20:00: საოპერო არიები ტენორ ჯონათან ტეტელმანთან და ნიუ-იორკის კამერული ორკესტრის წევრებთან ერთად, დირიჟორი კონსტანტინე ორბელიანი."
+    },
+    "l": [
+     [
+      "Carnegie Hall",
+      "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM"
+     ]
+    ]
+   },
+   {
+    "t": {
+     "en": "Santuzza (Cavalleria rusticana), Teatro Regio Torino. Listed as upcoming in her management biography; the Regio's published October–November cast lists other Santuzzas, so check dates before travelling.",
+     "it": "Santuzza (Cavalleria rusticana), Teatro Regio di Torino. Indicata come prossimo impegno nella biografia del management; il cast pubblicato dal Regio per ottobre–novembre indica altre Santuzza, verificare le date prima di partire.",
+     "ka": "სანტუცა (Cavalleria rusticana), ტურინის რეჯო. მენეჯმენტის ბიოგრაფიაში მითითებულია როგორც მომავალი ვალდებულება; რეჯოს გამოქვეყნებულ ოქტომბერ–ნოემბრის შემადგენლობაში სხვა სანტუცები სახელდება, ამიტომ თარიღები წინასწარ გადაამოწმეთ."
+    },
+    "l": [
+     [
+      "Management biography 2026–27",
+      "https://keynoteartistmanagement.com/media/3295/surgladze-nino-biography-en-2026-27.pdf"
+     ],
+     [
+      "Teatro Regio cast",
+      "https://www.broadwayworld.com/article/Teatro-Regio-Torino-Will-Open-Season-in-October-20260925"
+     ]
+    ]
+   },
+   {
+    "t": {
+     "en": "Venus (Tannhäuser), Opera Australia, Ian Potter State Theatre, Arts Centre Melbourne: 5, 8, 11 and 14 November 2027 (conductor Andrea Battistoni, director Sir David McVicar). Cast and dates per the Opera Australia production page.",
+     "it": "Venere (Tannhäuser), Opera Australia, Ian Potter State Theatre, Arts Centre Melbourne: 5, 8, 11 e 14 novembre 2027 (direttore Andrea Battistoni, regia di Sir David McVicar). Interpreti e date secondo la pagina ufficiale della produzione di Opera Australia.",
+     "ka": "ვენერა („Tannhäuser\"), Opera Australia, Ian Potter State Theatre, Arts Centre Melbourne: 2027 წლის 5, 8, 11 და 14 ნოემბერი (დირიჟორი ანდრეა ბატისტონი, რეჟისორი სერ დევიდ მაკვიქარი). შემსრულებლები და თარიღები — Opera Australia-ს დადგმის ოფიციალური გვერდის მიხედვით."
+    },
+    "l": [
+     [
+      "Opera Australia — Tannhäuser (Melbourne)",
+      "https://www.opera.org.au/productions/tannhauser-melbourne/"
+     ],
+     [
+      "Opera Australia — artist page",
+      "https://opera.org.au/artist/nino-surguladze/"
+     ]
+    ]
+   },
+   {
+    "t": {
+     "en": "Lohengrin at the Opéra Royal de Wallonie-Liège, 29 January – 6 February 2027, is on the house calendar. Nino Surguladze’s participation and role are not yet confirmed by an official source; her management biography mentions Lohengrin (Liège) as an announced debut.",
+     "it": "Lohengrin all’Opéra Royal de Wallonie-Liège, dal 29 gennaio al 6 febbraio 2027, è in cartellone. La partecipazione di Nino Surguladze e il ruolo non sono ancora confermati da una fonte ufficiale; la biografia del suo management cita Lohengrin (Liegi) come debutto annunciato.",
+     "ka": "„ლოენგრინი“ ლიეჟის Opéra Royal de Wallonie-ში, 2027 წლის 29 იანვრიდან 6 თებერვლამდე, თეატრის კალენდარშია. ნინო სურგულაძის მონაწილეობა და როლი ოფიციალური წყაროთი ჯერ დადასტურებული არ არის; მისი მენეჯმენტის ბიოგრაფიაში „ლოენგრინი“ (ლიეჟი) გამოცხადებულ დებიუტადაა მოხსენიებული."
+    },
+    "l": [
+     [
+      "Management biography 2026–27",
+      "https://keynoteartistmanagement.com/media/3295/surgladze-nino-biography-en-2026-27.pdf"
+     ],
+     [
+      "Opéra Royal de Wallonie-Liège",
+      "https://www.operaliege.be"
+     ]
+    ]
+   }
+  ],
+  "links": [
+   [
+    "Operabase schedule",
+    "https://operabase.com/a/Nino_Surguladze/13231"
+   ],
+   [
+    "Management (Keynote)",
+    "https://keynoteartistmanagement.com/artists/nino-surguladze/"
+   ],
+   [
+    "Wikipedia",
+    "https://en.wikipedia.org/wiki/Nino_Surguladze"
+   ],
+   [
+    "IMDb",
+    "https://www.imdb.com/name/nm0839620/"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/NinoSurguladzeOfficial"
+   ]
+  ],
+  "w": "Nino_Surguladze",
+  "videos": [
+   {
+    "q": "Nino Surguladze Carmen",
+    "t": {
+     "en": "Carmen",
+     "it": "Carmen",
+     "ka": "კარმენი"
+    }
+   },
+   {
+    "q": "Nino Surguladze Aida Amneris",
+    "t": {
+     "en": "Amneris in Aida",
+     "it": "Amneris in Aida",
+     "ka": "ამნერისი, Aida"
+    }
+   },
+   {
+    "q": "Rigoletto a Mantova Nino Surguladze Maddalena",
+    "t": {
+     "en": "Rigoletto a Mantova (Maddalena)",
+     "it": "Rigoletto a Mantova (Maddalena)",
+     "ka": "Rigoletto a Mantova (მადალენა)"
+    }
+   },
+   {
+    "q": "Nino Surguladze I Capuleti e i Montecchi Romeo",
+    "t": {
+     "en": "Romeo in I Capuleti e i Montecchi",
+     "it": "Romeo in I Capuleti e i Montecchi",
+     "ka": "რომეო, I Capuleti e i Montecchi"
+    }
+   },
+   {
+    "q": "Nino Surguladze interview",
+    "t": {
+     "en": "Interviews",
+     "it": "Interviste",
+     "ka": "ინტერვიუები"
+    }
+   },
+   {
+    "q": "Nino Surguladze concert",
+    "t": {
+     "en": "Concerts and recitals",
+     "it": "Concerti e recital",
+     "ka": "კონცერტები და რეციტალები"
+    }
+   }
+  ],
+  "bio": [
+   {
+    "h": {
+     "en": "Overview",
+     "it": "Profilo",
+     "ka": "მოკლედ"
+    },
+    "p": {
+     "en": "Nino Surguladze is one of the leading and most distinctive mezzo-sopranos of her generation. The press has called her \"the Penélope Cruz of opera\" and compared her to Audrey Hepburn and Anna Magnani. Critics single out her warm, velvety voice and her artistry as an actress.\n\nCredits by genre: opera (102), oratorio / orchestral (7), operetta (1), vocal / song cycle (1), symphony (1).",
+     "it": "Nino Surguladze è una delle mezzosoprano più importanti e originali della sua generazione. La stampa l'ha definita \"la Penélope Cruz dell'opera\" e l'ha paragonata ad Audrey Hepburn e Anna Magnani. I critici ne sottolineano la voce calda e vellutata e la maestria d'attrice.\n\nCrediti per genere: opera (102), oratorio / orchestrale (7), operetta (1), ciclo vocale / liederistico (1), sinfonia (1).",
+     "ka": "ნინო სურგულაძე თავისი თაობის წამყვანი და გამორჩეული მეცოსოპრანოა. პრესა მას „ოპერის პენელოპე კრუზს\" უწოდებს და ოდრი ჰეპბერნსა და ანა მანიანისთან ადარებს. კრიტიკოსები გამოარჩევენ მის თბილ, ხავერდოვან ხმასა და მსახიობურ ოსტატობას.\n\nგანაწილება ჟანრების მიხედვით: ოპერა (102), ორატორია / საორკესტრო (7), ოპერეტა (1), ვოკალური / სიმღერების ციკლი (1), სიმფონია (1)."
+    }
+   },
+   {
+    "h": {
+     "en": "Early years and training",
+     "it": "Gli esordi e la formazione",
+     "ka": "ადრეული წლები და სწავლა"
+    },
+    "p": {
+     "en": "She was born in Tbilisi into a family of scientists; both parents were avid music lovers. She attended the First Experimental School and the Children's Music School in Tbilisi. As a child she took part in several musicals, made her debut at seven at the Tbilisi Philharmonic and toured abroad, including in the United States. In 1991 she shared first prize with the group Natvris Khe at the Georgian Music and Choreography Contest.\n\nAt the ages of 9, 13 and 14 she also appeared in three films: Metichara (1988), Martivi pasiansi (1990) and Valsi Pechoraze (1992). For the last of these, a jury headed by Claude Chabrol awarded her the special prize \"Espoir du Cinéma Européen\" at the Geneva Film Festival in 1995.\n\nShe sang popular music in many concerts in Georgia. At sixteen she gave a solo concert with a band from Dallas at the Zelt-Musik-Festival in Freiburg, where Pat Metheny and Randy Crawford also appeared. After this festival she decided to pursue an operatic career. She first graduated in journalism, then enrolled at the V. Sarajishvili Tbilisi State Conservatoire, where she studied singing with Professor Guliko Kariauli and graduated with distinction.\n\nShe won prizes at several international competitions, among them the Concours International de Chant de la Ville de Toulouse and the Francisco Viñas International Singing Contest in Barcelona. She also took part in the BBC Cardiff Singer of the World. She completed her training in Milan with Leyla Gencer, Luciana Serra and Luigi Alva and graduated from the Accademia Teatro alla Scala in 2003. During those years she also sang at La Scala in Gluck's Iphigénie en Aulide, Mussorgsky's Boris Godunov and Verdi's Oberto, Conte di San Bonifacio.",
+     "it": "È nata a Tbilisi in una famiglia di scienziati; entrambi i genitori sono appassionati di musica. Ha frequentato la Prima Scuola Sperimentale e la Scuola di Musica per Ragazzi di Tbilisi. Da bambina ha partecipato a diversi musical, ha debuttato a sette anni alla Filarmonica di Tbilisi ed è stata in tournée all'estero, anche negli Stati Uniti. Nel 1991 ha condiviso il primo premio con il gruppo Natvris Khe al Concorso georgiano di musica e coreografia.\n\nA 9, 13 e 14 anni ha recitato anche in tre film: Metichara (1988), Martivi pasiansi (1990) e Valsi Pechoraze (1992). Per l'ultimo, nel 1995 una giuria presieduta da Claude Chabrol le ha assegnato il premio speciale \"Espoir du Cinéma Européen\" al Festival del cinema di Ginevra.\n\nHa cantato musica leggera in molti concerti in Georgia. A sedici anni ha tenuto un concerto da solista con un gruppo di Dallas allo Zelt-Musik-Festival di Friburgo, dove si sono esibiti anche Pat Metheny e Randy Crawford. Dopo quel festival ha deciso di intraprendere la carriera lirica. Si è prima laureata in giornalismo, poi si è iscritta al Conservatorio statale V. Sarajishvili di Tbilisi, dove ha studiato canto con la professoressa Guliko Kariauli, diplomandosi con lode.\n\nHa vinto premi in vari concorsi internazionali, tra cui il Concours International de Chant de la Ville de Toulouse e il Concorso internazionale di canto Francisco Viñas di Barcellona. Ha partecipato anche al BBC Cardiff Singer of the World. Ha completato la formazione a Milano con Leyla Gencer, Luciana Serra e Luigi Alva e si è diplomata all'Accademia del Teatro alla Scala nel 2003. In quegli anni ha cantato alla Scala anche in Iphigénie en Aulide di Gluck, Boris Godunov di Musorgskij e Oberto, Conte di San Bonifacio di Verdi.",
+     "ka": "დაიბადა თბილისში, მეცნიერთა ოჯახში; ორივე მშობელი მუსიკის დიდი მოყვარული და მელომანი იყო. სწავლობდა თბილისის პირველ ექსპერიმენტულ სკოლასა და ვირსალაძის სახელობის ხელოვნების მუსიკალურ სკოლაში. ბავშვობაში მონაწილეობდა რამდენიმე მიუზიკლში („პეპი გრძელი წინდა\", „ქინქლა ბუზი\", „ნამცეცა\"), შვიდი წლისამ დებიუტი შეასრულა თბილისის ფილარმონიაში და საზღვარგარეთაც იგასტროლა, მათ შორის აშშ-ში. 1991 წელს ჯგუფ „ნატვრის ხესთან\" ერთად გაიყო პირველი პრიზი ქართული მუსიკისა და ქორეოგრაფიის კონკურსზე.\n\n9, 13 და 14 წლის ასაკში ითამაშა სამ ფილმში: „მეტიჩარა\" (1988), „მარტვი პასიანსი\" (1990) და „ვალსი პეჩორაზე\" (1992). ბოლო ფილმისთვის 1995 წელს კლოდ შაბროლის ხელმძღვანელობით მოქმედმა ჟიურიმ ჟენევის კინოფესტივალზე სპეციალური პრიზი „Espoir du Cinéma Européen\" გადასცა.\n\nსაქართველოში ბევრ კონცერტში იღებდა მონაწილეობას და ასრულებდა პოპულარული ჟანრის მუსიკას. 16 წლის ასაკში ფრაიბურგის Zelt-Musik-Festival-ზე დალასის ჯგუფთან ერთად სოლო კონცერტი გამართა; ფესტივალში პეტ მეთინი და რენდი კროუფორდიც მონაწილეობდნენ. ამ ფესტივალის შემდეგ გადაწყვიტა ოპერის გზას დადგომოდა. ჯერ ჟურნალისტიკის კოლეჯი დაამთავრა, შემდეგ ვანო სარაჯიშვილის სახელობის თბილისის სახელმწიფო კონსერვატორიაში ჩაირიცხა, სადაც პროფესორ გულიკო კარიაულთან სწავლობდა ვოკალს და წარჩინებით დაამთავრა ბაკალავრიატი და მაგისტრატურა.\n\nრამდენიმე საერთაშორისო კონკურსზე პრიზები მოიგო, მათ შორის ტულუზის ქალაქის საერთაშორისო სავოკალო კონკურსზე (Concours International de Chant de la Ville de Toulouse) და ბარსელონაში ფრანსისკო ვინიასის სახელობის საერთაშორისო კონკურსზე. მონაწილეობდა ასევე BBC Cardiff Singer of the World-ში. განათლება მილანში დაასრულა ლეილა გენჯერთან, ლუჩიანა სერასთან და ლუიჯი ალვასთან; 2003 წელს დაამთავრა La Scala-ს თეატრის დახელოვნების აკადემია. ამ წლებში La Scala-ზე ასევე მღეროდა გლუკის „იფიგენია ავლისში\", მუსორგსკის „ბორის გოდუნოვსა\" და ვერდის „ობერტოში, გრაფი სან-ბონიფაჩო\"."
+    }
+   },
+   {
+    "h": {
+     "en": "La Scala and Italy",
+     "it": "La Scala e l'Italia",
+     "ka": "La Scala და იტალია"
+    },
+    "p": {
+     "en": "In 2003 she joined Riccardo Muti for the opening of the 2003–04 La Scala season as Marie in Rossini's Moïse et Pharaon. At La Scala she has since sung Meg Page in Verdi's Falstaff (Muti, season opening), Olga in Eugene Onegin (director Graham Vick), Idamante in Mozart's Idomeneo (Daniel Harding), Solokha in Tchaikovsky's Cherevichki, Siebel in Faust, Fenena in Nabucco and Valencienne in The Merry Widow, Fyodor in Boris Godunov, Cuniza in Oberto, Conte di San Bonifacio, Louis V in Ugo, conte di Parigi and the Mother's voice in Les Contes d'Hoffmann. She also sang the Christmas concert at the church of San Marco in Milan with Riccardo Muti.\n\nElsewhere in Italy she has sung: Nicklausse in Les Contes d'Hoffmann and Olga in Eugene Onegin at the Teatro Regio di Torino; Marguerite in La Damnation de Faust (Plasson) and Azucena in Le Trouvère at the Teatro Regio di Parma; Dorabella in Così fan tutte and Cuniza in Oberto at the Teatro Carlo Felice in Genoa; Carmen in Macerata (director Dante Ferretti, a three-time Academy Award winner), Bologna, Naples and Bari; Preziosilla in La forza del destino and Azucena in Le Trouvère at the Teatro Comunale di Bologna; in Naples also Amneris in Aida, Olga, Fenena and the Duchess in Luisa Miller; Fenena in Nabucco and Stefano in Gounod's Roméo et Juliette at the Arena di Verona, and Fenena in Piacenza; Verdi's Requiem in Palermo; Louis V in Ugo, conte di Parigi at the Teatro Donizetti in Bergamo; Alceste in Florence; Sinaide in Moïse et Pharaon at the Rome Opera, at a season opening; and many others.",
+     "it": "Nel 2003 ha affiancato Riccardo Muti all'inaugurazione della stagione 2003–04 della Scala nel ruolo di Marie in Moïse et Pharaon di Rossini. Alla Scala ha poi cantato Meg Page nel Falstaff di Verdi (Muti, inaugurazione di stagione), Olga in Eugene Onegin (regia di Graham Vick), Idamante nell'Idomeneo di Mozart (Daniel Harding), Solocha in Cherevički di Čajkovskij, Siebel in Faust, Fenena in Nabucco e Valencienne ne La vedova allegra, Fëdor nel Boris Godunov, Cuniza in Oberto, Conte di San Bonifacio, Luigi V in Ugo, conte di Parigi e la voce della madre ne Les Contes d'Hoffmann. Ha inoltre cantato nel concerto di Natale nella chiesa di San Marco a Milano con Riccardo Muti.\n\nAltrove in Italia ha cantato: Nicklausse in Les Contes d'Hoffmann e Olga in Eugene Onegin al Teatro Regio di Torino; Marguerite ne La Damnation de Faust (Plasson) e Azucena in Le Trouvère al Teatro Regio di Parma; Dorabella in Così fan tutte e Cuniza in Oberto al Teatro Carlo Felice di Genova; Carmen a Macerata (regia di Dante Ferretti, tre volte premio Oscar), Bologna, Napoli e Bari; Preziosilla ne La forza del destino e Azucena in Le Trouvère al Teatro Comunale di Bologna; a Napoli anche Amneris in Aida, Olga, Fenena e la Duchessa in Luisa Miller; Fenena in Nabucco e Stefano nel Roméo et Juliette di Gounod all'Arena di Verona e Fenena a Piacenza; il Requiem di Verdi a Palermo; Luigi V in Ugo, conte di Parigi al Teatro Donizetti di Bergamo; Alceste a Firenze; Sinaide in Moïse et Pharaon al Teatro dell'Opera di Roma, in un'inaugurazione di stagione; e molti altri.",
+     "ka": "2003 წელს რიკარდო მუტისთან ერთად მონაწილეობდა La Scala-ს 2003–04 სეზონის გახსნაში როსინის „მოსე და ფარაონში\" მარის როლით. La Scala-ზე შემდეგ ასრულა მეგ პეიჯი ვერდის „ფალსტაფში\" (მუტი, სეზონის გახსნა), ოლგა „ევგენი ონეგინში\" (რეჟისორი გრეჰემ ვიკი), იდამანტე მოცარტის „იდომენეოში\" (დირიჟორი დანიელ ჰარდინგი), სოლოხა ჩაიკოვსკის „ჩერევიჩკებში\", ზიბელი „ფაუსტში\", ფენენა „ნაბუკოში\" და ვალანსიენი „მხიარულ ქვრივში\", ფიოდორი „ბორის გოდუნოვში\", კუნიძა „ობერტო, გრაფი სან-ბონიფაჩოში\", ლუიჯი V „უგო, პარიზის გრაფში\" და დედის ხმა „ჰოფმანის ზღაპრებში\". ასევე მღეროდა საშობაო კონცერტზე მილანის სან-მარკოს ტაძარში რიკარდო მუტისთან ერთად.\n\nიტალიის ბევრ სხვა თეატრშიც იმღერა: ნიკლაუსი „ჰოფმანის ზღაპრებში\" და ოლგა „ევგენი ონეგინში\" (Teatro Regio di Torino); მარგარიტა „ფაუსტის განკიცხვაში\" (დირიჟორი პლასონი) და აძუჩენა „ლე ტრუვერში\" (Teatro Regio di Parma); დორაბელა „ასე იქცევა ყველა ქალში\" და კუნიძა „ობერტოში\" (Teatro Carlo Felice, გენუა); კარმენი მაჩერატაში (რეჟისორი დანტე ფერეტი, სამგზის ოსკარის ლაურეატი), ბოლონიაში, ნეაპოლსა და ბარიში; პრეციოზილა „ბედის ძალაში\" და აძუჩენა „ლე ტრუვერში\" (ბოლონიის კომუნალური თეატრი); ნეაპოლში ასევე ამნერისი „აიდაში\", ოლგა, ფენენა და ჰერცოგინია „ლუიზა მილერში\"; ფენენა „ნაბუკოში\" და სტეფანო გუნოს „რომეო და ჯულიეტაში\" ვერონის არენაზე (Arena di Verona), ფენენა პიაჩენცაშიც; ვერდის რექვიემი პალერმოში; ლუიჯი V „უგო, პარიზის გრაფში\" ბერგამოს დონიცეტის თეატრში; ალჩესტე ფლორენციაში; ზინაიდა „მოსე და ფარაონში\" რომის საოპერო თეატრში, სეზონის გახსნაზე; და მრავალ სხვა თეატრში."
+    }
+   },
+   {
+    "h": {
+     "en": "Spain",
+     "it": "Spagna",
+     "ka": "ესპანეთი"
+    },
+    "p": {
+     "en": "She made her debut at the Gran Teatre del Liceu in Barcelona at the age of 22 as Sonyetka in Shostakovich's Lady Macbeth of the Mtsensk District. At the Liceu she then sang Federica and Laura in Verdi's Luisa Miller opposite Samuel Ramey, and Maddalena in Rigoletto, a role she also sang at the Teatro Real in Madrid with Leo Nucci in the title role. She also sang Dorabella in Così fan tutte (opposite Barbara Frittoli) to great acclaim at the Palau de les Arts Reina Sofía in Valencia. There she later sang in Rigoletto under Maestro Abbado. She also sang in Madama Butterfly and many other operas.",
+     "it": "Ha debuttato al Gran Teatre del Liceu di Barcellona a 22 anni come Sonyetka in Lady Macbeth del distretto di Mcensk di Šostakovič. Al Liceu ha poi cantato Federica e Laura in Luisa Miller di Verdi accanto a Samuel Ramey e Maddalena in Rigoletto, ruolo che ha interpretato anche al Teatro Real di Madrid con Leo Nucci nel ruolo del titolo. Ha cantato anche Dorabella in Così fan tutte (con Barbara Frittoli), con grande successo, al Palau de les Arts Reina Sofía di Valencia. Lì ha poi cantato in Rigoletto sotto la direzione del maestro Abbado. Ha cantato anche in Madama Butterfly e in molte altre opere.",
+     "ka": "22 წლის ასაკში დებიუტი შეასრულა ბარსელონის Gran Teatre del Liceu-ში, შოსტაკოვიჩის „მცენსკის ლედი მაკბეტში\" სონეტკას როლით. Liceu-ში შემდეგ იმღერა ფედერიკა და ლაურა ვერდის „ლუიზა მილერში\" სამუელ რეიმისთან ერთად და მადალენა „რიგოლეტოში\"; ეს როლი მადრიდის Teatro Real-შიც შეასრულა, სათაურ პარტიაში ლეო ნუჩისთან ერთად. დორაბელაც იმღერა „ასე იქცევა ყველა ქალში\" (ბარბარა ფრიტოლისთან ერთად) დიდი წარმატებით, ვალენსიის Palau de les Arts Reina Sofía-ში, სადაც მოგვიანებით მაესტრო აბადოს დირიჟორობით „რიგოლეტოშიც\" იმღერა. იმღერა ასევე „მადამა ბატერფლაიში\" და მრავალ სხვა ოპერაში."
+    }
+   },
+   {
+    "h": {
+     "en": "United States and United Kingdom",
+     "it": "Stati Uniti e Regno Unito",
+     "ka": "აშშ და დიდი ბრიტანეთი"
+    },
+    "p": {
+     "en": "In the United States she sang Maddalena in Rigoletto at the Metropolitan Opera in New York, Olga in Eugene Onegin at the Lyric Opera of Chicago and Carmen in San Diego.\n\nIn the United Kingdom she sang Olga (Eugene Onegin, conducted by Philippe Jordan) and Dorabella (Così fan tutte) at the Royal Opera House in London, and Clara in Prokofiev's Betrothal in a Monastery at the Glyndebourne Festival.",
+     "it": "Negli Stati Uniti ha cantato Maddalena in Rigoletto al Metropolitan Opera di New York, Olga in Eugene Onegin alla Lyric Opera di Chicago e Carmen a San Diego.\n\nNel Regno Unito ha cantato Olga (Eugene Onegin, direttore Philippe Jordan) e Dorabella (Così fan tutte) alla Royal Opera House di Londra, e Clara in Obručenie v monastyre (Fidanzamento in un convento) di Prokof'ev al Festival di Glyndebourne.",
+     "ka": "აშშ-ში იმღერა მადალენა „რიგოლეტოში\" ნიუ-იორკის Metropolitan Opera-ში, ოლგა „ევგენი ონეგინში\" ჩიკაგოს Lyric Opera-ში და კარმენი სან-დიეგოში.\n\nდიდ ბრიტანეთში ლონდონის Royal Opera House-ში ასრულა ოლგა („ევგენი ონეგინი\", დირიჟორი ფილიპ ჟორდანი) და დორაბელა („ყველა ასეა\"), გლაინდბორნის ფესტივალზე კი კლარა პროკოფიევის „მონასტერში ნიშნობაში\"."
+    }
+   },
+   {
+    "h": {
+     "en": "Austria and Germany",
+     "it": "Austria e Germania",
+     "ka": "ავსტრია და გერმანია"
+    },
+    "p": {
+     "en": "She made her debut at the Salzburg Festival in 2009 as Sinaïde in Rossini's Moïse et Pharaon under Riccardo Muti, the opera she also sang with him at the season opening in Rome. In Austria she has also sung Carmen in Graz.\n\nIn Germany she has sung Sesto in La clemenza di Tito, Nicklausse, Carmen and Idamante in Hamburg; Polinesso and Ariodante in Handel's Ariodante in Frankfurt; Maddalena in Cologne; and Federica in Luisa Miller at the Bayerische Staatsoper in Munich, where she also sang Maffio Orsini in Donizetti's Lucrezia Borgia opposite Edita Gruberová.",
+     "it": "Ha debuttato al Festival di Salisburgo nel 2009 come Sinaïde in Moïse et Pharaon di Rossini diretta da Riccardo Muti, opera che ha cantato con lui anche all'inaugurazione di stagione a Roma. In Austria ha cantato anche Carmen a Graz.\n\nIn Germania ha cantato Sesto ne La clemenza di Tito, Nicklausse, Carmen e Idamante ad Amburgo; Polinesso e Ariodante nell'Ariodante di Händel a Francoforte; Maddalena a Colonia; e Federica in Luisa Miller alla Bayerische Staatsoper di Monaco, dove ha cantato anche Maffio Orsini in Lucrezia Borgia di Donizetti accanto a Edita Gruberová.",
+     "ka": "2009 წელს ზალცბურგის ფესტივალზე რიკარდო მუტის დირიჟორობით დებიუტი შეასრულა როსინის „მოსე და ფარაონში\" ზინაიდას როლით; ეს ოპერა მუტისთან ერთად რომში სეზონის გახსნაზეც იმღერა. ავსტრიაში გრაცშიც ასრულებდა კარმენს.\n\nგერმანიაში ჰამბურგში იმღერა სესტო („ტიტეს მოწყალება\"), ნიკლაუსი, კარმენი და იდამანტე; ფრანკფურტში — პოლინესო და არიოდანტე ჰენდელის „არიოდანტეში\"; კიოლნში — მადალენა; მიუნხენის Bayerische Staatsoper-ში — ფედერიკა „ლუიზა მილერში\" და მაფიო ორსინი დონიცეტის „ლუკრეცია ბორჯიაში\" ედიტა გრუბეროვასთან ერთად."
+    }
+   },
+   {
+    "h": {
+     "en": "Asia and recent successes",
+     "it": "Asia e successi recenti",
+     "ka": "აზია და ბოლო წლების წარმატებები"
+    },
+    "p": {
+     "en": "In Tokyo she has sung Suzuki in Madama Butterfly, Dorabella and Carmen. In Seoul she has sung Carmen, and in Istanbul she sang it in a concert performance dedicated to the memory of Leyla Gencer.\n\nMore recent roles include Romeo in Bellini's I Capuleti e i Montecchi in Bergen; Marguerite in La Damnation de Faust in Liège; Amneris in Aida at the Teatro di San Carlo in Naples and in Bologna, Hong Kong, Bari, Liège and Bergen; Carmen at the Mariinsky Theatre in St Petersburg, in Sassari and on tour with New Zealand Opera in Wellington, Christchurch and Auckland; Santuzza in Cavalleria rusticana in Avignon; Adalgisa in Norma in Beirut; Stéphano in Roméo et Juliette at the Arena di Verona; Maddalena in Rigoletto (Fabio Luisi) in Genoa, Bogotá and Macerata; and Federica in Luisa Miller in Naples and Budapest. She also made her debut as Giulietta in Les Contes d'Hoffmann at the Liceu in Barcelona and gave the Rosenblatt Recital at Wigmore Hall in London, with songs, lieder and arias by Mozart, Donizetti, Verdi, Saint-Saëns, Cilea, Schubert, Schumann, Brahms and Wolf.",
+     "it": "A Tokyo ha cantato Suzuki in Madama Butterfly, Dorabella e Carmen. A Seul ha cantato Carmen, e a Istanbul l'ha eseguita in forma di concerto in memoria di Leyla Gencer.\n\nTra i ruoli più recenti: Romeo ne I Capuleti e i Montecchi di Bellini a Bergen; Marguerite ne La Damnation de Faust a Liegi; Amneris in Aida al Teatro di San Carlo di Napoli e a Bologna, Hong Kong, Bari, Liegi e Bergen; Carmen al Teatro Mariinskij di San Pietroburgo, a Sassari e in tournée con la New Zealand Opera a Wellington, Christchurch e Auckland; Santuzza in Cavalleria rusticana ad Avignone; Adalgisa in Norma a Beirut; Stéphano in Roméo et Juliette all'Arena di Verona; Maddalena in Rigoletto (Fabio Luisi) a Genova, Bogotá e Macerata; e Federica in Luisa Miller a Napoli e Budapest. Ha inoltre debuttato come Giulietta in Les Contes d'Hoffmann al Liceu di Barcellona e tenuto il Rosenblatt Recital alla Wigmore Hall di Londra con canzoni, lieder e arie di Mozart, Donizetti, Verdi, Saint-Saëns, Cilea, Schubert, Schumann, Brahms e Wolf.",
+     "ka": "ტოკიოში იმღერა სუძუკი „მადამა ბატერფლაიში\", დორაბელა და კარმენი. სეულში კარმენს ასრულებდა, სტამბულში კი ამავე ოპერის საკონცერტო შესრულებაში მონაწილეობდა ლეილა გენჯერის ხსოვნისადმი მიძღვნილ საღამოზე.\n\nბოლო წლების პარტიებია: რომეო ბელინის „კაპულეტები და მონტეკები\"-ში ბერგენში; მარგარიტა „ფაუსტის დაგმობაში\" ლიეჟში; ამნერისი „აიდაში\" ნეაპოლის Teatro di San Carlo-ში, ბოლონიაში, ჰონკონგში, ბარიში, ლიეჟსა და ბერგენში; კარმენი სანქტ-პეტერბურგის მარიინსკის თეატრში, საზარიში და New Zealand Opera-ს გასტროლებზე უელინგტონში, ქრაისტჩერჩსა და ოკლენდში; სანტუცა „სოფლის ღირსებაში\" ავინიონში; ადალჯიზა „ნორმაში\" ბეირუთში; სტეფანო „რომეო და ჯულიეტაში\" ვერონის არენაზე; მადალენა „რიგოლეტოში\" (დირიჟორი ფაბიო ლუიზი) გენუაში, ბოგოტასა და მაჩერატაში; ფედერიკა „ლუიზა მილერში\" ნეაპოლსა და ბუდაპეშტში. ბარსელონის Liceu-ში დებიუტი შეასრულა ჯულიეტას პარტიაში („ჰოფმანის ზღაპრები\"), ლონდონის Wigmore Hall-ში კი გამართა როზენბლატის რეციტალი: მოცარტის, დონიცეტის, ვერდის, სენ-სანსის, ჩილეას, შუბერტის, შუმანის, ბრამსისა და ვოლფის სიმღერები, ლიდერები და არიები."
+    }
+   },
+   {
+    "h": {
+     "en": "Concerts and recordings",
+     "it": "Concerti e registrazioni",
+     "ka": "კონცერტები და ჩანაწერები"
+    },
+    "p": {
+     "en": "Among her notable concerts as a soloist are the Christmas concert at San Marco church in Milan (Riccardo Muti); Dvořák's Requiem at the Berliner Philharmonie with the Berliner Philharmoniker under Nicola Luisotti; Verdi's Requiem with the Orchestre Philharmonique de Monte-Carlo (Gelmetti); and Schubert's Mass No. 6 in E-flat major at the Concertgebouw in Amsterdam. In 2016, at Giya Kancheli's anniversary concert in Tbilisi, she premiered songs the composer wrote and dedicated to her.\n\nHer discography numbers nine titles, including live recordings from Milan, Barcelona, Glyndebourne, Verona and Macerata.",
+     "it": "Tra i concerti più importanti come solista: il concerto di Natale nella chiesa di San Marco a Milano (Riccardo Muti); il Requiem di Dvořák alla Philharmonie di Berlino con i Berliner Philharmoniker diretti da Nicola Luisotti; la Messa da Requiem di Verdi con l'Orchestre Philharmonique de Monte-Carlo (Gelmetti); e la Messa n. 6 in mi bemolle maggiore di Schubert al Concertgebouw di Amsterdam. Nel 2016, al concerto per l'anniversario di Giya Kancheli a Tbilisi, ha eseguito in prima assoluta canzoni scritte e a lei dedicate dal compositore.\n\nLa sua discografia conta nove titoli, tra cui registrazioni dal vivo a Milano, Barcellona, Glyndebourne, Verona e Macerata.",
+     "ka": "მისი გამორჩეული კონცერტებია: საშობაო კონცერტი მილანის სან-მარკოს ეკლესიაში (რიკარდო მუტი); დვორჟაკის რეკვიემი ბერლინის ფილარმონიაში ბერლინის ფილარმონიკოსებთან ერთად (დირიჟორი ნიკოლა ლუისოტი); ვერდის რეკვიემი მონტე-კარლოს ფილარმონიულ ორკესტრთან ერთად (დირიჟორი ჯელმეტი); შუბერტის მე-6 მესა ამსტერდამის Concertgebouw-ში. 2016 წელს გია ყანჩელის იუბილეს კონცერტზე თბილისში პირველად შეასრულა კომპოზიტორის მიერ მისთვის დაწერილი და მიძღვნილი სიმღერები.\n\nმისი დისკოგრაფია ცხრა ჩანაწერს მოიცავს, მათ შორის ცოცხალ ჩანაწერებს მილანიდან, ბარსელონიდან, გლაინდბორნიდან, ვერონიდან და მაჩერატადან."
+    }
+   },
+   {
+    "h": {
+     "en": "Film and television",
+     "it": "Cinema e televisione",
+     "ka": "კინო და ტელევიზია"
+    },
+    "p": {
+     "en": "In September 2010 she sang Maddalena in Rigoletto a Mantova, filmed live on location in Mantua for RAI with Plácido Domingo (Rigoletto), Vittorio Grigolo (Duke of Mantua), Julia Novikova (Gilda) and Ruggero Raimondi (Sparafucile), under Zubin Mehta. The production was broadcast simultaneously in 148 countries. In 2017 she appeared in the Netflix series The Alienist (with Daniel Brühl, Luke Evans and Dakota Fanning), which premiered in January 2018.\n\nOn 1 May 2018 she took part, with Ezio Bosso and Carmen Giannatasio, in the traditional 1 May concert, which got more than seven standing ovations and was watched live by over 4 million people on television and online.",
+     "it": "Nel settembre 2010 ha cantato Maddalena in Rigoletto a Mantova, ripreso dal vivo a Mantova per la RAI con Plácido Domingo (Rigoletto), Vittorio Grigolo (Duca di Mantova), Julia Novikova (Gilda) e Ruggero Raimondi (Sparafucile), sotto la direzione di Zubin Mehta. La produzione è stata trasmessa in contemporanea in 148 paesi. Nel 2017 ha preso parte alla serie Netflix The Alienist (con Daniel Brühl, Luke Evans e Dakota Fanning), uscita a gennaio 2018.\n\nIl 1° maggio 2018 ha partecipato, con Ezio Bosso e Carmen Giannatasio, al tradizionale concerto del Primo Maggio, con più di sette standing ovation ed è stato seguito in diretta da oltre 4 milioni di persone in televisione e online.",
+     "ka": "2010 წლის სექტემბერში იმღერა მადალენა ფილმში „რიგოლეტო მანტუაში\", რომელიც RAI-სთვის ცოცხლად გადაიღეს მანტუაში: პლასიდო დომინგო (რიგოლეტო), ვიტორიო გრიგოლო (მანტუის ჰერცოგი), იულია ნოვიკოვა (ჯილდა) და რუჯერო რაიმონდი (სპარაფუჩილე), დირიჟორი ზუბინ მეტა. ტრანსლაცია ერთდროულად 148 ქვეყანაში გავიდა. 2017 წელს ითამაშა Netflix-ის სერიალში „The Alienist\" (დანიელ ბრიულთან, ლუკ ევანსთან და დაკოტა ფანინგთან ერთად), რომლის პრემიერა 2018 წლის იანვარში შედგა.\n\n2018 წლის 1 მაისს ეციო ბოსოსა და კარმენ ჯანატასიოსთან ერთად მონაწილეობდა ტრადიციულ 1 მაისის კონცერტში: კონცერტს შვიდზე მეტჯერ ფეხზე მდგარი აპლოდისმენტებით შეხვდნენ, ტელევიზიითა და ინტერნეტით კი 4 მილიონზე მეტმა ადამიანმა უყურა."
+    }
+   },
+   {
+    "h": {
+     "en": "Honours",
+     "it": "Onorificenze",
+     "ka": "ჯილდოები"
+    },
+    "p": {
+     "en": "After Rigoletto a Mantova, for her contribution to culture and for promoting the Georgian cause abroad, she was awarded the Presidential Order of Excellence, one of the highest distinctions of Georgia.\n\nIn 2015, for fostering links between Italy and Georgia, on the recommendation of Italy's Ministry of Foreign Affairs and International Cooperation and by decision of President Sergio Mattarella, she was made a Cavaliere della Stella d'Italia. The ceremony took place in Tbilisi in the presence of Italian Ambassador Antonio Enrico Bartoli and Georgian President Giorgi Margvelashvili.\n\nIn spring 2016 she received the GBOSCAR for the 2014–15 opera season as best mezzo-soprano, for Fenena in Nabucco at the Arena di Verona (GBOSCAR – L'Eccellenza dell'Opera e della Danza, 2nd edition).\n\nIn 2026 she received the Gold Medal of Italy's international Dante Alighieri Society and a diploma as a distinguished figure (\"deserving public figure\").",
+     "it": "Dopo Rigoletto a Mantova, per il suo contributo alla cultura e per la promozione della causa georgiana all'estero, le è stato conferito il Presidential Order of Excellence, una delle massime onorificenze della Georgia.\n\nNel 2015, per aver promosso e rafforzato i legami tra Italia e Georgia, su proposta del Ministero degli Affari Esteri e della Cooperazione Internazionale e per decisione del Presidente Sergio Mattarella, è stata nominata Cavaliere dell'Ordine della Stella d'Italia. La cerimonia si è svolta a Tbilisi alla presenza dell'Ambasciatore d'Italia Antonio Enrico Bartoli e del Presidente della Georgia Giorgi Margvelashvili.\n\nNella primavera 2016 ha ricevuto il GBOSCAR per la stagione lirica 2014–15 come miglior mezzosoprano, per Fenena in Nabucco all'Arena di Verona (GBOSCAR – L'Eccellenza dell'Opera e della Danza, 2a edizione).\n\nNel 2026 ha ricevuto la Medaglia d'oro della Società Dante Alighieri internazionale e un diploma di benemerenza.",
+     "ka": "„რიგოლეტო მანტუაში\" შემდეგ, კულტურაში შეტანილი წვლილისა და საზღვარგარეთ ქართული საქმის წინ წაწევისთვის, დაჯილდოვდა საქართველოს პრეზიდენტის ბრწყინვალების ორდენით — ქვეყნის ერთ-ერთი უმაღლესი ჯილდოთი.\n\n2015 წელს იტალიასა და საქართველოს შორის კავშირების განმტკიცებისთვის, იტალიის საგარეო საქმეთა და საერთაშორისო თანამშრომლობის სამინისტროს წარდგინებით და პრეზიდენტ სერჯო მატარელას გადაწყვეტილებით, მიენიჭა იტალიის ვარსკვლავის კავალერის (Cavaliere della Stella d'Italia) წოდება. ცერემონია თბილისში გაიმართა, იტალიის ელჩის ანტონიო ენრიკო ბარტოლისა და საქართველოს პრეზიდენტ გიორგი მარგველაშვილის მონაწილეობით.\n\n2016 წლის გაზაფხულზე ვერონის არენაზე „ნაბუკოში\" ფენენას პარტიისთვის მიიღო 2014–15 საოპერო სეზონის GBOSCAR საუკეთესო მეცოსოპრანოს ნომინაციაში (GBOSCAR – L'Eccellenza dell'Opera e della Danza, მე-2 გამოცემა).\n\n2026 წელს მიიღო იტალიის საერთაშორისო დანტე ალიგიერის საზოგადოების ოქროს მედალი და დამსახურებული მოღვაწის წოდების დიპლომი."
+    }
+   },
+   {
+    "h": {
+     "en": "Desire Tree Foundation",
+     "it": "Fondazione Desire Tree",
+     "ka": "ფონდი „ნატვრის ხე\""
+    },
+    "p": {
+     "en": "In 2014 she founded the Desire Tree Foundation. It helps Georgian children up to the age of 20 who need urgent medical treatment abroad and raises public awareness of their suffering; it says it has helped dozens of children. In 2015 the Minister of Finance of Georgia gave the Foundation official charity status. Since 2014 it has organised five large charity concerts with leading musicians.\n\nIts biggest project is \"For Love\", which combines ballet (Nino Rota's suite from Fellini's La strada) and opera (Poulenc's monodrama La voix humaine) in one performance. It was realised with director Marco Gandini, a long-time associate of Franco Zeffirelli; choreographer and La Scala principal dancer Gianluca Schiavoni; conductor Carlo Ponti Jr.; and the Tbilisi Opera and Ballet Theatre. The leading parts were danced by the prima ballerina Nino Ananiashvili and sung by Nino Surguladze. Sophia Loren was patron of the event and guest of honour at the opening night on 15 June 2016 at the Tbilisi Opera and Ballet Theatre. The performance was broadcast live on Georgian television; it raised a considerable sum and brought Italian and Georgian artists together.",
+     "it": "Nel 2014 ha fondato la Fondazione Desire Tree. Aiuta i bambini georgiani fino a 20 anni che hanno bisogno di cure mediche urgenti all'estero e sensibilizza l'opinione pubblica sulle loro sofferenze; secondo la fondazione ha aiutato decine di bambini. Nel 2015 il Ministro delle Finanze della Georgia ha riconosciuto alla Fondazione lo status ufficiale di ente benefico. Dal 2014 ha organizzato cinque grandi concerti di beneficenza con musicisti di primo piano.\n\nIl progetto più grande è \"For Love\", che unisce balletto (la suite di Nino Rota dal film La strada di Fellini) e opera (il monodramma La voix humaine di Poulenc) in un unico spettacolo. È stato realizzato con il regista Marco Gandini, da molti anni collaboratore di Franco Zeffirelli; il coreografo e primo ballerino della Scala Gianluca Schiavoni; il direttore Carlo Ponti Jr.; e il Teatro dell'Opera e del Balletto di Tbilisi. Le parti principali sono state danzate dalla prima ballerina Nino Ananiashvili e cantate da Nino Surguladze. Sophia Loren è stata madrina dell'evento e ospite d'onore alla prima del 15 giugno 2016 al Teatro dell'Opera e del Balletto di Tbilisi. Lo spettacolo è andato in diretta sulla televisione georgiana; ha raccolto una somma considerevole e ha riunito artisti italiani e georgiani.",
+     "ka": "2014 წელს მან დააარსა ფონდი „ნატვრის ხე\" (Desire Tree). ფონდი ეხმარება 20 წლამდე ქართველ ბავშვებს, რომლებსაც საზღვარგარეთ გადაუდებელი სამედიცინო მკურნალობა სჭირდებათ, და საზოგადოებას ბავშვთა ტკივილზე ზრუნვისკენ მოუწოდებს; ფონდის თქმით, ათობით ბავშვს დაეხმარა. 2015 წელს საქართველოს ფინანსთა მინისტრის გადაწყვეტილებით ფონდს საქველმოქმედო ორგანიზაციის ოფიციალური სტატუსი მიენიჭა. 2014 წლიდან ფონდმა გამორჩეული მუსიკოსების მონაწილეობით ხუთი დიდი საქველმოქმედო კონცერტი გამართა.\n\nფონდის უდიდესი პროექტია „სიყვარულისთვის\" („For Love\"), რომელიც ერთ წარმოდგენაში აერთიანებს ბალეტს (ნინო როტას სუიტა ფელინის ფილმიდან „გზა\") და ოპერას (პულენკის მონოოპერა „ადამიანის ხმა\"). პროექტი განხორციელდა რეჟისორ მარკო განდინის (ფრანკო ძეფირელის დიდი ხნის თანამოაზრე), ქორეოგრაფისა და La Scala-ს პირველი მოცეკვავის ჯანლუკა სკიავონის, დირიჟორ კარლო პონტი უმცროსისა და თბილისის ოპერისა და ბალეტის თეატრის მონაწილეობით. მთავარ პარტიებს ასრულებდნენ პრიმა-ბალერინა ნინო ანანიაშვილი და ნინო სურგულაძე. ღონისძიების პატრონი და საპატიო სტუმარი სოფი ლორენი იყო; პრემიერა 2016 წლის 15 ივნისს გაიმართა თბილისის ოპერისა და ბალეტის თეატრში და ცოცხლად გადაიცა ქართულ ტელევიზიაში. წარმოდგენამ საკმაოდ დიდი თანხა მოაგროვა და იტალიელი და ქართველი ხელოვანები ერთად შეკრიბა."
+    }
+   }
+  ],
+  "rev": {
+   "title": {
+    "en": "Photos and reviews: Amneris in Aida",
+    "it": "Foto e recensioni: Amneris in Aida",
+    "ka": "ფოტოები და რეცენზიები: ამნერისი „აიდაში\""
+   },
+   "note": {
+    "en": "Teatro Massimo Bellini, Catania, January 2026 (new production). Short excerpts with the source named; translations marked as ours where the original is in another language.",
+    "it": "Teatro Massimo Bellini, Catania, gennaio 2026 (nuova produzione). Brevi estratti con indicazione della fonte; le traduzioni sono nostre quando l'originale è in un'altra lingua.",
+    "ka": "კატანიის Teatro Massimo Bellini, 2026 წლის იანვარი (ახალი დადგმა). მოკლე ამონარიდები წყაროს მითითებით; თარგმანი ჩვენია, როცა დედანი სხვა ენაზეა."
+   },
+   "cards": [
+    {
+     "img": "images/amneris-catania-2026-01-throne.jpg",
+     "cap": {
+      "en": "Amneris on the throne",
+      "it": "Amneris sul trono",
+      "ka": "ამნერისი ტახტთან"
+     },
+     "q": [
+      {
+       "o": "una Amneris molto sentita e appassionata nel suo dolore",
+       "ol": "it",
+       "t": {
+        "en": "an Amneris deeply felt and passionate in her pain",
+        "it": "una Amneris molto sentita e appassionata nel suo dolore",
+        "ka": "ამნერისი — ღრმად განცდილი და ვნებიანი თავის ტკივილში"
+       },
+       "a": "Francesco Giordano",
+       "s": "Globus Magazine (globusmagazine.it)"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-02-blue-gown.jpg",
+     "cap": {
+      "en": "Amneris in blue",
+      "it": "Amneris in azzurro",
+      "ka": "ამნერისი ლურჯ კაბაში"
+     },
+     "q": [
+      {
+       "o": "Her Amneris looks complex and multifaceted, dominating the scene especially in the grand frame of judgement, one of the dramatic highlights of the evening.",
+       "ol": "en",
+       "t": {
+        "en": "Her Amneris looks complex and multifaceted, dominating the scene especially in the grand frame of judgement, one of the dramatic highlights of the evening.",
+        "it": "La sua Amneris appare complessa e sfaccettata e domina la scena soprattutto nel grande quadro del giudizio, uno dei momenti drammatici più alti della serata.",
+        "ka": "მისი ამნერისი რთული და მრავალწახნაგოვანია და სცენას განსაკუთრებით სამსჯავროს დიდ სცენაში ბატონობს — საღამოს ერთ-ერთ დრამატულ მწვერვალზე."
+       },
+       "a": "Norma Giuca",
+       "s": "Opera Libera"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-03-closeup.jpg",
+     "cap": {
+      "en": "Amneris, close-up",
+      "it": "Amneris, primo piano",
+      "ka": "ამნერისი, მსხვილი პლანი"
+     },
+     "q": [
+      {
+       "o": "Exquisitely measured in the power of declamation, phrasing, and intonation is Nino Surguladze, an Amneris of unquestionable and crystalline musicality.",
+       "ol": "en",
+       "t": {
+        "en": "Exquisitely measured in the power of declamation, phrasing, and intonation is Nino Surguladze, an Amneris of unquestionable and crystalline musicality.",
+        "it": "Squisitamente misurata nella forza della declamazione, nel fraseggio e nell'intonazione è Nino Surguladze, un'Amneris di musicalità indiscutibile e cristallina.",
+        "ka": "დეკლამაციის სიძლიერეში, ფრაზირებასა და ინტონაციაში დახვეწილად გაწონასწორებულია ნინო სურგულაძე — ამნერისი უდავო, ბროლისებრ სუფთა მუსიკალურობით."
+       },
+       "a": "Carmelita Celi",
+       "s": "La Sicilia"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-04-curtain-call.jpg",
+     "cap": {
+      "en": "Curtain call",
+      "it": "Applausi finali",
+      "ka": "მადლობის სცენა სპექტაკლის შემდეგ"
+     },
+     "q": [
+      {
+       "o": "L'Amneris di Nino Surguladze ha messo in luce la complessità musicale di un personaggio costruito su forti contrasti dinamici e timbrici, culminanti nel grande giudizio del quarto atto",
+       "ol": "it",
+       "t": {
+        "en": "Nino Surguladze's Amneris brought out the musical complexity of a character built on strong dynamic and timbral contrasts, culminating in the great judgement scene of the fourth act",
+        "it": "L'Amneris di Nino Surguladze ha messo in luce la complessità musicale di un personaggio costruito su forti contrasti dinamici e timbrici, culminanti nel grande giudizio del quarto atto",
+        "ka": "ნინო სურგულაძის ამნერისმა გამოავლინა პერსონაჟის მუსიკალური სირთულე, რომელიც ძლიერ დინამიკურ და ტემბრულ კონტრასტებზეა აგებული და მეოთხე მოქმედების დიდ სამსჯავრო სცენაში აღწევს კულმინაციას."
+       },
+       "a": "Silvana La Porta",
+       "s": "Clessidra (clessidra2021.it)"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-05-profile.jpg",
+     "cap": {
+      "en": "Amneris on stage",
+      "it": "Amneris in scena",
+      "ka": "ამნერისი სცენაზე"
+     },
+     "q": [
+      {
+       "o": "assai solida l'Amneris di Nino Surguladze, in particolare nelle situazioni più fraseggiate, grazie a un registro medio-acuto robusto e ben timbrato",
+       "ol": "it",
+       "t": {
+        "en": "very solid was Nino Surguladze's Amneris, especially in the more phrased passages, thanks to a robust and well-timbred middle-high register",
+        "it": "assai solida l'Amneris di Nino Surguladze, in particolare nelle situazioni più fraseggiate, grazie a un registro medio-acuto robusto e ben timbrato",
+        "ka": "ძალიან მყარი იყო ნინო სურგულაძის ამნერისი, განსაკუთრებით უფრო ფრაზირებულ ეპიზოდებში — მკვრივი და კარგი ტემბრის საშუალო-მაღალი რეგისტრის წყალობით."
+       },
+       "a": "Alessandro Mastropietro",
+       "s": "Il giornale della musica (giornaledellamusica.it)"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-06-makeup.jpg",
+     "cap": {
+      "en": "Backstage: Amneris make-up",
+      "it": "Dietro le quinte: il trucco di Amneris",
+      "ka": "კულისებში: ამნერისის გრიმი"
+     },
+     "q": [
+      {
+       "o": "Di forte impatto l'Amneris di Nino Surguladze, che si distingue per autorevolezza scenica, intensità espressiva e saldo controllo del fraseggio, delineando un personaggio di notevole spessore psicologico.",
+       "ol": "it",
+       "t": {
+        "en": "Of strong impact is Nino Surguladze's Amneris, distinguished by stage authority, expressive intensity and firm control of phrasing, outlining a character of considerable psychological depth.",
+        "it": "Di forte impatto l'Amneris di Nino Surguladze, che si distingue per autorevolezza scenica, intensità espressiva e saldo controllo del fraseggio, delineando un personaggio di notevole spessore psicologico.",
+        "ka": "ძლიერი ზემოქმედებისაა ნინო სურგულაძის ამნერისი: ის გამოირჩევა სცენური ავტორიტეტით, გამომსახველობითი ინტენსივობითა და ფრაზირების მყარი კონტროლით და მნიშვნელოვანი ფსიქოლოგიური სიღრმის პერსონაჟს ქმნის."
+       },
+       "a": "Roberto Cucchi",
+       "s": "Corrado Delia (corradodelia.it)"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-07-closeup-2.jpg",
+     "cap": {
+      "en": "Amneris, close-up (2)",
+      "it": "Amneris, primo piano (2)",
+      "ka": "ამნერისი, მსხვილი პლანი (2)"
+     },
+     "q": [
+      {
+       "o": "anche l'Amneris del mezzosoprano Nino Surguladze era sensibile ad una interpretazione che assecondasse i variabili stati d'animo dell'innamorata delusa ma fiera, con voce spavalda, ricca di armonici ben timbrati.",
+       "ol": "it",
+       "t": {
+        "en": "the Amneris of mezzo-soprano Nino Surguladze too was attuned to an interpretation that followed the changing moods of the disappointed but proud woman in love, with a bold voice rich in well-timbred overtones.",
+        "it": "anche l'Amneris del mezzosoprano Nino Surguladze era sensibile ad una interpretazione che assecondasse i variabili stati d'animo dell'innamorata delusa ma fiera, con voce spavalda, ricca di armonici ben timbrati.",
+        "ka": "მეცო-სოპრანო ნინო სურგულაძის ამნერისიც მგრძნობიარე იყო ისეთი ინტერპრეტაციისადმი, რომელიც იმედგაცრუებული, მაგრამ ამაყი შეყვარებულის ცვალებად განწყობებს მიჰყვებოდა — თამამი ხმით, კარგი ტემბრის ობერტონებით მდიდარი."
+       },
+       "a": "Aldo Mattina",
+       "s": "I Vespri (ivespri.it)"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-08-bellini-news.jpg",
+     "cap": {
+      "en": "Review: Bellini News",
+      "it": "Recensione: Bellini News",
+      "ka": "რეცენზია: Bellini News"
+     },
+     "q": [
+      {
+       "o": "Mezzo-soprano Nino Surguladze (Amneris) released an emotional charge of great impact which, over the course of the four acts, grew steadily and increasingly until reaching the final climax.",
+       "ol": "en",
+       "t": {
+        "en": "Mezzo-soprano Nino Surguladze (Amneris) released an emotional charge of great impact which, over the course of the four acts, grew steadily and increasingly until reaching the final climax.",
+        "it": "Il mezzosoprano Nino Surguladze (Amneris) ha sprigionato una carica emotiva di grande impatto che, nel corso dei quattro atti, è cresciuta costantemente fino a raggiungere il culmine finale.",
+        "ka": "მეცო-სოპრანომ ნინო სურგულაძემ (ამნერისი) დიდი ზემოქმედების ემოციური მუხტი გამოავლინა, რომელიც ოთხი მოქმედების განმავლობაში განუწყვეტლივ იზრდებოდა ფინალურ კულმინაციამდე."
+       },
+       "a": "Giovanni Pasqualino",
+       "s": "Bellini News"
+      }
+     ]
+    },
+    {
+     "img": "images/amneris-catania-2026-09-opera-magazine.jpg",
+     "cap": {
+      "en": "Review: Opera Magazine",
+      "it": "Recensione: Opera Magazine",
+      "ka": "რეცენზია: Opera Magazine"
+     },
+     "q": [
+      {
+       "o": "A worthy partner was Oksana Dyka's Aida ... as well as the excellent Nino Surguladze in the role of Amneris, with a fine vocal timbre and dramaturgy of distinction.",
+       "ol": "en",
+       "t": {
+        "en": "A worthy partner was Oksana Dyka's Aida ... as well as the excellent Nino Surguladze in the role of Amneris, with a fine vocal timbre and dramaturgy of distinction.",
+        "it": "Degna partner è stata l'Aida di Oksana Dyka ... così come l'eccellente Nino Surguladze nel ruolo di Amneris, con un bel timbro vocale e una drammaturgia di rilievo.",
+        "ka": "ღირსეული პარტნიორი იყო ოქსანა დიკას აიდა ... ისევე როგორც შესანიშნავი ნინო სურგულაძე ამნერისის როლში — ლამაზი ვოკალური ტემბრითა და გამორჩეული დრამატურგიით."
+       },
+       "a": "Opera Magazine",
+       "s": "Opera Magazine"
+      }
+     ]
+    }
+   ]
+  },
+  "img": "images/nino/ns-portrait.jpg",
+  "gallery": [
+   {
+    "src": "images/nino/ns-1.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-2.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-3.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-4.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-5.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-6.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-7.jpg",
+    "c": {
+     "en": "Photo: Marco Impallomeni",
+     "it": "Foto: Marco Impallomeni",
+     "ka": "ფოტო: მარკო იმპალომენი"
+    }
+   },
+   {
+    "src": "images/nino/ns-8.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-9.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-10.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-11.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-12.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-13.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-14.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   },
+   {
+    "src": "images/nino/ns-15.jpg",
+    "alt": {
+     "en": "Nino Surguladze, portrait",
+     "it": "Nino Surguladze, ritratto",
+     "ka": "ნინო სურგულაძე, პორტრეტი"
+    }
+   }
+  ]
+ },
+ "tbs": {
+  "name": {
+   "ka": "თბილისის ზაქარია ფალიაშვილის სახელობის ოპერისა და ბალეტის სახელმწიფო თეატრი",
+   "en": "Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre",
+   "it": "Teatro statale dell'Opera e del Balletto «Zakaria Paliashvili» di Tbilisi"
+  },
+  "addr": {
+   "ka": "რუსთაველის გამზირი 25, 0108 თბილისი, საქართველო",
+   "en": "25 Rustaveli Avenue, 0108 Tbilisi, Georgia",
+   "it": "Rustaveli 25, 0108 Tbilisi, Georgia"
+  },
+  "phone": "+995 32 2 00 44 66",
+  "hours": {
+   "ka": "ყოველდღე 11:00–19:00, შესვენება 14:00–15:00",
+   "en": "Daily 11:00–19:00, break 14:00–15:00",
+   "it": "Ogni giorno 11:00–19:00, pausa 14:00–15:00"
+  },
+  "links": [
+   [
+    "opera.ge",
+    "https://www.opera.ge/geo"
+   ],
+   [
+    "opera.ge (English)",
+    "https://www.opera.ge/eng/home"
+   ],
+   [
+    "Playbill / აფიშა",
+    "https://www.opera.ge/geo/playbill"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/StateOperaHouseOfGeorgia"
+   ],
+   [
+    "YouTube",
+    "https://www.youtube.com/@tbilisioperaandballetstate4833/featured"
+   ],
+   [
+    "Tickets: Sleeping Beauty (tkt.ge)",
+    "https://tkt.ge/show/35221/mdzinare-mzetunakhavi"
+   ]
+  ],
+  "intro": {
+   "ka": "ინფორმაცია აღებულია თეატრის ოფიციალური საიტიდან opera.ge (მონაცემები შემოწმებულია 2026 წლის 19 ოქტომბერს). საიტზე თითოეული წარმოდგენისთვის სცენა მითითებული არ არის.",
+   "en": "Information taken from the theatre's official website, opera.ge (checked on 19 October 2026). The site does not state the stage for each performance.",
+   "it": "Informazioni tratte dal sito ufficiale del teatro, opera.ge (verificate il 19 ottobre 2026). Il sito non indica la sala per ogni recita."
+  },
+  "season": [
+   {
+    "g": "opera",
+    "t": {
+     "ka": "აბესალომ და ეთერი",
+     "en": "Abesalom and Eteri",
+     "it": "Abesalom e Eteri"
+    },
+    "c": {
+     "ka": "ზაქარია ფალიაშვილი",
+     "en": "Zakaria Paliashvili",
+     "it": "Zakaria Paliashvili"
+    },
+    "d": [
+     "2026-09-19",
+     "2026-09-20"
+    ],
+    "time": "19:00",
+    "id": 305
+   },
+   {
+    "g": "ballet",
+    "t": {
+     "ka": "რაიმონდა / ლეა",
+     "en": "Raymonda / Leah",
+     "it": "Raymonda / Leah"
+    },
+    "c": null,
+    "d": [
+     "2026-09-25",
+     "2026-09-26",
+     "2026-09-27"
+    ],
+    "time": "19:00 (27/09 — 15:00)",
+    "id": 307
+   },
+   {
+    "g": "ballet",
+    "t": {
+     "ka": "დონ კიხოტი",
+     "en": "Don Quixote",
+     "it": "Don Chisciotte"
+    },
+    "c": null,
+    "d": [
+     "2026-10-02",
+     "2026-10-03",
+     "2026-10-04"
+    ],
+    "time": "19:00 (04/10 — 15:00)",
+    "id": 311
+   },
+   {
+    "g": "opera",
+    "t": {
+     "ka": "სიყვარულის ნექტარი",
+     "en": "The Elixir of Love",
+     "it": "L'elisir d'amore"
+    },
+    "c": {
+     "ka": "გაეტანო დონიცეტი",
+     "en": "Gaetano Donizetti",
+     "it": "Gaetano Donizetti"
+    },
+    "d": [
+     "2026-10-22",
+     "2026-10-23",
+     "2026-10-24",
+     "2026-10-25"
+    ],
+    "time": "19:00",
+    "id": 317
+   },
+   {
+    "g": "ballet",
+    "t": {
+     "ka": "მძინარე მზეთუნახავი",
+     "en": "The Sleeping Beauty",
+     "it": "La bella addormentata"
+    },
+    "c": {
+     "ka": "პიოტრ ჩაიკოვსკი",
+     "en": "Pyotr Tchaikovsky",
+     "it": "Pëtr Čajkovskij"
+    },
+    "d": [
+     "2026-10-30",
+     "2026-10-31",
+     "2026-11-01",
+     "2026-11-03"
+    ],
+    "time": "19:00 (01/11 — 15:00)",
+    "id": 313
+   }
+  ],
+  "feat": [
+   {
+    "id": 317,
+    "g": "opera",
+    "t": {
+     "ka": "სიყვარულის ნექტარი",
+     "en": "The Elixir of Love",
+     "it": "L'elisir d'amore"
+    },
+    "sub": {
+     "ka": "გაეტანო დონიცეტი · ლიბრეტო ფელიჩე რომანისა",
+     "en": "Gaetano Donizetti · libretto by Felice Romani",
+     "it": "Gaetano Donizetti · libretto di Felice Romani"
+    },
+    "facts": [
+     [
+      {
+       "ka": "დირიჟორი",
+       "en": "Conductor",
+       "it": "Direttore"
+      },
+      {
+       "ka": "ზაზა აზმაიფარაშვილი",
+       "en": "Zaza Azmaiparashvili",
+       "it": "Zaza Azmaiparashvili"
+      }
+     ],
+     [
+      {
+       "ka": "რეჟისორი",
+       "en": "Director",
+       "it": "Regia"
+      },
+      {
+       "ka": "ვიქტორ გარსია სიერა",
+       "en": "Víctor García Sierra",
+       "it": "Víctor García Sierra"
+      }
+     ],
+     [
+      {
+       "ka": "დეკორაციები და კოსტიუმები",
+       "en": "Sets and costumes",
+       "it": "Scene e costumi"
+      },
+      {
+       "ka": "ფერნანდო ბოტეროს „ცირკის\" სერიის ნახატების მიხედვით; კოსტიუმების მხატვარი თამარ ჩარგეიშვილი",
+       "en": "After Fernando Botero's «Circus» paintings; costume designer Tamar Chargeishvili",
+       "it": "Ispirati ai dipinti «Circo» di Fernando Botero; costumi di Tamar Chargeishvili"
+      }
+     ],
+     [
+      {
+       "ka": "ქორმაისტერი",
+       "en": "Chorus master",
+       "it": "Maestro del coro"
+      },
+      {
+       "ka": "ავთანდილ ჩხენკელი",
+       "en": "Avtandil Chkhenkeli",
+       "it": "Avtandil Chkhenkeli"
+      }
+     ],
+     [
+      {
+       "ka": "პრემიერა",
+       "en": "Premiere",
+       "it": "Prima"
+      },
+      {
+       "ka": "ამ დადგმის პრემიერა — 2017 წლის 28 მაისი. ოპერის პირველი შესრულება — 1832, მილანი; საქართველოში — 1854–55 წლების სეზონი, თბილისი",
+       "en": "This production premiered on 28 May 2017. The opera was first given in 1832 in Milan, and in Georgia in the 1854–55 season",
+       "it": "Questa produzione ha debuttato il 28 maggio 2017. L'opera andò in scena per la prima volta a Milano nel 1832, in Georgia nella stagione 1854–55"
+      }
+     ]
+    ],
+    "cast": [
+     [
+      {
+       "ka": "ნემორინო",
+       "en": "Nemorino",
+       "it": "Nemorino"
+      },
+      {
+       "ka": "გურგენ პოღოსიანი",
+       "en": "Gurgen Poghosyan",
+       "it": "Gurgen Poghosyan"
+      }
+     ],
+     [
+      {
+       "ka": "ადინა",
+       "en": "Adina",
+       "it": "Adina"
+      },
+      {
+       "ka": "სოფიო მჭედლიშვილი",
+       "en": "Sopio Mchedlishvili",
+       "it": "Sopio Mchedlishvili"
+      }
+     ],
+     [
+      {
+       "ka": "ბელკორე",
+       "en": "Belcore",
+       "it": "Belcore"
+      },
+      {
+       "ka": "გიორგი ლომისელი",
+       "en": "Giorgi Lomiseli",
+       "it": "Giorgi Lomiseli"
+      }
+     ],
+     [
+      {
+       "ka": "დულკამარა",
+       "en": "Dulcamara",
+       "it": "Dulcamara"
+      },
+      {
+       "ka": "გივი გიგინეიშვილი",
+       "en": "Givi Gigineishvili",
+       "it": "Givi Gigineishvili"
+      }
+     ],
+     [
+      {
+       "ka": "ჯანეტა",
+       "en": "Giannetta",
+       "it": "Giannetta"
+      },
+      {
+       "ka": "ქეთევან პაპინაშვილი",
+       "en": "Ketevan Papinashvili",
+       "it": "Ketevan Papinashvili"
+      }
+     ]
+    ],
+    "syn": {
+     "ka": "ღარიბი გლეხი ნემორინო შეყვარებულია მდიდარ და განათლებულ ადინაზე. შარლატანი დულკამარა მას ბორდოს ღვინოს „სიყვარულის ნექტრად\" მიჰყიდის; ადინა კი სერჟანტ ბელკორეს დაჰპირდება. როცა ნემორინოს ბიძა კვდება და მემკვიდრეობას უტოვებს, სოფლის ქალები მას გარს შემოერტყმიან, ადინა კი რეალურად ამჩნევს, რომ უყვარს.",
+     "en": "Nemorino, a poor young farmer, loves the wealthy, educated Adina. The quack Dulcamara sells him cheap Bordeaux as a love potion, and Adina promises herself to Sergeant Belcore. When Nemorino's uncle dies and leaves him a fortune, the village women flock around him, and Adina admits that she loves him.",
+     "it": "Il povero contadino Nemorino ama la ricca e istruita Adina. Il ciarlatano Dulcamara gli vende del Bordeaux come filtro d'amore, e Adina si promette al sergente Belcore. Quando lo zio di Nemorino muore lasciandogli una fortuna, le ragazze del villaggio lo circondano e Adina ammette di amarlo."
+    },
+    "u": "https://opera.ge/geo/playbillinner/317/cast",
+    "note": {
+     "ka": "საიტზე მითითებულია მხოლოდ ერთი შემადგენლობა, თარიღების მიხედვით დაყოფის გარეშე.",
+     "en": "The site lists one cast only, not broken down by date.",
+     "it": "Il sito indica un solo cast, senza suddivisione per data."
+    }
+   },
+   {
+    "id": 313,
+    "g": "ballet",
+    "t": {
+     "ka": "მძინარე მზეთუნახავი",
+     "en": "The Sleeping Beauty",
+     "it": "La bella addormentata"
+    },
+    "sub": {
+     "ka": "პიოტრ ჩაიკოვსკი · ბალეტი სამ მოქმედებად · მარიუს პეტიპას ქორეოგრაფიით",
+     "en": "Pyotr Tchaikovsky · ballet in three acts · after Marius Petipa",
+     "it": "Pëtr Čajkovskij · balletto in tre atti · da Marius Petipa"
+    },
+    "facts": [
+     [
+      {
+       "ka": "ახალი ქორეოგრაფიული ვერსია და დადგმა",
+       "en": "New choreographic version and staging",
+       "it": "Nuova versione coreografica e messa in scena"
+      },
+      {
+       "ka": "ალექსეი ფადეეჩევი და ნინო ანანიაშვილი",
+       "en": "Alexei Fadeechev and Nino Ananiashvili",
+       "it": "Alexei Fadeechev and Nino Ananiashvili"
+      }
+     ],
+     [
+      {
+       "ka": "დირიჟორი",
+       "en": "Conductor",
+       "it": "Direttore"
+      },
+      {
+       "ka": "ლევან ჯაგაევი",
+       "en": "Levan Jagaev",
+       "it": "Levan Jagaev"
+      }
+     ],
+     [
+      {
+       "ka": "სცენოგრაფია და კოსტიუმები",
+       "en": "Sets and costumes",
+       "it": "Scene e costumi"
+      },
+      {
+       "ka": "ანატოლი ნეჟნი",
+       "en": "Anatoli Nezhny",
+       "it": "Anatoli Nezhny"
+      }
+     ],
+     [
+      {
+       "ka": "განათება",
+       "en": "Lighting",
+       "it": "Luci"
+      },
+      {
+       "ka": "სტინ ბიარკე",
+       "en": "Sten Bjarke",
+       "it": "Sten Bjarke"
+      }
+     ],
+     [
+      {
+       "ka": "პრემიერა",
+       "en": "Premiere",
+       "it": "Prima"
+      },
+      {
+       "ka": "2018 წლის 27 აპრილი",
+       "en": "27 April 2018",
+       "it": "27 aprile 2018"
+      }
+     ]
+    ],
+    "cast": [
+     [
+      {
+       "ka": "პრინცესა ავრორა",
+       "en": "Princess Aurora",
+       "it": "Princess Aurora"
+      },
+      {
+       "ka": "მარიამ ელოშვილი",
+       "en": "Mariam Eloshvili",
+       "it": "Mariam Eloshvili"
+      }
+     ],
+     [
+      {
+       "ka": "პრინცი დეზირე",
+       "en": "Prince Désiré",
+       "it": "Prince Désiré"
+      },
+      {
+       "ka": "მასააკი გოტო",
+       "en": "Masaaki Goto",
+       "it": "Masaaki Goto"
+      }
+     ],
+     [
+      {
+       "ka": "ფერია იასამანი",
+       "en": "Lilac Fairy",
+       "it": "Lilac Fairy"
+      },
+      {
+       "ka": "მარიამ ლომჯარია",
+       "en": "Mariam Lomjaria",
+       "it": "Mariam Lomjaria"
+      }
+     ],
+     [
+      {
+       "ka": "კარაბოსი",
+       "en": "Carabosse",
+       "it": "Carabosse"
+      },
+      {
+       "ka": "თათა ჯაში",
+       "en": "Tata Jashi",
+       "it": "Tata Jashi"
+      }
+     ]
+    ],
+    "syn": null,
+    "u": "https://opera.ge/geo/playbillinner/313/cast",
+    "tk": "https://tkt.ge/show/35221/mdzinare-mzetunakhavi",
+    "note": {
+     "ka": "საიტზე მითითებულია მხოლოდ ერთი შემადგენლობა, თარიღების მიხედვით დაყოფის გარეშე. ბილეთები — tkt.ge-ზე.",
+     "en": "The site lists one cast only, not broken down by date. Tickets are sold via tkt.ge.",
+     "it": "Il sito indica un solo cast, senza suddivisione per data. Biglietti su tkt.ge."
+    }
+   }
+  ],
+  "opera": [
+   [
+    "Paliashvili",
+    {
+     "ka": "ზაქარია ფალიაშვილი",
+     "en": "Zakaria Paliashvili",
+     "it": "Zakaria Paliashvili"
+    },
+    [
+     {
+      "ka": "აბესალომ და ეთერი",
+      "en": "Abesalom and Eteri",
+      "it": "Abesalom e Eteri"
+     },
+     {
+      "ka": "დაისი",
+      "en": "Daisi (Dusk)",
+      "it": "Daisi"
+     }
+    ]
+   ],
+   [
+    "Dolidze",
+    {
+     "ka": "ვიქტორ დოლიძე",
+     "en": "Viktor Dolidze",
+     "it": "Viktor Dolidze"
+    },
+    [
+     {
+      "ka": "ქეთო და კოტე",
+      "en": "Keto and Kote",
+      "it": "Keto e Kote"
+     }
+    ]
+   ],
+   [
+    "Machavariani",
+    {
+     "ka": "ალექსი მაჭავარიანი",
+     "en": "Aleksi Machavariani",
+     "it": "Aleksi Machavariani"
+    },
+    [
+     {
+      "ka": "ჰამლეტი",
+      "en": "Hamlet",
+      "it": "Amleto"
+     }
+    ]
+   ],
+   [
+    "Verdi",
+    {
+     "ka": "ჯუზეპე ვერდი",
+     "en": "Giuseppe Verdi",
+     "it": "Giuseppe Verdi"
+    },
+    [
+     {
+      "ka": "აიდა",
+      "en": "Aida",
+      "it": "Aida"
+     },
+     {
+      "ka": "ტრავიატა",
+      "en": "La traviata",
+      "it": "La traviata"
+     },
+     {
+      "ka": "რიგოლეტო",
+      "en": "Rigoletto",
+      "it": "Rigoletto"
+     },
+     {
+      "ka": "მაკბეტი",
+      "en": "Macbeth",
+      "it": "Macbeth"
+     },
+     {
+      "ka": "სიმონ ბოკანეგრა",
+      "en": "Simon Boccanegra",
+      "it": "Simon Boccanegra"
+     },
+     {
+      "ka": "დონ კარლოსი",
+      "en": "Don Carlos",
+      "it": "Don Carlo"
+     },
+     {
+      "ka": "ბალ-მასკარადი",
+      "en": "A Masked Ball",
+      "it": "Un ballo in maschera"
+     },
+     {
+      "ka": "ბედის ძალა",
+      "en": "The Force of Destiny",
+      "it": "La forza del destino"
+     },
+     {
+      "ka": "ნაბუკო",
+      "en": "Nabucco",
+      "it": "Nabucco"
+     },
+     {
+      "ka": "ოტელო",
+      "en": "Otello",
+      "it": "Otello"
+     }
+    ]
+   ],
+   [
+    "Puccini",
+    {
+     "ka": "ჯაკომო პუჩინი",
+     "en": "Giacomo Puccini",
+     "it": "Giacomo Puccini"
+    },
+    [
+     {
+      "ka": "ტურანდოტი",
+      "en": "Turandot",
+      "it": "Turandot"
+     },
+     {
+      "ka": "ტოსკა",
+      "en": "Tosca",
+      "it": "Tosca"
+     },
+     {
+      "ka": "მანონ ლესკო",
+      "en": "Manon Lescaut",
+      "it": "Manon Lescaut"
+     },
+     {
+      "ka": "ბოჰემა",
+      "en": "La bohème",
+      "it": "La bohème"
+     }
+    ]
+   ],
+   [
+    "Donizetti",
+    {
+     "ka": "გაეტანო დონიცეტი",
+     "en": "Gaetano Donizetti",
+     "it": "Gaetano Donizetti"
+    },
+    [
+     {
+      "ka": "სიყვარულის ნექტარი",
+      "en": "The Elixir of Love",
+      "it": "L'elisir d'amore"
+     }
+    ]
+   ],
+   [
+    "Leoncavallo",
+    {
+     "ka": "რუჯერო ლეონკავალო",
+     "en": "Ruggero Leoncavallo",
+     "it": "Ruggero Leoncavallo"
+    },
+    [
+     {
+      "ka": "ჯამბაზები",
+      "en": "Pagliacci",
+      "it": "Pagliacci"
+     }
+    ]
+   ],
+   [
+    "Mascagni",
+    {
+     "ka": "პიეტრო მასკანი",
+     "en": "Pietro Mascagni",
+     "it": "Pietro Mascagni"
+    },
+    [
+     {
+      "ka": "სოფლის ღირსება",
+      "en": "Cavalleria rusticana",
+      "it": "Cavalleria rusticana"
+     }
+    ]
+   ],
+   [
+    "Bizet",
+    {
+     "ka": "ჟორჟ ბიზე",
+     "en": "Georges Bizet",
+     "it": "Georges Bizet"
+    },
+    [
+     {
+      "ka": "კარმენი",
+      "en": "Carmen",
+      "it": "Carmen"
+     }
+    ]
+   ],
+   [
+    "Massenet",
+    {
+     "ka": "ჟიულ მასნე",
+     "en": "Jules Massenet",
+     "it": "Jules Massenet"
+    },
+    [
+     {
+      "ka": "ვერთერი",
+      "en": "Werther",
+      "it": "Werther"
+     }
+    ]
+   ],
+   [
+    "Saint-Saens",
+    {
+     "ka": "კამილ სენ-სანსი",
+     "en": "Camille Saint-Saëns",
+     "it": "Camille Saint-Saëns"
+    },
+    [
+     {
+      "ka": "სამსონ და დალილა",
+      "en": "Samson and Delilah",
+      "it": "Sansone e Dalila"
+     }
+    ]
+   ]
+  ],
+  "ballet": [
+   [
+    {
+     "ka": "ვახტანგ ჭაბუკიანი (ნინო ანანიაშვილის ვერსია)",
+     "en": "Vakhtang Chabukiani (Nino Ananiashvili's version)",
+     "it": "Vakhtang Chabukiani (Nino Ananiashvili's version)"
+    },
+    [
+     {
+      "ka": "ლაურენსია",
+      "en": "Laurencia",
+      "it": "Laurencia"
+     },
+     {
+      "ka": "გორდა",
+      "en": "Gorda",
+      "it": "Gorda"
+     },
+     {
+      "ka": "ოტელო",
+      "en": "Othello",
+      "it": "Othello"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ნინო ანანიაშვილი და ალექსეი ფადეეჩევი",
+     "en": "Nino Ananiashvili and Alexei Fadeechev",
+     "it": "Nino Ananiashvili and Alexei Fadeechev"
+    },
+    [
+     {
+      "ka": "დონ კიხოტი",
+      "en": "Don Quixote",
+      "it": "Don Chisciotte"
+     },
+     {
+      "ka": "მაკნატუნა",
+      "en": "The Nutcracker",
+      "it": "Lo schiaccianoci"
+     },
+     {
+      "ka": "ამაო სიფრთხილე",
+      "en": "La Fille mal gardée (Vain Precaution)",
+      "it": "La Fille mal gardée"
+     },
+     {
+      "ka": "რაიმონდა (III მოქმედება)",
+      "en": "Raymonda (Act III)",
+      "it": "Raymonda (atto III)"
+     },
+     {
+      "ka": "მძინარე მზეთუნახავი",
+      "en": "The Sleeping Beauty",
+      "it": "La bella addormentata"
+     },
+     {
+      "ka": "ბაიადერა",
+      "en": "La Bayadère",
+      "it": "La Bayadère"
+     },
+     {
+      "ka": "გედების ტბა",
+      "en": "Swan Lake",
+      "it": "Il lago dei cigni"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ალექსეი ფადეეჩევი",
+     "en": "Alexei Fadeechev",
+     "it": "Alexei Fadeechev"
+    },
+    [
+     {
+      "ka": "გედების ტბა",
+      "en": "Swan Lake",
+      "it": "Il lago dei cigni"
+     },
+     {
+      "ka": "ჟიზელი",
+      "en": "Giselle",
+      "it": "Giselle"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "მიხეილ ლავროვსკი",
+     "en": "Mikhail Lavrovsky",
+     "it": "Mikhail Lavrovsky"
+    },
+    [
+     {
+      "ka": "რომეო და ჯულიეტა",
+      "en": "Romeo and Juliet",
+      "it": "Romeo e Giulietta"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ჯორჯ ბალანჩინი",
+     "en": "George Balanchine",
+     "it": "George Balanchine"
+    },
+    [
+     {
+      "ka": "სერენადა",
+      "en": "Serenade",
+      "it": "Serenade"
+     },
+     {
+      "ka": "აპოლონ მუსაგეტი",
+      "en": "Apollo Musagète",
+      "it": "Apollo Musagète"
+     },
+     {
+      "ka": "სიმფონიური ვესტერნი",
+      "en": "Western Symphony",
+      "it": "Western Symphony"
+     },
+     {
+      "ka": "მოცარტიანა",
+      "en": "Mozartiana",
+      "it": "Mozartiana"
+     },
+     {
+      "ka": "დონიცეტი ვარიაციები",
+      "en": "Donizetti Variations",
+      "it": "Donizetti Variations"
+     },
+     {
+      "ka": "ჩაკონა",
+      "en": "Chaconne",
+      "it": "Chaconne"
+     },
+     {
+      "ka": "Duo Concertant",
+      "en": "Duo Concertant",
+      "it": "Duo Concertant"
+     },
+     {
+      "ka": "ტარანტელა",
+      "en": "Tarantella",
+      "it": "Tarantella"
+     },
+     {
+      "ka": "ჩაიკოვსკი პა დე დე",
+      "en": "Tchaikovsky Pas de Deux",
+      "it": "Tchaikovsky Pas de Deux"
+     },
+     {
+      "ka": "ბუგაკუ",
+      "en": "Bugaku",
+      "it": "Bugaku"
+     },
+     {
+      "ka": "Concerto Barocco",
+      "en": "Concerto Barocco",
+      "it": "Concerto Barocco"
+     },
+     {
+      "ka": "Symphony in C",
+      "en": "Symphony in C",
+      "it": "Symphony in C"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "მიხეილ ფოკინი",
+     "en": "Michel Fokine",
+     "it": "Michel Fokine"
+    },
+    [
+     {
+      "ka": "ვარდის აჩრდილი",
+      "en": "The Spectre of the Rose",
+      "it": "The Spectre of the Rose"
+     },
+     {
+      "ka": "შოპენიანა",
+      "en": "Chopiniana",
+      "it": "Chopiniana"
+     },
+     {
+      "ka": "ფასკუნჯი",
+      "en": "The Firebird",
+      "it": "The Firebird"
+     },
+     {
+      "ka": "შეჰერეზადა",
+      "en": "Scheherazade",
+      "it": "Scheherazade"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ოგიუსტ ბურნონვილი",
+     "en": "August Bournonville",
+     "it": "August Bournonville"
+    },
+    [
+     {
+      "ka": "კონსერვატორია",
+      "en": "The Conservatory",
+      "it": "The Conservatory"
+     },
+     {
+      "ka": "ნატალი",
+      "en": "Nathalie",
+      "it": "Nathalie"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ფრედერიკ ეშტონი",
+     "en": "Frederick Ashton",
+     "it": "Frederick Ashton"
+    },
+    [
+     {
+      "ka": "ორი მტრედი",
+      "en": "The Two Pigeons",
+      "it": "The Two Pigeons"
+     },
+     {
+      "ka": "დღესასწაული",
+      "en": "Festival",
+      "it": "Festival"
+     },
+     {
+      "ka": "ტაისი პა დე დე",
+      "en": "Thaïs Pas de Deux",
+      "it": "Thaïs Pas de Deux"
+     },
+     {
+      "ka": "გაზაფხულის ხმები",
+      "en": "Voices of Spring",
+      "it": "Voices of Spring"
+     },
+     {
+      "ka": "სილვია პა დე დე",
+      "en": "Sylvia Pas de Deux",
+      "it": "Sylvia Pas de Deux"
+     },
+     {
+      "ka": "კატა",
+      "en": "The Cat",
+      "it": "The Cat"
+     },
+     {
+      "ka": "მარგარიტა და არმანი",
+      "en": "Marguerite and Armand",
+      "it": "Marguerite and Armand"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "იირჟი კილიანი",
+     "en": "Jiří Kylián",
+     "it": "Jiří Kylián"
+    },
+    [
+     {
+      "ka": "Stepping Stone",
+      "en": "Stepping Stone",
+      "it": "Stepping Stone"
+     },
+     {
+      "ka": "ექვსი ცეკვა",
+      "en": "Six Dances",
+      "it": "Six Dances"
+     },
+     {
+      "ka": "დაცემული ანგელოზები",
+      "en": "Falling Angels",
+      "it": "Falling Angels"
+     },
+     {
+      "ka": "Petite Mort",
+      "en": "Petite Mort",
+      "it": "Petite Mort"
+     },
+     {
+      "ka": "სარაბანდა",
+      "en": "Sarabande",
+      "it": "Sarabande"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ალექსეი რატმანსკი",
+     "en": "Alexei Ratmansky",
+     "it": "Alexei Ratmansky"
+    },
+    [
+     {
+      "ka": "მანიერიზმის მშვენიერებანი",
+      "en": "Beauties of Mannerism",
+      "it": "Beauties of Mannerism"
+     },
+     {
+      "ka": "სიზმრები იაპონიაზე",
+      "en": "Dreams of Japan",
+      "it": "Dreams of Japan"
+     },
+     {
+      "ka": "ლეა",
+      "en": "Leah",
+      "it": "Leah"
+     },
+     {
+      "ka": "ბიზეს ვარიაციები",
+      "en": "Bizet Variations",
+      "it": "Bizet Variations"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "იური პოსოხოვი",
+     "en": "Yuri Possokhov",
+     "it": "Yuri Possokhov"
+    },
+    [
+     {
+      "ka": "საგალობელი",
+      "en": "Canticle",
+      "it": "Canticle"
+     },
+     {
+      "ka": "ანარეკლები",
+      "en": "Reflections",
+      "it": "Reflections"
+     },
+     {
+      "ka": "მედეა",
+      "en": "Medea",
+      "it": "Medea"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "პერ ისბერგი",
+     "en": "Per Isberg",
+     "it": "Per Isberg"
+    },
+    [
+     {
+      "ka": "პინოკიო",
+      "en": "Pinocchio",
+      "it": "Pinocchio"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "ნინო ანანიაშვილი და გია მარღანია",
+     "en": "Nino Ananiashvili and Gia Marghania",
+     "it": "Nino Ananiashvili and Gia Marghania"
+    },
+    [
+     {
+      "ka": "წუნა და წრუწუნა",
+      "en": "Tsuna and Tsrutsuna",
+      "it": "Tsuna and Tsrutsuna"
+     }
+    ]
+   ],
+   [
+    {
+     "ka": "თანამედროვე ერთმოქმედებიანი ბალეტები",
+     "en": "Contemporary one-act ballets",
+     "it": "Balletti contemporanei in un atto"
+    },
+    [
+     {
+      "ka": "Green (სტენტონ ველჩი)",
+      "en": "Green (Stanton Welch)",
+      "it": "Green (Stanton Welch)"
+     },
+     {
+      "ka": "უფრთოდ ფრენა წყვდიადში (ტეთ კასკი)",
+      "en": "Wingless Flight in Darkness (Tet Kask)",
+      "it": "Wingless Flight in Darkness (Tet Kask)"
+     },
+     {
+      "ka": "Tampopo (ტეთ კასკი)",
+      "en": "Tampopo (Tet Kask)",
+      "it": "Tampopo (Tet Kask)"
+     },
+     {
+      "ka": "ქუჩა (მარიამ ალექსიძე)",
+      "en": "Street (Mariam Aleksidze)",
+      "it": "Street (Mariam Aleksidze)"
+     },
+     {
+      "ka": "საიდუმლო ბაღი (საშა ევტიმოვა)",
+      "en": "Secret Garden (Sasha Evtimova)",
+      "it": "Secret Garden (Sasha Evtimova)"
+     },
+     {
+      "ka": "გელინო (საშა ევტიმოვა)",
+      "en": "Gelino (Sasha Evtimova)",
+      "it": "Gelino (Sasha Evtimova)"
+     },
+     {
+      "ka": "First Flash (იორმა ელო)",
+      "en": "First Flash (Jorma Elo)",
+      "it": "First Flash (Jorma Elo)"
+     },
+     {
+      "ka": "წამი გარდასახვამდე (ტრეი მაკინტაირი)",
+      "en": "A Moment Before Transformation (Trey McIntyre)",
+      "it": "A Moment Before Transformation (Trey McIntyre)"
+     },
+     {
+      "ka": "ეს თავდაყირა სამყარო (ტრეი მაკინტაირი)",
+      "en": "This Upside-Down World (Trey McIntyre)",
+      "it": "This Upside-Down World (Trey McIntyre)"
+     },
+     {
+      "ka": "ზაფხულის ღამის სიზმარი (ტრეი მაკინტაირი)",
+      "en": "A Midsummer Night's Dream (Trey McIntyre)",
+      "it": "A Midsummer Night's Dream (Trey McIntyre)"
+     },
+     {
+      "ka": "Petite Cérémonie (მედი ვალერსკი)",
+      "en": "Petite Cérémonie (Medi Valersky)",
+      "it": "Petite Cérémonie (Medi Valersky)"
+     },
+     {
+      "ka": "Orawa (მედი ვალერსკი)",
+      "en": "Orawa (Medi Valersky)",
+      "it": "Orawa (Medi Valersky)"
+     },
+     {
+      "ka": "თვალის დახამხამება (მარია ბარიოსი)",
+      "en": "A Blink of an Eye (Maria Barrios)",
+      "it": "A Blink of an Eye (Maria Barrios)"
+     },
+     {
+      "ka": "ფერფლი (სებასტიან კლობორგი)",
+      "en": "Ash (Sebastian Kloborg)",
+      "it": "Ash (Sebastian Kloborg)"
+     }
+    ]
+   ]
+  ],
+  "news": [
+   {
+    "d": "2026-10-08",
+    "t": {
+     "ka": "OPERA CROWN — თბილისის V საერთაშორისო კონკურსის წინასწარი მოსმენის შედეგები გამოცხადდა. პირველ ტურში 56 მომღერალი 24 ქვეყნიდან მონაწილეობს (საქართველო — 13, სამხრეთ კორეა — 9, ჩინეთი — 5, იტალია და აშშ — თითო 3). კონკურსი 8 ნოემბერს იწყება თეატრში.",
+     "en": "OPERA CROWN, the 5th Tbilisi International Vocalists Competition: preliminary results announced. 56 singers from 24 countries take part in the first round (Georgia 13, South Korea 9, China 5, Italy and USA 3 each). The competition begins on 8 November at the theatre.",
+     "it": "OPERA CROWN, 5º Concorso internazionale di canto di Tbilisi: annunciati i risultati delle preselezioni. Al primo turno partecipano 56 cantanti da 24 paesi (Georgia 13, Corea del Sud 9, Cina 5, Italia e USA 3 ciascuno). Il concorso inizia l'8 novembre al teatro."
+    },
+    "u": "https://www.opera.ge/geo/newsinner/46"
+   },
+   {
+    "d": "2026-07-21",
+    "t": {
+     "ka": "OPERA CROWN-ის წინასწარი მოსმენები იწყება; კანდიდატებს შეუძლიათ მონაწილეობა ვიდეოჩანაწერით ან ცოცხალი მოსმენით.",
+     "en": "Preliminary auditions for OPERA CROWN begin; candidates may apply by video recording or live audition.",
+     "it": "Iniziano le preselezioni di OPERA CROWN; i candidati possono partecipare con una registrazione video o con un'audizione dal vivo."
+    },
+    "u": "https://www.opera.ge/geo/newsinner/45"
+   },
+   {
+    "d": "2025-11-08",
+    "t": {
+     "ka": "IV OPERA CROWN დასრულდა. გამარჯვებულია თათა რაზმაძე (საქართველო).",
+     "en": "The 4th OPERA CROWN ended. The winner is Tata Razmadze (Georgia).",
+     "it": "Si è concluso il 4º OPERA CROWN. Vincitrice: Tata Razmadze (Georgia)."
+    },
+    "u": "https://www.opera.ge/geo/newsinner/44"
+   }
+  ],
+  "src": "https://www.opera.ge/geo"
+ }
+}
