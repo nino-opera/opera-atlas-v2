@@ -11,6 +11,8 @@ def get(u):
  return bs4.BeautifulSoup(r.content,'html.parser',from_encoding='utf-8')
 import json
 from urllib.parse import urlparse
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from datetime import timedelta
 from pathlib import Path
 import unicodedata,calendar
@@ -38,7 +40,7 @@ def period(raw):
 
 def collect(k):
  url='https://'+urls[k]
- s=get(url) if k!='car' else None
+ s=get(url) if k not in ('car','onp') else None
  out=[]
  def add(title,dates,u,venue=k,composer=''):
   if not dates or not title:return
@@ -51,25 +53,25 @@ def collect(k):
   out.append(dict(h=venue,s=start.isoformat(),e=end.isoformat(),t=title,c=composer,u=u))
  if k=='wso':
   for a in s.select('a[href*="/calendar/detail/"]'):
-   m=re.search(r'/(20\d\d-\d\d-\d\d)/?$',(a["href"] if a else url))
+   m=re.search(r'/(20\d\d-\d\d-\d\d)/?$',a['href'])
    if m and (a.find_parent('tr') or a.select_one('h2.event-title')):
     day=date.fromisoformat(m[1])
-    add(text(a),(day,day),(a["href"] if a else url))
+    add(text(a),(day,day),a['href'])
  if k=='sca':
   for n in s.select('article'):
    a=n.select_one('a[href*="/opera/"],a[href*="/ballet/"]')
-   if a and n.select_one('.card__time'):add(text(n.select_one('.card__title')),period(text(n.select_one('.card__time'))),(a["href"] if a else url))
+   if a and n.select_one('.card__title') and n.select_one('.card__time'):add(text(n.select_one('.card__title')),period(text(n.select_one('.card__time'))),a['href'])
  if k=='eno':
   for n in s.select('article.card--event'):
    a=n.select_one('a[href*="/events/"]')
    if a and 'London Coliseum' in text(n):
-    add(text(a).removeprefix('Find out more about ') or next(n.stripped_strings),period(text(n)),(a["href"] if a else url))
+    add(text(a).removeprefix('Find out more about ') or next(n.stripped_strings),period(text(n)),a['href'])
  if k=='reg':
   for n in s.select('.view-group .views-row'):
    a=n.select_one('a[href]')
    if not n.time or 'Opera & Ballet' not in text(n):continue
    day=date.fromisoformat(n.time['datetime'][:10])
-   add(list(n.stripped_strings)[-1],(day,day),(a["href"] if a else url))
+   add(list(n.stripped_strings)[-1],(day,day),a['href'] if a else url)
  if k=='tbs':
   months='იან თებ მარ აპრ მაი ივნ ივლ აგვ სექ ოქტ ნოე დეკ'.split()
   for n in s.select('.season.active .tab-pane-block'):
@@ -80,7 +82,9 @@ def collect(k):
    month=months.index(v[2][:3])+1
    day=date(int(yy[1 if month>=8 else 2]),month,int(v[1]))
    a=n.select_one('a[href*="playbillinner"]')
-   if a:add(v[4],(day,day),'/'+a['href'].lstrip('/'),composer=v[5] if ':' not in v[5] else '')
+   if a:
+    add(v[4],(day,day),'/'+a['href'].lstrip('/'),composer=v[5] if ':' not in v[5] else '')
+    if out and out[-1]['s']==day.isoformat() and re.fullmatch(r'\d\d:\d\d',v[6]):out[-1]['time']=v[6]
  if k=='tre':
   for n in s.select('a[href*="/show/"]'):
    if n.select_one('.title') and n.select_one('.date'):
@@ -89,7 +93,7 @@ def collect(k):
     add(text(n.select_one('.title')),(ends[0][0],ends[-1][1]),n['href'],composer=text(n.select_one('.position')) if n.select_one('.position') else '')
  if k=='rgb':
   for a in s.select('a.performanceLink'):
-   m=re.search('back=day-(\\d{6})',(a["href"] if a else url))
+   m=re.search('back=day-(\\d{6})',a['href'])
    if not m or 'Bismarckplatz' not in text(a.find_parent(class_='row')):continue
    v=m[1]
    day=date(2000+int(v[4:]),int(v[2:4]),int(v[:2]))
@@ -117,7 +121,9 @@ def collect(k):
    if 'Main Stage' in text(p):
     add(text(title),period(text(p)),url)
  if k=='car':
-  r=requests.get(urljoin(url,'/sitemap.xml'),headers=headers,timeout=50)
+  sess=requests.Session()
+  sess.mount('https://',HTTPAdapter(max_retries=Retry(total=2,backoff_factor=1,status_forcelist=[502,503,504])))
+  r=sess.get(urljoin(url,'/sitemap.xml'),headers=headers,timeout=32)
   r.raise_for_status()
   for u in re.findall('<loc>(.*?)</loc>',r.text):
    m=re.fullmatch(r'https://www.carnegiehall.org/Calendar/(20\d\d)/(\d\d)/(\d\d)/([A-Za-z0-9-]+)-\d{4}[AP]M/?',u)
@@ -141,21 +147,27 @@ def collect(k):
   links=re.findall('<loc>(.*?)</loc>',r.text)
   print('PARIS',r.status_code,len(links),links[:2])
   season=f'/en/season-{y%100}-{(y+1)%100}/'
-  for u in [x for x in links if x.startswith(root+season+'opera/')][:22]:
+  choices=[x for x in links if x.startswith(root+season+'opera/')]
+  print('OPERA LINKS',len(choices),choices[:2],[x for x in links if '/opera/' in x][:2])
+  if not choices and y==2026:
+   choices=[root+season+'opera/'+name for name in ('don-giovanni','idomeneo','lelisir-damore','turandot')]
+  for u in choices[:25]:
    try:page=get(u)
    except requests.RequestException:continue
-   if page.h1:
-    for t in page.find_all(string=re.compile('from .*20[23]',re.I)):
-     if len(t)<78:add(text(page.h1),period(' '.join(t.split())),u)
+   if not page.title:continue
+   title=text(page.title).split(' - ')[0].strip()
+   dates=[' '.join(t.split()) for t in page.stripped_strings if len(t)<85 and re.search(r'from .*20[23]',t,re.I)]
+   if u==choices[0]:print('PARIS PAGE',title,dates[:2])
+   for t in dates[:1]:add(title,period(t),u)
  if k=='met':
   titles=['La Bohème','Tosca','Samson Et Dalila','The Magic Flute','Maria Stuarda','Otello','Aida','Manon','Der Rosenkavalier','Parsifal']
   previous=''
   for p in s.select('article p,.entry-content p'):
    line=text(p)
-   if not line.startswith('Performance Dates:'):
+   if not re.search('Performance Dates? *:',line,re.I):
     previous+=' '+line
     continue
-   title=next((t for t in titles if '“'+t.casefold() in previous.casefold()),None)
+   title=next((t for t in titles if t.casefold() in previous.casefold()),None)
    previous=''
    if not title:continue
    match=re.search(r'([A-Za-z]+)\.? (\d+)(?:, (20\d\d))? *[-–] *(?:([A-Za-z]+)\.? )?(\d+), (20\d\d)',line)
