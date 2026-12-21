@@ -1,5 +1,6 @@
 (function(){
 'use strict';
+if(location.search==='?lite=1')return;
 const old='https://raw.githubusercontent.com/nino-opera/opera-atlas/main/';
 const labels={ka:['მთავარი','ნინო სურგულაძე','თეატრები','რეპერტუარი','მომღერლები','სიახლეები','რეცენზიები','ოპერის მსოფლიო ატლასი','აღმოაჩინე საოპერო ხელოვნება','თეატრები','ქალაქები','ღონისძიებები','ძიება','ყველა თეატრი','წყარო','ბიოგრაფია','ჯილდოები','კარიერა','ვიდეოები','გალერეა','მომავალი ღონისძიებები','როლები','მონაცემები ვერ ჩაიტვირთა','შედეგი არ მოიძებნა'],en:['Home','Nino Surguladze','Theatres','Repertoire','Singers','News','Reviews','The world of opera','Discover the art of opera','Venues','Cities','Events','Search','All venues','Source','Biography','Awards','Career','Videos','Gallery','Upcoming','Roles','Unable to load archive','No results'],it:['Home','Nino Surguladze','Teatri','Repertorio','Cantanti','Notizie','Recensioni','Il mondo dell’opera','Scopri l’arte dell’opera','Teatri','Città','Eventi','Cerca','Tutti i teatri','Fonte','Biografia','Premi','Carriera','Video','Galleria','Prossimi eventi','Ruoli','Archivio non disponibile','Nessun risultato']};
 const routes=['home','nino','houses','events','singers','news','reviews','map','calendar','videos'];
@@ -390,18 +391,40 @@ document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',(
   if(d&&s)render();
 }));
 window.addEventListener('hashchange',()=>{if(d&&s){render();window.scrollTo(0,0)}});
+// Keep the HTML catalogue usable when a request stalls or fails.
+async function requestArchiveFile(path){
+  for(let attempt=0;attempt<2;attempt++){
+    const controller=typeof AbortController==='function'?new AbortController():null;
+    let timer;
+    try{
+      const options={cache:attempt?'reload':'no-cache'};
+      if(controller)options.signal=controller.signal;
+      const timeout=new Promise((_,reject)=>{
+        timer=setTimeout(()=>{
+          if(controller)controller.abort();
+          reject(Error('Timeout: '+path));
+        },attempt?15000:9000);
+      });
+      const request=fetch(path,options).then(response=>{
+        if(!response.ok)throw Error(response.status);
+        return response.json();
+      });
+      return await Promise.race([request,timeout]);
+    }catch(error){
+      if(attempt)throw error;
+    }finally{clearTimeout(timer)}
+  }
+}
 async function loadArchive(){
   const main=document.querySelector('#main');
   main.setAttribute('aria-busy','true');
+  main.textContent='';
   try{
-    const files=await Promise.all(['data.json','singers.json'].map(async path=>{
-      const response=await fetch(path,{cache:'no-cache'});
-      if(!response.ok)throw Error(response.status);
-      return response.json();
-    }));
+    const files=await Promise.all(['data.json','singers.json'].map(requestArchiveFile));
     d=files[0];
     s=files[1];
     render();
+    document.documentElement.classList.add('atlas-ready');
   }catch(error){
     console.error(error);
     main.innerHTML='<section class="section"><p>'+E(T(22))+'</p><button id="retry-archive">'+
