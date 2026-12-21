@@ -10,23 +10,32 @@ def get(u):
  r.raise_for_status()
  return bs4.BeautifulSoup(r.content,'html.parser',from_encoding='utf-8')
 import json
-def sample(k):
+from urllib.parse import urlparse
+def check(k):
  try:
-  s=get('https://'+urls[k])
-  sel=dict(tbs='.tab-pane-block',reg='.view-group',wso='a[href*="calendar/detail"]',sca='a[href*="/opera/"]',eno='article.card--event',oa='.production.row',tre='a[href*="/show/"]',rgb='a[href*="ID_Vorstellung"]',roh='a[href*="tickets-and-events/"]')
-  if k in sel:
-   n=s.select(sel[k])[0]
-   if k=='sca':n=n.find_parent('article')
-   print('ITEM',k,str(list(n.stripped_strings))[:220],str(n)[:530].replace('\n',' '))
-   if k=='rgb':
-    for p in list(n.parents)[:5]:print('RGB',p.name,p.get('class'),' '.join(p.stripped_strings)[:110])
-   if k=='tbs':
-    for p in list(n.parents)[:4]:print('TBS',p.get('id'),p.get('class'),' '.join(p.stripped_strings)[:115])
-    print('YEARS',[(e.name,e.get('class'),e.get_text(strip=True)[:55]) for e in s.find_all(string=re.compile('2026')).__iter__() for e in [e.parent]][:8])
-   if k=='roh':print('ROH',[(a.get('href',''),a.get('class')) for a in s.select('a[href*="/tickets-and-events/"]')][:4])
-  if k in ['orw','onp','car','met','roh']:
-   print('MORE',k,' '.join(s.stripped_strings)[1200:1580],str([a.get('href') for a in s.select('a[href]') if re.search('opera/|/events/|opera-|/evenement|season-26-27/',a['href'])][-9:])[:410])
-   print('DATA',k,[x[:110] for x in re.findall('.{0,50}(?:2027-|2026-12|2027/01|Jan 2027).{0,65}',str(s))[:4]])
+  u='https://'+urls[k]
+  root='https://'+urlparse(u).netloc
+  if k in ['met','car','orw','onp','roh']:
+   r=requests.get(root+'/robots.txt',headers=headers,timeout=10)
+   maps=re.findall('(?i)sitemap: *(https://[^\\s]+)',r.text)
+   print('MAPS',k,maps[:5])
+   if maps:
+    r=requests.get(maps[0],headers=headers,timeout=17)
+    loc=re.findall('<loc>(.*?)</loc>',r.text)
+    print('URLS',k,len(loc),loc[:3],[x for x in loc if re.search('season-26-27/opera/|/events/opera-|/tickets-and-events/|/Calendar/2027|2026-27-season/',x)][:3])
+  if k=='met':return
+  if k=='orw':u=root+'/programmation-2026-2027/'
+  if k=='onp':u=root+'/en/season-26-27/opera/lelisir-damore'
+  if k=='car':u=root+'/Calendar/2027/02/10/Nino-Surguladze-and-Jonathan-Tetelman-0800PM'
+  s=get(u)
+  if k=='roh':
+   print('ROH',[(a['href'],list(a.stripped_strings)[:2]) for a in s.select('a[href]') if 'nutcracker' in a['href'] or 'opera' in a['href']][:6])
+   print('ROH2',str([x for x in s.stripped_strings if '2027' in x])[:250])
+   for n in s.select('h2,h3,h4'):
+    if 'Nutcracker' in n.text:print('ROH3',str(n.parent.parent)[:520].replace('\n',' '))
+  if k=='tbs':print('TBS',str([list(x.stripped_strings)[:7] for x in s.select('.season.active .tab-pane-block')][-5:])[:560])
+  if k=='orw': print('ORW',[(a['href'],list(a.stripped_strings)[:3]) for a in s.select('a[href*="/evenement/"]')][:3])
+  print('JSON',k,[(len(a.text),a.text.strip()[:220]) for a in s.select('script[type="application/ld+json"]')][:3])
+  if k in ['onp','orw','oa']:print('DATE',k,[x[:120] for x in s.stripped_strings if re.search('2027|2026',x)][:12])
  except Exception as e:print('ERR',k,str(e)[:120])
-if __name__=='__main__':
- for k in urls:sample(k)
+with cf.ThreadPoolExecutor(5) as pool:list(pool.map(check,['tbs','roh','oa','onp','car','orw','met']))
