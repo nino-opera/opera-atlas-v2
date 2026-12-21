@@ -307,3 +307,13 @@ html.gallery-open,html.gallery-open body{overflow:hidden;overscroll-behavior:non
 #lite figure img{display:block;max-height:68vh;width:auto;max-width:100%;border-radius:6px}
 #lite figure figcaption{overflow-wrap:anywhere;color:var(--muted)}
 #lite blockquote{margin:0 0 1rem;padding:0 1rem;border-left:2px solid var(--gold);overflow-wrap:anywhere}
+
+.house-hall{grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:clamp(16px,2vw,32px)}
+.house-hall .interior-card:only-child{max-width:880px}
+.house-hall .zoom-photo{display:block;width:100%;padding:0}
+.house-hall .zoom-photo img{display:block;width:100%;height:auto;max-height:60vh;object-fit:contain;background:#0c090e}
+.house-hall figcaption{padding:16px 20px;font-size:.92rem;line-height:1.65;color:var(--muted)}
+.house-hall figcaption strong{font-weight:500;font-size:1.15rem;color:var(--paper)}
+.source-note{margin:1.4rem 0;padding:12px 16px;border-left:2px solid var(--gold);color:var(--muted);background:#d6b77d0c;overflow-wrap:anywhere}
+.source-note a{margin-inline-start:.6em}
+@media(max-width:560px){.source-note a{display:block;margin:.35em 0 0}}

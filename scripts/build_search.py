@@ -85,6 +85,13 @@ for path,author,caption in re.findall(r"\{path:'([^']+)',author:'([^']+)',ka:'([
  hall+=picture('https://upload.wikimedia.org/wikipedia/commons/'+path,caption,credit)
 assert hall
 bodies['house/tbs']='<h2>თეატრის ინტერიერი</h2>'+hall+'<h2>რეპერტუარი</h2>'+bodies['house/tbs']
+for k,photos in json.loads(read('halls/credits.json')).items():
+ key='house/'+k
+ cards=''
+ for item in photos:
+  credit=source(item['source'],item['author'])+' · '+source(item['terms'],item['license'])
+  cards+=picture(item['file'],labels[key],credit)
+ bodies[key]='<h2>თეატრის ინტერიერი</h2>'+cards+'<h2>რეპერტუარი</h2>'+bodies[key]
 urls=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
 files=[]
 for key,title in labels.items():

@@ -78,6 +78,27 @@ def check(browser, base, width, height):
     page.goto(base+'nino-surguladze.html?lite=1')
     expect(page.locator('#lite figure img')).to_have_count(25)
     layout()
+    if width==390:
+        import json
+        halls=json.loads(open('halls/credits.json').read())
+        assert len(halls)==13
+        for venue,pictures in halls.items():
+            page.goto(base+'theatre-'+venue+'.html')
+            images=page.locator('#main .house-hall img')
+            expect(images).to_have_count(len(pictures))
+            for image in images.all():
+                image.scroll_into_view_if_needed()
+                image.evaluate('(image)=>image.decode()')
+                assert image.evaluate('(image)=>image.naturalWidth')>0
+            layout()
+            images.first.tap()
+            expect(page.locator('dialog img')).to_be_visible()
+            page.tap('.photo-close')
+            print('Gallery',venue,len(pictures))
+        go('events')
+        page.select_option('#venue','tbs')
+        expect(page.locator('#results .source-note a')).to_have_count(1)
+        print('Tbilisi listings',page.locator('#results article').count())
     print('Results', width, errors)
     page.close()
     return errors
