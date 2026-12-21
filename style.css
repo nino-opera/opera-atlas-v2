@@ -170,3 +170,28 @@ html:has(.photo-dialog[open]){overflow:hidden}
   .photo-dialog .photo-prev,.photo-dialog .photo-next{top:auto;bottom:10px;transform:none}
   .photo-caption{padding:12px 62px;min-height:66px;font-size:14px;display:grid;align-items:center}
 }
+
+/* Production dates and calendar */
+.production{display:flex;flex-direction:column}
+.production small{font-size:1rem;color:#f4d39b;font-variant-numeric:tabular-nums}
+.production h3{font-size:1.65rem;margin:1rem 0 .65rem}
+.production-venue{text-underline-offset:4px}
+.production-links{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin-top:auto;padding-top:1rem;border-top:1px solid var(--line)}
+.production-links a{text-decoration:none}
+.production-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.filters>*{border-radius:5px}
+.filters button{color:#efcd94}
+#cal-today{border-color:#ddbb82;background:#ddbb8217}
+.calendar-day[aria-current=date] strong{background:#f1cd92;color:#21151b;border-radius:50%;padding:0 .4em}
+.calendar-day.selected{background:#602d41}
+.calendar-day:hover{border-color:#e5c185}
+.calendar-toolbar h3{text-align:center;margin:.7rem .25rem}
+.calendar-note{font-size:1rem}
+@media(max-width:600px){
+  .filters>*{width:100%}
+  .calendar-toolbar button{padding:0 .8rem}
+  .calendar-toolbar h3{font-size:1.14rem}
+  .calendar-day{align-items:center;min-height:56px}
+  .calendar-week{font-size:.72rem}
+  .calendar-grid{gap:3px}
+}
