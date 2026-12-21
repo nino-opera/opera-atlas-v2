@@ -1,0 +1,88 @@
+"""Run from project root with Playwright and its WebKit browser installed."""
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from threading import Thread
+from playwright.sync_api import sync_playwright, expect
+
+
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+def external(route):
+    # No third-party dependencies or real visitor traffic in CI.
+    if route.request.resource_type == 'image':
+        route.fulfill(content_type='image/svg+xml', body='<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080"/>')
+    else:
+        route.abort()
+
+
+def check(browser, base, width, height):
+    print('Testing', width, height)
+    page = browser.new_page(viewport=dict(width=width, height=height),
+                            has_touch=True, is_mobile=True, reduced_motion='reduce')
+    errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.set_default_timeout(6000)
+    page.route('https://**', external)
+    page.add_init_script("""Object.defineProperty(window,'localStorage',{
+      get(){throw Error('Storage unavailable')}
+    })""")
+    if width == 320:
+        page.add_init_script("HTMLDialogElement.prototype.showModal = undefined")
+    page.goto(base)
+    page.wait_for_selector('html.atlas-ready')
+
+    def go(name):
+        page.tap('#menu-toggle')
+        page.tap('#nav a[href="'+name+'.html"]')
+        expect(page.locator('#nav')).to_be_hidden()
+
+    def layout():
+        over = page.evaluate('document.documentElement.scrollWidth-innerWidth')
+        if over > 1:
+            details = page.evaluate("""[...document.querySelectorAll('header *,main *')]
+                .filter(e=>e.getBoundingClientRect().right>innerWidth+1)
+                .slice(0,6).map(e=>e.tagName+'.'+e.className)""")
+            errors.append((page.url, over, details))
+
+    layout()
+    go('houses')
+    expect(page.locator('.venue-card img')).to_have_count(14)
+    page.fill('#query','თბილისის ოპერა')
+    expect(page.locator('.venue-card')).to_have_count(1)
+    page.tap('.venue-card h3 a')
+    expect(page.locator('.tbilisi-hall img')).to_have_count(3)
+    layout()
+    go('nino-surguladze')
+    layout()
+    page.tap('.hero .zoom-photo')
+    expect(page.locator('.photo-caption')).to_contain_text('1 /')
+    page.tap('.photo-next')
+    expect(page.locator('.photo-caption')).to_contain_text('2 /')
+    page.tap('.photo-close')
+    expect(page.locator('dialog')).to_have_count(0)
+    for name in ('events','calendar','singers','reviews','news','videos','map'):
+        go(name)
+        layout()
+        if name == 'calendar':
+            page.tap('#cal-next')
+            page.tap('#cal-today')
+    for language in ('en','it','ka'):
+        page.tap('[data-lang="'+language+'"]')
+        expect(page.locator('html')).to_have_attribute('lang', language)
+        layout()
+    print('Results', width, errors)
+    page.close()
+    return errors
+
+
+with ThreadingHTTPServer(('127.0.0.1',0),QuietHandler) as server, sync_playwright() as pw:
+    Thread(target=server.serve_forever,daemon=True).start()
+    browser = pw.webkit.launch()
+    problems = []
+    for width,height in [(320,568),(390,844),(844,390)]:
+        problems.extend(check(browser,'http://127.0.0.1:%d/' % server.server_port,width,height))
+    browser.close()
+    server.shutdown()
+    assert not problems, problems
