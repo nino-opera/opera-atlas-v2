@@ -72,6 +72,12 @@ def check(browser, base, width, height):
         page.tap('[data-lang="'+language+'"]')
         expect(page.locator('html')).to_have_attribute('lang', language)
         layout()
+    page.goto(base+'theatre-tbs.html?lite=1')
+    expect(page.locator('#lite figure img')).to_have_count(3)
+    expect(page.locator('#lite a[href="nino-surguladze.html?lite=1"]')).to_have_count(1)
+    page.goto(base+'nino-surguladze.html?lite=1')
+    expect(page.locator('#lite figure img')).to_have_count(25)
+    layout()
     print('Results', width, errors)
     page.close()
     return errors

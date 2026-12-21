@@ -38,7 +38,7 @@ def events(key=None):
 template=read('index.html')
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
-template=template.replace('v=30','v=31')
+
 nav=listing(a(k,v) for k,v in labels.items())
 links='<!--search-links--><details><summary>გვერდები · Pages</summary>'+nav+'</details><!--/search-links-->'
 template=template.replace('<section id="lite" class="section">','<section id="lite" class="section">'+links)
@@ -65,6 +65,26 @@ for k,h in houses.items():
  labels[key]=('თბილისის ოპერისა და ბალეტის თეატრი | ' if k=='tbs' else data['cities'][h['c']]['ka']+' · ')+h['n']
  descriptions[key]=history[k]['ka']
  bodies[key]=events(k)+a('houses',labels['houses'])
+# Native links and photos remain usable if the interactive app cannot start.
+def picture(src, label, credit=''):
+ return '<figure><a href="'+e(src)+'"><img loading="lazy" src="'+e(src)+'" alt="'+e(label)+'"></a><figcaption>'+e(label)+' '+credit+'</figcaption></figure>'
+for artist in artists:
+ key='singer/'+artist['id']
+ if key not in people:continue
+ im=artist['img']
+ def source(href,label):
+  return '<a href="'+e(href)+'">'+e(label)+'</a>' if href else e(label)
+ credit=source(im.get('file'),im.get('author',''))+' · '+source(im.get('lic_u'),im.get('lic',''))
+ bodies[key]=picture(photo(im['src']),labels[key],credit)+bodies[key]
+bodies['nino']=picture(photo(n['img']),labels['nino'])+bodies['nino']
+bodies['nino']+='<h2>ფოტოგალერეა</h2>'+''.join(picture(photo(item['src']),(item.get('c') or item['alt'])['ka']) for item in n['gallery'])
+bodies['nino']+='<h2>'+e(n['rev']['title']['ka'])+'</h2>'+''.join(picture(photo(item['img']),item['cap']['ka'])+''.join('<blockquote>'+e(q['t'].get('ka') or q['o'])+'<br><cite>'+e(q['a']+' · '+q['s'])+'</cite></blockquote>' for q in item['q']) for item in n['rev']['cards'])
+hall=''
+for path,author,caption in re.findall(r"\{path:'([^']+)',author:'([^']+)',ka:'([^']+)'",read('app.js')):
+ credit='<a href="https://commons.wikimedia.org/wiki/File:'+e(path.split('/')[-1])+'">'+e(author)+'</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
+ hall+=picture('https://upload.wikimedia.org/wikipedia/commons/'+path,caption,credit)
+assert hall
+bodies['house/tbs']='<h2>თეატრის ინტერიერი</h2>'+hall+'<h2>რეპერტუარი</h2>'+bodies['house/tbs']
 urls=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
 files=[]
 for key,title in labels.items():
@@ -75,7 +95,7 @@ for key,title in labels.items():
  page=template
  if key!='home':
   page=page.replace(lite,'<section id="lite" class="section"><h1>'+e(title)+'</h1><p>'+e(desc)+'</p>'+bodies[key]+nav+'</section>')
-  page=page.replace('href="?lite=1"','href="./?lite=1"')
+  page=page.replace('</section><footer>', '<a class="cta" href="'+path+'">სრული ვერსია · Full site</a></section><footer>')
  meta='<title>'+e(title)+' | Opera Atlas</title><meta name="description" content="'+e(desc[:210])+'"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+canonical+'">'
  props={'og:title':title+' | Opera Atlas','og:type':'website','og:url':canonical,'og:description':desc[:210],'og:site_name':'Opera Atlas'}
  schema={'@context':'https://schema.org','@type':'WebPage','url':canonical,'name':title,'inLanguage':'ka'}
