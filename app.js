@@ -176,7 +176,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('click',e=>{if(menu&&!menu.contains(e.target))setMenu(false)});
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))setMenu(false)});
 
-function home(){const today=localDay(),up=d.events.filter(x=>(x.e||x.s)>=today).sort((a,b)=>a.s.localeCompare(b.s)).slice(0,6);return '<section class="atlas-cover">'+operaFacade()+ '<div class="venue-photo"></div>'+'<div class="atlas-cover-copy"><div class="eyebrow">Opera Atlas</div><h1>'+E(T(7))+'</h1><p>'+E(T(8))+'</p><a class="cta" href="#houses">'+E(T(2))+' →</a> <a class="cta" href="#events">'+E(T(3))+' →</a></div></section><section class="section atlas-stats"><div class="stats">'+[[Object.keys(d.houses).length,T(9)],[Object.keys(d.cities).length,T(10)],[d.events.length,T(11)],[s.singers.length,T(4)]].map(([n,t])=>'<div><strong>'+n+'</strong>'+E(t)+'</div>').join('')+'</div></section>'+section(T(20),grid(up.map(x=>production(x))))+section(T(2),grid(['sca','met','tbs'].map(k=>'<article class="tile venue-card">'+venuePhoto(k)+'<h3><a href="#house/'+k+'">'+E(d.houses[k].n)+'</a></h3></article>')))+section(T(5),grid(d.news.slice(0,3).map(x=>tile(house(x.h),L(x.t),x.d,x.u))))}
+function home(){const today=localDay(),up=d.events.filter(x=>(x.e||x.s)>=today).sort((a,b)=>a.s.localeCompare(b.s)).slice(0,6);return '<section class="atlas-cover">'+operaFacade()+ '<div class="venue-photo"></div>'+'<div class="atlas-cover-copy"><div class="eyebrow">Opera Atlas</div><h1>'+E(T(7))+'</h1><p>'+E(T(8))+'</p><a class="cta" href="#houses">'+E(T(2))+' →</a> <a class="cta" href="#events">'+E(T(3))+' →</a></div></section><section class="section atlas-stats"><div class="stats">'+[[Object.keys(d.houses).length,T(9)],[Object.keys(d.cities).length,T(10)],[d.events.length,T(11)],[s.singers.length,T(4)]].map(([n,t],i)=>'<div><a href="#'+['houses','map','events','singers'][i]+'"><strong>'+n+'</strong>'+E(t)+' <span aria-hidden="true">↗</span></a></div>').join('')+'</div></section>'+section(T(20),grid(up.map(x=>production(x))))+section(T(2),grid(['sca','met','tbs'].map(k=>'<article class="tile venue-card">'+venuePhoto(k)+'<h3><a href="#house/'+k+'">'+E(d.houses[k].n)+'</a></h3></article>')))+section(T(5),grid(d.news.slice(0,3).map(x=>tile(house(x.h),L(x.t),x.d,x.u))))}
 function zoomPic(u,a,full=u){
   if(!img(u))return pic(u,a);
   return '<button type="button" class="zoom-photo" aria-label="'+E(a)+'" data-zoom="'+(img(full)||img(u))+'">'+pic(u,a)+'<span aria-hidden="true">＋</span></button>';
@@ -281,7 +281,8 @@ function bindCover(){
     const target=(index+step*attempt+keys.length)%keys.length;
     const skip=()=>{
       bar.removeAttribute('aria-busy');
-      if(step && attempt<keys.length-1)change(step,attempt+1);
+      if(!step)change(1);
+      else if(attempt<keys.length-1)change(step,attempt+1);
     };
     const key=keys[target],title=venueTitles[key]||d.houses[key].w;
     const data=await venueSummary(title);
@@ -317,6 +318,23 @@ function bindCover(){
     im.src=original.source;
   }
   bar.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>change(i?1:-1));
+  let start=null;
+  cover.addEventListener('touchstart',event=>{
+    start=event.touches.length===1&&!event.target.closest('a,button')?event.touches[0]:null;
+  },{passive:true});
+  cover.addEventListener('touchend',event=>{
+    if(!start)return;
+    const end=event.changedTouches[0],dx=end.clientX-start.clientX,dy=end.clientY-start.clientY;
+    start=null;
+    if(Math.abs(dx)>Math.max(55,Math.abs(dy)*1.7))change(dx<0?1:-1);
+  },{passive:true});
+  cover.addEventListener('touchcancel',()=>{start=null});
+  bar.addEventListener('keydown',event=>{
+    if(['ArrowRight','ArrowLeft'].includes(event.key)){
+      event.preventDefault();
+      change(event.key==='ArrowRight'?1:-1);
+    }
+  });
   change(0);
 }
 function loadVenuePhotos(single){
@@ -381,7 +399,42 @@ function venuePage(k){const h=d.houses[k];return section(h.n,venuePhoto(k)+'<p c
 function liveNews(){return '<div id="live-news" aria-live="polite"><p>'+E({ka:'სიახლეები იტვირთება…',en:'Loading latest news…',it:'Caricamento delle notizie…'}[lang])+'</p></div>'}
 function loadNews(){const el=document.querySelector('#live-news');if(!el)return;fetch('https://raw.githubusercontent.com/nino-opera/opera-atlas-v2/main/live-news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(a=>{if(!el.isConnected)return;if(!Array.isArray(a)||!a.length){el.textContent={ka:'ახალი ამბები ჯერ არ არის.',en:'No recent headlines yet.',it:'Nessuna notizia recente.'}[lang];return;}el.innerHTML=section({ka:'უახლესი ამბები (ინგლისურად)',en:'Latest news',it:'Ultime notizie (in inglese)'}[lang],grid(a.map(x=>tile(x.title,'',x.date.slice(0,10)+' · '+x.source,x.url))))}).catch(()=>{if(el.isConnected)el.textContent={ka:'უახლესი ამბები დროებით მიუწვდომელია.',en:'Latest headlines temporarily unavailable.',it:'Ultime notizie temporaneamente non disponibili.'}[lang]})}
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||im.closest('.photo-dialog'))return;const p=document.createElement('div');p.className='portrait-placeholder';p.textContent=im.alt||'Opera Atlas';(im.closest('.zoom-photo')||im).replaceWith(p)},true);
-function render(){if(document.querySelector("dialog.photo-dialog[open]"))document.querySelector("dialog.photo-dialog[open]").close();setMenu(false);const root=document.querySelector('#main');if(root){root.style.animation='none';void root.offsetWidth;root.style.animation=''}if(activeMap){activeMap.remove();activeMap=null}document.documentElement.lang=lang;let route=location.hash.slice(1);const venueKey=route.startsWith('house/')?route.slice(6):'',artist=route.startsWith('singer/')?s.singers.find(x=>x.id===route.slice(7)):null;if(!routes.includes(route))route=artist?'singers':d.houses[venueKey]?'houses':'home';document.querySelector('#nav').innerHTML=routes.map((r,i)=>'<a class="'+(r===route?'active':'')+'" href="#'+r+'">'+E(r==='map'?mapLabel():r==='calendar'?calendarLabel():r==='videos'?videoLabel():T(i))+'</a>').join('');if(nav.querySelector('.active'))nav.querySelector('.active').setAttribute('aria-current','page');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));let main=document.querySelector('#main');if(artist)main.innerHTML=singerPage(artist);else if(venueKey&&d.houses[venueKey])main.innerHTML=venuePage(venueKey);else if(route==='home')main.innerHTML=home();else if(route==='nino'){main.innerHTML=nino()}else if(route==='map'){main.innerHTML=worldMap();requestMap()}else if(route==='calendar'){main.innerHTML=calendarPage();bindCalendar()}else if(route==='videos'){main.innerHTML=videoPage();bindVideos()}else if(['houses','events','singers'].includes(route)){main.innerHTML=catalog(route);if(route==='events')bindProgram();document.querySelector('#query').addEventListener('input',()=>filter(route));['venue','voice','period'].forEach(id=>{
+// Preserve the previous search when returning from a profile or the calendar.
+const catalogues={houses:['query'],singers:['query','voice'],events:['query','venue','period','composer'],videos:['video-query','video-category']};
+let currentRoute='';
+const savedFilters=new Map();
+function rememberFilters(){
+  const fields=catalogues[currentRoute];
+  if(!Array.isArray(fields))return;
+  const values=[];
+  for(const id of fields){
+    const input=document.getElementById(id);
+    if(input)values.push([id,input.value]);
+  }
+  savedFilters.set(currentRoute,values);
+}
+function restoreFilters(route){
+  for(const [id,value] of savedFilters.get(route)||[]){
+    const input=document.getElementById(id);
+    if(input)input.value=value;
+  }
+}
+function render(){
+  rememberFilters();
+  currentRoute=location.hash.slice(1);
+if(document.querySelector("dialog.photo-dialog[open]"))document.querySelector("dialog.photo-dialog[open]").close();setMenu(false);const root=document.querySelector('#main');if(root){root.style.animation='none';void root.offsetWidth;root.style.animation=''}if(activeMap){activeMap.remove();activeMap=null}document.documentElement.lang=lang;let route=location.hash.slice(1);const venueKey=route.startsWith('house/')?route.slice(6):'',artist=route.startsWith('singer/')?s.singers.find(x=>x.id===route.slice(7)):null;if(!routes.includes(route))route=artist?'singers':d.houses[venueKey]?'houses':'home';document.querySelector('#nav').innerHTML=routes.map((r,i)=>'<a class="'+(r===route?'active':'')+'" href="#'+r+'">'+E(r==='map'?mapLabel():r==='calendar'?calendarLabel():r==='videos'?videoLabel():T(i))+'</a>').join('');if(nav.querySelector('.active'))nav.querySelector('.active').setAttribute('aria-current','page');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));let main=document.querySelector('#main');if(artist)main.innerHTML=singerPage(artist);else if(venueKey&&d.houses[venueKey])main.innerHTML=venuePage(venueKey);else if(route==='home')main.innerHTML=home();else if(route==='nino'){main.innerHTML=nino()}else if(route==='map'){main.innerHTML=worldMap();requestMap()}else if(route==='calendar'){main.innerHTML=calendarPage();bindCalendar()}else if(route==='videos'){main.innerHTML=videoPage();restoreFilters(route);bindVideos()}else if(['houses','events','singers'].includes(route)){main.innerHTML=catalog(route);restoreFilters(route);if(route==='events')bindProgram();
+else{
+  const clear=document.createElement('button');
+  clear.textContent=programText()[1];
+  clear.onclick=()=>{
+    document.getElementById('query').value='';
+    if(route==='singers')document.getElementById('voice').value='';
+    filter(route);
+    document.getElementById('query').focus();
+  };
+  main.querySelector('.filters').appendChild(clear);
+}
+document.querySelector('#query').addEventListener('input',()=>filter(route));['venue','voice','period'].forEach(id=>{
   const field=document.getElementById(id);
   if(field)field.addEventListener('change',()=>filter(route));
 });filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))));document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?d.houses[venueKey].n:route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('#updated').textContent=d.updated||'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(venueKey)loadInteriors();if(route==='news')loadNews()}
@@ -430,7 +483,7 @@ async function loadArchive(){
     main.innerHTML='<section class="section"><p>'+E(T(22))+'</p><button id="retry-archive">'+
       ({ka:'ხელახლა ჩატვირთვა',en:'Try again',it:'Riprova'})[lang]+'</button></section>';
     document.getElementById('retry-archive').onclick=loadArchive;
-  }finally{main.removeAttribute('aria-busy')}
+  }finally{document.documentElement.classList.remove('starting');main.removeAttribute('aria-busy')}
 }
 loadArchive();
 })();
