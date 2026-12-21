@@ -3,7 +3,7 @@ from urllib.parse import urljoin
 from datetime import date
 today=date.today()
 y=today.year-(today.month<8)
-urls=dict(met='www.metopera.org/season/calendar/',car='www.carnegiehall.org/Calendar',roh='www.rbo.org.uk/tickets-and-events?venue=main-stage',eno='www.eno.org/whats-on/',wso='www.wiener-staatsoper.at/en/calendar/',sca=f'www.teatroallascala.org/en/season/{y}-{y+1}.html',reg='www.teatroregio.torino.it/en',tbs='www.opera.ge/geo/playbill',rgb='www.staatstheater-regensburg.de/premieren/tanz-schauspiel-musiktheater-junges-theater-konzert.html',onp=f'www.operadeparis.fr/en/programme/season-{y%100}-{(y+1)%100}/shows-opera',tre='www.teatroreal.es/en/temporada/proxima-temporada/opera',orw=f'www.operaliege.be/programmation-{y}-{y+1}/',oa='opera.org.au/whats-on/')
+urls=dict(met='operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/',car='www.carnegiehall.org/Calendar',roh='www.rbo.org.uk/tickets-and-events?venue=main-stage',eno='www.eno.org/whats-on/',wso='www.wiener-staatsoper.at/en/calendar/',sca=f'www.teatroallascala.org/en/season/{y}-{y+1}.html',reg='www.teatroregio.torino.it/en',tbs='www.opera.ge/geo/playbill',rgb='www.staatstheater-regensburg.de/premieren/tanz-schauspiel-musiktheater-junges-theater-konzert.html',onp=f'www.operadeparis.fr/en/programme/season-{y%100}-{(y+1)%100}/shows-opera',tre='www.teatroreal.es/en/temporada/proxima-temporada/opera',orw=f'www.operaliege.be/programmation-{y}-{y+1}/',oa='opera.org.au/whats-on/')
 headers={'User-Agent':'OperaAtlas/1.0 (https://github.com/nino-opera/opera-atlas-v2)'}
 def get(u):
  r=requests.get(u,headers=headers,timeout=25)
@@ -25,10 +25,12 @@ def parse_date(day,month,year):
  return date(int(year)%100+2000,list(calendar.month_abbr).index(month.title()[:3]),int(day))
 
 def period(raw):
+ raw=re.sub(r'([a-zA-Z]{3,9}) (20[0-9]{2}) [Tt]o ',r'\1 \2 to ',raw)
  raw=re.sub(r',\s*',' ',raw)
  m=re.search(r'(?:(\d{1,2})(?: +([a-zA-Z]{3,9}))?(?: +(20\d\d))? *(?:to|[-–—]) *)?(\d{1,2}) +([a-zA-Z]{3,9}) +(20\d\d|\d\d)\b',raw,re.I)
  if not m:return None
  a,b,c,d,e,f=m.groups()
+ if e.title()[:3] not in calendar.month_abbr or (b and b.title()[:3] not in calendar.month_abbr):return None
  end=parse_date(d,e,f)
  start=parse_date(a,b or e,c or f) if a else end
  if not c and start>end:start=start.replace(year=start.year-1)
@@ -56,7 +58,7 @@ def collect(k):
  if k=='sca':
   for n in s.select('article'):
    a=n.select_one('a[href*="/opera/"],a[href*="/ballet/"]')
-   if a:add(next(n.stripped_strings),period(text(n)),(a["href"] if a else url))
+   if a and n.select_one('.card__time'):add(text(n.select_one('.card__title')),period(text(n.select_one('.card__time'))),(a["href"] if a else url))
  if k=='eno':
   for n in s.select('article.card--event'):
    a=n.select_one('a[href*="/events/"]')
@@ -82,7 +84,9 @@ def collect(k):
  if k=='tre':
   for n in s.select('a[href*="/show/"]'):
    if n.select_one('.title') and n.select_one('.date'):
-    add(text(n.select_one('.title')),period(text(n.select_one('.date'))),n['href'],composer=text(n.select_one('.position')) if n.select_one('.position') else '')
+    ends=[period(text(x)) for x in n.select('.date span')]
+    if not ends or not all(ends):continue
+    add(text(n.select_one('.title')),(ends[0][0],ends[-1][1]),n['href'],composer=text(n.select_one('.position')) if n.select_one('.position') else '')
  if k=='rgb':
   for a in s.select('a.performanceLink'):
    m=re.search('back=day-(\\d{6})',(a["href"] if a else url))
@@ -100,10 +104,13 @@ def collect(k):
    dates=' '.join(v[1].split()).split(',',1)[-1].strip()
    if not re.fullmatch(r'\d{1,2} [a-zA-Z]+(?: *[-–] *\d{1,2} [a-zA-Z]+)?',dates):continue
    # A yearless range requires confirmation on the production page.
-   detail=get(a['href'])
+   if not a['href'].startswith('https://opera.org.au/productions/'):continue
+   try:detail=get(a['href'])
+   except requests.RequestException:continue
    years=set(re.findall(r'\b20\d\d\b',' '.join(text(el) for el in detail.select('main time,main .date,main .dates'))))
-   print('AU',v[0],dates,years,[x[:100] for x in detail.stripped_strings if '2027' in x][:3])
-   if len(years)==1:add(v[0],period(dates+' '+next(iter(years))),a['href'],city)
+   if years:
+    span=period(dates+' '+max(years))
+    if span and all(str(d.year) in years for d in span):add(v[0],span,a['href'],city)
  if k=='roh':
   for title in s.select('h2'):
    p=title.parent
@@ -121,32 +128,40 @@ def collect(k):
   months='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
   for t in s.find_all(string=re.compile('→.*20[23]')):
    p=t.parent
-   if 'janvier' in t:print('LIEGE',[(el.name,el.get('class'),list(el.stripped_strings)[:4]) for el in list(p.parents)[:3]][:3])
    dates=t.strip().replace('→','-')
    for i,m in enumerate(months):dates=dates.replace(m,calendar.month_abbr[i+1])
-   for block in list(p.parents)[:4]:
-    title=block.select_one('h2,h3,h4')
-    if title and len(text(block))<420:
-     add(text(title),period(dates),url)
-     break
+   block=p.find_parent(class_='item-content')
+   if not block:continue
+   v=list(block.stripped_strings)
+   if len(v)>=4 and v[0]=='Opéra':
+    add(v[2],period(dates),url,composer=v[1])
  if k=='onp':
   root='https://www.operadeparis.fr'
-  r=requests.get(root+'/sitemap.xml',headers=headers,timeout=20)
+  r=requests.get(root+'/sitemap-en.xml',headers=headers,timeout=20)
   links=re.findall('<loc>(.*?)</loc>',r.text)
   print('PARIS',r.status_code,len(links),links[:2])
   season=f'/en/season-{y%100}-{(y+1)%100}/'
   for u in [x for x in links if x.startswith(root+season+'opera/')][:22]:
-   page=get(u)
+   try:page=get(u)
+   except requests.RequestException:continue
    if page.h1:
     for t in page.find_all(string=re.compile('from .*20[23]',re.I)):
      if len(t)<78:add(text(page.h1),period(' '.join(t.split())),u)
  if k=='met':
-  for n in s.select('script[type="application/ld+json"]'):
-   for x in json.loads(n.text).get('itemListElement',[]):
-    item=x.get('item',x)
-    if 'startDate' in item and 'Metropolitan Opera House' in str(item.get('location')):
-     day=date.fromisoformat(item['startDate'][:10])
-     add(item['name'],(day,day),item.get('url',url))
+  titles=['La Bohème','Tosca','Samson Et Dalila','The Magic Flute','Maria Stuarda','Otello','Aida','Manon','Der Rosenkavalier','Parsifal']
+  previous=''
+  for p in s.select('article p,.entry-content p'):
+   line=text(p)
+   if not line.startswith('Performance Dates:'):
+    previous+=' '+line
+    continue
+   title=next((t for t in titles if '“'+t.casefold() in previous.casefold()),None)
+   previous=''
+   if not title:continue
+   match=re.search(r'([A-Za-z]+)\.? (\d+)(?:, (20\d\d))? *[-–] *(?:([A-Za-z]+)\.? )?(\d+), (20\d\d)',line)
+   if match:
+    b,a,c,e,d,f=match.groups()
+    add(title,(parse_date(a,b,c or f),parse_date(d,e or b,f)),url)
  return out
 
 def run(k):
@@ -175,6 +190,7 @@ def main():
  assert any(v==today.isoformat() for v in checked.values()),'No fresh listings'
  current.sort(key=lambda x:(x['s'],x['h'],x['t']))
  print('SUMMARY',len(current),checked)
- assert all(x['h'] in json.loads(Path('data.json').read_text())['houses'] for x in current)
+ houses=json.loads(Path('data.json').read_text())['houses']
+ assert all(x['h'] in houses for x in current)
  path.write_text(json.dumps(dict(events=current,checked=checked,links={**{k:'https://'+u for k,u in urls.items()},'oam':'https://'+urls['oa']}),ensure_ascii=False,indent=1)+'\n')
 if __name__=='__main__':main()
