@@ -273,3 +273,12 @@ html.starting:not(.atlas-ready) #intro{
   .artist-card>.zoom-photo img{max-height:55vh}
 }
 .artist-credit{margin-top:1rem;font-size:.85rem;line-height:1.45}
+
+.tbilisi-hall{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tbilisi-hall figcaption{padding:14px;font-size:.92rem}
+.tbilisi-hall strong{font-weight:500;color:var(--paper);font-size:1.05rem}
+.tbilisi-hall img{object-position:center}
+@media(max-width:820px){
+  .tbilisi-hall{grid-template-columns:1fr}
+  .tbilisi-hall img{height:auto;max-height:65vh;aspect-ratio:auto;object-fit:contain}
+}
