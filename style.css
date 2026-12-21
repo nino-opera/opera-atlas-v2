@@ -195,3 +195,23 @@ html:has(.photo-dialog[open]){overflow:hidden}
   .calendar-week{font-size:.72rem}
   .calendar-grid{gap:3px}
 }
+
+/* Fallback dimensions for older mobile WebKit. */
+@media(max-width:1390px){
+  header #nav{top:100%;right:0;left:0;max-height:75vh;max-height:75dvh;-webkit-overflow-scrolling:touch}
+  header #menu-toggle{touch-action:manipulation}
+  header #nav a{display:block;min-height:44px;touch-action:manipulation}
+}
+@media(max-width:650px){
+  .atlas-cover{min-height:480px;min-height:clamp(480px,72svh,640px)}
+  .atlas-cover>.venue-photo,.venue-photo img,.venue-photo>.zoom-photo{top:0;left:0;right:0;bottom:0}
+  .photo-caption{max-height:20vh;max-height:20dvh}
+}
+.photo-dialog.legacy-dialog[open]{position:fixed;top:3vh;left:2vw;right:2vw;margin:auto;z-index:9999;box-shadow:0 0 0 120vmax #000d}
+@supports not (aspect-ratio:16/10){
+  .venue-photo{min-height:215px}
+  .venue-photo>.zoom-photo,.venue-photo img{top:0;left:0}
+}
+@media(hover:none){
+  .tile:hover,.cta:hover,.zoom-photo:hover img,.venue-card:hover img{transform:none}
+}
