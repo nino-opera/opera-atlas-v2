@@ -282,3 +282,24 @@ html.starting:not(.atlas-ready) #intro{
   .tbilisi-hall{grid-template-columns:1fr}
   .tbilisi-hall img{height:auto;max-height:65vh;aspect-ratio:auto;object-fit:contain}
 }
+
+/* Keep the page still behind the photo viewer on older mobile browsers. */
+html.gallery-open,html.gallery-open body{overflow:hidden;overscroll-behavior:none}
+.photo-stage{touch-action:pinch-zoom}
+.photo-caption{overscroll-behavior:contain}
+@media(max-width:650px){
+  header #langs button{min-width:36px;min-height:44px}
+  .filters select,.filters input{font-size:16px}
+  .cover-controls{max-width:90vw}
+  .cover-controls button{flex-shrink:0}
+  .photo-dialog{max-width:100vw;max-height:100vh;max-height:100dvh}
+  .tile blockquote,.section .bio,.production-venue{overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+  header .brand{font-size:16px;letter-spacing:.025em}
+  header #langs button{min-width:32px;padding-inline:4px}
+}
+@media(prefers-reduced-motion:reduce){
+  .photo-enter,.cover-controls,.atlas-cover .venue-photo img{animation:none!important}
+  .zoom-photo img,.tile,.cta{transition:none!important}
+}
