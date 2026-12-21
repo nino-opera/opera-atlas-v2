@@ -1,0 +1,988 @@
+{
+ "events": [
+  {
+   "h": "met",
+   "s": "2026-09-25",
+   "e": "2027-04-29",
+   "t": "La Bohème",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "met",
+   "s": "2026-11-27",
+   "e": "2026-12-23",
+   "t": "Samson Et Dalila",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "met",
+   "s": "2026-12-06",
+   "e": "2026-12-22",
+   "t": "Maria Stuarda",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2026-12-07",
+   "e": "2027-01-05",
+   "t": "Otello",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "met",
+   "s": "2026-12-11",
+   "e": "2027-01-02",
+   "t": "The Magic Flute",
+   "c": "",
+   "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2026-12-16",
+   "e": "2027-01-09",
+   "t": "Simon Boccanegra",
+   "c": "Giuseppe Verdi",
+   "u": "https://www.teatroreal.es/en/show/simon-boccanegra",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "orw",
+   "s": "2026-12-17",
+   "e": "2026-12-31",
+   "t": "Thaïs",
+   "c": "Jules Massenet",
+   "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2026-12-17",
+   "e": "2027-01-16",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oam",
+   "s": "2026-12-22",
+   "e": "2027-01-17",
+   "t": "My Fair Lady",
+   "c": "",
+   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "reg",
+   "s": "2026-12-22",
+   "e": "2026-12-22",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "roh",
+   "s": "2026-12-22",
+   "e": "2027-01-13",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-22",
+   "e": "2026-12-22",
+   "t": "Geheimmission Zauberflöte",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-22/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-22",
+   "e": "2026-12-22",
+   "t": "Les Pêcheurs de perles",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "reg",
+   "s": "2026-12-23",
+   "e": "2026-12-23",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-23",
+   "e": "2026-12-23",
+   "t": "Geheimmission Zauberflöte",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-23/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-23",
+   "e": "2026-12-23",
+   "t": "La Damnation de Faust",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-23/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2026-12-24",
+   "e": "2027-03-21",
+   "t": "Great Opera Hits",
+   "c": "",
+   "u": "https://opera.org.au/productions/great-opera-hits-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tbs",
+   "s": "2026-12-25",
+   "e": "2026-12-25",
+   "t": "ბოჰემა",
+   "c": "ჯაკომო პუჩინი",
+   "u": "https://www.opera.ge/geo/playbillinner/331/cast",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-25",
+   "e": "2026-12-25",
+   "t": "Les Pêcheurs de perles",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tbs",
+   "s": "2026-12-26",
+   "e": "2026-12-26",
+   "t": "ბოჰემა",
+   "c": "ჯაკომო პუჩინი",
+   "u": "https://www.opera.ge/geo/playbillinner/332/cast",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-26",
+   "e": "2026-12-26",
+   "t": "Geheimmission Zauberflöte",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2026-12-26/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-26",
+   "e": "2026-12-26",
+   "t": "Swan Lake",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-26/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "reg",
+   "s": "2026-12-27",
+   "e": "2026-12-27",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tbs",
+   "s": "2026-12-27",
+   "e": "2026-12-27",
+   "t": "ბოჰემა",
+   "c": "ჯაკომო პუჩინი",
+   "u": "https://www.opera.ge/geo/playbillinner/333/cast",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-27",
+   "e": "2026-12-27",
+   "t": "La Damnation de Faust",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "reg",
+   "s": "2026-12-28",
+   "e": "2026-12-28",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-28",
+   "e": "2026-12-28",
+   "t": "Swan Lake",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-28/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "reg",
+   "s": "2026-12-29",
+   "e": "2026-12-29",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tbs",
+   "s": "2026-12-29",
+   "e": "2026-12-29",
+   "t": "ბოჰემა",
+   "c": "ჯაკომო პუჩინი",
+   "u": "https://www.opera.ge/geo/playbillinner/334/cast",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-29",
+   "e": "2026-12-29",
+   "t": "La Damnation de Faust",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "roh",
+   "s": "2026-12-30",
+   "e": "2027-02-17",
+   "t": "The Magic Flute",
+   "c": "",
+   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tbs",
+   "s": "2026-12-30",
+   "e": "2026-12-30",
+   "t": "ბოჰემა",
+   "c": "ჯაკომო პუჩინი",
+   "u": "https://www.opera.ge/geo/playbillinner/335/cast",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-30",
+   "e": "2026-12-30",
+   "t": "Swan Lake",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-30/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2026-12-31",
+   "e": "2026-12-31",
+   "t": "La Bohème on New Year's Eve",
+   "c": "",
+   "u": "https://opera.org.au/productions/la-boheme-nye/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2026-12-31",
+   "e": "2026-12-31",
+   "t": "The Opera Gala Concert NYE",
+   "c": "",
+   "u": "https://opera.org.au/productions/the-opera-gala-concert-2026/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2026-12-31",
+   "e": "2026-12-31",
+   "t": "Die Fleder­maus",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-01-02",
+   "e": "2027-03-17",
+   "t": "La Bohème",
+   "c": "",
+   "u": "https://opera.org.au/productions/la-boheme-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-01-07",
+   "e": "2027-01-10",
+   "t": "Fedora",
+   "c": "Umberto Giordano",
+   "u": "https://www.teatroreal.es/en/show/fedora",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "rgb",
+   "s": "2027-01-09",
+   "e": "2027-01-09",
+   "t": "Polnische Hochzeit",
+   "c": "",
+   "u": "https://www.staatstheater-regensburg.de/produktionen/polnische-hochzeit-2.html?ID_Vorstellung=4653&m=147&back=day-090127",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-01-13",
+   "e": "2027-03-23",
+   "t": "The Magic Flute",
+   "c": "",
+   "u": "https://opera.org.au/productions/the-magic-flute-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-01-22",
+   "e": "2027-02-07",
+   "t": "Les Pêcheurs de perles",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/les-pecheurs-de-perles.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "roh",
+   "s": "2027-01-25",
+   "e": "2027-03-19",
+   "t": "Landmarks: Unmissable Ashton",
+   "c": "",
+   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-01-29",
+   "e": "2027-03-12",
+   "t": "The Elixir of Love",
+   "c": "",
+   "u": "https://opera.org.au/productions/the-elixir-of-love-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "orw",
+   "s": "2027-01-29",
+   "e": "2027-02-06",
+   "t": "Lohengrin",
+   "c": "Richard Wagner",
+   "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "eno",
+   "s": "2027-02-03",
+   "e": "2027-03-13",
+   "t": "La traviata",
+   "c": "",
+   "u": "https://www.eno.org/events/la-traviata/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-02-03",
+   "e": "2027-02-28",
+   "t": "Don Giovanni",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/don-giovanni.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-02-05",
+   "e": "2027-02-05",
+   "t": "La Voix humaine & L’enfant et les sortilèges",
+   "c": "",
+   "u": "https://opera.org.au/productions/la-voix-lenfant-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "rgb",
+   "s": "2027-02-06",
+   "e": "2027-02-06",
+   "t": "Next to Normal",
+   "c": "",
+   "u": "https://www.staatstheater-regensburg.de/produktionen/next-to-normal.html?ID_Vorstellung=4543&m=147&back=day-060227",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "eno",
+   "s": "2027-02-12",
+   "e": "2027-02-12",
+   "t": "AbracadOpera",
+   "c": "",
+   "u": "https://www.eno.org/events/abracadopera/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "eno",
+   "s": "2027-02-13",
+   "e": "2027-02-25",
+   "t": "Breaking the Waves",
+   "c": "",
+   "u": "https://www.eno.org/events/breaking-the-waves/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-02-13",
+   "e": "2027-03-05",
+   "t": "Katia Kabanová",
+   "c": "Leoš Janáček",
+   "u": "https://www.teatroreal.es/en/show/katia-kabanova",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-02-16",
+   "e": "2027-03-07",
+   "t": "La bohème",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/la-boheme.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-03-03",
+   "e": "2027-03-16",
+   "t": "Giselle",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/giselle.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "eno",
+   "s": "2027-03-04",
+   "e": "2027-03-12",
+   "t": "Trial by Jury & The Zoo",
+   "c": "",
+   "u": "https://www.eno.org/events/trial-by-jury-the-zoo/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "orw",
+   "s": "2027-03-05",
+   "e": "2027-03-13",
+   "t": "Hubička",
+   "c": "Bedřich Smetana",
+   "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "rgb",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "t": "Kleiner Mann - was nun?",
+   "c": "",
+   "u": "https://www.staatstheater-regensburg.de/produktionen/kleiner-mann-was-nun.html?ID_Vorstellung=4744&m=147&back=day-060327",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-03-09",
+   "e": "2027-03-14",
+   "t": "Blood Wedding",
+   "c": "Manuel Busto",
+   "u": "https://www.teatroreal.es/en/show/blood-wedding",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "eno",
+   "s": "2027-03-11",
+   "e": "2027-03-11",
+   "t": "Relaxed Programme",
+   "c": "",
+   "u": "https://www.eno.org/events/relaxed-programme/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-03-16",
+   "e": "2027-03-16",
+   "t": "Visionary Dances",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/visionary-dances/2027-03-16/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-03-22",
+   "e": "2027-03-25",
+   "t": "Eucalyptus",
+   "c": "",
+   "u": "https://opera.org.au/productions/eucalyptus-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-03-30",
+   "e": "2027-04-16",
+   "t": "Anna Bolena",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/anna-bolena.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-03-30",
+   "e": "2027-03-30",
+   "t": "Visionary Dances",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/visionary-dances/2027-03-30/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-03-31",
+   "e": "2027-04-03",
+   "t": "La Gioconda",
+   "c": "Amilcare Ponchielli",
+   "u": "https://www.teatroreal.es/en/show/gioconda",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-04-07",
+   "e": "2027-04-07",
+   "t": "Manon Lescaut",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/manon-lescaut/2027-04-07/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-04-08",
+   "e": "2027-04-08",
+   "t": "La Scala Academy's Ballet School Show",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/la-scala-academy-s-ballet-school-show.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-04-09",
+   "e": "2027-04-30",
+   "t": "Norma",
+   "c": "Vincenzo Bellini",
+   "u": "https://www.teatroreal.es/en/show/norma",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "rgb",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "t": "Les Contes d'Hoffmann",
+   "c": "",
+   "u": "https://www.staatstheater-regensburg.de/produktionen/les-contes-dhoffmann.html?ID_Vorstellung=4567&m=147&back=day-100427",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "orw",
+   "s": "2027-04-11",
+   "e": "2027-04-20",
+   "t": "Roberto Devereux",
+   "c": "Gaetano Donizetti",
+   "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-04-17",
+   "e": "2027-04-30",
+   "t": "The Rake's Progress",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/the-rake-s-progress.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-04-25",
+   "e": "2027-04-25",
+   "t": "Die tote Stadt",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-tote-stadt/2027-04-25/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-04-29",
+   "e": "2027-05-04",
+   "t": "He who loves beauty",
+   "c": "Benjamin Britten, Henry Purcell, John Dowland",
+   "u": "https://www.teatroreal.es/en/show/he-who-loves-beauty",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-04-30",
+   "e": "2027-04-30",
+   "t": "Carmen",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/carmen/2027-04-30/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-05-04",
+   "e": "2027-05-22",
+   "t": "Macbeth",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/macbeth.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-05-04",
+   "e": "2027-05-04",
+   "t": "Carmen",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/carmen/2027-05-04/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oam",
+   "s": "2027-05-05",
+   "e": "2027-05-27",
+   "t": "Turandot",
+   "c": "",
+   "u": "https://opera.org.au/productions/turandot-melbourne/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-05-05",
+   "e": "2027-05-05",
+   "t": "Die tote Stadt",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-tote-stadt/2027-05-05/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-05-07",
+   "e": "2027-05-09",
+   "t": "Gala Fracci",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/gala-fracci.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oam",
+   "s": "2027-05-13",
+   "e": "2027-05-28",
+   "t": "The Magic Flute",
+   "c": "",
+   "u": "https://opera.org.au/productions/the-magic-flute-melbourne/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "orw",
+   "s": "2027-05-15",
+   "e": "2027-05-25",
+   "t": "Capriccio",
+   "c": "Richard Strauss",
+   "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-05-16",
+   "e": "2027-05-16",
+   "t": "Die Meistersinger von Nürnberg",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-meistersinger-von-nuernberg/2027-05-16/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-05-18",
+   "e": "2027-06-07",
+   "t": "Tannhäuser",
+   "c": "Richard Wagner",
+   "u": "https://www.teatroreal.es/en/show/tannhauser",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oam",
+   "s": "2027-05-21",
+   "e": "2027-05-29",
+   "t": "The Drover's Wife",
+   "c": "",
+   "u": "https://opera.org.au/productions/the-drovers-wife-melbourne/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-05-23",
+   "e": "2027-06-14",
+   "t": "Don Quichotte",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/don-quichotte.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-05-27",
+   "e": "2027-06-08",
+   "t": "Dawson / Morau Double Bill",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/dawson-morau-double-bill.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "rgb",
+   "s": "2027-05-29",
+   "e": "2027-05-29",
+   "t": "Lempicka (EEA)",
+   "c": "",
+   "u": "https://www.staatstheater-regensburg.de/produktionen/lempicka.html?ID_Vorstellung=4588&m=147&back=day-290527",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-06-01",
+   "e": "2027-06-01",
+   "t": "Arabella",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/arabella/2027-06-01/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-06-13",
+   "e": "2027-06-13",
+   "t": "Woolf Works",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/woolf-works/2027-06-13/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-06-15",
+   "e": "2027-07-01",
+   "t": "I puritani",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/i-puritani.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-06-15",
+   "e": "2027-06-15",
+   "t": "I Capuleti e i Montecchi",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/i-capuleti-e-i-montecchi/2027-06-15/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "orw",
+   "s": "2027-06-18",
+   "e": "2027-06-29",
+   "t": "Turandot",
+   "c": "Giacomo Puccini",
+   "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "wso",
+   "s": "2027-06-18",
+   "e": "2027-06-18",
+   "t": "Andrea Chénier",
+   "c": "",
+   "u": "https://www.wiener-staatsoper.at/en/calendar/detail/andrea-chenier/2027-06-18/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "rgb",
+   "s": "2027-06-26",
+   "e": "2027-06-26",
+   "t": "Powder Her Face",
+   "c": "",
+   "u": "https://www.staatstheater-regensburg.de/produktionen/powder-her-face.html?ID_Vorstellung=4607&m=147&back=day-260627",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-06-26",
+   "e": "2027-07-13",
+   "t": "Nixon in China",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/nixon-in-china.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-07-01",
+   "e": "2027-08-07",
+   "t": "The Pirates of Penzance",
+   "c": "",
+   "u": "https://opera.org.au/productions/the-pirates-of-penzance-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "tre",
+   "s": "2027-07-03",
+   "e": "2027-07-21",
+   "t": "Il barbiere di Siviglia",
+   "c": "Gioachino Rossini",
+   "u": "https://www.teatroreal.es/en/show/il-barbiere-di-siviglia",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-07-08",
+   "e": "2027-07-16",
+   "t": "A Midsummer Night's Dream",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/a-midsummer-night-s-dream.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-07-10",
+   "e": "2027-08-04",
+   "t": "Faust",
+   "c": "",
+   "u": "https://opera.org.au/productions/faust-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-07-23",
+   "e": "2027-08-07",
+   "t": "A Masked Ball",
+   "c": "",
+   "u": "https://opera.org.au/productions/a-masked-ball-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oa",
+   "s": "2027-08-27",
+   "e": "2027-10-24",
+   "t": "Les Misérables",
+   "c": "",
+   "u": "https://opera.org.au/productions/les-miserables-sydney/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-09-11",
+   "e": "2027-09-26",
+   "t": "Leonora",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/leonora.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-09-20",
+   "e": "2027-09-30",
+   "t": "Homage to Béjart",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/homage-to-bejart.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-10-02",
+   "e": "2027-10-29",
+   "t": "Il barbiere di Siviglia",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/il-barbiere-di-siviglia.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-10-26",
+   "e": "2027-11-16",
+   "t": "Dido and Æneas",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/dido-and-aeneas.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oam",
+   "s": "2027-11-05",
+   "e": "2027-11-14",
+   "t": "Tannhäuser",
+   "c": "",
+   "u": "https://opera.org.au/productions/tannhauser-melbourne/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "sca",
+   "s": "2027-11-05",
+   "e": "2027-11-24",
+   "t": "Paquita",
+   "c": "",
+   "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/paquita.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "oam",
+   "s": "2027-11-13",
+   "e": "2027-11-13",
+   "t": "Beethoven Symphony No.9",
+   "c": "",
+   "u": "https://opera.org.au/productions/beethoven-symphony-no-9-melbourne/",
+   "seen": "2026-12-22"
+  }
+ ],
+ "checked": {
+  "met": "2026-12-22",
+  "roh": "2026-12-22",
+  "eno": "2026-12-22",
+  "wso": "2026-12-22",
+  "sca": "2026-12-22",
+  "reg": "2026-12-22",
+  "tbs": "2026-12-22",
+  "rgb": "2026-12-22",
+  "tre": "2026-12-22",
+  "orw": "2026-12-22",
+  "oam": "2026-12-22",
+  "oa": "2026-12-22"
+ },
+ "links": {
+  "met": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+  "car": "https://www.carnegiehall.org/Calendar",
+  "roh": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+  "eno": "https://www.eno.org/whats-on/",
+  "wso": "https://www.wiener-staatsoper.at/en/calendar/",
+  "sca": "https://www.teatroallascala.org/en/season/2026-2027.html",
+  "reg": "https://www.teatroregio.torino.it/en",
+  "tbs": "https://www.opera.ge/geo/playbill",
+  "rgb": "https://www.staatstheater-regensburg.de/premieren/tanz-schauspiel-musiktheater-junges-theater-konzert.html",
+  "onp": "https://www.operadeparis.fr/en/programme/season-26-27/shows-opera",
+  "tre": "https://www.teatroreal.es/en/temporada/proxima-temporada/opera",
+  "orw": "https://www.operaliege.be/programmation-2026-2027/",
+  "oa": "https://opera.org.au/whats-on/",
+  "oam": "https://opera.org.au/whats-on/"
+ }
+}
