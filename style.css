@@ -233,3 +233,22 @@ html:not(.atlas-ready) header{justify-content:center}
 #lite time{color:#eee4d8}
 footer a{letter-spacing:normal;font-size:15px}
 @media(max-width:510px){footer span{float:none;display:block;margin-top:8px}}
+
+/* The full site and native catalogue have separate initial states. */
+#intro,html.starting #lite{display:none}
+html.starting:not(.atlas-ready) #intro{
+  display:grid;justify-items:center;align-content:center;gap:18px;min-height:68vh;
+  background:radial-gradient(ellipse at center,#421d2d,#100e12 75%);
+}
+#intro span{font:clamp(24px,5vw,56px) Georgia,serif;letter-spacing:.15em}
+#intro i,#intro small{color:var(--gold)}
+#intro span:after{content:"";display:block;height:1px;background:var(--gold);margin-top:20px}
+@media(prefers-reduced-motion:no-preference){
+  #intro span:after{animation:intro-rule 1.2s ease-in-out infinite alternate}
+  @keyframes intro-rule{from{transform:scaleX(.25);opacity:.5}to{transform:scaleX(1);opacity:1}}
+}
+.stats a{display:block;text-decoration:none;color:var(--paper);padding:6px 0}
+.stats a span{color:var(--gold);display:inline-block;transition:transform .2s}
+.stats a:is(:hover,:focus-visible){color:var(--gold)}
+.stats a:is(:hover,:focus-visible) span{transform:translate(2px,-2px)}
+@media(max-width:400px){.atlas-stats .stats>div{font-size:14px;padding-inline:0}}
