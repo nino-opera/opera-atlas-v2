@@ -27,7 +27,6 @@ def parse_date(day,month,year):
  return date(int(year)%100+2000,list(calendar.month_abbr).index(month.title()[:3]),int(day))
 
 def period(raw):
- raw=re.sub(r'([a-zA-Z]{3,9}) (20[0-9]{2}) [Tt]o ',r'\1 \2 to ',raw)
  raw=re.sub(r',\s*',' ',raw)
  m=re.search(r'(?:(\d{1,2})(?: +([a-zA-Z]{3,9}))?(?: +(20\d\d))? *(?:to|[-–—]) *)?(\d{1,2}) +([a-zA-Z]{3,9}) +(20\d\d|\d\d)\b',raw,re.I)
  if not m:return None
@@ -145,10 +144,9 @@ def collect(k):
   root='https://www.operadeparis.fr'
   r=requests.get(root+'/sitemap-en.xml',headers=headers,timeout=20)
   links=re.findall('<loc>(.*?)</loc>',r.text)
-  print('PARIS',r.status_code,len(links),links[:2])
+  r.raise_for_status()
   season=f'/en/season-{y%100}-{(y+1)%100}/'
   choices=[x for x in links if x.startswith(root+season+'opera/')]
-  print('OPERA LINKS',len(choices),choices[:2],[x for x in links if '/opera/' in x][:2])
   if not choices and y==2026:
    choices=[root+season+'opera/'+name for name in ('don-giovanni','idomeneo','lelisir-damore','turandot')]
   for u in choices[:25]:
@@ -157,7 +155,6 @@ def collect(k):
    if not page.title:continue
    title=text(page.title).split(' - ')[0].strip()
    dates=[' '.join(t.split()) for t in page.stripped_strings if len(t)<85 and re.search(r'from .*20[23]',t,re.I)]
-   if u==choices[0]:print('PARIS PAGE',title,dates[:2])
    for t in dates[:1]:add(title,period(t),u)
  if k=='met':
   titles=['La Bohème','Tosca','Samson Et Dalila','The Magic Flute','Maria Stuarda','Otello','Aida','Manon','Der Rosenkavalier','Parsifal']
@@ -185,21 +182,33 @@ def run(k):
   print('SKIP',k,str(e)[:180])
   return []
 
+def cancelled(item):
+ return re.search(r'\b(cancelled|canceled|postponed|annulé|abgesagt|annullato|გაუქმებული)\b',item['t'],re.I)
+
 def main():
  path=Path('programme.json')
  old=json.loads(path.read_text()) if path.exists() else {'events':[],'checked':{}}
- current=[x for x in old['events'] if x['e']>=today.isoformat()]
+ current=[x for x in old['events'] if not cancelled(x) and x['e']>=(today-timedelta(days=90)).isoformat()]
+ refreshed=set()
  checked=old['checked']
  with cf.ThreadPoolExecutor(5) as pool:
   for batch in pool.map(run,urls):
    for x in batch:
+    if cancelled(x):
+     name=norm(re.sub(r'(?i)^(cancelled|canceled|postponed) +','',x['t']))
+     current=[a for a in current if (a['h'],a['s'],norm(a['t']))!=(x['h'],x['s'],name)]
+     continue
+    refreshed.add(x['h'])
     checked[x['h']]=today.isoformat()
     x['seen']=today.isoformat()
     # A run may be rescheduled, but distinct single performances must be kept.
     current=[a for a in current if not (a['h']==x['h'] and norm(a['t'])==norm(x['t']) and
        (a['s']==x['s'] or (a['u']==x['u'] and a['s']!=a['e'] and x['s']!=x['e'])))]
     current.append(x)
- assert any(v==today.isoformat() for v in checked.values()),'No fresh listings'
+ assert refreshed,'No fresh listings'
+ # Allow incomplete responses, but do not advertise a missing date indefinitely.
+ current=[x for x in current if x['h'] not in refreshed or x['e']<today.isoformat() or
+          x['seen']>=(today-timedelta(days=3)).isoformat()]
  current.sort(key=lambda x:(x['s'],x['h'],x['t']))
  print('SUMMARY',len(current),checked)
  houses=json.loads(Path('data.json').read_text())['houses']
