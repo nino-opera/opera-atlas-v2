@@ -26,7 +26,7 @@ const grid=a=>'<div class="grid">'+a.join('')+'</div>';
 const house=h=>(d.houses[h]||{}).n||h||'';
 const mapCoords={ny:[40.77,-73.98],ldn:[51.51,-0.12],vie:[48.20,16.37],mil:[45.47,9.19],tur:[45.07,7.69],tbs:[41.70,44.80],reg:[49.02,12.10],par:[48.87,2.33],mad:[40.42,-3.71],lge:[50.64,5.57],syd:[-33.86,151.21],mel:[-37.82,144.97]};
 const mapLabel=()=>({ka:'მსოფლიო რუკა',en:'World map',it:'Mappa mondiale'}[lang]);
-function worldMap(){return section(mapLabel(),'<div id="opera-map" aria-label="'+E(mapLabel())+'"></div><div class="map-venues">'+Object.entries(d.houses).map(([k,h])=>'<a href="#house/'+E(k)+'">'+E(h.n)+'</a>').join('')+'</div>')}
+function worldMap(){return section(mapLabel(),'<div id="opera-map" aria-label="'+E(mapLabel())+'"></div><div class="map-venues">'+Object.entries(d.houses).map(([k,h])=>'<a href="theatre-'+E(k)+'.html">'+E(h.n)+'</a>').join('')+'</div>')}
 let activeMap;
 let mapLoading=false;
 function requestMap(){
@@ -48,7 +48,7 @@ function requestMap(){
   };
   document.head.appendChild(script);
 }
-function initMap(){if(activeMap){activeMap.remove();activeMap=null}if(!window.L||!document.getElementById('opera-map'))return;const leaflet=window.L;activeMap=leaflet.map('opera-map',{scrollWheelZoom:false}).setView([28,20],2);leaflet.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(activeMap);Object.entries(mapCoords).forEach(([city,coords])=>{const venues=Object.entries(d.houses).filter(([k,h])=>h.c===city);if(!venues.length)return;leaflet.marker(coords).addTo(activeMap).bindPopup('<strong>'+E(L(d.cities[city]))+'</strong><div class="map-popup">'+venues.map(([k,h])=>'<a href="#house/'+E(k)+'">'+E(h.n)+'</a>').join('')+'</div>')})}
+function initMap(){if(activeMap){activeMap.remove();activeMap=null}if(!window.L||!document.getElementById('opera-map'))return;const leaflet=window.L;activeMap=leaflet.map('opera-map',{scrollWheelZoom:false}).setView([28,20],2);leaflet.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(activeMap);Object.entries(mapCoords).forEach(([city,coords])=>{const venues=Object.entries(d.houses).filter(([k,h])=>h.c===city);if(!venues.length)return;leaflet.marker(coords).addTo(activeMap).bindPopup('<strong>'+E(L(d.cities[city]))+'</strong><div class="map-popup">'+venues.map(([k,h])=>'<a href="theatre-'+E(k)+'.html">'+E(h.n)+'</a>').join('')+'</div>')})}
 const calendarLabel=()=>({ka:'კალენდარი',en:'Calendar',it:'Calendario'}[lang]);
 let calMonth=new Date();calMonth.setDate(1);let calVenue='',calComposer='',calDay='';
 const isoDay=(y,m,n)=>[y,String(m+1).padStart(2,'0'),String(n).padStart(2,'0')].join('-');
@@ -72,8 +72,8 @@ const programText=()=>({
   it:['Oggi','Azzera filtri','Tutti i compositori','Mese precedente','Mese successivo','Vedi nel calendario','Produzioni','Data']
 })[lang];
 function production(x,calendar=false){
-  const theatre='<a class="production-venue" href="#house/'+E(x.h)+'">'+E(house(x.h))+'</a>';
-  const when=calendar?'':'<a href="#calendar" data-run="'+E(x.id)+'">'+programText()[5]+' →</a>';
+  const theatre='<a class="production-venue" href="theatre-'+E(x.h)+'.html">'+E(house(x.h))+'</a>';
+  const when=calendar?'':'<a href="calendar.html" data-run="'+E(x.id)+'">'+programText()[5]+' →</a>';
   return '<article class="tile production"><small>'+E(formatRun(x))+'</small><h3>'+E(x.t)+'</h3>'+
     '<div>'+theatre+(x.c?' · '+E(x.c):'')+'</div><p>'+E(L(x.n))+'</p><div class="production-links">'+when+link(x.u)+'</div></article>';
 }
@@ -176,7 +176,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('click',e=>{if(menu&&!menu.contains(e.target))setMenu(false)});
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))setMenu(false)});
 
-function home(){const today=localDay(),up=d.events.filter(x=>(x.e||x.s)>=today).sort((a,b)=>a.s.localeCompare(b.s)).slice(0,6);return '<section class="atlas-cover">'+operaFacade()+ '<div class="venue-photo"></div>'+'<div class="atlas-cover-copy"><div class="eyebrow">Opera Atlas</div><h1>'+E(T(7))+'</h1><p>'+E(T(8))+'</p><a class="cta" href="#houses">'+E(T(2))+' →</a> <a class="cta" href="#events">'+E(T(3))+' →</a></div></section><section class="section atlas-stats"><div class="stats">'+[[Object.keys(d.houses).length,T(9)],[Object.keys(d.cities).length,T(10)],[d.events.length,T(11)],[s.singers.length,T(4)]].map(([n,t],i)=>'<div><a href="#'+['houses','map','events','singers'][i]+'"><strong>'+n+'</strong>'+E(t)+' <span aria-hidden="true">↗</span></a></div>').join('')+'</div></section>'+section(T(20),grid(up.map(x=>production(x))))+section(T(2),grid(['sca','met','tbs'].map(k=>'<article class="tile venue-card">'+venuePhoto(k)+'<h3><a href="#house/'+k+'">'+E(d.houses[k].n)+'</a></h3></article>')))+section(T(5),grid(d.news.slice(0,3).map(x=>tile(house(x.h),L(x.t),x.d,x.u))))}
+function home(){const today=localDay(),up=d.events.filter(x=>(x.e||x.s)>=today).sort((a,b)=>a.s.localeCompare(b.s)).slice(0,6);return '<section class="atlas-cover">'+operaFacade()+ '<div class="venue-photo"></div>'+'<div class="atlas-cover-copy"><div class="eyebrow">Opera Atlas</div><h1>'+E(T(7))+'</h1><p>'+E(T(8))+'</p><a class="cta" href="houses.html">'+E(T(2))+' →</a> <a class="cta" href="events.html">'+E(T(3))+' →</a></div></section><section class="section atlas-stats"><div class="stats">'+[[Object.keys(d.houses).length,T(9)],[Object.keys(d.cities).length,T(10)],[d.events.length,T(11)],[s.singers.length,T(4)]].map(([n,t],i)=>'<div><a href="'+pathFor(['houses','map','events','singers'][i])+'"><strong>'+n+'</strong>'+E(t)+' <span aria-hidden="true">↗</span></a></div>').join('')+'</div></section>'+section(T(20),grid(up.map(x=>production(x))))+section(T(2),grid(['sca','met','tbs'].map(k=>'<article class="tile venue-card">'+venuePhoto(k)+'<h3><a href="theatre-'+k+'.html">'+E(d.houses[k].n)+'</a></h3></article>')))+section(T(5),grid(d.news.slice(0,3).map(x=>tile(house(x.h),L(x.t),x.d,x.u))))}
 function zoomPic(u,a,full=u){
   if(!img(u))return pic(u,a);
   return '<button type="button" class="zoom-photo" aria-label="'+E(a)+'" data-zoom="'+(img(full)||img(u))+'">'+pic(u,a)+'<span aria-hidden="true">＋</span></button>';
@@ -287,7 +287,7 @@ function artistList(fields){
 function artistCard(x){
   return '<article class="tile artist-card">'+zoomPic((x.img||{}).src,L(x.name))+
     '<div class="artist-info"><small>'+E(voiceName(x.voice))+' · '+E(L(x.country))+'</small>'+
-    '<h3><a href="#singer/'+E(x.id)+'">'+E(L(x.name))+' <span aria-hidden="true">↗</span></a></h3>'+
+    '<h3><a href="'+pathFor('singer/'+E(x.id))+'">'+E(L(x.name))+' <span aria-hidden="true">↗</span></a></h3>'+
     '<p>'+E(L(x.blurb))+'</p><div class="artist-credit">'+link((x.img||{}).file,(x.img||{}).author||T(14))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'</div></div></article>';
 }
 function artistNav(x){
@@ -296,12 +296,12 @@ function artistNav(x){
   let list=artistList(fields);
   if(!list.includes(x))list=s.singers;
   const i=list.indexOf(x);
-  const back='<a href="#singers">← '+E(T(4))+'</a>';
+  const back='<a href="singers.html">← '+E(T(4))+'</a>';
   if(list.length<2)return back;
   const adjacent=step=>{
     const artist=list[(i+step+list.length)%list.length];
     const label=step<0?L({ka:'წინა',en:'Previous',it:'Precedente'}):L({ka:'შემდეგი',en:'Next',it:'Successivo'});
-    return '<a href="#singer/'+E(artist.id)+'" aria-label="'+label+' · '+E(L(artist.name))+'">'+(step<0?'‹ ':'')+label+(step>0?' ›':'')+'</a>';
+    return '<a href="'+pathFor('singer/'+E(artist.id))+'" aria-label="'+label+' · '+E(L(artist.name))+'">'+(step<0?'‹ ':'')+label+(step>0?' ›':'')+'</a>';
   };
   return '<div class="artist-nav">'+back+'<div>'+adjacent(-1)+'<span>'+(i+1)+' / '+list.length+'</span>'+adjacent(1)+'</div></div>';
 }
@@ -355,7 +355,7 @@ function bindCover(){
       if(oldImage)setTimeout(()=>oldImage.remove(),1250);
       cover.classList.add('has-photo');
       index=target;
-      caption.href='#house/'+key;
+      caption.href=pathFor('house/'+key);
       caption.textContent=String(index+1).padStart(2,'0')+'  /  04   ·   '+names[key];
       let credit=stage.querySelector('a');
       if(!credit){
@@ -439,21 +439,21 @@ function loadVenuePhotos(single){
     trySource();
   });
 }
-function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=(document.querySelector('#venue')||{}).value||'',items=[];const match=x=>JSON.stringify(x).toLocaleLowerCase().includes(q);if(route==='houses')items=Object.entries(d.houses).filter(([k,x])=>match([x,d.cities[x.c]])).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="#house/'+E(k)+'">'+E(x.n)+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="#house/'+E(k)+'">'+E(T(3))+' →</a></article>');if(route==='events')items=eventMatches().map(x=>production(x));if(route==='singers'){
+function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=(document.querySelector('#venue')||{}).value||'',items=[];const match=x=>JSON.stringify(x).toLocaleLowerCase().includes(q);if(route==='houses')items=Object.entries(d.houses).filter(([k,x])=>match([x,d.cities[x.c]])).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="theatre-'+E(k)+'.html">'+E(x.n)+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="theatre-'+E(k)+'.html">'+E(T(3))+' →</a></article>');if(route==='events')items=eventMatches().map(x=>production(x));if(route==='singers'){
     items=artistList({query:q,voice:document.getElementById('voice').value,era:document.getElementById('era').value}).map(artistCard);
   }
   const title=route==='events'?programText()[6]:route==='houses'?T(2):T(4);
   document.querySelector('#results').innerHTML='<p role="status">'+E(title)+' · '+items.length+'</p>'+(items.length?grid(items):E(T(23)));if(route==='houses')loadVenuePhotos()}
 const artistCareer={"cecilia-bartoli":{"ka":"როსინისა და ბაროკოს მუსიკის ინტერპრეტაციები","en":"Rossini and Baroque interpretations","it":"Interpretazioni di Rossini e del Barocco","roles":"La Cenerentola · Il barbiere di Siviglia"},"maria-callas":{"ka":"ბელკანტოს აღორძინება და დრამატული ინტერპრეტაცია","en":"Bel canto revival and dramatic interpretation","it":"Riscoperta del belcanto e interpretazione drammatica","roles":"Norma · Tosca · La traviata"},"luciano-pavarotti":{"ka":"იტალიური საოპერო ტრადიცია და საერთაშორისო საკონცერტო კარიერა","en":"Italian operatic tradition and international concert career","it":"Tradizione operistica italiana e carriera concertistica internazionale","roles":"La bohème · Turandot · Rigoletto"},"nino-surguladze":{"ka":"საერთაშორისო მეცოსოპრანოს კარიერა","en":"International mezzo-soprano career","it":"Carriera internazionale di mezzosoprano","roles":"Carmen · Aida · Rigoletto"},"enrico-caruso":{"ka":"ადრეული ხმისჩანაწერების პიონერი და მეტროპოლიტენ ოპერის ვარსკვლავი","en":"Pioneer of early recordings and Metropolitan Opera star","it":"Pioniere delle incisioni sonore e star del Metropolitan","roles":"Pagliacci · La bohème"},"beniamino-gigli":{"ka":"ლირიკული ტენორის იტალიური ტრადიცია","en":"Italian lyric tenor tradition","it":"Tradizione italiana del tenore lirico","roles":"L'elisir d'amore · La bohème"},"aureliano-pertile":{"ka":"ტოსკანინის ეპოქის გამორჩეული იტალიელი ტენორი","en":"Distinguished Italian tenor of the Toscanini era","it":"Insigne tenore italiano dell'epoca di Toscanini","roles":"Aida · Il trovatore"},"joan-sutherland":{"ka":"კოლორატურული ვირტუოზობა და ბელკანტო","en":"Coloratura virtuosity and bel canto","it":"Virtuosismo di coloratura e belcanto","roles":"Lucia di Lammermoor · Norma"},"franco-corelli":{"ka":"დრამატული ტენორის ძლიერი ვოკალური სტილი","en":"Powerful dramatic tenor style","it":"Potente stile di tenore drammatico","roles":"Turandot · Tosca"},"renata-scotto":{"ka":"იტალიური ოპერის ვოკალური და თეატრალური ინტერპრეტაცია","en":"Vocal and theatrical interpretation of Italian opera","it":"Interpretazione vocale e teatrale dell'opera italiana","roles":"Madama Butterfly · La traviata"},"nicolai-ghiaurov":{"ka":"ბასის იტალიური და რუსული რეპერტუარი","en":"Italian and Russian bass repertoire","it":"Repertorio italiano e russo per basso","roles":"Boris Godunov · Don Carlo"},"dmitri-hvorostovsky":{"ka":"ვერდის ბარიტონული პარტიები და რუსული კამერული მუსიკა","en":"Verdi baritone roles and Russian chamber music","it":"Ruoli verdiani per baritono e musica da camera russa","roles":"Eugene Onegin · Il trovatore"},"tito-gobbi":{"ka":"ბარიტონის დრამატული და სამსახიობო ოსტატობა","en":"Dramatic and theatrical mastery of baritone roles","it":"Maestria drammatica e teatrale nei ruoli baritonali","roles":"Tosca · Rigoletto"},"montserrat-caballe":{"ka":"ბელკანტო და დახვეწილი პიანისიმო","en":"Bel canto and refined pianissimo","it":"Belcanto e raffinato pianissimo","roles":"Norma · Lucrezia Borgia"},"tsisana-tatishvili":{"ka":"ქართული დრამატული სოპრანოს ტრადიცია","en":"Georgian dramatic soprano tradition","it":"Tradizione georgiana del soprano drammatico","roles":"Aida · Tosca"},"david-gamrekeli":{"ka":"ქართული ბარიტონული სკოლის წარმომადგენელი","en":"Representative of the Georgian baritone school","it":"Esponente della scuola baritonale georgiana","roles":""},"vano-sarajishvili":{"ka":"ქართული პროფესიული ვოკალური ხელოვნების ერთ-ერთი ფუძემდებელი","en":"One of the founders of Georgian professional vocal art","it":"Uno dei fondatori dell'arte vocale professionale georgiana","roles":""},"lado-ataneli":{"ka":"ვერდის ბარიტონული რეპერტუარი და საერთაშორისო კარიერა","en":"Verdi baritone repertoire and international career","it":"Repertorio verdiano per baritono e carriera internazionale","roles":"Rigoletto · Macbeth"},"paata-burchuladze":{"ka":"საერთაშორისო საოპერო ბასის კარიერა","en":"International operatic bass career","it":"Carriera internazionale di basso operistico","roles":"Boris Godunov · Don Carlo"},"george-gagnidze":{"ka":"დრამატული ბარიტონის საერთაშორისო კარიერა","en":"International dramatic baritone career","it":"Carriera internazionale di baritono drammatico","roles":"Rigoletto · Tosca"}};
 function artistExtra(x){const a=artistCareer[x.id];if(!a)return '';return '<h3>'+E(T(17))+'</h3><p>'+E(L(a))+'</p>'+(a.roles?'<h3>'+E(T(21))+'</h3><p>'+E(a.roles)+'</p>':'')+'<p>'+link('https://en.wikipedia.org/wiki/Special:Search?search='+encodeURIComponent(x.name.en),T(14))+'</p>'}
-function singerPage(x){return section(L(x.name),artistNav(x)+'<div class="artist-detail">'+zoomPic((x.img||{}).src,L(x.name))+'<div><p class="eyebrow">'+E(L(x.country))+' · '+E(voiceName(x.voice))+'</p><h2>'+E(L(x.name))+'</h2><p>'+E([x.born,x.died].filter(Boolean).join(' – '))+'</p><p class="bio">'+E(L(x.blurb))+'</p>'+artistExtra(x)+link((x.img||{}).file,(x.img||{}).author||T(14))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'<p>'+link('https://www.youtube.com/results?search_query='+encodeURIComponent(L(x.name)+' opera'),T(18))+'</p>'+(x.id==='nino-surguladze'?'<a class="cta" href="#nino">'+E(T(15))+'</a>':'')+'</div></div>')}
+function singerPage(x){return section(L(x.name),artistNav(x)+'<div class="artist-detail">'+zoomPic((x.img||{}).src,L(x.name))+'<div><p class="eyebrow">'+E(L(x.country))+' · '+E(voiceName(x.voice))+'</p><h2>'+E(L(x.name))+'</h2><p>'+E([x.born,x.died].filter(Boolean).join(' – '))+'</p><p class="bio">'+E(L(x.blurb))+'</p>'+artistExtra(x)+link((x.img||{}).file,(x.img||{}).author||T(14))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'<p>'+link('https://www.youtube.com/results?search_query='+encodeURIComponent(L(x.name)+' opera'),T(18))+'</p>'+(x.id==='nino-surguladze'?'<a class="cta" href="nino-surguladze.html">'+E(T(15))+'</a>':'')+'</div></div>')}
 const interiorNames={met:'Metropolitan Opera House Lincoln Center auditorium',car:'Carnegie Hall auditorium',roh:'Royal Opera House Covent Garden auditorium',eno:'London Coliseum auditorium',wso:'Vienna State Opera auditorium',sca:'La Scala auditorium',reg:'Teatro Regio Torino interior',tbs:'Tbilisi Opera Ballet Theatre interior',rgb:'Theater Regensburg auditorium',onp:'Palais Garnier auditorium',tre:'Teatro Real Madrid auditorium',orw:'Opera Royal Wallonie auditorium',oa:'Sydney Opera House Joan Sutherland Theatre interior',oam:'Arts Centre Melbourne State Theatre auditorium'};
 const interiorLabel=()=>({ka:'თეატრის ინტერიერი',en:'Theatre interiors',it:'Interni del teatro'}[lang]);
 function interiorPanel(k){return '<h2>'+E(interiorLabel())+'</h2><div class="interior-grid" data-interior="'+E(k)+'"></div><p>'+link('https://commons.wikimedia.org/w/index.php?search='+encodeURIComponent(interiorNames[k])+'&title=Special:MediaSearch&type=image','Wikimedia Commons')+'</p>'}
 const interiorCache=new Map();
 function loadInteriors(){document.querySelectorAll('[data-interior]').forEach(el=>{const k=el.dataset.interior;if(!interiorNames[k])return;if(!interiorCache.has(k)){const p=new URLSearchParams({action:'query',generator:'search',gsrsearch:interiorNames[k],gsrnamespace:'6',gsrlimit:'8',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'700',format:'json',origin:'*'});interiorCache.set(k,fetch('https://commons.wikimedia.org/w/api.php?'+p).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>Object.values((j.query||{}).pages||{})).catch(()=>[]))}interiorCache.get(k).then(pages=>{if(!el.isConnected)return;const photos=pages.filter(p=>((p.imageinfo||[])[0]||{}).thumburl&&/\.(jpg|jpeg|png|webp)$/i.test(p.title)).slice(0,6);el.innerHTML=photos.map(p=>{const i=p.imageinfo[0],license=((i.extmetadata||{}).LicenseShortName||{}).value||'',name=p.title.replace(/^File:/,'');return '<figure class="interior-card">'+zoomPic(i.thumburl,name,i.url)+'<figcaption>'+E(name)+' · '+E(license)+' · '+link(i.descriptionurl,T(14))+'</figcaption></figure>'}).join('')||'<p>'+E(T(23))+'</p>'})})}
 const venueHistory={"met":{"ka":"მეტროპოლიტენ ოპერა 1883 წელს დაარსდა. ლინკოლნ-ცენტრის ამჟამინდელი თეატრი 1966 წელს გაიხსნა.","en":"The Metropolitan Opera was founded in 1883. Its present Lincoln Center theatre opened in 1966.","it":"Il Metropolitan Opera fu fondato nel 1883. L'attuale teatro del Lincoln Center aprì nel 1966."},"car":{"ka":"კარნეგი ჰოლი 1891 წელს გაიხსნა და ნიუ-იორკის ისტორიული საკონცერტო დარბაზია.","en":"Carnegie Hall opened in 1891 and is a historic New York concert venue.","it":"Carnegie Hall, inaugurata nel 1891, è una storica sala da concerto di New York."},"roh":{"ka":"კოვენტ-გარდენის ამჟამინდელი თეატრი 1858 წელს გაიხსნა. იგი სამეფო ოპერისა და სამეფო ბალეტის სახლია.","en":"The present Covent Garden theatre opened in 1858 and is home to the Royal Opera and Royal Ballet.","it":"L'attuale teatro di Covent Garden aprì nel 1858 ed è sede della Royal Opera e del Royal Ballet."},"eno":{"ka":"ლონდონის კოლიზეუმი 1904 წელს გაიხსნა და ინგლისის ეროვნული ოპერის მთავარი სცენაა.","en":"The London Coliseum opened in 1904 and is the principal home of English National Opera.","it":"Il London Coliseum aprì nel 1904 ed è la sede principale dell'English National Opera."},"wso":{"ka":"ვენის სახელმწიფო ოპერა 1869 წელს მოცარტის „დონ ჯოვანის“ წარმოდგენით გაიხსნა. ომის შემდეგ აღდგენილი თეატრი 1955 წელს გაიხსნა.","en":"Vienna State Opera opened in 1869 with Mozart's Don Giovanni and reopened after wartime reconstruction in 1955.","it":"L'Opera di Stato di Vienna aprì nel 1869 con il Don Giovanni di Mozart e riaprì nel 1955 dopo la ricostruzione postbellica."},"sca":{"ka":"ლა სკალა 1778 წელს გაიხსნა. მისი ისტორია მჭიდროდ უკავშირდება იტალიურ ოპერასა და ჯუზეპე ვერდის შემოქმედებას.","en":"La Scala opened in 1778. Its history is closely associated with Italian opera and Giuseppe Verdi.","it":"La Scala fu inaugurata nel 1778. La sua storia è strettamente legata all'opera italiana e a Giuseppe Verdi."},"reg":{"ka":"ტურინის ისტორიული სამეფო თეატრი 1740 წელს გაიხსნა. ხანძრის შემდეგ ახალი შენობა 1973 წელს ამოქმედდა.","en":"Turin's historic royal theatre opened in 1740. Following a fire, the new building opened in 1973.","it":"Lo storico Teatro Regio di Torino aprì nel 1740. Dopo un incendio, il nuovo edificio fu inaugurato nel 1973."},"tbs":{"ka":"თბილისის საოპერო თეატრის ისტორია 1851 წლიდან იწყება. დღევანდელი შენობა 1896 წელს გაიხსნა და ქართული საოპერო კულტურის ცენტრია.","en":"Tbilisi's opera history dates to 1851. The present building opened in 1896 and is a centre of Georgian operatic culture.","it":"La storia dell'opera di Tbilisi risale al 1851. L'edificio attuale aprì nel 1896 ed è un centro della cultura operistica georgiana."},"rgb":{"ka":"რეგენსბურგის თეატრი მრავალჟანრული დაწესებულებაა, რომლის პროგრამაში ოპერა, დრამა და ცეკვაა წარმოდგენილი.","en":"Theater Regensburg is a multidisciplinary institution presenting opera, drama and dance.","it":"Il Theater Regensburg è un'istituzione multidisciplinare che presenta opera, prosa e danza."},"onp":{"ka":"შარლ გარნიეს პროექტით აგებული პარიზის საოპერო სასახლე 1875 წელს გაიხსნა. იგი პარიზის ეროვნული ოპერის ერთ-ერთი სცენაა.","en":"Designed by Charles Garnier, the Palais Garnier opened in 1875 and is one of the venues of the Paris National Opera.","it":"Progettato da Charles Garnier, il Palais Garnier fu inaugurato nel 1875 ed è una delle sedi dell'Opéra national de Paris."},"tre":{"ka":"მადრიდის სამეფო თეატრი 1850 წელს გაიხსნა და 1997 წელს კვლავ საოპერო თეატრად ამოქმედდა.","en":"Madrid's Teatro Real opened in 1850 and reopened as an opera house in 1997.","it":"Il Teatro Real di Madrid aprì nel 1850 e riaprì come teatro d'opera nel 1997."},"orw":{"ka":"ლიეჟის სამეფო თეატრი 1820 წელს გაიხსნა და ვალონიის სამეფო ოპერის სახლია.","en":"The royal theatre in Liège opened in 1820 and is home to the Opéra Royal de Wallonie.","it":"Il teatro reale di Liegi aprì nel 1820 ed è sede dell'Opéra Royal de Wallonie."},"oa":{"ka":"სიდნეის ოპერის სახლი 1973 წელს გაიხსნა. იორნ უტზონის პროექტით შექმნილი შენობა ავსტრალიის არქიტექტურული სიმბოლოა.","en":"Sydney Opera House opened in 1973. Designed by Jørn Utzon, it is an Australian architectural landmark.","it":"La Sydney Opera House aprì nel 1973. Progettata da Jørn Utzon, è un simbolo architettonico australiano."},"oam":{"ka":"მელბურნის Arts Centre-ის თეატრების შენობა 1984 წელს გაიხსნა. State Theatre საოპერო და საბალეტო წარმოდგენებს მასპინძლობს.","en":"The Arts Centre Melbourne theatres building opened in 1984. Its State Theatre hosts opera and ballet.","it":"L'edificio dei teatri dell'Arts Centre Melbourne aprì nel 1984. Lo State Theatre ospita opera e balletto."}};
-function venuePage(k){const h=d.houses[k];return section(h.n,venuePhoto(k)+'<p class="lead">'+E(L(venueHistory[k]))+'</p><p class="eyebrow">'+E(L(d.cities[h.c]))+'</p><a class="cta" href="#houses">← '+E(T(2))+'</a> '+link('https://en.wikipedia.org/wiki/'+encodeURIComponent(h.w))+interiorPanel(k)+'<h2>'+E(T(3))+'</h2>'+grid(d.events.filter(x=>x.h===k).sort((a,b)=>a.s.localeCompare(b.s)).map(x=>production(x))))}
+function venuePage(k){const h=d.houses[k];return section(h.n,venuePhoto(k)+'<p class="lead">'+E(L(venueHistory[k]))+'</p><p class="eyebrow">'+E(L(d.cities[h.c]))+'</p><a class="cta" href="houses.html">← '+E(T(2))+'</a> '+link('https://en.wikipedia.org/wiki/'+encodeURIComponent(h.w))+interiorPanel(k)+'<h2>'+E(T(3))+'</h2>'+grid(d.events.filter(x=>x.h===k).sort((a,b)=>a.s.localeCompare(b.s)).map(x=>production(x))))}
 function liveNews(){return '<div id="live-news" aria-live="polite"><p>'+E({ka:'სიახლეები იტვირთება…',en:'Loading latest news…',it:'Caricamento delle notizie…'}[lang])+'</p></div>'}
 function loadNews(){const el=document.querySelector('#live-news');if(!el)return;fetch('https://raw.githubusercontent.com/nino-opera/opera-atlas-v2/main/live-news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(a=>{if(!el.isConnected)return;if(!Array.isArray(a)||!a.length){el.textContent={ka:'ახალი ამბები ჯერ არ არის.',en:'No recent headlines yet.',it:'Nessuna notizia recente.'}[lang];return;}el.innerHTML=section({ka:'უახლესი ამბები (ინგლისურად)',en:'Latest news',it:'Ultime notizie (in inglese)'}[lang],grid(a.map(x=>tile(x.title,'',x.date.slice(0,10)+' · '+x.source,x.url))))}).catch(()=>{if(el.isConnected)el.textContent={ka:'უახლესი ამბები დროებით მიუწვდომელია.',en:'Latest headlines temporarily unavailable.',it:'Ultime notizie temporaneamente non disponibili.'}[lang]})}
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||im.closest('.photo-dialog'))return;const p=document.createElement('div');p.className='portrait-placeholder';p.textContent=im.alt||'Opera Atlas';(im.closest('.zoom-photo')||im).replaceWith(p)},true);
@@ -477,10 +477,66 @@ function restoreFilters(route){
     if(input)input.value=value;
   }
 }
+// Match the static entry pages produced by scripts/build_search.py.
+function pathFor(route){
+  if(route==='home')return './';
+  if(route==='nino'||route==='singer/nino-surguladze')return 'nino-surguladze.html';
+  if(route.startsWith('singer/'))return route.slice(7)+'.html';
+  if(route.startsWith('house/'))return 'theatre-'+route.slice(6)+'.html';
+  return route+'.html';
+}
+function routeFor(path){
+  const slug=path.split('/').pop().replace(/\.html$/,'');
+  if(slug==='nino-surguladze')return 'nino';
+  if(routes.includes(slug))return slug;
+  if(slug.startsWith('theatre-')&&d.houses[slug.slice(8)])return 'house/'+slug.slice(8);
+  if(s.singers.some(x=>x.id===slug))return 'singer/'+slug;
+  return 'home';
+}
+function routeNow(){
+  const legacy=location.hash.slice(1);
+  if(legacy&&(routes.includes(legacy)||/^house\/[a-z]+$/.test(legacy)&&d.houses[legacy.slice(6)]||
+     s.singers.some(x=>legacy==='singer/'+x.id))){
+    try{history.replaceState(null,'',pathFor(legacy))}catch(error){return legacy}
+  }
+  return routeFor(location.pathname);
+}
+const originalPath=location.pathname;
+const originalTitle=document.title;
+const originalDescription=document.querySelector('meta[name="description"]').content;
+const schemaNode=document.querySelector('script[type="application/ld+json"]');
+const originalSchema=schemaNode.textContent;
+function syncPage(){
+  const address=new URL(pathFor(currentRoute),location.href).href;
+  const isEntry=location.pathname===originalPath;
+  if(isEntry&&lang==='ka')document.title=originalTitle;
+  else if(currentRoute==='home')document.title=T(7)+' | Opera Atlas';
+  const text=document.querySelector('#main .bio, #main .lead, #main .atlas-cover-copy p, #main article p');
+  const description=isEntry&&lang==='ka'?originalDescription:document.title+' — '+(text?text.textContent.slice(0,150):T(7));
+  document.querySelector('meta[name="description"]').content=description;
+  document.querySelector('meta[property="og:description"]').content=description;
+  schemaNode.textContent=isEntry?originalSchema:JSON.stringify({'@context':'https://schema.org','@type':'WebPage',url:address,name:document.title,inLanguage:lang});
+  document.querySelector('link[rel="canonical"]').href=address;
+  document.querySelector('meta[property="og:url"]').content=address;
+  document.querySelector('meta[property="og:title"]').content=document.title;
+}
+document.addEventListener('click',event=>{
+  if(!d||!s||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  const anchor=event.target.closest('a[href]');
+  if(!anchor||anchor.target||anchor.hasAttribute('download'))return;
+  const href=anchor.getAttribute('href');
+  if(!/^(?:\.\/|[a-z0-9-]+\.html)$/.test(href))return;
+  try{history.pushState(null,'',href)}catch(error){return}
+  event.preventDefault();
+  render();
+  window.scrollTo(0,0);
+});
+window.addEventListener('popstate',()=>{if(d&&s&&!location.hash){render();window.scrollTo(0,0)}});
+
 function render(){
   rememberFilters();
-  currentRoute=location.hash.slice(1);
-if(document.querySelector("dialog.photo-dialog[open]"))document.querySelector("dialog.photo-dialog[open]").close();setMenu(false);const root=document.querySelector('#main');if(root){root.style.animation='none';void root.offsetWidth;root.style.animation=''}if(activeMap){activeMap.remove();activeMap=null}document.documentElement.lang=lang;let route=location.hash.slice(1);const venueKey=route.startsWith('house/')?route.slice(6):'',artist=route.startsWith('singer/')?s.singers.find(x=>x.id===route.slice(7)):null;if(!routes.includes(route))route=artist?'singers':d.houses[venueKey]?'houses':'home';document.querySelector('#nav').innerHTML=routes.map((r,i)=>'<a class="'+(r===route?'active':'')+'" href="#'+r+'">'+E(r==='map'?mapLabel():r==='calendar'?calendarLabel():r==='videos'?videoLabel():T(i))+'</a>').join('');if(nav.querySelector('.active'))nav.querySelector('.active').setAttribute('aria-current','page');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));let main=document.querySelector('#main');if(artist)main.innerHTML=singerPage(artist);else if(venueKey&&d.houses[venueKey])main.innerHTML=venuePage(venueKey);else if(route==='home')main.innerHTML=home();else if(route==='nino'){main.innerHTML=nino()}else if(route==='map'){main.innerHTML=worldMap();requestMap()}else if(route==='calendar'){main.innerHTML=calendarPage();bindCalendar()}else if(route==='videos'){main.innerHTML=videoPage();restoreFilters(route);bindVideos()}else if(['houses','events','singers'].includes(route)){main.innerHTML=catalog(route);restoreFilters(route);if(route==='events')bindProgram();
+  currentRoute=routeNow();
+if(document.querySelector("dialog.photo-dialog[open]"))document.querySelector("dialog.photo-dialog[open]").close();setMenu(false);const root=document.querySelector('#main');if(root){root.style.animation='none';void root.offsetWidth;root.style.animation=''}if(activeMap){activeMap.remove();activeMap=null}document.documentElement.lang=lang;let route=currentRoute;const venueKey=route.startsWith('house/')?route.slice(6):'',artist=route.startsWith('singer/')?s.singers.find(x=>x.id===route.slice(7)):null;if(!routes.includes(route))route=artist?'singers':d.houses[venueKey]?'houses':'home';document.querySelector('#nav').innerHTML=routes.map((r,i)=>'<a class="'+(r===route?'active':'')+'" href="'+pathFor(r)+'">'+E(r==='map'?mapLabel():r==='calendar'?calendarLabel():r==='videos'?videoLabel():T(i))+'</a>').join('');if(nav.querySelector('.active'))nav.querySelector('.active').setAttribute('aria-current','page');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));let main=document.querySelector('#main');if(artist)main.innerHTML=singerPage(artist);else if(venueKey&&d.houses[venueKey])main.innerHTML=venuePage(venueKey);else if(route==='home')main.innerHTML=home();else if(route==='nino'){main.innerHTML=nino()}else if(route==='map'){main.innerHTML=worldMap();requestMap()}else if(route==='calendar'){main.innerHTML=calendarPage();bindCalendar()}else if(route==='videos'){main.innerHTML=videoPage();restoreFilters(route);bindVideos()}else if(['houses','events','singers'].includes(route)){main.innerHTML=catalog(route);restoreFilters(route);if(route==='events')bindProgram();
 else{
   const clear=document.createElement('button');
   clear.textContent=programText()[1];
@@ -495,7 +551,7 @@ else{
 document.querySelector('#query').addEventListener('input',()=>filter(route));['venue','voice','era','period'].forEach(id=>{
   const field=document.getElementById(id);
   if(field)field.addEventListener('change',()=>filter(route));
-});filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))));document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?d.houses[venueKey].n:route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('#updated').textContent=d.updated||'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(venueKey)loadInteriors();if(route==='news')loadNews()}
+});filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))));document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?d.houses[venueKey].n:route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('#updated').textContent=d.updated||'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(venueKey)loadInteriors();if(route==='news')loadNews();syncPage()}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{
   lang=b.dataset.lang;
   try{window.localStorage.setItem('opera-language',lang)}catch(error){ /* Keep the in-memory selection. */ }

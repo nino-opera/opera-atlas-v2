@@ -1,0 +1,93 @@
+"""Run python3 scripts/build_search.py from the repository root after catalogue changes."""
+import json, re, html
+from pathlib import Path
+from xml.etree import ElementTree as ET
+from urllib.parse import urljoin
+
+root='https://nino-opera.github.io/opera-atlas-v2/'
+read=lambda p:Path(p).read_text(encoding='utf8')
+data=json.loads(read('data.json'))
+artists=json.loads(read('singers.json'))['singers']
+houses=data['houses']
+history=json.loads(re.search(r'^const venueHistory=(.*);$',read('app.js'),re.M)[1])
+e=html.escape
+labels={'home':'ოპერის მსოფლიო ატლასი','nino':'ნინო სურგულაძე | Nino Surguladze','houses':'მსოფლიოს საოპერო თეატრები','events':'საოპერო რეპერტუარი','singers':'ოპერის მომღერლები','news':'ოპერის სიახლეები','reviews':'საოპერო სპექტაკლების რეცენზიები','map':'საოპერო თეატრების მსოფლიო რუკა','calendar':'ოპერის კალენდარი','videos':'ოპერის ვიდეოარქივი'}
+descriptions={
+'home':'ნინო სურგულაძე და მსოფლიო ოპერა — მომღერლების ბიოგრაფიები, თეატრები, რეპერტუარი, კალენდარი და რეცენზიები ქართულად, ინგლისურად და იტალიურად.',
+'nino':'ნინო სურგულაძე (Nino Surguladze) — ქართველი მეცო-სოპრანოს ბიოგრაფია, საოპერო როლები, ჯილდოები, ფოტოები, ვიდეოჩანაწერები და რეცენზიები.',
+'houses':'თბილისის ოპერის თეატრი, ლა სკალა, მეტროპოლიტენ ოპერა და მსოფლიოს სხვა თეატრები. გაეცანით მათ ისტორიას და რეპერტუარს.',
+'events':'მოძებნეთ საოპერო დადგმები ქალაქის, თეატრის, კომპოზიტორისა და თარიღის მიხედვით.',
+'singers':'ქართველი და უცხოელი ოპერის მომღერლების პორტრეტები და ბიოგრაფიები. მოძებნეთ შემსრულებელი სახელის, ხმის ტიპის ან ეპოქის მიხედვით.',
+'news':'საოპერო სამყაროს ახალი ამბები, პრემიერები და ქართველი მომღერლების გამოსვლები მსოფლიო სცენებზე.',
+'reviews':'საოპერო დადგმების კრიტიკული შეფასებები და რეცენზიები პირველწყაროების ბმულებით.',
+'map':'იპოვეთ რუკაზე მსოფლიოს საოპერო თეატრები და გაეცანით თითოეული თეატრის რეპერტუარს.',
+'calendar':'ნახეთ საოპერო დადგმების პერიოდები თვეების მიხედვით. აირჩიეთ თარიღი, თეატრი და კომპოზიტორი.',
+'videos':'ნინო სურგულაძის და სხვა საოპერო მომღერლების შესრულებები, არიები და ვიდეოჩანაწერების ბმულები.'}
+paths={k:k+'.html' for k in labels}
+paths.update(home='./',nino='nino-surguladze.html')
+paths.update({'singer/'+x['id']:x['id']+'.html' for x in artists})
+paths.update({'house/'+k:'theatre-'+k+'.html' for k in houses})
+def a(key,text):
+ return '<a href="'+paths[key]+'">'+e(text)+'</a>'
+def listing(rows):
+ return '<ul>'+''.join('<li>'+row+'</li>' for row in rows)+'</ul>'
+def photo(src):
+ return 'https://raw.githubusercontent.com/nino-opera/opera-atlas/main/'+src if src.startswith('images/') else src
+def events(key=None):
+ return listing(e(x['s']+(' – '+x['e'] if x.get('e') and x['e']!=x['s'] else '')+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n']) for x in sorted(data['events'],key=lambda x:x['s']) if not key or x['h']==key)
+template=read('index.html')
+template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
+template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
+template=template.replace('v=30','v=31')
+nav=listing(a(k,v) for k,v in labels.items())
+links='<!--search-links--><details><summary>გვერდები · Pages</summary>'+nav+'</details><!--/search-links-->'
+template=template.replace('<section id="lite" class="section">','<section id="lite" class="section">'+links)
+lite=template[template.index('<section id="lite"'):template.index('<footer>')]
+bodies={'events':events(),'calendar':events(),'singers':listing(a('singer/'+x['id'],x['name']['ka']+' · '+x['name']['en']) for x in artists)}
+bodies['houses']=listing(a('house/'+k,data['cities'][h['c']]['ka']+' · '+h['n']) for k,h in houses.items())
+bodies['map']=bodies['houses']
+n=data['nino']
+bodies['nino']=''.join('<h2>'+e(x['h']['ka'])+'</h2><p>'+e(x['p']['ka'])+'</p>' for x in n['bio'])
+for key in ['reviews','news']:
+ bodies[key]=listing(e(x['d']+' · '+x['t']['ka']) for x in data[key])
+bodies['videos']=listing(e(x['t']['ka']) for x in n['videos'])+a('nino',labels['nino'])
+people={}
+for x in artists:
+ key='singer/'+x['id']
+ if key=='singer/nino-surguladze':continue
+ labels[key]=x['name']['ka']+' | '+x['name']['en']
+ descriptions[key]=x['blurb']['ka']
+ bodies[key]='<p>'+e(x['country']['ka'])+'</p>'+a('singers',labels['singers'])
+ people[key]={'@type':'Person','name':x['name']['ka'],'alternateName':x['name']['en'],'image':photo(x['img']['src'])}
+people['nino']={'@type':'Person','name':'ნინო სურგულაძე','alternateName':'Nino Surguladze','image':photo(n['img'])}
+for k,h in houses.items():
+ key='house/'+k
+ labels[key]=('თბილისის ოპერისა და ბალეტის თეატრი | ' if k=='tbs' else data['cities'][h['c']]['ka']+' · ')+h['n']
+ descriptions[key]=history[k]['ka']
+ bodies[key]=events(k)+a('houses',labels['houses'])
+urls=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+files=[]
+for key,title in labels.items():
+ path=paths[key]
+ canonical=urljoin(root,path)
+ ET.SubElement(ET.SubElement(urls,'url'),'loc').text=canonical
+ desc=descriptions[key]
+ page=template
+ if key!='home':
+  page=page.replace(lite,'<section id="lite" class="section"><h1>'+e(title)+'</h1><p>'+e(desc)+'</p>'+bodies[key]+nav+'</section>')
+  page=page.replace('href="?lite=1"','href="./?lite=1"')
+ meta='<title>'+e(title)+' | Opera Atlas</title><meta name="description" content="'+e(desc[:210])+'"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+canonical+'">'
+ props={'og:title':title+' | Opera Atlas','og:type':'website','og:url':canonical,'og:description':desc[:210],'og:site_name':'Opera Atlas'}
+ schema={'@context':'https://schema.org','@type':'WebPage','url':canonical,'name':title,'inLanguage':'ka'}
+ if key in people:
+  schema['mainEntity']=people[key]
+  props['og:image']=people[key]['image']
+ if key=='home':schema.update({'@type':'WebSite','name':'Opera Atlas','inLanguage':['ka','en','it']})
+ meta+=''.join('<meta property="'+k+'" content="'+e(v)+'">' for k,v in props.items())
+ meta+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>'
+ out='index.html' if key=='home' else path
+ Path(out).write_text(page.replace('@META@',meta),encoding='utf8')
+ files.append(out)
+ET.indent(urls)
+ET.ElementTree(urls).write('sitemap.xml',encoding='utf-8',xml_declaration=True)
+print(len(files), 'pages')
