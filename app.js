@@ -131,7 +131,44 @@ function bindCover(){
   bar.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>change(i?1:-1));
   change(0);
 }
-function loadVenuePhotos(){document.querySelectorAll('[data-venue-photo]').forEach(el=>{const k=el.dataset.venuePhoto,h=d.houses[k];if(!h)return;const title=venueTitles[k]||h.w;venueSummary(title).then(j=>{if(!el.isConnected||!j)return;const src=j.thumbnail?.source||j.originalimage?.source;if(src&&url(src)){const im=document.createElement('img');im.alt=h.n;im.loading='lazy';im.onload=()=>{if(el.isConnected){el.replaceChildren(im);const a=document.createElement('a');a.href='https://en.wikipedia.org/wiki/'+encodeURIComponent(title);a.target='_blank';a.rel='noopener noreferrer';a.textContent='Wikipedia · image source';a.className='photo-credit';el.append(a)}};im.onerror=()=>{im.onerror=null;if(url(j.thumbnail?.source)&&src!==j.thumbnail.source)im.src=j.thumbnail.source};im.src=src}const desc=document.querySelector('[data-venue-description="'+k+'"]');if(desc&&lang==='en'&&j.extract)desc.textContent=j.extract})})}
+function loadVenuePhotos(single){
+  const elements=single?[single]:document.querySelectorAll('[data-venue-photo]');
+  elements.forEach(async el=>{
+    const k=el.dataset.venuePhoto,h=d.houses[k];
+    if(!h)return;
+    const title=venueTitles[k]||h.w;
+    const page='https://en.wikipedia.org/wiki/'+encodeURIComponent(title);
+    const summary=await venueSummary(title);
+    if(!el.isConnected)return;
+    const desc=document.querySelector('[data-venue-description="'+k+'"]');
+    if(desc&&lang==='en'&&summary?.extract)desc.textContent=summary.extract;
+    const sources=[...new Set([summary?.thumbnail?.source,summary?.originalimage?.source].filter(url))];
+    const im=new Image();
+    im.alt=h.n;
+    im.decoding='async';
+    // The image is inserted only after loading, so it must not wait for viewport intersection.
+    im.loading='eager';
+    const credit=document.createElement('a');
+    credit.href=page;
+    credit.target='_blank';
+    credit.rel='noopener noreferrer';
+    credit.textContent='Wikipedia ↗';
+    credit.className='photo-credit';
+    im.onload=()=>{if(el.isConnected)el.replaceChildren(im,credit)};
+    function trySource(){
+      if(!el.isConnected)return;
+      if(sources.length)im.src=sources.shift();
+      else {
+        const retry=document.createElement('button');
+        retry.textContent=({ka:'ხელახლა ჩატვირთვა',en:'Retry photo',it:'Ricarica foto'})[lang];
+        retry.onclick=()=>{venueCache.delete(title);loadVenuePhotos(el)};
+        el.replaceChildren(retry,credit);
+      }
+    }
+    im.onerror=trySource;
+    trySource();
+  });
+}
 function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=document.querySelector('#venue')?.value||'',items=[];const match=x=>JSON.stringify(x).toLocaleLowerCase().includes(q);if(route==='houses')items=Object.entries(d.houses).filter(([k,x])=>match([x,d.cities[x.c]])).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="#house/'+E(k)+'">'+E(x.n)+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="#house/'+E(k)+'">'+E(T(3))+' →</a></article>');if(route==='events')items=d.events.filter(x=>{const p=document.querySelector('#period')?.value||'all',today=new Date().toISOString().slice(0,10),end=x.e||x.s;return (!v||x.h===v)&&match([x,house(x.h)])&&(p==='all'||(p==='future'?end>=today:end<today))}).sort((a,b)=>a.s.localeCompare(b.s)).map(x=>tile(x.t,L(x.n),[x.s,x.e,house(x.h),x.c].filter(Boolean).join(' · '),x.u));if(route==='singers')items=s.singers.filter(x=>match(x)&&(!document.querySelector('#voice')?.value||x.voice===document.querySelector('#voice').value)).map(x=>'<article class="tile">'+pic(x.img?.src,L(x.name))+'<small>'+E(L(x.country))+' · '+E(x.voice)+'</small><h3><a href="#singer/'+E(x.id)+'">'+E(L(x.name))+'</a></h3><p>'+E(L(x.blurb))+'</p>'+artistExtra(x)+link(x.img?.file,x.img?.author||T(14))+' '+link(x.img?.lic_u,x.img?.lic||'')+'</article>');document.querySelector('#results').innerHTML=items.length?grid(items):E(T(23));if(route==='houses')loadVenuePhotos()}
 const artistCareer={"cecilia-bartoli":{"ka":"როსინისა და ბაროკოს მუსიკის ინტერპრეტაციები","en":"Rossini and Baroque interpretations","it":"Interpretazioni di Rossini e del Barocco","roles":"La Cenerentola · Il barbiere di Siviglia"},"maria-callas":{"ka":"ბელკანტოს აღორძინება და დრამატული ინტერპრეტაცია","en":"Bel canto revival and dramatic interpretation","it":"Riscoperta del belcanto e interpretazione drammatica","roles":"Norma · Tosca · La traviata"},"luciano-pavarotti":{"ka":"იტალიური საოპერო ტრადიცია და საერთაშორისო საკონცერტო კარიერა","en":"Italian operatic tradition and international concert career","it":"Tradizione operistica italiana e carriera concertistica internazionale","roles":"La bohème · Turandot · Rigoletto"},"nino-surguladze":{"ka":"საერთაშორისო მეცოსოპრანოს კარიერა","en":"International mezzo-soprano career","it":"Carriera internazionale di mezzosoprano","roles":"Carmen · Aida · Rigoletto"},"enrico-caruso":{"ka":"ადრეული ხმისჩანაწერების პიონერი და მეტროპოლიტენ ოპერის ვარსკვლავი","en":"Pioneer of early recordings and Metropolitan Opera star","it":"Pioniere delle incisioni sonore e star del Metropolitan","roles":"Pagliacci · La bohème"},"beniamino-gigli":{"ka":"ლირიკული ტენორის იტალიური ტრადიცია","en":"Italian lyric tenor tradition","it":"Tradizione italiana del tenore lirico","roles":"L'elisir d'amore · La bohème"},"aureliano-pertile":{"ka":"ტოსკანინის ეპოქის გამორჩეული იტალიელი ტენორი","en":"Distinguished Italian tenor of the Toscanini era","it":"Insigne tenore italiano dell'epoca di Toscanini","roles":"Aida · Il trovatore"},"joan-sutherland":{"ka":"კოლორატურული ვირტუოზობა და ბელკანტო","en":"Coloratura virtuosity and bel canto","it":"Virtuosismo di coloratura e belcanto","roles":"Lucia di Lammermoor · Norma"},"franco-corelli":{"ka":"დრამატული ტენორის ძლიერი ვოკალური სტილი","en":"Powerful dramatic tenor style","it":"Potente stile di tenore drammatico","roles":"Turandot · Tosca"},"renata-scotto":{"ka":"იტალიური ოპერის ვოკალური და თეატრალური ინტერპრეტაცია","en":"Vocal and theatrical interpretation of Italian opera","it":"Interpretazione vocale e teatrale dell'opera italiana","roles":"Madama Butterfly · La traviata"},"nicolai-ghiaurov":{"ka":"ბასის იტალიური და რუსული რეპერტუარი","en":"Italian and Russian bass repertoire","it":"Repertorio italiano e russo per basso","roles":"Boris Godunov · Don Carlo"},"dmitri-hvorostovsky":{"ka":"ვერდის ბარიტონული პარტიები და რუსული კამერული მუსიკა","en":"Verdi baritone roles and Russian chamber music","it":"Ruoli verdiani per baritono e musica da camera russa","roles":"Eugene Onegin · Il trovatore"},"tito-gobbi":{"ka":"ბარიტონის დრამატული და სამსახიობო ოსტატობა","en":"Dramatic and theatrical mastery of baritone roles","it":"Maestria drammatica e teatrale nei ruoli baritonali","roles":"Tosca · Rigoletto"},"montserrat-caballe":{"ka":"ბელკანტო და დახვეწილი პიანისიმო","en":"Bel canto and refined pianissimo","it":"Belcanto e raffinato pianissimo","roles":"Norma · Lucrezia Borgia"},"tsisana-tatishvili":{"ka":"ქართული დრამატული სოპრანოს ტრადიცია","en":"Georgian dramatic soprano tradition","it":"Tradizione georgiana del soprano drammatico","roles":"Aida · Tosca"},"david-gamrekeli":{"ka":"ქართული ბარიტონული სკოლის წარმომადგენელი","en":"Representative of the Georgian baritone school","it":"Esponente della scuola baritonale georgiana","roles":""},"vano-sarajishvili":{"ka":"ქართული პროფესიული ვოკალური ხელოვნების ერთ-ერთი ფუძემდებელი","en":"One of the founders of Georgian professional vocal art","it":"Uno dei fondatori dell'arte vocale professionale georgiana","roles":""},"lado-ataneli":{"ka":"ვერდის ბარიტონული რეპერტუარი და საერთაშორისო კარიერა","en":"Verdi baritone repertoire and international career","it":"Repertorio verdiano per baritono e carriera internazionale","roles":"Rigoletto · Macbeth"},"paata-burchuladze":{"ka":"საერთაშორისო საოპერო ბასის კარიერა","en":"International operatic bass career","it":"Carriera internazionale di basso operistico","roles":"Boris Godunov · Don Carlo"},"george-gagnidze":{"ka":"დრამატული ბარიტონის საერთაშორისო კარიერა","en":"International dramatic baritone career","it":"Carriera internazionale di baritono drammatico","roles":"Rigoletto · Tosca"}};
 function artistExtra(x){const a=artistCareer[x.id];if(!a)return '';return '<h3>'+E(T(17))+'</h3><p>'+E(L(a))+'</p>'+(a.roles?'<h3>'+E(T(21))+'</h3><p>'+E(a.roles)+'</p>':'')+'<p>'+link('https://en.wikipedia.org/wiki/Special:Search?search='+encodeURIComponent(x.name.en),T(14))+'</p>'}
