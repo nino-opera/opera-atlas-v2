@@ -22,7 +22,15 @@ let calMonth=new Date();calMonth.setDate(1);let calVenue='',calComposer='',calDa
 const isoDay=(y,m,n)=>[y,String(m+1).padStart(2,'0'),String(n).padStart(2,'0')].join('-');
 const localDay=(now=new Date())=>isoDay(now.getFullYear(),now.getMonth(),now.getDate());
 const asDate=day=>new Date(day+'T12:00:00');
+const monthsKa='იანვარი თებერვალი მარტი აპრილი მაისი ივნისი ივლისი აგვისტო სექტემბერი ოქტომბერი ნოემბერი დეკემბერი'.split(' ');
 function formatRun(x){
+  if(lang==='ka'){
+    const start=asDate(x.s),end=asDate(x.e||x.s);
+    const part=date=>date.getDate()+' '+monthsKa[date.getMonth()];
+    const sameYear=start.getFullYear()===end.getFullYear();
+    const prefix=start.getTime()===end.getTime()?'':sameYear&&start.getMonth()===end.getMonth()?start.getDate()+'–':part(start)+(sameYear?'':', '+start.getFullYear())+' – ';
+    return prefix+part(end)+', '+end.getFullYear();
+  }
   const fmt=new Intl.DateTimeFormat(lang,{day:'numeric',month:'short',year:'numeric'});
   return x.e&&x.e!==x.s?fmt.formatRange(asDate(x.s),asDate(x.e)):fmt.format(asDate(x.s));
 }
@@ -70,7 +78,7 @@ function bindProgram(){
     document.querySelector('#query').focus();
   };
 }
-function calendarPage(){const y=calMonth.getFullYear(),m=calMonth.getMonth(),locale={ka:'ka-GE',en:'en-GB',it:'it-IT'}[lang],offset=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate(),events=d.events.filter(x=>(!calVenue||x.h===calVenue)&&(!calComposer||x.c===calComposer)),matches=day=>events.filter(x=>x.s<=day&&(x.e||x.s)>=day),opts=(arr,val)=>arr.map(([k,n])=>'<option value="'+E(k)+'"'+(k===val?' selected':'')+'>'+E(n)+'</option>').join(''),all={ka:'ყველა კომპოზიტორი',en:'All composers',it:'Tutti i compositori'}[lang],month=new Intl.DateTimeFormat(locale,{month:'long',year:'numeric'}).format(calMonth),week=Array.from({length:7},(_,i)=>new Intl.DateTimeFormat(locale,{weekday:'short'}).format(new Date(2024,0,1+i)));const results=(calDay?matches(calDay):events.filter(x=>x.s<=isoDay(y,m,days)&&(x.e||x.s)>=isoDay(y,m,1))).sort((a,b)=>a.s.localeCompare(b.s));
+function calendarPage(){const y=calMonth.getFullYear(),m=calMonth.getMonth(),locale={ka:'ka-GE',en:'en-GB',it:'it-IT'}[lang],offset=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate(),events=d.events.filter(x=>(!calVenue||x.h===calVenue)&&(!calComposer||x.c===calComposer)),matches=day=>events.filter(x=>x.s<=day&&(x.e||x.s)>=day),opts=(arr,val)=>arr.map(([k,n])=>'<option value="'+E(k)+'"'+(k===val?' selected':'')+'>'+E(n)+'</option>').join(''),all={ka:'ყველა კომპოზიტორი',en:'All composers',it:'Tutti i compositori'}[lang],month=lang==='ka'?monthsKa[m]+' '+y:new Intl.DateTimeFormat(locale,{month:'long',year:'numeric'}).format(calMonth),week=lang==='ka'?['ორშ','სამ','ოთხ','ხუთ','პარ','შაბ','კვი']:Array.from({length:7},(_,i)=>new Intl.DateTimeFormat(locale,{weekday:'short'}).format(new Date(2024,0,1+i)));const results=(calDay?matches(calDay):events.filter(x=>x.s<=isoDay(y,m,days)&&(x.e||x.s)>=isoDay(y,m,1))).sort((a,b)=>a.s.localeCompare(b.s));
 return section(calendarLabel(),'<div class="filters"><select id="cal-venue" aria-label="'+T(13)+'">'+opts([['',T(13)],...Object.entries(d.houses).map(([k,h])=>[k,h.n])],calVenue)+'</select><select id="cal-composer" aria-label="'+all+'">'+opts([['',all],...[...new Set(d.events.map(x=>x.c).filter(Boolean))].sort().map(x=>[x,x])],calComposer)+'</select><button id="cal-today">'+programText()[0]+'</button><button id="cal-clear">'+programText()[1]+'</button></div><div class="calendar-toolbar"><button id="cal-prev" aria-label="'+programText()[3]+'">‹</button><h3>'+E(month)+'</h3><button id="cal-next" aria-label="'+programText()[4]+'">›</button></div><div class="calendar-grid">'+week.map(w=>'<div class="calendar-week">'+E(w)+'</div>').join('')+Array.from({length:offset},()=>'<div></div>').join('')+Array.from({length:days},(_,i)=>{const day=isoDay(y,m,i+1),a=matches(day);return '<button class="calendar-day'+(day===calDay?' selected':'')+'" data-cal-day="'+day+'"><strong>'+(i+1)+'</strong>'+(a.length?'<span>'+a.length+'</span>':'')+'</button>'}).join('')+'</div><p class="calendar-note">'+E({ka:'მონიშნულია დადგმების თარიღების დიაპაზონი და არა თითოეული სპექტაკლის დადასტურებული დღე.',en:'Dates indicate production runs, not confirmed individual performance dates.',it:'Le date indicano i periodi delle produzioni, non le singole recite confermate.'}[lang])+'</p><h3>'+E(calDay?formatRun({s:calDay}):month)+' · '+results.length+'</h3>'+(results.length?grid(results.map(x=>production(x,true))):'<p>'+E(T(23))+'</p>'))}
 function bindCalendar(){
   function refresh(selector){
