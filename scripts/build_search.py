@@ -125,3 +125,4 @@ for key,title in labels.items():
 ET.indent(urls)
 ET.ElementTree(urls).write('sitemap.xml',encoding='utf-8',xml_declaration=True)
 print(len(files), 'pages')
+Path('sitemap.txt').write_text(''.join(item.find('loc').text+'\n' for item in urls),encoding='utf8')
