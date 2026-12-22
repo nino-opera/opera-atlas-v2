@@ -787,7 +787,172 @@ function displayColor(hex) {
 // MAIN APPLICATION CLASS
 // ============================================
 
+const ids={tbilisi:'tbs',milan:'sca',vienna:'wso',paris:'onp',london:'roh',newyork:'met',madrid:'tre',turin:'reg',sydney:'oa',carnegie:'car',eno:'eno',regensburg:'rgb',liege:'orw',melbourne:'oam'};
+const zones={met:'America/New_York',car:'America/New_York',roh:'Europe/London',eno:'Europe/London',wso:'Europe/Vienna',sca:'Europe/Rome',reg:'Europe/Rome',tbs:'Asia/Tbilisi',rgb:'Europe/Berlin',onp:'Europe/Paris',tre:'Europe/Madrid',orw:'Europe/Brussels',oa:'Australia/Sydney',oam:'Australia/Melbourne'};
+const halls={"met": [{"author": "Photo: Andreas Praefcke", "license": "CC BY 3.0", "terms": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_auditorium.jpg", "file": "halls/met-0.jpg"}, {"author": "Grenoble17", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:MetropolitanOperaStageview1AT.jpg", "file": "halls/met-1.jpg"}], "car": [{"author": "Wholtone", "license": "Public domain", "terms": "", "source": "https://commons.wikimedia.org/wiki/File:Carnegie-hall-isaac-stern.jpg", "file": "halls/car-0.jpg"}, {"author": "Yair Haklai", "license": "CC BY-SA 3.0", "terms": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_Auditorium-Carnegie_Hall.jpg", "file": "halls/car-1.jpg"}], "roh": [{"author": "User:FA2010", "license": "Public domain", "terms": "", "source": "https://commons.wikimedia.org/wiki/File:ROH_auditorium_001.jpg", "file": "halls/roh-0.jpg"}, {"author": "User:FA2010", "license": "Public domain", "terms": "", "source": "https://commons.wikimedia.org/wiki/File:ROH_auditorium_003.jpg", "file": "halls/roh-1.jpg"}], "eno": [{"author": "Amanda Slater", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:London_Coliseum_interior_2026-01-17.jpg", "file": "halls/eno-0.jpg"}, {"author": "Kleon3", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:London_Coliseum,_interior2015-02.jpg", "file": "halls/eno-1.jpg"}], "wso": [{"author": "Ethan Prater from San Bruno, CA, USA", "license": "CC BY 2.0", "terms": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Wien_Staatsoper_auditorium_and_standing_room_area.jpg", "file": "halls/wso-0.jpg"}, {"author": "Moahim", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:2019_-_Wiener_Staatsoper_-_Innenraum.jpg", "file": "halls/wso-1.jpg"}], "sca": [{"author": "Seth Tisue", "license": "CC BY 2.0", "terms": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Teatro_alla_Scala,_Milan,_Italy._Interior_view_from_left_side.jpg", "file": "halls/sca-0.jpg"}, {"author": "Zairon", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Milano_Teatro_alla_Scala_Innen_Zuschauersaal_1.jpg", "file": "halls/sca-1.jpg"}], "reg": [{"author": "Foto Ramella&Giannese - Fondazione Teatro Regio di Torino", "license": "CC BY-SA 3.0", "terms": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Regio_-_sala_(grandangolo).jpg", "file": "halls/reg-0.jpg"}, {"author": "Foto Ramella&Giannese - Fondazione Teatro Regio di Torino", "license": "CC BY-SA 3.0", "terms": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Regio_-_sala_2005b.jpg", "file": "halls/reg-1.jpg"}], "rgb": [{"author": "Photo: Andreas Praefcke", "license": "CC BY 3.0", "terms": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:Regensburg_Stadttheater_Zuschauerraum_2004.jpg", "file": "halls/rgb-0.jpg"}], "tre": [{"author": "Photo: Andreas Praefcke", "license": "CC BY 2.5", "terms": "https://creativecommons.org/licenses/by/2.5", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_Madrid_auditorium.jpg", "file": "halls/tre-0.jpg"}, {"author": "Photo: Andreas Praefcke", "license": "CC BY 2.5", "terms": "https://creativecommons.org/licenses/by/2.5", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_Madrid_foyer.jpg", "file": "halls/tre-1.jpg"}], "orw": [{"author": "CrucialFriend", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Op%C3%A9ra_Royal_de_Wallonie_02.jpg", "file": "halls/orw-0.jpg"}, {"author": "CrucialFriend", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Op%C3%A9ra_Royal_de_Wallonie_01.jpg", "file": "halls/orw-1.jpg"}], "oa": [{"author": "MorePix", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Joan_Sutherland_Theatre_Interior.JPG", "file": "halls/oa-0.jpg"}], "oam": [{"author": "a.canvas.of.light", "license": "CC BY 2.0", "terms": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:State_Theatre_Melbourne_interior.jpg", "file": "halls/oam-0.jpg"}], "tbs": [{"file": "archive/tbilisi-2.jpg", "source": "https://commons.wikimedia.org/wiki/File:Tbilisi_Opera_House_-_Main_Hall_-_SideView.jpg", "author": "Hundnase", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0/"}, {"file": "archive/tbilisi-3.jpg", "source": "https://commons.wikimedia.org/wiki/File:Inside_TBilisi_Opera_house._Chandelier.jpg", "author": "Eka Samkharadze", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0/"}]};
+for(const opera of OPERA_HOUSES){
+  const extra=halls[ids[opera.id]]||[];
+  for(const pic of extra){
+    const norm=v=>decodeURIComponent(v).replace(/_/g,' ').toLowerCase();
+    if(Object.values(credits[opera.id]).some(c=>norm(c.source)===norm(pic.source)))continue;
+    const key=pic.file;
+    credits[opera.id][key]={...pic,licenseUrl:pic.terms};
+    const caption={ka:'ინტერიერი',en:'Interior',it:'Interno'};
+    if(key==='archive/tbilisi-2.jpg')Object.assign(caption,{ka:'დარბაზის გვერდითი ხედი',en:'Auditorium · side view',it:'Vista laterale della sala'});
+    if(key==='archive/tbilisi-3.jpg')Object.assign(caption,{ka:'დარბაზის ჭაღი',en:'Chandelier',it:'Lampadario'});
+    if(opera.id==='melbourne')Object.assign(caption,{ka:'სახელმწიფო თეატრის დარბაზი',en:'State Theatre',it:'State Theatre'});
+    if(opera.id==='sydney')Object.assign(caption,{ka:'ჯოან საზერლენდის თეატრი',en:'Joan Sutherland Theatre',it:'Teatro Joan Sutherland'});
+    opera.photos.push({src:'../'+key,key,caption});
+  }
+}
 class OperaAtlas {
+  setupAtlas(){
+    this.shows=[];
+    this.artistHalls=new Set();
+    const q=new URLSearchParams(location.search);
+    if(['ka','it','en'].includes(q.get('lang')))this.setLanguage(q.get('lang'));
+    const target=this.markers.find(m=>m.opera.id===q.get('venue'));
+    if(target)this.selectMarker(target);
+    document.querySelector('#share').onclick=async()=>{
+      const title=this.galleryOpera.name[this.currentLang],url=location.href;
+      try{
+        if(navigator.share){await navigator.share({title,url});return}
+        await navigator.clipboard.writeText(url);
+        const btn=document.querySelector('#share');
+        btn.textContent=this.words().copied;
+        clearTimeout(this.notice);
+        this.notice=setTimeout(()=>btn.textContent=this.words().share,2000);
+      }catch(e){if(e.name!=='AbortError')prompt(title,url)}
+    };
+    this.refreshShows();
+    setInterval(()=>{if(!document.hidden)this.refreshShows()},900000);
+  }
+
+  words(){
+    return {
+      ka:{share:'გაზიარება',copied:'დაკოპირდა',soon:'აფიშა',ticket:'ბილეთები',star:'ნინო სურგულაძე',period:'პერიოდი',empty:'მიმდინარე თარიღები იხილეთ თეატრის გვერდზე',local:'ადგილობრივი დრო',night:'ღამის ხედი'},
+      en:{share:'Share',copied:'Copied',soon:'On stage',ticket:'Tickets',star:'Nino Surguladze',period:'Run',empty:'Check the theatre page for dates',local:'Local time',night:'Night view'},
+      it:{share:'Condividi',copied:'Copiato',soon:'In scena',ticket:'Biglietti',star:'Nino Surguladze',period:'Periodo',empty:'Consulta il teatro per le date',local:'Ora locale',night:'Vista notturna'}
+    }[this.currentLang];
+  }
+
+  async refreshShows(){
+    const read=async path=>{
+      const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
+      try{
+        const r=await fetch('../'+path,{cache:'no-store',signal:ctrl.signal});
+        if(!r.ok)throw Error(path);
+        const data=await r.json();
+        return data.events;
+      }catch{return null}finally{clearTimeout(timer)}
+    };
+    const [schedule,manual]=await Promise.all([read('programme.json'),read('data.json')]);
+    this.scheduled=schedule||this.scheduled||[];
+    this.manual=manual||this.manual||[];
+    const rows=this.scheduled.map(x=>({...x}));
+    const normalize=t=>t.normalize('NFD').toLowerCase().replace(/[^a-z0-9ა-ჰ]/g,'');
+    for(const x of this.manual){
+      const other=rows.find(a=>a.h===x.h&&a.s===x.s&&(normalize(a.t)===normalize(x.t)||a.u===x.u));
+      const star=['car-nino','oa-tann'].includes(x.id)&&/Nino Surguladze/i.test(x.t+' '+x.n?.en);
+      if(other){if(star)other.star=true}
+      else rows.push({...x,star});
+    }
+    const today={};
+    this.shows=rows.filter(x=>{
+      if(!zones[x.h])return false;
+      today[x.h]??=new Intl.DateTimeFormat('sv-SE',{timeZone:zones[x.h]}).format(new Date());
+      return (x.e||x.s)>=today[x.h];
+    }).sort((a,b)=>a.s.localeCompare(b.s)||(a.time||'').localeCompare(b.time||''));
+    this.artistHalls=new Set(this.shows.filter(x=>x.star).map(x=>x.h));
+    this.markArtists();
+    if(this.selectedMarker)this.fillShows(this.selectedMarker.opera);
+  }
+
+  markArtists(){
+    this.sidebarList.querySelectorAll('.sidebar-item').forEach(el=>{
+      const star=this.artistHalls?.has(ids[el.dataset.id]);
+      el.classList.toggle('guest',!!star);
+      if(star){
+        const badge=el.querySelector('.guest-name')||document.createElement('span');
+        badge.className='guest-name';badge.textContent='★ '+this.words().star;
+        el.querySelector('.sidebar-item-info').append(badge);
+      }else el.querySelector('.guest-name')?.remove();
+    });
+  }
+
+  fillShows(opera){
+    const w=this.words(),list=document.querySelector('#shows');
+    document.querySelector('#share').textContent=w.share;
+    const query=new URL(location.href);
+    query.searchParams.set('venue',opera.id);query.searchParams.set('lang',this.currentLang);
+    history.replaceState(null,'',query);
+    const rows=(this.shows||[]).filter(x=>x.h===ids[opera.id]);
+    const show=rows.slice(0,3),star=rows.find(x=>x.star);
+    if(star&&!show.includes(star))show.push(star);
+    const date=s=>new Date(s+'T12:00:00Z').toLocaleDateString(this.currentLang==='ka'?'ka-GE':this.currentLang==='en'?'en-GB':'it-IT',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    list.replaceChildren();
+    const child=(parent,tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
+    child(list,'h3',rows.length?w.soon+' · '+w.local:w.empty);
+    for(const x of show){
+      const row=child(list,'article','');
+      if(x.star)child(row,'strong','★ '+w.star);
+      child(row,'time',x.e&&x.e!==x.s?w.period+' · '+date(x.s)+' – '+date(x.e):date(x.s)+(x.time?' · '+x.time:''));
+      const detail=child(row,'a',x.t);
+      if(/^https:\/\//i.test(x.u)){detail.href=x.u;detail.target='_blank';detail.rel='noopener'}
+      if(x.ticket&&/^https:\/\//i.test(x.ticket)){
+        const a=child(row,'a',w.ticket+' ↗');a.className='tickets';a.href=x.ticket;a.target='_blank';a.rel='noopener';
+      }
+    }
+  }
+
+  placeCities(){
+    const panel=this.infoPanel.classList.contains('visible');
+    const W=innerWidth,H=innerHeight;
+    const layout=this.computeLayout({panelOpen:panel,sidebarOpen:this.sidebarOpen});
+    const projected=[];
+    this.camera.updateMatrixWorld();
+    this.earthGroup.updateMatrixWorld();
+    for(const m of this.markers){
+      m.label.style.opacity='0';m.group.visible=false;m.cluster=[m];
+      const pos=new THREE.Vector3().setFromMatrixPosition(m.group.matrixWorld);
+      if(pos.z*this.currentZoom<CONFIG.earthRadius**2||m.group.scale.x<.1)continue;
+      const v=pos.project(this.camera);
+      m.px=(1+v.x)*W/2;m.py=(1-v.y)*H/2;
+      if(m.px<0||m.px>W||m.py<0||m.py>H)continue;
+      m.star=this.artistHalls?.has(ids[m.opera.id]);
+      projected.push(m);
+    }
+    const score=m=>m.isSelected?4:m.star?3:m.opera.id==='tbilisi'?2:1;
+    const groups=[];
+    for(const m of projected.sort((a,b)=>score(b)-score(a))){
+      const g=groups.find(g=>Math.hypot(m.px-g.px,m.py-g.py)<(W<700?29:34));
+      if(g)g.cluster.push(m);
+      else{groups.push(m);m.group.visible=true}
+    }
+    const boxes=groups.map(m=>[m.px-14,m.py-14,m.px+14,m.py+14]);
+    for(const m of groups){
+      const guest=m.cluster.some(k=>k.star);
+      m.ringMaterial.uniforms.uColor.value.copy(guest?this.rose:this.goldTint);
+      if(m.isHovered||(!m.isSelected&&panel&&W<700))continue;
+      const city=m.opera.city[this.currentLang].split(',')[0];
+      const title=(guest?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
+      if(m.labelTitle!==title){
+        m.label.querySelector('span').textContent=title;
+        m.labelTitle=title;m.label.classList.toggle('artist',guest);
+        m.half=m.label.offsetWidth/2+3;
+      }
+      const r=m.half;
+      for(const [dx,dy] of [[0,-32],[0,32],[r+16,0],[-r-16,0],[r,-30],[-r,30]]){
+        const x=m.px+dx,y=m.py+dy;
+        if(x-r<layout.freeLeft+3||x+r>layout.freeRight-3||y<80||y>layout.freeBottom-24)continue;
+        if(boxes.some(([l,t,b,c])=>x+r>l&&x-r<b&&y+14>t&&y-14<c))continue;
+        boxes.push([x-r,y-14,x+r,y+14]);
+        Object.assign(m.label.style,{left:x+'px',top:y+'px',opacity:'1'});
+        break;
+      }
+    }
+  }
+
   constructor() {
     this.container = document.getElementById('canvas-container');
     this.loadingScreen = document.getElementById('loading-screen');
@@ -881,6 +1046,7 @@ class OperaAtlas {
     this.textures = {};
 
     if (location.search.includes("lite=1")) {this.catalogue();return;}
+    this.rose=displayColor(0xff759c);this.goldTint=displayColor(CONFIG.gold);
     this.init().catch(error => {
       console.error(error);
       this.loadingScreen.classList.add('hidden');
@@ -1208,7 +1374,7 @@ class OperaAtlas {
           float day = smoothstep(-0.45, 0.55, NdotL);
           // Gentle limb darkening so the globe reads as a sphere
           float limb = mix(0.68, 1.0, pow(NdotV, 0.5));
-          float light = mix(0.42, 1.0, day) * limb;
+          float light = mix(0.145, 1.0, day) * limb;
 
           gl_FragColor = vec4(vec3(light), 1.0);
         }
@@ -1333,9 +1499,9 @@ class OperaAtlas {
           vec3 tex = texture(uNightTexture, vUv).rgb;
           float lum = max(tex.r, max(tex.g, tex.b));
           // Remove the dark blue ocean background of the map
-          float intensity = smoothstep(0.22, 0.72, lum);
+          float intensity = smoothstep(0.04, 0.50, lum);
 
-          gl_FragColor = vec4(tex * intensity * night, 1.0);
+          gl_FragColor = vec4(sqrt(tex) * vec3(1.,0.86,0.66) * intensity * night, 1.0);
         }
       `,
       transparent: true,
@@ -1863,7 +2029,7 @@ class OperaAtlas {
 
   updateMarkerLabels() {
     this.markers.forEach(marker => {
-      marker.label.querySelector('span').textContent = marker.opera.city[this.currentLang];
+      marker.labelTitle=null;
     });
   }
 
@@ -1999,6 +2165,7 @@ class OperaAtlas {
 
   onWheel(event) {
     event.preventDefault();
+    gsap.killTweensOf(this,'targetZoom');
     this.targetZoom += event.deltaY * 0.08;
     this.targetZoom = clamp(this.targetZoom, CONFIG.minDistance, CONFIG.maxDistance);
   }
@@ -2015,7 +2182,7 @@ class OperaAtlas {
     this.updateHover(event);
     if (this.hoveredMarker) {
       const hit=this.hoveredMarker;
-      const nearby=this.markers.filter(m=>m.position.distanceTo(hit.position)<5);
+      const nearby=hit.cluster||[hit];
       if(nearby.length>1){
         const choices=document.querySelector('#nearby');
         choices.replaceChildren();
@@ -2047,7 +2214,7 @@ class OperaAtlas {
 
     const surface = this.raycaster.intersectObject(this.earthMesh, false)[0];
     const intersects = this.raycaster.intersectObjects(this.markerMeshes, true)
-      .filter(hit=>!surface || hit.distance<surface.distance+0.2);
+      .filter(hit=>this.findMarkerGroup(hit.object)?.visible && (!surface || hit.distance<surface.distance+0.2));
 
     if (this.hoveredMarker && (!intersects[0] || this.hoveredMarker.group !== this.findMarkerGroup(intersects[0].object))) {
       this.setMarkerHover(this.hoveredMarker, false);
@@ -2087,42 +2254,7 @@ class OperaAtlas {
     }
   }
 
-  updateMarkerLabelPositions() {
-    const camDir = this.camera.position.clone().normalize();
-    const panelOpen = !!(this.infoPanel && !this.infoPanel.hidden && this.infoPanel.classList.contains('visible'));
-
-    this.markers.forEach(marker => {
-      // City label stays under the selected theatre while its info panel is open.
-      // Hovered markers use the tooltip instead (name + city), so the two never stack.
-      const showLabel = marker.isSelected && panelOpen && !marker.isHovered;
-      marker.label.style.opacity = showLabel ? '1' : '0';
-      if (!showLabel) return;
-
-      // Project the marker's WORLD position (the globe group is rotated), not its local one
-      const worldPos = marker.group.getWorldPosition(this._markerWorld || (this._markerWorld = new THREE.Vector3()));
-      const vector = worldPos.clone().project(this.camera);
-      const x = (vector.x * 0.5 + 0.5) * window.innerWidth;
-      const y = (-(vector.y * 0.5) + 0.5) * window.innerHeight;
-
-      // Check if the marker is on the far side of the globe (its local position
-      // must be rotated by the earth group rotation to compare with the camera).
-      const dir = worldPos.clone().normalize();
-      const facing = dir.dot(camDir);
-
-      if (facing < 0.08 || vector.z > 1) {
-        marker.label.style.opacity = '0';
-        return;
-      }
-
-      // Keep the label fully inside the viewport so it never causes horizontal overflow
-      const halfWidth = marker.label.offsetWidth / 2 + 8;
-      const left = clamp(x, halfWidth + 8, window.innerWidth - halfWidth - 8);
-      const top = clamp(y - 30, 64, window.innerHeight - 20);
-
-      marker.label.style.left = `${left}px`;
-      marker.label.style.top = `${top}px`;
-    });
-  }
+  updateMarkerLabelPositions(){this.placeCities()}
 
   showTooltip(marker) {
     this.hoveredMarker = marker;
@@ -2261,7 +2393,11 @@ class OperaAtlas {
 
     // The render loop smoothly lerps currentZoom toward targetZoom, and camera.position
     // always follows the zoom, so no separate camera.position tween is needed.
-    this.targetZoom = distance;
+    gsap.killTweensOf(this,'targetZoom');
+    const from=this.currentZoom;
+    gsap.fromTo(this,{targetZoom:from},{targetZoom:Math.min(700,from*1.12),duration:.58,ease:'sine.out',
+      onComplete:()=>{if(marker.isSelected)gsap.to(this,{targetZoom:distance,duration:1.25,ease:'power2.inOut'})}
+    });
 
     setTimeout(() => { this.isAnimating = false; }, 1800);
   }
@@ -2277,9 +2413,10 @@ class OperaAtlas {
       this.currentPhotoIndex = 0;
       this.infoPanel.querySelector('.panel-content').scrollTop = 0;
     }
+    this.fillShows(opera);
     this.galleryOpera = opera;
     this.changePhoto(0);
-    const ids={tbilisi:'tbs',milan:'sca',vienna:'wso',paris:'onp',london:'roh',newyork:'met',madrid:'tre',turin:'reg',sydney:'oa',carnegie:'car',eno:'eno',regensburg:'rgb',liege:'orw',melbourne:'oam'};
+    
     const link=document.querySelector('#programme');
     link.href='https://nino-opera.github.io/opera-atlas-v2/theatre-'+ids[opera.id]+'.html';
     link.textContent={ka:'რეპერტუარი',it:'Programma',en:'Programme'}[this.currentLang]+' ↗';
@@ -2327,6 +2464,8 @@ class OperaAtlas {
   closeInfoPanel() {
     if (!this.infoPanel.classList.contains('visible')) return;
 
+    const url=new URL(location.href);
+    url.searchParams.delete('venue');history.replaceState(null,'',url);
     this.infoPanel.classList.remove('visible');
 
     const restoreSidebar = this._sidebarAutoClosed;
@@ -2336,6 +2475,7 @@ class OperaAtlas {
       this.toggleSidebar(true);
     }
 
+    gsap.killTweensOf(this,'targetZoom');
     // Back to the overview distance
     this.targetZoom = clamp(CONFIG.initialDistance, CONFIG.minDistance, CONFIG.maxDistance);
 
@@ -2374,6 +2514,7 @@ class OperaAtlas {
 
   setLanguage(lang) {
     this.currentLang = lang;
+    const chosen=new URL(location.href);chosen.searchParams.set('lang',lang);history.replaceState(null,'',chosen);
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -2392,6 +2533,7 @@ class OperaAtlas {
 
     this.updateMarkerLabels();
     this.updateSidebarList();
+    this.markArtists();
     this.highlightSidebarItem(this.selectedMarker?.opera.id);
   }
 
@@ -2408,6 +2550,13 @@ class OperaAtlas {
 
     document.documentElement.lang=this.currentLang;
     document.querySelectorAll('[data-label]').forEach(el=>el.setAttribute('aria-label',t[el.dataset.label]));
+    const night=document.querySelector('#night');
+    night.textContent=this.words().night;
+    night.onclick=()=>{
+      this.night=!this.night;
+      night.setAttribute('aria-pressed',this.night);
+      gsap.to(this.sunLight.position,{x:this.night?370:300,y:this.night?95:150,z:this.night?-405:400,duration:1.5,overwrite:true});
+    };
     const openLabel = t['sidebar.open'] || 'Open menu';
     if (this.sidebarToggle) this.sidebarToggle.setAttribute('aria-label', openLabel);
     if (this.sidebarClose) this.sidebarClose.setAttribute('aria-label', t['sidebar.close'] || 'Close menu');
@@ -2441,6 +2590,8 @@ class OperaAtlas {
 
   startEntranceAnimation() {
     this.uiOverlay.classList.add('visible');
+    this.setupAtlas();
+    if(this.selectedMarker)return;
 
     // Camera starts further back and glides in to the initial distance
     this.currentZoom = 780;
@@ -2462,15 +2613,11 @@ class OperaAtlas {
       gsap.to(marker.group.scale, {
         x: 1, y: 1, z: 1,
         duration: 0.7,
-        delay: 1.8 + i * 0.04,
+        delay: .5 + i * 0.04,
         ease: 'back.out(1.5)',
       });
 
-      gsap.fromTo(marker.label.style, { opacity: 0 }, {
-        opacity: 0,
-        duration: 0.5,
-        delay: 2.2 + i * 0.04,
-      });
+
     });
 
     // Sidebar entrance. clearProps removes the inline transform/opacity afterwards so
@@ -2500,16 +2647,17 @@ class OperaAtlas {
       this.targetRotation.y += CONFIG.rotationSpeed * delta * 60;
     }
 
-    this.currentRotation.x = lerp(this.currentRotation.x, this.targetRotation.x, 0.04);
-    this.currentRotation.y = lerp(this.currentRotation.y, this.targetRotation.y, 0.04);
-    this.currentZoom = lerp(this.currentZoom, this.targetZoom, 0.06);
+    this.currentRotation.x = lerp(this.currentRotation.x, this.targetRotation.x, 1-Math.exp(-5*delta));
+    this.currentRotation.y = lerp(this.currentRotation.y, this.targetRotation.y, 1-Math.exp(-5*delta));
+    this.currentZoom = lerp(this.currentZoom, this.targetZoom, 1-Math.exp(-5*delta));
 
     this.earthGroup.rotation.x = this.currentRotation.x;
     this.earthGroup.rotation.y = this.currentRotation.y;
 
     // Clouds drift slowly and independently of the surface
     if (this.cloudsMesh) {
-      this.cloudsMesh.rotation.y += delta * 0.008;
+      this.cloudsMesh.rotation.y += delta * .003;
+      this.cloudsMesh.material.opacity=lerp(this.cloudsMesh.material.opacity,this.night?.12:.34,.04);
     }
 
     // Keep the globe centered in the free area when the sidebar is open on desktop
@@ -2601,7 +2749,7 @@ class OperaAtlas {
     const halfFov = (this.camera.fov * Math.PI) / 360;
     const fit = (CONFIG.earthRadius * (height / 2)) / (Math.tan(halfFov) * allowedR);
     const zoomCap = !wide && bottomSheet ? 560 : CONFIG.maxDistance;
-    return Math.max(CONFIG.earthRadius * 2.5, Math.min(fit, zoomCap));
+    return Math.max(CONFIG.earthRadius * 2.5, Math.min(Math.hypot(fit,CONFIG.earthRadius), zoomCap));
   }
 
   updateViewOffset(smoothing = 0.12) {

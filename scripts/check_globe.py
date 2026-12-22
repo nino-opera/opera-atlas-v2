@@ -25,17 +25,43 @@ def check(browser, width, height, fallback=False):
         assert not fallback
         assert p.locator('.sidebar-item').count()==14
         assert p.evaluate('app.arcs.length')==13
+        if width==1440:
+            p.locator("#night").click()
+            assert p.locator("#night").get_attribute("aria-pressed")=="true"
+            p.locator("#night").click()
         if width<500:p.locator('#sidebar-toggle').click()
         p.locator('[data-id=tbilisi]').click()
         p.locator('#info-panel.visible').wait_for()
         assert 'თბილისის' in p.locator('#panel-title').inner_text()
         assert 'theatre-tbs.html' in p.locator('#programme').get_attribute('href')
+        assert 'venue=tbilisi' in p.url
+        assert p.locator('#count').inner_text()=='1 / 4'
+        p.wait_for_function("app.shows.length>0")
+        print("Artist halls",p.evaluate("Array.from(app.artistHalls)"))
+        assert p.locator('.sidebar-item.guest').count()==p.evaluate('app.artistHalls.size')
+        if width==1440:
+            print('Venues, photos, direct tickets',p.evaluate("""async()=>{
+              const photos=app.markers.flatMap(m=>m.opera.photos);
+              for(const photo of photos){
+                const img=new Image();img.src=photo.src;await img.decode();
+              }
+              return [app.markers.length,photos.length,app.shows.filter(e=>e.ticket).length]
+            }"""))
+            assert p.evaluate("app.markers.some(m=>m.label.style.opacity==='1')")
         p.locator('#enlarge').click()
     p.locator('#viewer[open] [data-step="1"]').click()
     p.wait_for_function("document.querySelector('#large-photo').src.endsWith('tbilisi_interior.jpg') && document.querySelector('#large-photo').naturalWidth>0")
     p.locator('#dismiss').click()
     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
     assert not errors,errors
+    if width==1440:
+        p.goto(base+'?venue=carnegie&lang=en')
+        p.locator('#info-panel.visible').wait_for()
+        p.locator('#shows article').first.wait_for()
+        assert p.locator('#panel-title').inner_text()=='Carnegie Hall'
+        assert p.locator('#share').inner_text()=='Share'
+        print('Shared link OK')
+        assert not errors,errors
     p.close()
     print('Gallery OK',width)
 with sync_playwright() as pw:

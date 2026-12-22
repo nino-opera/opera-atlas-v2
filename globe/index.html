@@ -1137,6 +1137,35 @@
 #catalogue header{grid-column:1/-1;padding:20px 0}
 #catalogue img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;margin-bottom:12px}
 #routes{touch-action:manipulation}
+.header{background:linear-gradient(180deg,rgba(5,6,10,.86),transparent);padding-bottom:1.5rem}
+.logo{font-size:clamp(20px,2vw,31px);letter-spacing:.14em;text-shadow:0 1px 5px #000,0 2px 14px #000}
+.logo span{color:#efca7a}
+#night,#share,#routes,#programme{color:#efd08c;border-radius:9px;background:#111217ed;font:500 14px/1.4 'DM Sans','Noto Sans Georgian',sans-serif;border:1px solid #a8864877;cursor:pointer;pointer-events:auto;padding:10px 12px}
+#night[aria-pressed=true],#routes[aria-pressed=true]{background:#efcf8c;color:#18130d}
+.cta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#programme{margin:0}
+#shows h3{color:#d8bb86;font:500 13px/1.6 'Noto Sans Georgian',sans-serif}
+#shows article{padding:10px 0;border-bottom:1px solid #ffffff21;display:grid;gap:5px}
+#shows time{color:#c6c6cc;font-size:13px}
+#shows a{font-size:16px;line-height:1.5;color:#fff8ef;text-decoration:none;overflow-wrap:anywhere}
+#shows a.tickets{color:#f0cc7a;font-size:14px;padding:6px 0}
+#shows a:hover{text-decoration:underline}
+#shows strong,.guest-name{display:block;color:#ffa4bd;font-size:13px;line-height:1.6}
+.guest .sidebar-marker-dot{background:#ff84a9}
+.marker-label.artist{color:#ffb5ca!important;border-color:#ef759c!important}
+.attribution{font-size:11px;line-height:1.45;margin-bottom:10px}
+.panel-title{font-size:clamp(21px,2vw,30px)}
+.panel-content{padding:16px 20px 26px}
+@media(max-width:700px){
+ .header{padding-left:62px;padding-right:10px;gap:4px}
+ .logo{font-size:clamp(14px,4.1vw,18px);letter-spacing:.09em}
+ .language-selector{gap:2px}.lang-btn{min-width:35px;padding:9px 6px;font-size:12px}
+ #night,#routes{padding:10px;font-size:13px}
+ .legend{max-width:calc(100vw - 32px)}
+ .footer-info{display:none}
+ #ui-overlay:has(#info-panel.visible) .legend{visibility:hidden}
+}
+@media(max-width:350px){.logo span{display:block}.panel-content{padding:10px 12px}.cta{gap:5px}#programme,#share{font-size:13px;padding:8px}}
 </style>
 </head>
 <body>
@@ -1176,7 +1205,7 @@
 
     <!-- Legend -->
     <div class="legend" aria-label="რუკის ლეგენდა">
-      <button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
+      <button id="night" aria-pressed="false">ღამის ხედი</button><button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
       <div class="legend-item">
         <div class="legend-marker" aria-hidden="true"></div>
         <span class="legend-text" data-i18n="legend.opera_houses">ოპერის თეატრები</span>
@@ -1199,13 +1228,15 @@
         <div class="walk"><button class="photo-btn" data-label="gallery.prev" data-step="-1">‹</button><span id="count"></span><button class="photo-btn" data-label="gallery.next" data-step="1">›</button></div>
       </div>
       <div class="panel-content">
-        <div class="attribution"></div><a id="programme" target="_blank" rel="noopener"></a>
+        <div class="attribution"></div>
         <div class="panel-category" id="panel-category" data-i18n="panel.opera_house">ოპერის თეატრი</div>
         <h2 class="panel-title" id="panel-title"></h2>
         <div class="panel-location" id="panel-location">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
           <span></span>
         </div>
+        <div class="cta"><a id="programme" target="_blank" rel="noopener"></a><button id="share"></button></div>
+        <section id="shows"></section>
         <div class="panel-divider"></div>
         <p class="panel-description" id="panel-description"></p>
         <div class="panel-meta">
@@ -1256,6 +1287,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js"></script>
+  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js?v=2"></script>
 </body>
 </html>
