@@ -47,6 +47,19 @@ def check(browser, base, width, height):
             errors.append((page.url, over, details))
 
     layout()
+    expect(page.locator('.hall-preview')).to_have_count(9)
+    page.tap('[data-slide="1"]')
+    page.locator('.production .save-show').first.tap()
+    go('events')
+    page.tap('#saved-filter')
+    expect(page.locator('#results article')).to_have_count(1)
+    page.locator('#results .save-show').first.tap()
+    expect(page.locator('#results article')).to_have_count(0)
+    page.tap('#saved-filter')
+    expect(page.locator('#results article')).to_have_count(36)
+    page.tap('.show-more')
+    expect(page.locator('#results article')).to_have_count(72)
+    layout()
     go('houses')
     expect(page.locator('.venue-card img')).to_have_count(14)
     page.fill('#query','თბილისის ოპერა')
@@ -91,6 +104,8 @@ def check(browser, base, width, height):
             page.goto(base+'theatre-'+venue+'.html')
             if venue in ('car','oa','sca','onp','tre'):
                 expect(page.locator('#main a[href*="artsandculture.google.com/streetview/"]')).to_have_count(1)
+            if venue in ('reg','orw','roh','wso'):
+                expect(page.locator('#main .tour-link a')).to_have_count(1)
             images=page.locator('#main .house-hall img')
             expect(images).to_have_count(len(pictures))
             for image in images.all():
@@ -120,6 +135,25 @@ def check(browser, base, width, height):
 with ThreadingHTTPServer(('127.0.0.1',0),QuietHandler) as server, sync_playwright() as pw:
     Thread(target=server.serve_forever,daemon=True).start()
     browser = pw.webkit.launch()
+    persistent = browser.new_page()
+    persistent.route('https://**',external)
+    persistent.goto('http://127.0.0.1:%d/events.html' % server.server_port)
+    persistent.locator('.production .save-show').first.click()
+    persistent.reload()
+    persistent.locator('#saved-filter').click()
+    expect(persistent.locator('#results article')).to_have_count(1)
+    persistent.locator('#saved-filter').click()
+    persistent.select_option('#venue','tbs')
+    from urllib.parse import urlsplit,parse_qs
+    link=persistent.locator('a.gcal').first
+    if link.count():
+        url=urlsplit(link.get_attribute('href'))
+        assert url.hostname=='calendar.google.com'
+        query=parse_qs(url.query)
+        assert query['action']==['TEMPLATE'] and query['dates'][0].count('/')==1
+        if 'T' in query['dates'][0]:assert query['ctz']==['Asia/Tbilisi']
+        print('Google Calendar draft',query['dates'])
+    persistent.close()
     problems = []
     for width,height in [(320,568),(390,844),(844,390)]:
         problems.extend(check(browser,'http://127.0.0.1:%d/' % server.server_port,width,height))

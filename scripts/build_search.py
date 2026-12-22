@@ -46,7 +46,7 @@ def events(key=None):
   day=x['s']+(' – '+x['e'] if x['e']!=x['s'] else '')+' '+x.get('time','')
   return e(day.strip()+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n'])
  return '<p>შერჩეული ღონისძიებები · '+e(cutoff)+'</p>'+listing(item(x) for x in sorted(rows,key=lambda x:x['s']))
-template=read('index.html').replace('v=36','v=37')
+template=read('index.html').replace('v=37','v=38')
 tours=json.loads(re.search(r'^const tours=(.*);$',read('app.js'),re.M)[1])
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
@@ -79,8 +79,8 @@ for k,h in houses.items():
  descriptions[key]=history[k]['ka']
  bodies[key]=events(k)+a('houses',labels['houses'])
  if k in tours:
-  label='360° · თეატრის სახურავი' if k=='tre' else '360° ვირტუალური ტური'
-  bodies[key]='<p><a href="https://artsandculture.google.com/streetview/'+e(tours[k])+'">'+label+'</a></p>'+bodies[key]
+  label='360° · თეატრის სახურავი' if k=='tre' else 'ვიდეოტური' if k in ('roh','wso') else 'ვირტუალური ტური'
+  bodies[key]='<p><a href="'+e(tours[k])+'">'+label+'</a></p>'+bodies[key]
 # Native links and photos remain usable if the interactive app cannot start.
 def picture(src, label, credit=''):
  return '<figure><a href="'+e(src)+'"><img loading="lazy" src="'+e(src)+'" alt="'+e(label)+'"></a><figcaption>'+e(label)+' '+credit+'</figcaption></figure>'

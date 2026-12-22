@@ -71,11 +71,14 @@ const programText=()=>({
   en:['Today','Clear filters','All composers','Previous month','Next month','View in calendar','Productions','Date'],
   it:['Oggi','Azzera filtri','Tutti i compositori','Mese precedente','Mese successivo','Vedi nel calendario','Produzioni','Data']
 })[lang];
-const tours={"car":"VAE3BGEridkgXg","onp":"yQGoOms_-6Cn6w","sca":"stage-pit/nAEO79eP6Q_OhA","oa":"sydney-opera-house/iwGQnazspnN7-w","tre":"teatro-real-roof/twG90Qy_5m6vfA"};
+const tours={"car":"https://artsandculture.google.com/streetview/VAE3BGEridkgXg","onp":"https://artsandculture.google.com/streetview/yQGoOms_-6Cn6w","sca":"https://artsandculture.google.com/streetview/stage-pit/nAEO79eP6Q_OhA","oa":"https://artsandculture.google.com/streetview/sydney-opera-house/iwGQnazspnN7-w","tre":"https://artsandculture.google.com/streetview/teatro-real-roof/twG90Qy_5m6vfA","reg":"https://www.teatroregio.torino.it/i-nostri-spazi/visita-virtuale","orw":"https://www.operaliege.be/a-propos/visite-virtuelle/","wso":"https://www.youtube.com/watch?v=Uj4uqlnBv2E","roh":"https://www.youtube.com/watch?v=ktMGQYXCy8A"};
 function virtualTour(k){
   if(!tours[k])return '';
-  const label=k==='tre'?L({ka:'360° · თეატრის სახურავი',en:'360° · Theatre rooftop',it:'360° · Tetto del teatro'}):L({ka:'360° ვირტუალური ტური',en:'360° virtual tour',it:'Visita virtuale a 360°'});
-  return '<p class="source-note">'+link('https://artsandculture.google.com/streetview/'+tours[k],label)+' · Google Arts &amp; Culture</p>';
+  const label=k==='tre'?L({ka:'360° · თეატრის სახურავი',en:'360° · Theatre rooftop',it:'360° · Tetto del teatro'}):
+    k==='wso'||k==='roh'?L({ka:'ვიდეოტური',en:'Video tour',it:'Videotour'}):
+    L({ka:'ვირტუალური ტური',en:'Virtual tour',it:'Visita virtuale'});
+  const source=tours[k].includes('youtube.com')?'YouTube':tours[k].includes('artsandculture')?'Google Arts &amp; Culture':E(house(k));
+  return '<div class="tour-link"><span aria-hidden="true">'+(k==='roh'?'▷':'360°')+'</span><div>'+link(tours[k],label)+'<small>'+source+'</small></div></div>';
 }
 const workNames=[
  ['ბოჰემა','La Bohème','La bohème'],['მაკნატუნა','The Nutcracker','Lo schiaccianoci'],
@@ -121,11 +124,69 @@ function booking(x){
   const desk=boxOffices[x.h];
   return (x.u===desk?'':link(x.u,official?show:T(14))+' ')+link(desk,box);
 }
+const saveListKey='opera-atlas-v2:favourites';
+const savedShows=new Set();
+let onlySaved=false,sessionOnly=false;
+try{
+  const saved=JSON.parse(localStorage.getItem(saveListKey)||'[]');
+  if(Array.isArray(saved))saved.filter(v=>typeof v==='string').forEach(v=>savedShows.add(v));
+}catch{sessionOnly=true}
+const showKey=x=>JSON.stringify([x.h,x.s,x.time||'',workKey(x.t)]);
+const savedLabel=()=>L({ka:'რჩეულები',en:'Favourites',it:'Preferiti'});
+const saveAction=on=>on?L({ka:'რჩეულებიდან წაშლა',en:'Remove from favourites',it:'Rimuovi dai preferiti'}):L({ka:'რჩეულებში დამატება',en:'Add to favourites',it:'Aggiungi ai preferiti'});
+function saveButton(x){
+ const key=showKey(x),on=savedShows.has(key);
+ return '<button type="button" class="save-show" data-save="'+E(key)+'" aria-pressed="'+on+'" aria-label="'+E(saveAction(on)+' · '+workLabel(x.t))+'" title="'+E(saveAction(on))+'"><span aria-hidden="true">'+(on?'♥':'♡')+'</span></button>';
+}
+function updateSaved(){
+ const bar=document.getElementById('saved-filter');
+ if(!bar)return;
+ const count=d.events.filter(x=>savedShows.has(showKey(x))).length;
+ bar.textContent='♥ '+savedLabel()+' · '+count;
+ bar.setAttribute('aria-pressed',String(onlySaved));
+ document.getElementById('saved-note').textContent=sessionOnly?
+   L({ka:'ბრაუზერში შენახვა გამორთულია. რჩეულები გვერდის განახლებამდე დარჩება.',en:'Storage is off. Favourites last until reload.',it:'Salvataggio disattivato. Preferiti disponibili fino alla ricarica.'}):
+   L({ka:'რჩეულები ამ ბრაუზერში ინახება.',en:'Favourites are saved in this browser.',it:'I preferiti sono salvati in questo browser.'});
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-save]');
+ if(!b)return;
+ const k=b.dataset.save,on=!savedShows.has(k);
+ if(on)savedShows.add(k);else savedShows.delete(k);
+ try{localStorage.setItem(saveListKey,JSON.stringify([...savedShows]));sessionOnly=false}catch{sessionOnly=true}
+ for(const item of document.querySelectorAll('button[data-save]')){
+  if(item.dataset.save!==k)continue;
+  item.setAttribute('aria-pressed',String(on));
+  item.title=saveAction(on);
+  item.setAttribute('aria-label',item.title+' · '+item.closest('article').querySelector('h3').textContent);
+  item.firstElementChild.textContent=on?'♥':'♡';
+ }
+ updateSaved();
+ if(onlySaved&&currentRoute==='events'){
+  filter('events');
+  document.getElementById('saved-filter').focus();
+ }
+});
+const zones={met:'America/New_York',car:'America/New_York',roh:'Europe/London',eno:'Europe/London',wso:'Europe/Vienna',sca:'Europe/Rome',reg:'Europe/Rome',tbs:'Asia/Tbilisi',rgb:'Europe/Berlin',onp:'Europe/Paris',tre:'Europe/Madrid',orw:'Europe/Brussels',oa:'Australia/Sydney',oam:'Australia/Melbourne'};
+function calendarLink(x){
+ if((x.e&&x.e!==x.s)||x.s<localDay())return '';
+ const date=x.s.replace(/-/g,''),zone=zones[x.h];
+ const timed=zone&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time||'');
+ const params=new URLSearchParams({action:'TEMPLATE',text:workLabel(x.t),location:house(x.h)+', '+L(d.cities[d.houses[x.h].c])});
+ const start=new Date(x.s+'T'+(timed?x.time:'00:00')+':00Z');
+ const end=new Date(start.getTime()+(timed?7200000:86400000));
+ const stamp=t=>t.toISOString().replace(/[-:]/g,'').slice(0,timed?15:8);
+ params.set('dates',stamp(start)+'/'+stamp(end));
+ if(timed)params.set('ctz',zone);
+ const note=timed?L({ka:'დასრულების დრო სავარაუდოა (2 სთ).',en:'Estimated duration: 2 hours.',it:'Durata stimata di 2 ore.'}):L({ka:'საათი გადაამოწმეთ აფიშაზე.',en:'Check the start time with the venue.',it:'Verifica l’orario con il teatro.'});
+ params.set('details',note+'\n'+x.u);
+ return '<a class="gcal" target="_blank" rel="noopener noreferrer" href="https://calendar.google.com/calendar/render?'+E(params.toString())+'">＋ Google Calendar</a><small class="duration">'+E(note)+'</small>';
+}
 function production(x,calendar=false){
   const theatre='<a class="production-venue" href="theatre-'+E(x.h)+'.html">'+E(house(x.h))+'</a>';
   const when=calendar?'':'<a href="calendar.html" data-run="'+E(x.id)+'">'+programText()[5]+' →</a>';
-  return '<article class="tile production"><small>'+(x.s!==x.e&&x.e?L({ka:'დადგმის პერიოდი',en:'Production run',it:'Periodo di rappresentazione'})+' · ':'')+E(formatRun(x))+(x.time?' · '+E(x.time):'')+'</small><h3>'+E(workLabel(x.t))+'</h3>'+
-    '<div>'+theatre+(x.c?' · '+E(workLabel(x.c)):'')+'</div>'+(L(x.n)?'<p>'+E(L(x.n))+'</p>':'')+'<div class="production-links">'+when+booking(x)+'</div></article>';
+  return '<article class="tile production"><div class="show-head">'+saveButton(x)+'<small>'+(x.s!==x.e&&x.e?L({ka:'დადგმის პერიოდი',en:'Production run',it:'Periodo di rappresentazione'})+' · ':'')+E(formatRun(x))+(x.time?' · '+E(x.time):'')+'</small></div><h3>'+E(workLabel(x.t))+'</h3>'+
+    '<div>'+theatre+(x.c?' · '+E(workLabel(x.c)):'')+'</div>'+(L(x.n)?'<p>'+E(L(x.n))+'</p>':'')+'<div class="production-links">'+when+booking(x)+calendarLink(x)+'</div></article>';
 }
 document.addEventListener('click',e=>{
   const anchor=e.target.closest('[data-run]');
@@ -143,6 +204,7 @@ function eventMatches(){
   const value=id=>document.getElementById(id).value;
   const query=value('query').trim().toLocaleLowerCase(),venue=value('venue'),composer=value('composer'),period=value('period'),today=localDay();
   return d.events.filter(x=>{
+    if(onlySaved&&!savedShows.has(showKey(x)))return false;
     const archived=(x.e||x.s)<today;
     return (!venue||venue===x.h)&&(!composer||composer===x.c)&&
       (period==='all'||archived===(period==='past'))&&
@@ -150,9 +212,19 @@ function eventMatches(){
   }).sort((a,b)=>orderProgramme(a,b));
 }
 function bindProgram(){
+  updateSaved();
+  document.getElementById('saved-filter').onclick=()=>{
+    onlySaved=!onlySaved;
+    if(onlySaved){
+      for(const id of ['query','venue','composer'])document.getElementById(id).value='';
+      document.getElementById('period').value='all';
+    }
+    updateSaved();filter('events');
+  };
   const composer=document.querySelector('#composer');
   composer.onchange=()=>filter('events');
   document.querySelector('#clear-program').onclick=()=>{
+    onlySaved=false;updateSaved();
     for(const id of ['query','venue','composer'])document.getElementById(id).value='';
     document.querySelector('#period').value='all';
     filter('events');
@@ -225,7 +297,27 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('click',e=>{if(menu&&!menu.contains(e.target))setMenu(false)});
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))setMenu(false)});
 
-function home(){const today=localDay(),shown=new Set(),up=d.events.filter(x=>(x.e||x.s)>=today).sort((a,b)=>(a.s<today?1:0)-(b.s<today?1:0)||a.s.localeCompare(b.s)).filter(x=>!shown.has(x.h)&&shown.add(x.h)).slice(0,6);return '<section class="atlas-cover">'+operaFacade()+ '<div class="venue-photo"></div>'+'<div class="atlas-cover-copy"><div class="eyebrow">Opera Atlas</div><h1>'+E(T(7))+'</h1><p>'+E(T(8))+'</p><a class="cta" href="houses.html">'+E(T(2))+' →</a> <a class="cta" href="events.html">'+E(T(3))+' →</a></div></section><section class="section atlas-stats"><div class="stats">'+[[Object.keys(d.houses).length,T(9)],[Object.keys(d.cities).length,T(10)],[d.events.length,T(11)],[s.singers.length,T(4)]].map(([n,t],i)=>'<div><a href="'+pathFor(['houses','map','events','singers'][i])+'"><strong>'+n+'</strong>'+E(t)+' <span aria-hidden="true">↗</span></a></div>').join('')+'</div></section>'+section(T(20),grid(up.map(x=>production(x))))+section(T(2),grid(['sca','met','tbs'].map(k=>'<article class="tile venue-card">'+venuePhoto(k)+'<h3><a href="theatre-'+k+'.html">'+E(house(k))+'</a></h3></article>')))+section(T(5),grid(d.news.slice(0,3).map(x=>tile(house(x.h),L(x.t),x.d,x.u))))}
+function tourShelf(){
+ const title=L({ka:'თეატრები შიგნიდან',en:'Inside the theatres',it:'Dentro i teatri'});
+ const cards=['reg','onp','wso','orw','roh','sca','car','oa','tre'].map(k=>{
+  const p=(halls[k]||[])[0];
+  if(!p)return '';
+  const format=k==='tre'?L({ka:'სახურავი',en:'Rooftop',it:'Tetto'}):['roh','wso'].includes(k)?L({ka:'ვიდეოტური',en:'Video tour',it:'Videotour'}):L({ka:'ვირტუალური ტური',en:'Virtual tour',it:'Visita virtuale'});
+  return '<figure><a class="hall-preview" href="'+url(tours[k])+'" rel="noopener noreferrer" target="_blank"><img loading="lazy" decoding="async" alt="" src="'+E(p.file)+'"><span>'+E(format)+' ↗</span><strong>'+E(house(k))+'</strong></a><figcaption>'+link(p.source,p.author)+' · '+(p.terms?link(p.terms,p.license):E(p.license))+'</figcaption></figure>';
+ }).join('');
+ return cards?'<section class="section tour-shelf"><div><h2>'+title+'</h2><button data-slide="-1" aria-label="'+L({ka:'წინა ტური',en:'Previous tour',it:'Tour precedente'})+'">←</button><button data-slide="1" aria-label="'+L({ka:'შემდეგი ტური',en:'Next tour',it:'Tour successivo'})+'">→</button></div><div class="hall-strip">'+cards+'</div></section>':'';
+}
+document.addEventListener('click',e=>{
+ const arrow=e.target.closest('[data-slide]');
+ if(!arrow)return;
+ const rail=arrow.closest('.tour-shelf').querySelector('.hall-strip');
+ const step=rail.firstElementChild.getBoundingClientRect().width+18;
+ let left=rail.scrollLeft+Number(arrow.dataset.slide)*step;
+ if(left<0)left=rail.scrollWidth;
+ else if(arrow.dataset.slide==='1'&&rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2)left=0;
+ rail.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
+function home(){const today=localDay(),shown=new Set(),up=d.events.filter(x=>(x.e||x.s)>=today).sort((a,b)=>(a.s<today?1:0)-(b.s<today?1:0)||a.s.localeCompare(b.s)).filter(x=>!shown.has(x.h)&&shown.add(x.h)).slice(0,6);return '<section class="atlas-cover">'+operaFacade()+ '<div class="venue-photo"></div>'+'<div class="atlas-cover-copy"><div class="eyebrow">Opera Atlas</div><h1>'+E(T(7))+'</h1><p>'+E(T(8))+'</p><a class="cta" href="houses.html">'+E(T(2))+' →</a> <a class="cta" href="events.html">'+E(T(3))+' →</a></div></section><section class="section atlas-stats"><div class="stats">'+[[Object.keys(d.houses).length,T(9)],[Object.keys(d.cities).length,T(10)],[d.events.length,T(11)],[s.singers.length,T(4)]].map(([n,t],i)=>'<div><a href="'+pathFor(['houses','map','events','singers'][i])+'"><strong>'+n+'</strong>'+E(t)+' <span aria-hidden="true">↗</span></a></div>').join('')+'</div></section>'+tourShelf()+section(T(20),grid(up.map(x=>production(x))))+section(T(2),grid(['sca','met','tbs'].map(k=>'<article class="tile venue-card">'+venuePhoto(k)+'<h3><a href="theatre-'+k+'.html">'+E(house(k))+'</a></h3></article>')))+section(T(5),grid(d.news.slice(0,3).map(x=>tile(house(x.h),L(x.t),x.d,x.u))))}
 function zoomPic(u,a,full=u){
   if(!img(u))return pic(u,a);
   return '<button type="button" class="zoom-photo" aria-label="'+E(a)+'" data-zoom="'+(img(full)||img(u))+'">'+pic(u,a)+'<span aria-hidden="true">＋</span></button>';
@@ -366,7 +458,7 @@ function artistNav(x){
   };
   return '<div class="artist-nav">'+back+'<div>'+adjacent(-1)+'<span>'+(i+1)+' / '+list.length+'</span>'+adjacent(1)+'</div></div>';
 }
-function catalog(route){let options=route==='singers'?artistFilters():route==='events'?'<select id="venue" aria-label="'+T(13)+'"><option value="">'+E(T(13))+'</option>'+Object.entries(d.houses).map(([k,v])=>'<option value="'+E(k)+'">'+E(house(k))+'</option>').join('')+'</select><select id="composer" aria-label="'+programText()[2]+'"><option value="">'+programText()[2]+'</option>'+[...new Set(d.events.map(x=>x.c).filter(Boolean))].sort().map(c=>'<option value="'+E(c)+'">'+E(workLabel(c))+'</option>').join('')+'</select><select id="period" aria-label="'+programText()[7]+'"><option value="all">'+({ka:'ყველა თარიღი',en:'All dates',it:'Tutte le date'}[lang])+'</option><option value="future">'+({ka:'მიმდინარე და მომავალი',en:'Current and upcoming',it:'In corso e futuri'}[lang])+'</option><option value="past">'+({ka:'არქივი',en:'Past events',it:'Archivio'}[lang])+'</option></select><button id="clear-program">'+programText()[1]+'</button>':'';return section(T(routes.indexOf(route)),'<div class="filters"><input id="query" type="search" placeholder="'+E(T(12))+'" aria-label="'+E(T(12))+'">'+options+'</div><div id="results"></div>')}
+function catalog(route){let options=route==='singers'?artistFilters():route==='events'?'<select id="venue" aria-label="'+T(13)+'"><option value="">'+E(T(13))+'</option>'+Object.entries(d.houses).map(([k,v])=>'<option value="'+E(k)+'">'+E(house(k))+'</option>').join('')+'</select><select id="composer" aria-label="'+programText()[2]+'"><option value="">'+programText()[2]+'</option>'+[...new Set(d.events.map(x=>x.c).filter(Boolean))].sort().map(c=>'<option value="'+E(c)+'">'+E(workLabel(c))+'</option>').join('')+'</select><select id="period" aria-label="'+programText()[7]+'"><option value="all">'+({ka:'ყველა თარიღი',en:'All dates',it:'Tutte le date'}[lang])+'</option><option value="future">'+({ka:'მიმდინარე და მომავალი',en:'Current and upcoming',it:'In corso e futuri'}[lang])+'</option><option value="past">'+({ka:'არქივი',en:'Past events',it:'Archivio'}[lang])+'</option></select><button id="clear-program">'+programText()[1]+'</button>':'';return section(T(routes.indexOf(route)),'<div class="filters"><input id="query" type="search" placeholder="'+E(T(12))+'" aria-label="'+E(T(12))+'">'+options+'</div>'+(route==='events'?'<div class="saved-bar"><button id="saved-filter" type="button"></button><span id="saved-note" role="status"></span></div>':'')+'<div id="results"></div>')}
 const venueTitles={met:'Metropolitan_Opera_House_(Lincoln_Center)',eno:'London_Coliseum',oa:'Sydney_Opera_House'};
 // Filenames from the venue pages. Use direct images even when the summary API is unavailable.
 const venues={
@@ -543,13 +635,30 @@ function loadVenuePhotos(single){
     trySource();
   });
 }
-function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=(document.querySelector('#venue')||{}).value||'',items=[];if(route==='houses')items=Object.entries(d.houses).filter(([k])=>matchesTerms(q,venueTerms(k))).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="theatre-'+E(k)+'.html">'+E(house(k))+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="theatre-'+E(k)+'.html">'+E(T(3))+' →</a></article>');if(route==='events')items=eventMatches().map(x=>production(x));if(route==='singers'){
+function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=(document.querySelector('#venue')||{}).value||'',items=[];if(route==='houses')items=Object.entries(d.houses).filter(([k])=>matchesTerms(q,venueTerms(k))).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="theatre-'+E(k)+'.html">'+E(house(k))+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="theatre-'+E(k)+'.html">'+E(T(3))+' →</a></article>');if(route==='events')items=eventMatches();if(route==='singers'){
     items=artistList({query:q,voice:document.getElementById('voice').value,era:document.getElementById('era').value}).map(artistCard);
   }
   const title=route==='events'?programText()[6]:route==='houses'?T(2):T(4);
   const stamp=Object.values(programme.checked).sort().pop();
   const info=route!=='events'?'':v?notice(v):stamp?'<p class="source-note">'+E(({ka:'აფიშების ბოლო განახლება',en:'Last programme update',it:'Ultimo aggiornamento'})[lang])+' · '+E(formatRun({s:stamp}))+'</p>':'';
-  document.querySelector('#results').innerHTML=info+'<p role="status">'+E(title)+' · '+items.length+'</p>'+(items.length?grid(items):E(T(23)));if(route==='houses')loadVenuePhotos()}
+  document.querySelector('#results').innerHTML=info+'<p role="status">'+E(title)+' · '+items.length+'</p>'+(items.length?grid(route==='events'?items.slice(0,36).map(x=>production(x)):items):route==='events'&&onlySaved&&!d.events.some(x=>savedShows.has(showKey(x)))?E(L({ka:'რჩეულებში დასამატებლად სპექტაკლის ბარათზე გულს დააჭირეთ.',en:'Tap a heart on a performance to save it here.',it:'Tocca il cuore su uno spettacolo per salvarlo qui.'})):E(T(23)));if(route==='houses')loadVenuePhotos();
+  if(route==='events'&&items.length>36){
+    const results=document.getElementById('results'),more=document.createElement('button');
+    let shown=36;
+    more.className='show-more';
+    const label=()=>{more.textContent=L({ka:'მეტის ნახვა',en:'Show more',it:'Mostra altri'})+' · '+shown+' / '+items.length};
+    label();
+    more.onclick=()=>{
+      const cards=results.querySelector('.grid');
+      cards.insertAdjacentHTML('beforeend',items.slice(shown,shown+36).map(x=>production(x)).join(''));
+      const next=cards.children[shown];
+      shown+=36;
+      if(shown>=items.length)more.remove();else label();
+      next.querySelector('.save-show').focus({preventScroll:true});
+    };
+    results.appendChild(more);
+  }
+}
 const artistCareer={"cecilia-bartoli":{"ka":"როსინისა და ბაროკოს მუსიკის ინტერპრეტაციები","en":"Rossini and Baroque interpretations","it":"Interpretazioni di Rossini e del Barocco","roles":"La Cenerentola · Il barbiere di Siviglia"},"maria-callas":{"ka":"ბელკანტოს აღორძინება და დრამატული ინტერპრეტაცია","en":"Bel canto revival and dramatic interpretation","it":"Riscoperta del belcanto e interpretazione drammatica","roles":"Norma · Tosca · La traviata"},"luciano-pavarotti":{"ka":"იტალიური საოპერო ტრადიცია და საერთაშორისო საკონცერტო კარიერა","en":"Italian operatic tradition and international concert career","it":"Tradizione operistica italiana e carriera concertistica internazionale","roles":"La bohème · Turandot · Rigoletto"},"nino-surguladze":{"ka":"საერთაშორისო მეცოსოპრანოს კარიერა","en":"International mezzo-soprano career","it":"Carriera internazionale di mezzosoprano","roles":"Carmen · Aida · Rigoletto"},"enrico-caruso":{"ka":"ადრეული ხმისჩანაწერების პიონერი და მეტროპოლიტენ ოპერის ვარსკვლავი","en":"Pioneer of early recordings and Metropolitan Opera star","it":"Pioniere delle incisioni sonore e star del Metropolitan","roles":"Pagliacci · La bohème"},"beniamino-gigli":{"ka":"ლირიკული ტენორის იტალიური ტრადიცია","en":"Italian lyric tenor tradition","it":"Tradizione italiana del tenore lirico","roles":"L'elisir d'amore · La bohème"},"aureliano-pertile":{"ka":"ტოსკანინის ეპოქის გამორჩეული იტალიელი ტენორი","en":"Distinguished Italian tenor of the Toscanini era","it":"Insigne tenore italiano dell'epoca di Toscanini","roles":"Aida · Il trovatore"},"joan-sutherland":{"ka":"კოლორატურული ვირტუოზობა და ბელკანტო","en":"Coloratura virtuosity and bel canto","it":"Virtuosismo di coloratura e belcanto","roles":"Lucia di Lammermoor · Norma"},"franco-corelli":{"ka":"დრამატული ტენორის ძლიერი ვოკალური სტილი","en":"Powerful dramatic tenor style","it":"Potente stile di tenore drammatico","roles":"Turandot · Tosca"},"renata-scotto":{"ka":"იტალიური ოპერის ვოკალური და თეატრალური ინტერპრეტაცია","en":"Vocal and theatrical interpretation of Italian opera","it":"Interpretazione vocale e teatrale dell'opera italiana","roles":"Madama Butterfly · La traviata"},"nicolai-ghiaurov":{"ka":"ბასის იტალიური და რუსული რეპერტუარი","en":"Italian and Russian bass repertoire","it":"Repertorio italiano e russo per basso","roles":"Boris Godunov · Don Carlo"},"dmitri-hvorostovsky":{"ka":"ვერდის ბარიტონული პარტიები და რუსული კამერული მუსიკა","en":"Verdi baritone roles and Russian chamber music","it":"Ruoli verdiani per baritono e musica da camera russa","roles":"Eugene Onegin · Il trovatore"},"tito-gobbi":{"ka":"ბარიტონის დრამატული და სამსახიობო ოსტატობა","en":"Dramatic and theatrical mastery of baritone roles","it":"Maestria drammatica e teatrale nei ruoli baritonali","roles":"Tosca · Rigoletto"},"montserrat-caballe":{"ka":"ბელკანტო და დახვეწილი პიანისიმო","en":"Bel canto and refined pianissimo","it":"Belcanto e raffinato pianissimo","roles":"Norma · Lucrezia Borgia"},"tsisana-tatishvili":{"ka":"ქართული დრამატული სოპრანოს ტრადიცია","en":"Georgian dramatic soprano tradition","it":"Tradizione georgiana del soprano drammatico","roles":"Aida · Tosca"},"david-gamrekeli":{"ka":"ქართული ბარიტონული სკოლის წარმომადგენელი","en":"Representative of the Georgian baritone school","it":"Esponente della scuola baritonale georgiana","roles":""},"vano-sarajishvili":{"ka":"ქართული პროფესიული ვოკალური ხელოვნების ერთ-ერთი ფუძემდებელი","en":"One of the founders of Georgian professional vocal art","it":"Uno dei fondatori dell'arte vocale professionale georgiana","roles":""},"lado-ataneli":{"ka":"ვერდის ბარიტონული რეპერტუარი და საერთაშორისო კარიერა","en":"Verdi baritone repertoire and international career","it":"Repertorio verdiano per baritono e carriera internazionale","roles":"Rigoletto · Macbeth"},"paata-burchuladze":{"ka":"საერთაშორისო საოპერო ბასის კარიერა","en":"International operatic bass career","it":"Carriera internazionale di basso operistico","roles":"Boris Godunov · Don Carlo"},"george-gagnidze":{"ka":"დრამატული ბარიტონის საერთაშორისო კარიერა","en":"International dramatic baritone career","it":"Carriera internazionale di baritono drammatico","roles":"Rigoletto · Tosca"}};
 function artistExtra(x){const a=artistCareer[x.id];if(!a)return '';return '<h3>'+E(T(17))+'</h3><p>'+E(L(a))+'</p>'+(a.roles?'<h3>'+E(T(21))+'</h3><p>'+a.roles.split(' · ').map(role=>link('https://www.youtube.com/results?search_query='+encodeURIComponent(x.name.en+' '+role),role+' ▷')).join(' · ')+'</p>':'')+'<p>'+link('https://en.wikipedia.org/wiki/Special:Search?search='+encodeURIComponent(x.name.en),T(14))+'</p>'}
 function exploreVoice(x){
