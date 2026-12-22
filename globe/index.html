@@ -1199,6 +1199,19 @@
  #ui-overlay:has(#info-panel.visible) .legend{visibility:hidden}
 }
 @media(max-width:350px){.logo span{display:block}.panel-content{padding:10px 12px}.cta{gap:5px}#programme,#share{font-size:13px;padding:8px}}
+#world-bill{pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:8px;color:#211608;background:linear-gradient(110deg,#f8dfac,#dca953);border:1px solid #efce8d;padding:10px 15px;border-radius:10px;font:600 15px/1.45 'Noto Sans Georgian',sans-serif;cursor:pointer}
+#world-bill:hover{filter:brightness(1.12)}
+#season .shortcuts{display:flex;gap:8px;padding:8px 16px;background:#19191e}
+#season .shortcuts button{font-size:14px;padding:6px 10px;min-height:38px;flex:1}
+#season button[aria-pressed=true]{background:#f1d199;color:#211608}
+#season .artist-only[aria-pressed=true]{background:#f8b6c9}
+#season .pin{float:right;margin:0 0 6px 8px;width:44px;line-height:1;font-size:21px;padding:0;border-radius:50%}
+#season .place{display:block;text-align:left;color:#f3d39c;background:none;border:0;padding:5px 0;min-height:40px;font-size:15px}
+#season .place:hover{text-decoration:underline}
+#season article{display:flow-root}
+#season article:has(strong){background:linear-gradient(95deg,#6b2a412b,transparent);padding-left:10px}
+@media(max-width:700px){#world-bill{padding:9px;font-size:13px}#season .shortcuts{padding:5px 10px;gap:5px}#season .shortcuts button{padding:5px;font-size:13px;flex:auto}}
+@media(max-height:500px){#season .shortcuts{padding:2px 12px}#season .shortcuts button{min-height:32px;padding:2px}}
 </style>
 </head>
 <body>
@@ -1238,6 +1251,7 @@
 
     <!-- Legend -->
     <div class="legend" aria-label="რუკის ლეგენდა">
+      <button id="world-bill" aria-haspopup="dialog" aria-controls="season">აფიშა</button>
       <button id="night" aria-pressed="false">ღამის ხედი</button><button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
       <div class="legend-item">
         <div class="legend-marker" aria-hidden="true"></div>
@@ -1316,6 +1330,7 @@
     <section>
       <header><small></small><h2 id="season-name"></h2><button class="dismiss-season" autofocus>×</button></header>
       <div class="filters"><input type="search"><select></select></div>
+      <div class="shortcuts"><button class="artist-only"></button><button class="saved-only"></button></div>
       <div class="season-list" tabindex="0"></div>
       <footer><button class="back-map"></button><output></output></footer>
     </section>
@@ -1332,6 +1347,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js?v=4"></script>
+  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js?v=5"></script>
 </body>
 </html>

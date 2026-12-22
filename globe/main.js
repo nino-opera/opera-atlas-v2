@@ -890,14 +890,38 @@ class OperaAtlas {
     }[this.currentLang];
   }
 
+  billWords(){
+    return {
+      ka:['აფიშა','ყველა თეატრის აფიშა','ქალაქი, თეატრი, სახელი','შენახული','შენახვა','სიიდან ამოღება','ღონისძიების შესანახად დააჭირე გულს','ამ ბრაუზერში შენახვა ვერ მოხერხდა'],
+      en:['What’s on','All opera houses','City, venue or name','Saved','Save','Remove','Tap the heart to save an event','Unable to save in this browser'],
+      it:['Cartellone','Tutti i teatri','Città, teatro o nome','Preferiti','Salva','Rimuovi','Tocca il cuore per salvare un evento','Impossibile salvare nel browser']
+    }[this.currentLang];
+  }
+
   openSeason(opera,focusShow){
     const box=document.querySelector('#season'),t=this.programmeWords();
     const find=box.querySelector('input'),month=box.querySelector('select');
+    const labels=this.billWords();
     this.seasonOpera=opera;
-    box.querySelector('h2').textContent=opera.name[this.currentLang];
+    this.billFilter='';
+    if(!this.savedEvents){
+      try{this.savedEvents=new Set(JSON.parse(localStorage.getItem('atlas.saved.v1')||'[]'))}
+      catch{this.savedEvents=new Set()}
+    }
+    const guest=box.querySelector('.artist-only'),saved=box.querySelector('.saved-only');
+    guest.textContent='★ '+this.words().star;
+    saved.textContent='♥ '+labels[3];
+    for(const [button,mode] of [[guest,'guest'],[saved,'saved']]){
+      button.onclick=()=>{
+        this.billFilter=this.billFilter===mode?'':mode;
+        this.seasonLimit=24;
+        this.renderSeason(true);
+      };
+    }
+    box.querySelector('h2').textContent=opera?opera.name[this.currentLang]:labels[1];
     box.querySelector('small').textContent=t[0]+' · '+this.words().local;
     find.value=focusShow?.t||'';
-    find.placeholder=t[2];find.setAttribute('aria-label',t[2]);
+    find.placeholder=opera?t[2]:labels[2];find.setAttribute('aria-label',find.placeholder);
     month.replaceChildren();month.setAttribute('aria-label',t[1]);
     box.querySelector('.back-map').textContent='← '+t[3];
     box.querySelector('.back-map').onclick=()=>{box.close();this.closeInfoPanel()};
@@ -915,10 +939,16 @@ class OperaAtlas {
     const box=document.querySelector('#season'),t=this.programmeWords(),w=this.words();
     const month=box.querySelector('select'),list=box.querySelector('.season-list');
     const locale={ka:'ka-GE',en:'en-GB',it:'it-IT'}[this.currentLang];
-    const rows=(this.shows||[]).filter(x=>x.h===ids[this.seasonOpera.id]);
+    const labels=this.billWords();
+    const venues=new Map(this.markers.map(m=>[ids[m.opera.id],m]));
+    const keyOf=x=>JSON.stringify([x.h,x.s,x.time||'',x.t]);
+    box.querySelector('.artist-only').setAttribute('aria-pressed',this.billFilter==='guest');
+    box.querySelector('.saved-only').setAttribute('aria-pressed',this.billFilter==='saved');
+    const rows=(this.shows||[]).filter(x=>venues.has(x.h)&&(!this.seasonOpera||x.h===ids[this.seasonOpera.id]));
     const months=new Set(),previous=month.value;
-    const today=new Intl.DateTimeFormat('sv-SE',{timeZone:zones[ids[this.seasonOpera.id]]}).format(new Date()).slice(0,7);
+    const localMonths={};
     for(const x of rows){
+      const today=localMonths[x.h]??=new Intl.DateTimeFormat('sv-SE',{timeZone:zones[x.h]}).format(new Date()).slice(0,7);
       const d=new Date(x.s+'T12:00:00Z');
       for(let i=0;i<120 && d.toISOString().slice(0,7)<=(x.e||x.s).slice(0,7);i++){
         const key=d.toISOString().slice(0,7);
@@ -936,7 +966,11 @@ class OperaAtlas {
     const terms=clean(box.querySelector('input').value.trim()).split(/\s+/);
     const matches=rows.filter(x=>{
       if(month.value&&(x.s.slice(0,7)>month.value||(x.e||x.s).slice(0,7)<month.value))return false;
-      const text=clean([x.t,x.c,...Object.values(x.n||{}),x.star?w.star:''].join(' '));
+      if(this.billFilter==='guest'&&!x.star)return false;
+      if(this.billFilter==='saved'&&!this.savedEvents.has(keyOf(x)))return false;
+      if(!terms[0])return true;
+      const venue=venues.get(x.h).opera;
+      const text=clean([...Object.values(venue.name),...Object.values(venue.city),x.t,x.c,...Object.values(x.n||{}),x.star?w.star:''].join(' '));
       return terms.every(term=>text.includes(term));
     });
     const add=(parent,tag,text)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
@@ -949,9 +983,33 @@ class OperaAtlas {
       const retry=add(list,'button',t[9]);
       retry.onclick=()=>{retry.disabled=true;this.refreshShows()};
     }
-    if(!matches.length&&!this.feedError)add(list,'p',!this.scheduled?t[7]:rows.length?t[6]:t[10]);
+    if(!matches.length&&!this.feedError)add(list,'p',!this.scheduled?t[7]:rows.length?(this.billFilter==='saved'&&!this.savedEvents.size?labels[6]:t[6]):t[10]);
     for(const x of matches.slice(0,this.seasonLimit)){
       const card=add(list,'article','');
+      const pin=add(card,'button',''),eventKey=keyOf(x);
+      pin.className='pin';
+      const paint=()=>{
+        const active=this.savedEvents.has(eventKey);
+        pin.textContent=active?'♥':'♡';
+        pin.setAttribute('aria-pressed',active);
+        pin.setAttribute('aria-label',labels[active?5:4]+' · '+x.t);
+      };
+      paint();
+      pin.onclick=()=>{
+        const next=new Set(this.savedEvents);
+        if(!next.delete(eventKey))next.add(eventKey);
+        try{localStorage.setItem('atlas.saved.v1',JSON.stringify([...next]))}
+        catch{add(card,'p',labels[7]).setAttribute('role','alert');return}
+        this.savedEvents=next;
+        if(this.billFilter==='saved'){this.renderSeason();box.querySelector('.saved-only').focus()}
+        else paint();
+      };
+      if(!this.seasonOpera){
+        const marker=venues.get(x.h),v=marker.opera;
+        const place=add(card,'button',v.city[this.currentLang].split(',')[0]+' · '+v.name[this.currentLang]+' →');
+        place.className='place';
+        place.onclick=()=>{box.close();this.selectMarker(marker)};
+      }
       if(x.star)add(card,'strong','★ '+w.star);
       add(card,'time',x.e&&x.e!==x.s?w.period+' · '+date(x.s)+' – '+date(x.e):date(x.s)+(x.time?' · '+x.time:''));
       add(card,'h3',x.t);
@@ -2681,6 +2739,9 @@ class OperaAtlas {
 
     document.documentElement.lang=this.currentLang;
     document.querySelectorAll('[data-label]').forEach(el=>el.setAttribute('aria-label',t[el.dataset.label]));
+    const bill=document.querySelector('#world-bill');
+    bill.textContent=this.billWords()[0];
+    bill.onclick=()=>this.openSeason(null);
     const night=document.querySelector('#night');
     night.textContent=this.words().night;
     night.onclick=()=>{

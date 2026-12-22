@@ -29,7 +29,27 @@ def check(browser, width, height, fallback=False):
             p.locator("#night").click()
             assert p.locator("#night").get_attribute("aria-pressed")=="true"
             p.locator("#night").click()
-        if width<500:p.locator('#sidebar-toggle').click()
+        p.locator('#world-bill').click()
+        p.locator('#season .place').first.wait_for()
+        p.locator('.artist-only').click()
+        assert p.locator('#season article strong').count()>0
+        p.locator('.pin').first.click()
+        p.locator('.dismiss-season').click()
+        p.locator('#world-bill').click()
+        p.locator('.saved-only').click()
+        assert p.locator('#season article').count()==1
+        p.locator('.pin').first.click()
+        assert p.locator('#season article').count()==0
+        p.locator('.saved-only').click()
+        p.locator('#season input').fill('თბილისი')
+        assert p.locator('#season article').count()>0
+        p.locator('#season .place').first.click()
+        p.locator('#info-panel.visible').wait_for()
+        assert 'venue=tbilisi' in p.url
+        print('Global search, favourites and map OK',width)
+        p.locator('.panel-close').click()
+        p.locator('#info-panel').wait_for(state='hidden')
+        if width<500 and not p.evaluate('app.sidebarOpen'):p.locator('#sidebar-toggle').click()
         p.locator('[data-id=tbilisi]').click()
         p.locator('#info-panel.visible').wait_for()
         assert 'თბილისის' in p.locator('#panel-title').inner_text()
