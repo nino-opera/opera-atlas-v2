@@ -3,6 +3,13 @@ def check(k):
  u='https://'+urls[k]
  try:
   s=get(u)
+  if k=='wso':
+   for selector in ['tr a[href*="/calendar/detail/"]','a[href*="/calendar/detail/"] h2.event-title']:
+    node=s.select_one(selector)
+    if node:
+     print('VIENNA structure',[(p.name,p.get('class'),text(p)[:140]) for p in list(node.parents)[:7]])
+   stamp=s.find(string=re.compile(r'\d\d:\d\d'))
+   if stamp:print('VIENNA clock',[(p.name,p.get('class'),text(p)[:120]) for p in list(stamp.parents)[:6]])
   if k=='met':
    lines=[text(p)[:72] for p in s.select('article p,.entry-content p') if 'Performance Date' in text(p)]
    print('DATES',lines)
