@@ -39,7 +39,7 @@ def period(raw):
 
 def collect(k):
  url='https://'+urls[k]
- s=get(url) if k not in ('car','onp') else None
+ s=get(url) if k not in ('car','onp','wso') else None
  out=[]
  def shop(page,base,host,path):
   found=set()
@@ -59,11 +59,45 @@ def collect(k):
   if not 2<=len(title)<=135:return
   out.append(dict(h=venue,s=start.isoformat(),e=end.isoformat(),t=title,c=composer,u=u))
  if k=='wso':
-  for a in s.select('a[href*="/calendar/detail/"]'):
-   m=re.search(r'/(20\d\d-\d\d-\d\d)/?$',a['href'])
-   if m and (a.find_parent('tr') or a.select_one('h2.event-title')):
-    day=date.fromisoformat(m[1])
-    add(text(a),(day,day),a['href'])
+  # One official month per request. Ignore recommendations outside that month.
+  for offset in range(3):
+   year,month0=divmod(today.year*12+today.month-1+offset,12)
+   month=month0+1
+   source=f'{url}{year}/{calendar.month_name[month].lower()}/'
+   try:page=get(source)
+   except requests.RequestException as exc:
+    print('::warning::Vienna',source,str(exc)[:140])
+    continue
+   listings={}
+   for a in page.select('a[href*="/calendar/detail/"]'):
+    m=re.search(r'/(20\d\d-\d\d-\d\d)/?$',a['href'])
+    row=a.find_parent('tr')
+    heading=a.select_one('h2.event-title')
+    if not m or not (row or heading):continue
+    try:day=date.fromisoformat(m[1])
+    except ValueError:continue
+    if (day.year,day.month)!=(year,month) or day<today:continue
+    title=text(heading or a)
+    if not title:continue
+    before=len(out)
+    add(title,(day,day),a['href'])
+    if len(out)==before:continue
+    item=out.pop()
+    # Stop before reaching a container shared by separate performances.
+    for block in ([row] if row else list(a.parents)[:5]):
+     if len(block.select('a[href*="/calendar/detail/"] h2.event-title'))>1:break
+     clock=re.match(r'^(?:[01]\d|2[0-3]):[0-5]\d\b',text(block))
+     if not clock:
+      clock=re.search(r'(?<!\d)(?:[01]\d|2[0-3]):[0-5]\d(?=\s*[-–—]\s*\d\d?:\d\d)',text(block))
+     if clock:
+      item['time']=clock[0]
+      break
+    listings.setdefault(item['u'],{}).setdefault(item.get('time'),item)
+   for variants in listings.values():
+    if len(variants)>1:variants.pop(None,None)
+    out.extend(variants.values())
+   print('Vienna month',year,month,len(listings),'productions by date')
+  print('Vienna start times',sum('time' in item for item in out))
  if k=='sca':
   for n in s.select('article'):
    a=n.select_one('a[href*="/opera/"],a[href*="/ballet/"]')
@@ -261,7 +295,8 @@ def main():
   print('::warning::No fresh listings for '+key+'; retained previous dates')
  assert refreshed,'No fresh listings'
  # Allow incomplete responses, but do not advertise a missing date indefinitely.
- current=[x for x in current if x['h'] not in refreshed or x['e']<today.isoformat() or
+ vienna_months={x['s'][:7] for x in current if x['h']=='wso' and x['seen']==today.isoformat()}
+ current=[x for x in current if (x['h']=='wso' and x['s'][:7] not in vienna_months) or x['h'] not in refreshed or x['e']<today.isoformat() or
           x['seen']>=(today-timedelta(days=3)).isoformat()]
  current.sort(key=lambda x:(x['s'],x['h'],x['t']))
  print('SUMMARY',len(current),checked)
