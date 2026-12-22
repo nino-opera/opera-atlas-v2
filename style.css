@@ -360,3 +360,19 @@ html.gallery-open,html.gallery-open body{overflow:hidden;overscroll-behavior:non
 #app-tools p{flex-basis:100%;max-width:720px;overflow-wrap:anywhere;user-select:text}
 #app-tools p:empty{display:none}
 @media(display-mode:standalone){footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}}
+.house-switch{display:flex;gap:5px;width:fit-content;max-width:100%;margin:1rem 0 1.35rem;border-radius:26px;padding:4px;background:#241a23;border:1px solid #e5cc9c40}
+.house-switch button{flex:1 1 auto;line-height:1.4;border-radius:24px;min-height:44px;padding:10px clamp(9px,2vw,22px);border:0;font-size:clamp(14px,2vw,17px);color:var(--paper)}
+.house-switch button[aria-pressed=true]{background:#edd39f;color:#23131b}
+.inside-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2vw,28px)}
+.inside-picture{min-width:0;margin:0;overflow:hidden;border:1px solid var(--line);background:linear-gradient(140deg,#281922,#171419);border-radius:15px}
+.inside-picture .zoom-photo{overflow:hidden;border-radius:0;aspect-ratio:4/3}
+.inside-picture .zoom-photo img{height:100%;object-fit:cover;max-height:none}
+.inside-picture figcaption{overflow-wrap:anywhere;padding:18px}
+.inside-picture small{color:#e9c78e;font-variant-numeric:tabular-nums}
+.inside-picture .inside-name{display:block;margin:.35rem 0 .8rem;color:#fff3dc;font:1.35rem/1.35 Georgia,serif;text-decoration:none}
+.inside-picture .inside-name:hover{text-decoration:underline;text-underline-offset:.22em}
+.inside-picture figcaption div,.inside-picture figcaption div a{color:#c9bbb3;font-size:.83rem;line-height:1.5}
+.inside-all{display:inline-block;margin-top:18px;font-size:1.05rem;text-underline-offset:4px}
+@media(max-width:950px){.inside-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.inside-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.inside-picture .zoom-photo img{transition:transform .6s var(--motion)}.inside-picture .zoom-photo:hover img{transform:scale(1.045)}.inside-grid{animation:atlas-enter .35s var(--motion)}}

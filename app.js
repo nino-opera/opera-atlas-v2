@@ -313,7 +313,7 @@ function tourShelf(){
   const format=tourTitle(k);
   return '<figure><a class="hall-preview" href="'+url(tours[k])+'" rel="noopener noreferrer" target="_blank"><img loading="lazy" decoding="async" alt="" src="'+(primary(p.file)||E(p.file))+'"><span>'+E(format)+' ↗</span><strong>'+E(house(k))+'</strong></a><figcaption>'+link(p.source,p.author)+' · '+(p.terms?link(p.terms,p.license):E(p.license))+'</figcaption></figure>';
  }).join('');
- return cards?'<section class="section tour-shelf"><div><h2>'+title+'</h2><button data-slide="-1" aria-label="'+L({ka:'წინა ტური',en:'Previous tour',it:'Tour precedente'})+'">←</button><button data-slide="1" aria-label="'+L({ka:'შემდეგი ტური',en:'Next tour',it:'Tour successivo'})+'">→</button></div><div class="hall-strip">'+cards+'</div></section>':'';
+ return cards?'<section class="section tour-shelf"><div><h2>'+title+'</h2><button data-slide="-1" aria-label="'+L({ka:'წინა ტური',en:'Previous tour',it:'Tour precedente'})+'">←</button><button data-slide="1" aria-label="'+L({ka:'შემდეგი ტური',en:'Next tour',it:'Tour successivo'})+'">→</button></div><div class="hall-strip">'+cards+'</div><a class="inside-all" href="houses.html?view=interiors">'+L({ka:'ყველა თეატრის ინტერიერი',en:'All theatre interiors',it:'Tutti gli interni dei teatri'})+' →</a></section>':'';
 }
 document.addEventListener('click',e=>{
  const arrow=e.target.closest('[data-slide]');
@@ -364,6 +364,7 @@ function openGallery(trigger){
     };
     replaceContent(stage,im);
     if(im.src){
+      if(!navigator.onLine||item.dataset.zoom===item.querySelector('img').getAttribute('src'))return;
       const large=new Image();
       large.onload=()=>{if(im.isConnected)im.src=large.src};
       large.src=item.dataset.zoom;
@@ -470,7 +471,7 @@ function artistNav(x){
   };
   return '<div class="artist-nav">'+back+'<div>'+adjacent(-1)+'<span>'+(i+1)+' / '+list.length+'</span>'+adjacent(1)+'</div></div>';
 }
-function catalog(route){let options=route==='singers'?artistFilters():route==='events'?'<select id="venue" aria-label="'+T(13)+'"><option value="">'+E(T(13))+'</option>'+Object.entries(d.houses).map(([k,v])=>'<option value="'+E(k)+'">'+E(house(k))+'</option>').join('')+'</select><select id="composer" aria-label="'+programText()[2]+'"><option value="">'+programText()[2]+'</option>'+[...new Set(d.events.map(x=>x.c).filter(Boolean))].sort().map(c=>'<option value="'+E(c)+'">'+E(workLabel(c))+'</option>').join('')+'</select><select id="period" aria-label="'+programText()[7]+'"><option value="all">'+({ka:'ყველა თარიღი',en:'All dates',it:'Tutte le date'}[lang])+'</option><option value="future">'+({ka:'მიმდინარე და მომავალი',en:'Current and upcoming',it:'In corso e futuri'}[lang])+'</option><option value="past">'+({ka:'არქივი',en:'Past events',it:'Archivio'}[lang])+'</option></select><button id="clear-program">'+programText()[1]+'</button>':'';return section(T(routes.indexOf(route)),'<div class="filters"><input id="query" type="search" placeholder="'+E(T(12))+'" aria-label="'+E(T(12))+'">'+options+'</div>'+(route==='events'?'<div class="saved-bar"><button id="saved-filter" type="button"></button><span id="saved-note" role="status"></span></div>':'')+'<div id="results"></div>')}
+function catalog(route){let options=route==='singers'?artistFilters():route==='events'?'<select id="venue" aria-label="'+T(13)+'"><option value="">'+E(T(13))+'</option>'+Object.entries(d.houses).map(([k,v])=>'<option value="'+E(k)+'">'+E(house(k))+'</option>').join('')+'</select><select id="composer" aria-label="'+programText()[2]+'"><option value="">'+programText()[2]+'</option>'+[...new Set(d.events.map(x=>x.c).filter(Boolean))].sort().map(c=>'<option value="'+E(c)+'">'+E(workLabel(c))+'</option>').join('')+'</select><select id="period" aria-label="'+programText()[7]+'"><option value="all">'+({ka:'ყველა თარიღი',en:'All dates',it:'Tutte le date'}[lang])+'</option><option value="future">'+({ka:'მიმდინარე და მომავალი',en:'Current and upcoming',it:'In corso e futuri'}[lang])+'</option><option value="past">'+({ka:'არქივი',en:'Past events',it:'Archivio'}[lang])+'</option></select><button id="clear-program">'+programText()[1]+'</button>':'';return section(T(routes.indexOf(route)),(route==='houses'?houseTabs():'')+'<div class="filters"><input id="query" type="search" placeholder="'+E(T(12))+'" aria-label="'+E(T(12))+'">'+options+'</div>'+(route==='events'?'<div class="saved-bar"><button id="saved-filter" type="button"></button><span id="saved-note" role="status"></span></div>':'')+'<div id="results"></div>')}
 const venueTitles={met:'Metropolitan_Opera_House_(Lincoln_Center)',eno:'London_Coliseum',oa:'Sydney_Opera_House'};
 // Filenames from the venue pages. Use direct images even when the summary API is unavailable.
 const venues={
@@ -593,7 +594,12 @@ function loadVenuePhotos(single){
     const title=venueTitles[k]||h.w;
     const page='https://en.wikipedia.org/wiki/'+encodeURIComponent(title);
     const direct=venues[k]&&venueImages(k);
+    const backup=k==='tbs'?primary('https://upload.wikimedia.org/wikipedia/commons/'+tbilisiPhotos[0].path):((halls[k]||[])[0]||{}).file;
     const sources=direct?[direct.small,direct.full]:[];
+    if(backup){
+      if(!navigator.onLine)sources.length=0;
+      sources.push(backup);
+    }
     let fallback=false;
     const im=new Image();
     im.alt=h.n;
@@ -608,6 +614,10 @@ function loadVenuePhotos(single){
     credit.className='photo-credit';
     im.onload=()=>{
       if(!el.isConnected)return;
+      if(backup&&im.getAttribute('src')===backup){
+        credit.href=k==='tbs'?'https://commons.wikimedia.org/wiki/File:'+tbilisiPhotos[0].path.split('/').pop():halls[k][0].source;
+        credit.textContent=interiorLabel()+' ↗';
+      }
       const open=document.createElement('button');
       open.type='button';
       open.className='zoom-photo';
@@ -647,7 +657,47 @@ function loadVenuePhotos(single){
     trySource();
   });
 }
-function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=(document.querySelector('#venue')||{}).value||'',items=[];if(route==='houses')items=Object.entries(d.houses).filter(([k])=>matchesTerms(q,venueTerms(k))).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="theatre-'+E(k)+'.html">'+E(house(k))+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="theatre-'+E(k)+'.html">'+E(T(3))+' →</a></article>');if(route==='events')items=eventMatches();if(route==='singers'){
+const insideView=()=>new URLSearchParams(location.search).get('view')==='interiors';
+function houseTabs(){
+ const labels=[L({ka:'თეატრების სია',en:'Theatre list',it:'Elenco dei teatri'}),L({ka:'ინტერიერები',en:'Interiors',it:'Interni'})];
+ return '<div class="house-switch">'+labels.map((name,i)=>'<button type="button" data-inside="'+i+'" aria-pressed="'+(insideView()===Boolean(i))+'">'+E(name)+'</button>').join('')+'</div>';
+}
+document.addEventListener('click',event=>{
+ const button=event.target.closest('button[data-inside]');
+ if(!button||button.getAttribute('aria-pressed')==='true')return;
+ const path=button.dataset.inside==='1'?'houses.html?view=interiors':'houses.html';
+ try{history.pushState(null,'',path)}catch{location.href=path;return}
+ for(const b of document.querySelectorAll('[data-inside]'))b.setAttribute('aria-pressed',b===button?'true':'false');
+ filter('houses');
+});
+function galleryItems(query){
+ const items=[];
+ const sequence=['tbs',...Object.keys(d.houses).filter(k=>k!=='tbs')];
+ for(const k of sequence){
+  if(!matchesTerms(query,venueTerms(k)))continue;
+  const pictures=k==='tbs'?tbilisiPhotos.map(p=>({
+   file:'https://upload.wikimedia.org/wikipedia/commons/'+p.path,
+   author:p.author,license:'CC BY-SA 4.0',terms:'https://creativecommons.org/licenses/by-sa/4.0/',
+   source:'https://commons.wikimedia.org/wiki/File:'+p.path.split('/').pop(),title:L(p)
+  })):(halls[k]||[]);
+  pictures.forEach((p,i)=>{
+   const city=L(d.cities[d.houses[k].c]);
+   const caption=house(k)+' · '+city+' · '+(p.title||String(i+1));
+   items.push('<figure class="inside-picture">'+zoomPic(p.file,caption,p.full||p.file)+
+    '<figcaption><small>'+E(city)+' · '+(i+1)+' / '+pictures.length+'</small>'+
+    '<a class="inside-name" href="'+pathFor('house/'+k)+'">'+E(house(k))+' →</a>'+
+    '<div>'+link(p.source,p.author)+' · '+(p.terms?link(p.terms,p.license):E(p.license))+'</div></figcaption></figure>');
+  });
+ }
+ return items;
+}
+function filter(route){let q=document.querySelector('#query').value.toLocaleLowerCase(),v=(document.querySelector('#venue')||{}).value||'',items=[];if(route==='houses'&&insideView()){
+    items=galleryItems(q);
+    const heading=L({ka:'თეატრების ინტერიერები',en:'Theatre interiors',it:'Interni dei teatri'});
+    document.getElementById('results').innerHTML='<p role="status">'+heading+' · '+items.length+'</p>'+(items.length?'<div class="inside-grid house-hall">'+items.join('')+'</div>':E(T(23)));
+    return;
+  }
+  if(route==='houses')items=Object.entries(d.houses).filter(([k])=>matchesTerms(q,venueTerms(k))).map(([k,x])=>'<article class="tile venue-card">'+venuePhoto(k)+'<small>'+E(L(d.cities[x.c]))+'</small><h3><a href="theatre-'+E(k)+'.html">'+E(house(k))+'</a></h3><p>'+d.events.filter(y=>y.h===k).length+' · '+E(T(11))+'</p><a class="cta" href="theatre-'+E(k)+'.html">'+E(T(3))+' →</a></article>');if(route==='events')items=eventMatches();if(route==='singers'){
     items=artistList({query:q,voice:document.getElementById('voice').value,era:document.getElementById('era').value}).map(artistCard);
   }
   const title=route==='events'?programText()[6]:route==='houses'?T(2):T(4);
@@ -927,7 +977,7 @@ function appTools(){
   try{await event.prompt()}catch{note.textContent=guide}
  };
  box.querySelector('#share-page').onclick=async()=>{
-  const address=document.querySelector('link[rel=canonical]').href;
+  const address=currentRoute==='houses'&&insideView()?new URL('houses.html?view=interiors',location.href).href:document.querySelector('link[rel=canonical]').href;
   if(navigator.share){
    try{await navigator.share({title:document.title,url:address});return}catch(err){if(err.name==='AbortError')return}
   }

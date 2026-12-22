@@ -48,7 +48,7 @@ def events(key=None):
   day=x['s']+(' – '+x['e'] if x['e']!=x['s'] else '')+' '+x.get('time','')
   return e(day.strip()+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n'])
  return '<p>შერჩეული ღონისძიებები · '+e(cutoff)+'</p>'+listing(item(x) for x in sorted(rows,key=lambda x:x['s']))
-template=read('index.html').replace('v=39','v=40')
+template=read('index.html').replace('v=40','v=41')
 tours=json.loads(re.search(r'^const tours=(.*);$',read('app.js'),re.M)[1])
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)

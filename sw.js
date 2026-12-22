@@ -1,14 +1,18 @@
-const prefix='opera-atlas-v2-shell-', version=prefix+'40';
+const prefix='opera-atlas-v2-shell-', version=prefix+'41';
 const base=new URL(self.registration.scope);
-const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=40','app.js?v=40',
+const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41',
  'programme.json','data.json','singers.json','halls/credits.json','manifest.webmanifest','identity/atlas-192.png','identity/atlas-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(version);
  await c.addAll(core.map(p=>new Request(new URL(p,base),{cache:'reload'})));
  const manifest=await (await c.match(new URL('archive/sources.json',base))).json();
+ const halls=await (await c.match(new URL('halls/credits.json',base))).json();
  const photos=Object.values(manifest).filter(p=>/^archive\/[a-z0-9-]+\.(jpg|png|webp)$/.test(p));
  // Optional photographs should never block use of the catalogue on slow networks.
  if(self.navigator.connection&&self.navigator.connection.saveData)return;
+ for(const group of Object.values(halls))for(const item of group){
+  if(/^halls\/[a-z]+-\d+\.jpg$/.test(item.file))photos.push(item.file);
+ }
  await Promise.allSettled(photos.map(async p=>{
   const controller=new AbortController();
   const timer=setTimeout(()=>controller.abort(),15000);
