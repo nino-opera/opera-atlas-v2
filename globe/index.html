@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OPERA ATLAS — Discover the world's most magnificent opera houses on an interactive 3D globe.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>ოპერის თეატრების 3D ატლასი · Opera Atlas</title>
+  <meta name="robots" content="noindex,follow">
+  <link rel="preload" as="image" href="./textures/earth_day_4096.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%230a0a0a' stroke='%23d4a843' stroke-width='4'/%3E%3Cpath d='M6 32h52M32 4c10 8 10 48 0 56M32 4c-10 8-10 48 0 56' fill='none' stroke='%23d4a843' stroke-width='3'/%3E%3C/svg%3E">
+  <style>
+    /* ============================================
+       DESIGN TOKENS
+       ============================================ */
+    :root {
+      --gold: #d4a843;
+      --gold-light: #f0d48a;
+      --gold-dark: #b89030;
+      --gold-rgb: 212, 168, 67;
+      --burgundy: #722f37;
+      --burgundy-light: #9a3d48;
+      --black: #0a0a0a;
+      --black-light: #141414;
+      --cream: #faf8f5;
+      --cream-dark: #ddd8cf;
+      --muted: #a8a399;
+
+      --font-display: 'Cormorant Garamond', 'Noto Serif Georgian', Georgia, serif;
+      --font-sans: 'DM Sans', 'Noto Sans Georgian', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+      --sidebar-w: 320px;
+      --panel-w: clamp(300px, 31vw, 400px);
+      --panel-gap: clamp(1rem, 2.4vw, 2.25rem);
+      --toggle-size: 44px;
+      --toggle-gap: 1.25rem;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--black);
+      color: var(--cream);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overscroll-behavior: none;
+    }
+
+    button {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    ::selection {
+      background: rgba(var(--gold-rgb), 0.35);
+      color: var(--cream);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    /* ============================================
+       CANVAS
+       ============================================ */
+    #canvas-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+    }
+
+    /* ============================================
+       LOADING SCREEN
+       ============================================ */
+    #loading-screen {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 50% 45%, #141210 0%, var(--black) 65%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      z-index: 1000;
+      transition: opacity 1s cubic-bezier(0.4, 0, 0.2, 1), visibility 1s;
+    }
+
+    #loading-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loading-logo {
+      font-family: 'Cormorant Garamond', 'Noto Serif Georgian', Georgia, serif;
+      font-size: clamp(2.2rem, 8vw, 4.75rem);
+      font-weight: 400;
+      letter-spacing: 0.32em;
+      color: var(--cream);
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 0.6rem;
+      padding-left: 0.32em;
+      opacity: 0;
+      transform: translateY(24px);
+      animation: fadeUp 1.1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+
+    .loading-logo span {
+      color: var(--gold);
+    }
+
+    .loading-tagline {
+      font-family: var(--font-sans);
+      font-size: clamp(0.72rem, 1.8vw, 0.95rem);
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+      text-transform: uppercase;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(18px);
+      animation: fadeUp 1.1s cubic-bezier(0.4, 0, 0.2, 1) 0.25s forwards;
+    }
+
+    .loading-bar {
+      width: 300px;
+      max-width: 78vw;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 2px;
+      margin-top: 2.75rem;
+      overflow: hidden;
+      opacity: 0;
+      animation: fadeUp 1s cubic-bezier(0.4, 0, 0.2, 1) 0.5s forwards;
+    }
+
+    .loading-progress {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold-light));
+      border-radius: 2px;
+      transition: width 0.3s ease-out;
+    }
+
+    .loading-text {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      color: var(--cream-dark);
+      margin-top: 1rem;
+      min-height: 1.4em;
+      text-align: center;
+      opacity: 0;
+      animation: fadeUp 1s cubic-bezier(0.4, 0, 0.2, 1) 0.75s forwards;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ============================================
+       UI OVERLAY
+       ============================================ */
+    #ui-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 100;
+      opacity: 0;
+      transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #ui-overlay.visible {
+      opacity: 1;
+    }
+
+    #ui-overlay button,
+    #ui-overlay a,
+    #ui-overlay input,
+    #ui-overlay .sidebar,
+    #ui-overlay .legend,
+    #ui-overlay .footer-info {
+      pointer-events: auto;
+    }
+
+    /* ============================================
+       SIDEBAR TOGGLE (visible when the sidebar is closed)
+       ============================================ */
+    .sidebar-toggle {
+      position: fixed;
+      top: var(--toggle-gap);
+      left: var(--toggle-gap);
+      width: var(--toggle-size);
+      height: var(--toggle-size);
+      background: rgba(12, 12, 14, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(var(--gold-rgb), 0.4);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--gold);
+      z-index: 300;
+      opacity: 1;
+      transform: translateX(0);
+      transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+                  background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .sidebar-toggle:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--black);
+    }
+
+    .sidebar-toggle svg {
+      width: 20px;
+      height: 20px;
+      stroke-width: 2;
+    }
+
+    /* While the sidebar is open the menu button is hidden; the sidebar has its own close button */
+    #ui-overlay.sidebar-open .sidebar-toggle {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(-14px);
+    }
+
+    /* ============================================
+       SIDEBAR
+       ============================================ */
+    #sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: var(--sidebar-w);
+      max-width: 88vw;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, rgba(11, 11, 13, 0.96) 0%, rgba(16, 16, 18, 0.93) 100%);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border-right: 1px solid rgba(var(--gold-rgb), 0.18);
+      box-shadow: 18px 0 50px rgba(0, 0, 0, 0.45);
+      z-index: 150;
+      transform: translateX(0);
+      opacity: 1;
+      visibility: visible;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+                  opacity 0.35s ease,
+                  visibility 0s linear 0s;
+    }
+
+    #sidebar.collapsed {
+      transform: translateX(-100%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+                  opacity 0.35s ease,
+                  visibility 0s linear 0.5s;
+    }
+
+    .sidebar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 1.15rem 1.1rem 1.05rem 1.35rem;
+      border-bottom: 1px solid rgba(var(--gold-rgb), 0.14);
+      flex-shrink: 0;
+    }
+
+    .sidebar-header h2 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: 0.04em;
+      color: var(--cream);
+      text-transform: uppercase;
+    }
+
+    .sidebar-close {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(var(--gold-rgb), 0.28);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--cream-dark);
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .sidebar-close:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--black);
+    }
+
+    .sidebar-close svg {
+      width: 18px;
+      height: 18px;
+      stroke-width: 2;
+    }
+
+    .sidebar-search-container {
+      position: relative;
+      padding: 0.95rem 1.1rem 0.7rem;
+      flex-shrink: 0;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 1.95rem;
+      top: 50%;
+      transform: translateY(-40%);
+      color: rgba(var(--gold-rgb), 0.65);
+      pointer-events: none;
+    }
+
+    .sidebar-search {
+      width: 100%;
+      padding: 0.7rem 0.9rem 0.7rem 2.5rem;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(var(--gold-rgb), 0.2);
+      border-radius: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      color: var(--cream);
+      transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .sidebar-search::placeholder {
+      color: rgba(221, 216, 207, 0.55);
+    }
+
+    .sidebar-search:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: rgba(var(--gold-rgb), 0.08);
+      box-shadow: 0 0 0 3px rgba(var(--gold-rgb), 0.12);
+    }
+
+    .sidebar-list {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: 0.35rem 0.75rem 0.9rem;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(var(--gold-rgb), 0.45) transparent;
+    }
+
+    .sidebar-list::-webkit-scrollbar,
+    .panel-content::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .sidebar-list::-webkit-scrollbar-track,
+    .panel-content::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .sidebar-list::-webkit-scrollbar-thumb,
+    .panel-content::-webkit-scrollbar-thumb {
+      background: rgba(var(--gold-rgb), 0.4);
+      border-radius: 999px;
+    }
+
+    .sidebar-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.8rem 0.75rem 0.8rem 0.85rem;
+      margin-bottom: 0.4rem;
+      background: rgba(255, 255, 255, 0.028);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-radius: 6px;
+      color: inherit;
+      font-family: var(--font-sans);
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sidebar-item:hover {
+      background: rgba(var(--gold-rgb), 0.09);
+      border-color: rgba(var(--gold-rgb), 0.38);
+    }
+
+    .sidebar-item.selected {
+      background: rgba(var(--gold-rgb), 0.14);
+      border-color: var(--gold);
+    }
+
+    .sidebar-item-marker {
+      position: relative;
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .sidebar-marker-dot {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--gold);
+      z-index: 2;
+    }
+
+    .sidebar-marker-ring {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 15px;
+      height: 15px;
+      border: 1.5px solid rgba(var(--gold-rgb), 0.85);
+      border-radius: 50%;
+      animation: sidebarPulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes sidebarPulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.65; }
+      50% { transform: translate(-50%, -50%) scale(1.35); opacity: 0.2; }
+    }
+
+    .sidebar-item-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .sidebar-item-name {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 500;
+      line-height: 1.32;
+      color: var(--cream);
+      white-space: normal;
+      overflow-wrap: anywhere;
+      margin-bottom: 0.2rem;
+    }
+
+    .sidebar-item-city {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 400;
+      line-height: 1.4;
+      letter-spacing: 0.055em;
+      color: var(--gold);
+      text-transform: uppercase;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .sidebar-item-arrow {
+      flex-shrink: 0;
+      display: flex;
+      color: rgba(var(--gold-rgb), 0.45);
+      opacity: 0.35;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .sidebar-item:hover .sidebar-item-arrow,
+    .sidebar-item.selected .sidebar-item-arrow {
+      opacity: 1;
+      transform: translateX(2px);
+    }
+
+    .sidebar-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.85rem 1.35rem;
+      border-top: 1px solid rgba(var(--gold-rgb), 0.14);
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .sidebar-count {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--gold);
+    }
+
+    /* ============================================
+       HEADER (LOGO + LANGUAGE)
+       ============================================ */
+    .header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.3rem clamp(1rem, 2.2vw, 2.25rem) 1rem 5.25rem;
+      pointer-events: none;
+      z-index: 120;
+      transition: padding-left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 2.6vw, 2.2rem);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: 0.18em;
+      color: var(--cream);
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+      pointer-events: auto;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65);
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .language-selector {
+      display: flex;
+      gap: 0.45rem;
+      pointer-events: auto;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      min-width: 46px;
+      padding: 0.52rem 0.8rem;
+      background: rgba(12, 12, 14, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(var(--gold-rgb), 0.35);
+      border-radius: 5px;
+      color: var(--cream-dark);
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--gold);
+      color: var(--cream);
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #0c0b09;
+      font-weight: 600;
+    }
+
+    /* ============================================
+       LEGEND
+       ============================================ */
+    .legend {
+      position: absolute;
+      bottom: clamp(1.25rem, 2.4vw, 2rem);
+      left: clamp(1.25rem, 2.4vw, 2.25rem);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      z-index: 110;
+      pointer-events: none;
+      transition: left 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.45rem 0.85rem;
+      background: rgba(14, 14, 16, 0.8);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(var(--gold-rgb), 0.2);
+      border-radius: 5px;
+    }
+
+    .legend-marker {
+      width: 9px;
+      height: 9px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, var(--gold-light), var(--gold) 60%, var(--gold-dark));
+      box-shadow: 0 0 10px var(--gold);
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.18); opacity: 0.7; }
+    }
+
+    .legend-text {
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      color: var(--cream-dark);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* ============================================
+       INFO PANEL
+       ============================================ */
+    #info-panel {
+      position: absolute;
+      top: 50%;
+      right: var(--panel-gap);
+      width: var(--panel-w);
+      max-height: min(84vh, 780px, calc(100vh - 124px));
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(150deg, rgba(14, 14, 16, 0.98), rgba(11, 11, 12, 0.96));
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(var(--gold-rgb), 0.26);
+      border-radius: 10px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(-50%) translateX(40px) scale(0.97);
+      transition: opacity 0.5s ease, transform 0.65s cubic-bezier(0.22, 0.8, 0.24, 1);
+      z-index: 200;
+      pointer-events: auto;
+    }
+
+    #info-panel[hidden] {
+      display: none !important;
+    }
+
+    #info-panel.visible {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0) scale(1);
+    }
+
+    .panel-header {
+      position: relative;
+      flex: 0 0 auto;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: clamp(126px, 22vh, 220px);
+      overflow: hidden;
+      background: #15130f;
+    }
+
+    /* Soft dark corner behind the close button so it stays readable over the artwork */
+    .panel-header::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 96px;
+      height: 96px;
+      background: radial-gradient(circle at 100% 0%, rgba(8, 8, 9, 0.9) 0%, rgba(8, 8, 9, 0.55) 38%, rgba(8, 8, 9, 0) 72%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .panel-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #info-panel.visible .panel-image {
+      transform: scale(1.05);
+    }
+
+    .panel-image-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10, 10, 10, 0.05) 0%, rgba(10, 10, 10, 0.15) 55%, rgba(13, 13, 15, 0.95) 100%);
+    }
+
+    .panel-close {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      width: 38px;
+      height: 38px;
+      background: rgba(10, 10, 10, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(var(--gold-rgb), 0.35);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--cream);
+      z-index: 3;
+      transition: background 0.25s ease, color 0.25s ease, transform 0.3s ease;
+    }
+
+    .panel-close:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--black);
+      transform: rotate(90deg);
+    }
+
+    .panel-close svg {
+      width: 17px;
+      height: 17px;
+      stroke-width: 2;
+    }
+
+    .panel-content {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      overscroll-behavior: contain;
+      padding: 1.35rem 1.5rem 1.55rem;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(var(--gold-rgb), 0.45) transparent;
+    }
+
+    .panel-category {
+      font-family: var(--font-sans);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .panel-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 2vw, 1.8rem);
+      font-weight: 600;
+      line-height: 1.24;
+      color: var(--cream);
+      margin-bottom: 0.6rem;
+      overflow-wrap: anywhere;
+    }
+
+    .panel-location {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      line-height: 1.4;
+      color: var(--cream-dark);
+      margin-bottom: 1rem;
+    }
+
+    .panel-location svg {
+      width: 15px;
+      height: 15px;
+      stroke: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .panel-divider {
+      width: 44px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin-bottom: 1rem;
+    }
+
+    .panel-description {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      line-height: 1.72;
+      color: var(--cream-dark);
+      margin-bottom: 1.25rem;
+    }
+
+    .panel-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+    }
+
+    .meta-item {
+      padding: 0.65rem 0.75rem;
+      background: rgba(var(--gold-rgb), 0.055);
+      border: 1px solid rgba(var(--gold-rgb), 0.14);
+      border-radius: 5px;
+      min-width: 0;
+    }
+
+    .meta-label {
+      font-family: var(--font-sans);
+      font-size: 0.64rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+
+    .meta-value {
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 500;
+      line-height: 1.32;
+      color: var(--cream);
+      overflow-wrap: anywhere;
+    }
+
+    /* ============================================
+       FOOTER HINTS
+       ============================================ */
+    .footer-info {
+      position: absolute;
+      bottom: clamp(1.25rem, 2.4vw, 2rem);
+      right: clamp(1.25rem, 2.4vw, 2.25rem);
+      text-align: right;
+      z-index: 110;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .footer-text {
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      line-height: 1.75;
+      letter-spacing: 0.03em;
+      color: rgba(250, 248, 245, 0.55);
+    }
+
+    .footer-text strong {
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    /* Hide hints while the info panel is on screen so the text never collides with it */
+    #ui-overlay:has(#info-panel.visible) .footer-info {
+      opacity: 0;
+    }
+
+    /* ============================================
+       MARKER TOOLTIP & LABELS
+       ============================================ */
+    .marker-tooltip {
+      position: fixed;
+      left: 0;
+      top: 0;
+      max-width: min(280px, 72vw);
+      background: rgba(10, 10, 12, 0.95);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(var(--gold-rgb), 0.35);
+      border-radius: 6px;
+      padding: 0.6rem 0.9rem;
+      text-align: center;
+      pointer-events: none;
+      z-index: 160;
+      opacity: 0;
+      transform: translate(-50%, -140%);
+      transition: opacity 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .marker-tooltip.visible {
+      opacity: 1;
+    }
+
+    .tooltip-name {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--cream);
+      white-space: normal;
+    }
+
+    .tooltip-city {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 0.15rem;
+    }
+
+    .marker-label {
+      z-index: 90 !important;
+    }
+
+    /* ============================================
+       DESKTOP PUSH LAYOUT (sidebar open)
+       The logo, legend and globe make room for the open sidebar.
+       ============================================ */
+    @media (min-width: 780px) and (min-aspect-ratio: 11/10) {
+      #ui-overlay.sidebar-open:not(.sidebar-overlay) .header {
+        padding-left: calc(var(--sidebar-w) + 2.25rem);
+      }
+
+      #ui-overlay.sidebar-open:not(.sidebar-overlay) .legend {
+        left: calc(var(--sidebar-w) + 2rem);
+      }
+    }
+
+    /* ============================================
+       REDUCED MOTION
+       ============================================ */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* ============================================
+       SMALLER LANDSCAPE SCREENS (push layout still active)
+       ============================================ */
+    @media (max-width: 899px) {
+      .logo {
+        font-size: clamp(1.25rem, 2.9vw, 1.7rem);
+        letter-spacing: 0.15em;
+      }
+    }
+
+    /* The footer hints need ~360px of clear space between the legend and the edge */
+    @media (max-width: 1023px) {
+      .footer-info {
+        display: none;
+      }
+    }
+
+    /* Narrow side panel (portrait tablets, small landscape windows): one meta column
+       so long Georgian words such as "აღდგენილია" never break mid-word */
+    @media (min-width: 701px) and (max-width: 1129px) {
+      .panel-meta {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ============================================
+       TABLET PORTRAIT / MOBILE DRAWER
+       The sidebar slides over the content instead of pushing it.
+       ============================================ */
+    @media (max-width: 779px), (max-aspect-ratio: 11/10) {
+      .footer-info {
+        display: none;
+      }
+
+      .logo {
+        font-size: clamp(1.25rem, 3.4vw, 1.7rem);
+        letter-spacing: 0.15em;
+      }
+    }
+
+    @media (max-width: 700px) {
+      #info-panel {
+        top: auto;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height: 62vh;
+        border-radius: 16px 16px 0 0;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        transform: translateY(105%);
+        transition: opacity 0.4s ease, transform 0.55s cubic-bezier(0.22, 0.8, 0.24, 1);
+      }
+
+      #info-panel.visible {
+        transform: translateY(0);
+      }
+
+      .panel-header {
+        height: 150px;
+        aspect-ratio: auto;
+        max-height: none;
+      }
+
+      .panel-content {
+        padding: 1.1rem 1.2rem 1.4rem;
+      }
+
+      .panel-description {
+        font-size: 0.88rem;
+        line-height: 1.65;
+      }
+
+      .legend {
+        bottom: 1rem;
+        left: 1rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+
+      .legend-item {
+        padding: 0.4rem 0.65rem;
+      }
+
+      .legend-text {
+        font-size: 0.68rem;
+        letter-spacing: 0.04em;
+      }
+
+      /* Keep the legend out of the way while the bottom sheet is open */
+      #ui-overlay:has(#info-panel.visible) .legend {
+        opacity: 0;
+        pointer-events: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .header {
+        padding: 1.05rem 0.85rem 0.75rem 4.35rem;
+        gap: 0.5rem;
+      }
+
+      .logo {
+        font-size: 1.08rem;
+        letter-spacing: 0.11em;
+      }
+
+      .language-selector {
+        gap: 0.3rem;
+      }
+
+      .lang-btn {
+        min-width: 40px;
+        padding: 0.45rem 0.5rem;
+        font-size: 0.68rem;
+        letter-spacing: 0.05em;
+      }
+
+      .sidebar-toggle {
+        top: 0.95rem;
+        left: 0.85rem;
+        width: 40px;
+        height: 40px;
+      }
+
+      .sidebar-header h2 {
+        font-size: 1.25rem;
+      }
+
+      .sidebar-item-name {
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-height: 560px) {
+      .panel-header {
+        height: 120px;
+        aspect-ratio: auto;
+        max-height: none;
+      }
+
+      .sidebar-header {
+        padding-top: 0.8rem;
+        padding-bottom: 0.8rem;
+      }
+    }
+  @font-face{font-family:'Noto Sans Georgian';src:url('./fonts/noto-sans-georgian.woff2');font-display:swap;}@font-face{font-family:'Noto Serif Georgian';src:url('./fonts/noto-serif-georgian.woff2');font-display:swap;}@font-face{font-family:'DM Sans';src:url('./fonts/dm-sans-latin.woff2');font-display:swap;}@font-face{font-family:'Cormorant Garamond';src:url('./fonts/cormorant-garamond-latin.woff2');font-display:swap;}
+#routes,.photo-btn,#programme{background:#141311e8;color:#f3d38c;border:1px solid #ac8a45a6;border-radius:7px;cursor:pointer;padding:8px 13px;font:inherit}
+#routes{pointer-events:auto;font-size:13px;align-self:flex-start}
+#routes[aria-pressed=true]{color:#171410;background:#e6c37b}
+.photo-btn{min-width:40px;min-height:40px;font:22px/1 sans-serif}
+.photo-btn:hover,#programme:hover{background:#614922}
+#enlarge{position:absolute;inset:0;background:none;border:0;cursor:zoom-in}
+.walk{position:absolute;bottom:6px;right:12px;display:flex;align-items:center;gap:7px;color:white;font-size:14px}
+.attribution{font:12px/1.6 'Noto Sans Georgian',sans-serif;color:#cfc8bb;overflow-wrap:anywhere}
+.attribution a,#programme{color:#edd090}
+#programme{display:inline-block;margin:12px 0 16px;text-decoration:none;font-size:15px}
+#viewer{margin:auto;background:#08090c;color:white;border:none;width:100%;height:100%;max-width:none;max-height:none;padding:12px}
+#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px}
+#viewer figure{overflow:hidden;touch-action:none;cursor:grab;margin:0}
+#large-photo{width:100%;height:100%;object-fit:contain;user-select:none;display:block}
+#viewer nav{display:flex;justify-content:center;gap:8px}
+#viewer .attribution{text-align:center;padding-bottom:env(safe-area-inset-bottom)}
+@media(max-width:700px){.legend{max-width:90vw}.legend .legend-item{display:none}#routes{font-size:12px}.panel-content{padding:14px}}
+
+#nearby{margin:auto;padding:16px;width:min(92vw,390px);border:1px solid #ae8c45;border-radius:14px;background:#171516}
+#nearby::backdrop{background:#050409aa}
+#nearby button,#catalogue button{width:100%;padding:16px 10px;font:16px/1.6 'Noto Sans Georgian',sans-serif;color:#f3d69c;background:#211e1a;border:1px solid #645330;border-radius:8px;cursor:pointer;margin:4px 0}
+#nearby button:hover,#catalogue button:hover{background:#473720}
+#catalogue{position:fixed;inset:0;z-index:1500;overflow:auto;background:#101011;color:#efcf90;display:grid;gap:16px;padding:20px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+#catalogue header{grid-column:1/-1;padding:20px 0}
+#catalogue img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;margin-bottom:12px}
+#routes{touch-action:manipulation}
+</style>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen" role="status" aria-label="იტვირთება Opera Atlas">
+    <div class="loading-logo">OPERA<span> ATLAS</span></div>
+    <div class="loading-tagline">World Opera Houses</div>
+    <div class="loading-bar">
+      <div class="loading-progress" id="loading-progress"></div>
+    </div>
+    <div class="loading-text" id="loading-text">მზადება...</div>
+  </div>
+
+  <!-- UI Overlay -->
+  <div id="ui-overlay">
+    <!-- Sidebar Toggle (shown when the sidebar is closed) -->
+    <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="მენიუს გახსნა" aria-expanded="true" aria-controls="sidebar">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+
+    <!-- Sidebar (header, search, list and footer are generated by setupSidebar) -->
+    <aside id="sidebar" role="navigation" aria-label="ოპერის თეატრების ნავიგაცია"></aside>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+      <a href="../" class="logo" aria-label="Opera Atlas — მთავარი">OPERA<span> ATLAS</span></a>
+      <div class="language-selector" role="group" aria-label="ენის არჩევა">
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn active" type="button" data-lang="ka" aria-pressed="true">KA</button>
+        <button class="lang-btn" type="button" data-lang="it" aria-pressed="false">IT</button>
+      </div>
+    </header>
+
+    <!-- Legend -->
+    <div class="legend" aria-label="რუკის ლეგენდა">
+      <button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
+      <div class="legend-item">
+        <div class="legend-marker" aria-hidden="true"></div>
+        <span class="legend-text" data-i18n="legend.opera_houses">ოპერის თეატრები</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-marker" aria-hidden="true" style="background: radial-gradient(circle at 30% 30%, #ffd700, #ff8c00 60%, #cc6600); box-shadow: 0 0 10px #ff8c00;"></div>
+        <span class="legend-text" data-i18n="legend.selected">არჩეული</span>
+      </div>
+    </div>
+
+    <!-- Info Panel -->
+    <div id="info-panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" hidden>
+      <button class="panel-close" type="button" aria-label="პანელის დახურვა">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="panel-header">
+        <img class="panel-image" id="panel-image" alt="">
+        <div class="panel-image-overlay"></div>
+        <button id="enlarge" data-label="gallery.open"></button>
+        <div class="walk"><button class="photo-btn" data-label="gallery.prev" data-step="-1">‹</button><span id="count"></span><button class="photo-btn" data-label="gallery.next" data-step="1">›</button></div>
+      </div>
+      <div class="panel-content">
+        <div class="attribution"></div><a id="programme" target="_blank" rel="noopener"></a>
+        <div class="panel-category" id="panel-category" data-i18n="panel.opera_house">ოპერის თეატრი</div>
+        <h2 class="panel-title" id="panel-title"></h2>
+        <div class="panel-location" id="panel-location">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span></span>
+        </div>
+        <div class="panel-divider"></div>
+        <p class="panel-description" id="panel-description"></p>
+        <div class="panel-meta">
+          <div class="meta-item">
+            <div class="meta-label" data-i18n="panel.opened">გახსნის წელი</div>
+            <div class="meta-value" id="panel-opened"></div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label" data-i18n="panel.capacity">ტევადობა</div>
+            <div class="meta-value" id="panel-capacity"></div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label" data-i18n="panel.architect">არქიტექტორი</div>
+            <div class="meta-value" id="panel-architect"></div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label" data-i18n="panel.style">სტილი</div>
+            <div class="meta-value" id="panel-style"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Info -->
+    <div class="footer-info">
+      <p class="footer-text">
+        <strong data-i18n="footer.drag">გადაათრიეთ</strong> <span data-i18n="footer.to_rotate">მოსატრიალებლად</span><br>
+        <strong data-i18n="footer.scroll">გადაასქროლეთ</strong> <span data-i18n="footer.to_zoom">გასადიდებლად</span><br>
+        <strong data-i18n="footer.click">დააწკაპუნეთ</strong> <span data-i18n="footer.marker">მარკერზე დეტალებისთვის</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Marker Tooltip -->
+  <div class="marker-tooltip" id="marker-tooltip" role="tooltip" aria-hidden="true">
+    <div class="tooltip-name" id="tooltip-name"></div>
+    <div class="tooltip-city" id="tooltip-city"></div>
+  </div>
+
+  <!-- Canvas Container -->
+  <div id="canvas-container"></div>
+
+  <dialog id="nearby" aria-label="თეატრები"></dialog>
+  <dialog id="viewer" aria-label="Opera Atlas">
+    <nav><button class="photo-btn" data-label="gallery.prev" data-step="-1">‹</button><button class="photo-btn" id="minus" data-label="gallery.zoom_out">−</button>
+    <button class="photo-btn" id="plus" data-label="gallery.zoom_in">+</button><button class="photo-btn" data-label="gallery.next" data-step="1">›</button>
+    <button class="photo-btn" id="dismiss" data-label="gallery.close">×</button></nav>
+    <figure><img id="large-photo" draggable="false" alt=""></figure>
+    <div class="attribution" aria-live="polite"></div>
+  </dialog>
+  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+{
+  "tbilisi": {
+    "exterior": {
+      "file": "photos/tbilisi_exterior.jpg",
+      "title": "National Opera House. Tbilisi, Georgia.jpg",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Opera_House._Tbilisi,_Georgia.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/National_Opera_House._Tbilisi%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5873,
+      "height": 4000
+    },
+    "interior": {
+      "file": "photos/tbilisi_interior.jpg",
+      "title": "Tbilisi Opera House - Main Hall from Stage.jpg",
+      "author": "Hundnase",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tbilisi_Opera_House_-_Main_Hall_from_Stage.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Tbilisi_Opera_House_-_Main_Hall_from_Stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3773,
+      "height": 2382
+    }
+  },
+  "milan": {
+    "exterior": {
+      "file": "photos/milan_exterior.jpg",
+      "title": "Exterior Teatro Alla Scala high quality 01.jpg",
+      "author": "John Picken",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Exterior_Teatro_Alla_Scala_high_quality_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Exterior_Teatro_Alla_Scala_high_quality_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3262,
+      "height": 2089
+    },
+    "interior": {
+      "file": "photos/milan_interior.jpg",
+      "title": "La Scala interior.jpg",
+      "author": "Stevage",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Scala_interior.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/La_Scala_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2848,
+      "height": 2136
+    }
+  },
+  "vienna": {
+    "exterior": {
+      "file": "photos/vienna_exterior.jpg",
+      "title": "Wiener Staatsoper Front.jpg",
+      "author": "Wiener Staatsoper GmbH",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Wiener_Staatsoper_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2362,
+      "height": 1527
+    },
+    "interior": {
+      "file": "photos/vienna_interior.jpg",
+      "title": "Vienna - Vienna Opera main auditorium - 9750.jpg",
+      "author": "Jorge Royan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vienna_-_Vienna_Opera_main_auditorium_-_9750.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Vienna_-_Vienna_Opera_main_auditorium_-_9750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4368,
+      "height": 2912
+    }
+  },
+  "paris": {
+    "exterior": {
+      "file": "photos/paris_exterior.jpg",
+      "title": "Bastille Opera House - Paris, 2022.jpg",
+      "author": "Arthur Weidmann",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://en.wikipedia.org/wiki/File:Bastille_Opera_House_-_Paris,_2022.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/en/a/af/Bastille_Opera_House_-_Paris%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5078,
+      "height": 3385
+    },
+    "interior": {
+      "file": "photos/paris_interior.jpg",
+      "title": "La salle de l'opéra Bastille vue depuis la scène.jpg",
+      "author": "Gohu1er",
+      "license": "CC-BY-SA-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://en.wikipedia.org/wiki/File:La_salle_de_l%27op%C3%A9ra_Bastille_vue_depuis_la_sc%C3%A8ne.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/en/3/3a/La_salle_de_l%27op%C3%A9ra_Bastille_vue_depuis_la_sc%C3%A8ne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1425,
+      "height": 855
+    }
+  },
+  "london": {
+    "exterior": {
+      "file": "photos/london_exterior.jpg",
+      "title": "Teatro Real de Ópera, Londres, Inglaterra, 2022-11-24, DD 01-03 HDR.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_de_%C3%93pera,_Londres,_Inglaterra,_2022-11-24,_DD_01-03_HDR.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Teatro_Real_de_%C3%93pera%2C_Londres%2C_Inglaterra%2C_2022-11-24%2C_DD_01-03_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 7302,
+      "height": 5378
+    },
+    "interior": {
+      "file": "photos/london_interior.jpg",
+      "title": "ROH auditorium 001.jpg",
+      "author": "User:FA2010",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:ROH_auditorium_001.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/ROH_auditorium_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4288,
+      "height": 2848
+    }
+  },
+  "newyork": {
+    "exterior": {
+      "file": "photos/newyork_exterior.jpg",
+      "title": "Metropolitan Opera House, Lincoln Center, January 30, 2025.jpg",
+      "author": "D. Benjamin Miller",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_House,_Lincoln_Center,_January_30,_2025.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Metropolitan_Opera_House%2C_Lincoln_Center%2C_January_30%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 6743,
+      "height": 4498
+    },
+    "interior": {
+      "file": "photos/newyork_interior.jpg",
+      "title": "Metropolitan Opera - House.jpg",
+      "author": "Professorcornbread",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_-_House.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Metropolitan_Opera_-_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2645,
+      "height": 1758
+    }
+  },
+  "madrid": {
+    "exterior": {
+      "file": "photos/madrid_exterior.jpg",
+      "title": "Teatro Real de Madrid 2025.jpg",
+      "author": "Fernando",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_de_Madrid_2025.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Teatro_Real_de_Madrid_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4761,
+      "height": 3809
+    },
+    "interior": {
+      "file": "photos/madrid_interior.jpg",
+      "title": "Teatro Real de Madrid, vista del lateral del patio de butacas.jpg",
+      "author": "Macarrones",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_de_Madrid,_vista_del_lateral_del_patio_de_butacas.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Teatro_Real_de_Madrid%2C_vista_del_lateral_del_patio_de_butacas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032,
+      "height": 3024
+    }
+  },
+  "turin": {
+    "exterior": {
+      "file": "photos/turin_exterior.jpg",
+      "title": "IB teatro regio.jpg",
+      "author": "Iron Bishop",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:IB_teatro_regio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/IB_teatro_regio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600,
+      "height": 1200
+    },
+    "interior": {
+      "file": "photos/turin_interior.jpg",
+      "title": "Teatro Regio de Torí - Interior.JPG",
+      "author": "Josep Renalias Lohen11",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Teatro_Regio_de_Tor%C3%AD_-_Interior.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Teatro_Regio_de_Tor%C3%AD_-_Interior.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4846,
+      "height": 3140
+    }
+  },
+  "sydney": {
+    "exterior": {
+      "file": "photos/sydney_exterior.jpg",
+      "title": "Sydney opera house side view.jpg",
+      "author": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sydney_opera_house_side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072,
+      "height": 2048
+    },
+    "interior": {
+      "file": "photos/sydney_interior.jpg",
+      "title": "Concert Hall Interior.JPG",
+      "author": "MorePix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Concert_Hall_Interior.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Concert_Hall_Interior.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1600,
+      "height": 1067
+    }
+  },
+  "carnegie": {
+    "exterior": {
+      "file": "photos/carnegie_exterior.jpg",
+      "title": "Carnegie Hall - Full (48155558466).jpg",
+      "author": "Ajay Suresh from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnegie_Hall_-_Full_(48155558466).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Carnegie_Hall_-_Full_%2848155558466%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3978,
+      "height": 3901
+    },
+    "interior": {
+      "file": "photos/carnegie_interior.jpg",
+      "title": "Carnegie Hall Jan 2026 01.jpg",
+      "author": "Epicgenius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnegie_Hall_Jan_2026_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Carnegie_Hall_Jan_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080,
+      "height": 3060
+    }
+  },
+  "eno": {
+    "exterior": {
+      "file": "photos/eno_exterior.jpg",
+      "title": "London Coliseum.jpg",
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Coliseum.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/London_Coliseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2592,
+      "height": 3888
+    },
+    "interior": {
+      "file": "photos/eno_interior.jpg",
+      "title": "London Coliseum auditorium 001.jpg",
+      "author": "User:FA2010",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Coliseum_auditorium_001.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/London_Coliseum_auditorium_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4184,
+      "height": 2650
+    }
+  },
+  "regensburg": {
+    "exterior": {
+      "file": "photos/regensburg_exterior.jpg",
+      "title": "Bismarckplatz Theater Regensburg 20160928 (1).jpg",
+      "author": "photographer and uploader was Hajotthu at de.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bismarckplatz_Theater_Regensburg_20160928_(1).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Bismarckplatz_Theater_Regensburg_20160928_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4375,
+      "height": 3026
+    },
+    "interior": {
+      "file": "photos/regensburg_interior.jpg",
+      "title": "Regensburg Stadttheater Zuschauerraum 2004.jpg",
+      "author": "Photo: Andreas Praefcke",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Regensburg_Stadttheater_Zuschauerraum_2004.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Regensburg_Stadttheater_Zuschauerraum_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 384,
+      "height": 512
+    }
+  },
+  "liege": {
+    "exterior": {
+      "file": "photos/liege_exterior.jpg",
+      "title": "Théatre royal, Place de l'Opéra, Liège, 2026.jpg",
+      "author": "DimiTalen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9atre_royal,_Place_de_l%27Op%C3%A9ra,_Li%C3%A8ge,_2026.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Th%C3%A9atre_royal%2C_Place_de_l%27Op%C3%A9ra%2C_Li%C3%A8ge%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 5216,
+      "height": 3477
+    },
+    "interior": {
+      "file": "photos/liege_interior.jpg",
+      "title": "Interior of Opéra Royal de Wallonie 01.jpg",
+      "author": "CrucialFriend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Op%C3%A9ra_Royal_de_Wallonie_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Interior_of_Op%C3%A9ra_Royal_de_Wallonie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4096,
+      "height": 2304
+    }
+  },
+  "melbourne": {
+    "exterior": {
+      "file": "photos/melbourne_exterior.jpg",
+      "title": "Hamer Hall from Princes Bridge.jpg",
+      "author": "Jimmyjrg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hamer_Hall_from_Princes_Bridge.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Hamer_Hall_from_Princes_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4032,
+      "height": 3024
+    },
+    "interior": {
+      "file": "photos/melbourne_interior.jpg",
+      "title": "Interior of Hamer Hall for Melbourne Symphony Orchestra 2026 Opening Gala, Melbourne.jpg",
+      "author": "Philip Mallis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Hamer_Hall_for_Melbourne_Symphony_Orchestra_2026_Opening_Gala,_Melbourne.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Interior_of_Hamer_Hall_for_Melbourne_Symphony_Orchestra_2026_Opening_Gala%2C_Melbourne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080,
+      "height": 3072
+    }
+  }
+}

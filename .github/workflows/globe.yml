@@ -1,0 +1,18 @@
+name: Globe preview checks
+on:
+  workflow_dispatch:
+  push:
+    paths: ['globe/**', 'scripts/check_globe.py', '.github/workflows/globe.yml']
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    container: mcr.microsoft.com/playwright/python:v1.56.0-noble
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install playwright==1.56.0
+      - run: python -u scripts/check_globe.py
