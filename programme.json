@@ -1,4 +1,5 @@
 {
+ "updatedAt": 1797929458,
  "events": [
   {
    "h": "met",
@@ -187,6 +188,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/331/cast",
+   "ticket": "https://tkt.ge/show/36415/jakomo-puchini-bohema",
    "time": "19:00",
    "seen": "2026-12-22"
   },
@@ -215,6 +217,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/332/cast",
+   "ticket": "https://tkt.ge/show/36415/jakomo-puchini-bohema",
    "time": "19:00",
    "seen": "2026-12-22"
   },
@@ -270,6 +273,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/333/cast",
+   "ticket": "https://tkt.ge/show/36415/jakomo-puchini-bohema",
    "time": "19:00",
    "seen": "2026-12-22"
   },
@@ -334,6 +338,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/334/cast",
+   "ticket": "https://tkt.ge/show/36415/jakomo-puchini-bohema",
    "time": "19:00",
    "seen": "2026-12-22"
   },
@@ -362,6 +367,7 @@
    "t": "ბოჰემა",
    "c": "ჯაკომო პუჩინი",
    "u": "https://www.opera.ge/geo/playbillinner/335/cast",
+   "ticket": "https://tkt.ge/show/36415/jakomo-puchini-bohema",
    "time": "19:00",
    "seen": "2026-12-22"
   },
@@ -1446,12 +1452,255 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-02-21",
+   "e": "2027-02-21",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/21/Crescendo-International-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-21",
+   "e": "2027-02-21",
+   "t": "The Choir Room",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/21/The-Choir-Room-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-22",
+   "e": "2027-02-22",
+   "t": "EVERYDAY RAPTURE in Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/22/EVERYDAY-RAPTURE-in-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-22",
+   "e": "2027-02-22",
+   "t": "New Artists Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/22/New-Artists-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-23",
+   "e": "2027-02-23",
+   "t": "Ensemble Connect",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/23/Ensemble-Connect-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-23",
+   "e": "2027-02-23",
+   "t": "Monteverdi Choir and Masaaki Suzuki",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/23/Monteverdi-Choir-and-Masaaki-Suzuki-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-24",
+   "e": "2027-02-24",
+   "t": "Character Actors Dining Society",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/24/Character-Actors-Dining-Society-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-24",
+   "e": "2027-02-24",
+   "t": "Jack Swanson Tenor Bryan Wagorn Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/24/Jack-Swanson-Tenor-Bryan-Wagorn-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-24",
+   "e": "2027-02-24",
+   "t": "The Knights",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/24/The-Knights-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-25",
+   "e": "2027-02-25",
+   "t": "Estel Vivo Casanovas Saxophone",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/25/Estel-Vivo-Casanovas-Saxophone-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-26",
+   "e": "2027-02-26",
+   "t": "Amazonas 2027",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/26/Amazonas-2027-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-26",
+   "e": "2027-02-26",
+   "t": "Ensemble Connect",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/26/Ensemble-Connect-0630PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-26",
+   "e": "2027-02-26",
+   "t": "Vienna Philharmonic",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/26/Vienna-Philharmonic-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-27",
+   "e": "2027-02-27",
+   "t": "Catherine Gregory Flute Ian Rosenbaum Percussion Ariadne Greif Soprano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Catherine-Gregory-Flute-Ian-Rosenbaum-Percussion-Ariadne-Greif-Soprano-0500PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-27",
+   "e": "2027-02-27",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Elite-International-Music-Competition-Winners-Recital-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-27",
+   "e": "2027-02-27",
+   "t": "Vienna Philharmonic",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Vienna-Philharmonic-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-28",
+   "e": "2027-02-28",
+   "t": "Carnegie Hall Citywide The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Carnegie-Hall-Citywide-The-Met-Orchestra-Chamber-Ensemble-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-28",
+   "e": "2027-02-28",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Elite-International-Music-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-28",
+   "e": "2027-02-28",
+   "t": "Nadine Sierra Soprano Bryan Wagorn Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Nadine-Sierra-Soprano-Bryan-Wagorn-Piano-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-28",
+   "e": "2027-02-28",
+   "t": "The RCM US National Celebration of Excellence",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/28/The-RCM-US-National-Celebration-of-Excellence-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-02-28",
+   "e": "2027-02-28",
+   "t": "Vienna Philharmonic",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Vienna-Philharmonic-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-01",
+   "e": "2027-03-01",
+   "t": "Cagdas Soylar Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/01/Cagdas-Soylar-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-02",
+   "e": "2027-03-02",
+   "t": "The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/02/The-Met-Orchestra-Chamber-Ensemble-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-02",
+   "e": "2027-03-02",
+   "t": "Vikingur Olafsson Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/02/Vikingur-Olafsson-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-03",
+   "e": "2027-03-03",
+   "t": "Vincero Academy Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/03/Vincero-Academy-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-03-03",
    "e": "2027-03-16",
    "t": "Giselle",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/giselle.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-04",
+   "e": "2027-03-04",
+   "t": "A Study of Serenades",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/04/A-Study-of-Serenades-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-04",
+   "e": "2027-03-04",
+   "t": "Tibet House US Annual Benefit Concert Philip Glass and Friends",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/04/Tibet-House-US-Annual-Benefit-Concert-Philip-Glass-and-Friends-0730PM",
    "seen": "2026-12-22"
   },
   {
@@ -1464,6 +1713,33 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-05",
+   "e": "2027-03-05",
+   "t": "Billy Childs A 70th Birthday Celebration",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/05/Billy-Childs-A-70th-Birthday-Celebration-0900PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-05",
+   "e": "2027-03-05",
+   "t": "The Dr M Jean Greenlaw Stetson University Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/05/The-Dr-M-Jean-Greenlaw-Stetson-University-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-05",
+   "e": "2027-03-05",
+   "t": "The New York Pops",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/05/The-New-York-Pops-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "orw",
    "s": "2027-03-05",
    "e": "2027-03-13",
@@ -1473,12 +1749,138 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "t": "American Allegro Fine Arts Association Annual Young Artist Music Competition G",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/06/American-Allegro-Fine-Arts-Association-Annual-Young-Artist-Music-Competition-G-0530PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "t": "Jlin and Third Coast Percussion",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/06/Jlin-and-Third-Coast-Percussion-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "t": "National Youth Choir MultiGenerational Choir",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/06/National-Youth-Choir-MultiGenerational-Choir-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "t": "Premier Performance Invitational",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/06/Premier-Performance-Invitational-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-06",
+   "e": "2027-03-06",
+   "t": "esperanza spalding",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/06/esperanza-spalding-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "rgb",
    "s": "2027-03-06",
    "e": "2027-03-06",
    "t": "Kleiner Mann - was nun?",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/kleiner-mann-was-nun.html?ID_Vorstellung=4744&m=147&back=day-060327",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-07",
+   "e": "2027-03-07",
+   "t": "Jaemin Han Cello David Fung Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/07/Jaemin-Han-Cello-David-Fung-Piano-0500PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-07",
+   "e": "2027-03-07",
+   "t": "Musical Armenia",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/07/Musical-Armenia-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-07",
+   "e": "2027-03-07",
+   "t": "NY Classical Debut Awards Gala Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/07/NY-Classical-Debut-Awards-Gala-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-07",
+   "e": "2027-03-07",
+   "t": "New England Symphonic Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/07/New-England-Symphonic-Ensemble-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-07",
+   "e": "2027-03-07",
+   "t": "New York Youth Symphony",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/07/New-York-Youth-Symphony-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-08",
+   "e": "2027-03-08",
+   "t": "Carnegie Mellon University Student Showcase",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/08/Carnegie-Mellon-University-Student-Showcase-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-08",
+   "e": "2027-03-08",
+   "t": "Gloria Estefan and Emily Estefan A Night of Rhythm and Storytelling",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/08/Gloria-Estefan-and-Emily-Estefan-A-Night-of-Rhythm-and-Storytelling-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-09",
+   "e": "2027-03-09",
+   "t": "2027 New York Wind Band Orchestra Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/09/2027-New-York-Wind-Band--Orchestra-Festival-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-09",
+   "e": "2027-03-09",
+   "t": "Simple Music Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/09/Simple-Music-Ensemble-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1500,12 +1902,75 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-10",
+   "e": "2027-03-10",
+   "t": "The 16th Kajikis Artist Show",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/10/The-16th-Kajikis-Artist-Show-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-10",
+   "e": "2027-03-10",
+   "t": "The Works of Tom Waits",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/10/The-Works-of-Tom-Waits-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-11",
+   "e": "2027-03-11",
+   "t": "Inna Faliks Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/11/Inna-Faliks-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-11",
+   "e": "2027-03-11",
+   "t": "Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/11/Orchestra-of-St-Lukes-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "eno",
    "s": "2027-03-11",
    "e": "2027-03-11",
    "t": "Relaxed Programme",
    "c": "",
    "u": "https://www.eno.org/events/relaxed-programme/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-12",
+   "e": "2027-03-12",
+   "t": "Chamber Orchestra of New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/12/Chamber-Orchestra-of-New-York-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-12",
+   "e": "2027-03-12",
+   "t": "Les Violons du Roy",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/12/Les-Violons-du-Roy-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-12",
+   "e": "2027-03-12",
+   "t": "SeongJin Cho Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/12/SeongJin-Cho-Piano-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1518,12 +1983,246 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-13",
+   "e": "2027-03-13",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/13/Crescendo-International-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-13",
+   "e": "2027-03-13",
+   "t": "Gernika Anabasa",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/13/Gernika-Anabasa-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-13",
+   "e": "2027-03-13",
+   "t": "Larchmont Music Academy Honor Students Solo and Ensemble Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/13/Larchmont-Music-Academy-Honor-Students-Solo-and-Ensemble-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-13",
+   "e": "2027-03-13",
+   "t": "London Symphony Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/13/London-Symphony-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-14",
+   "e": "2027-03-14",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/14/Elite-International-Music-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-14",
+   "e": "2027-03-14",
+   "t": "London Symphony Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/14/London-Symphony-Orchestra-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-14",
+   "e": "2027-03-14",
+   "t": "Manhattan Concert Productions Symphonic Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/14/Manhattan-Concert-Productions-Symphonic-Series-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-14",
+   "e": "2027-03-14",
+   "t": "SSP Sea to Sky International Piano Music Festival Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/14/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-15",
+   "e": "2027-03-15",
+   "t": "National Band Orchestra Fest",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/15/National-Band--Orchestra-Fest-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-15",
+   "e": "2027-03-15",
+   "t": "National Concert Chorus National Symphonic Chorus and Navarro College Wind Ens",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/15/National-Concert-Chorus-National-Symphonic-Chorus-and-Navarro-College-Wind-Ens-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-15",
+   "e": "2027-03-15",
+   "t": "SSP Sea to Sky International Piano Music Festival Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/15/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-16",
+   "e": "2027-03-16",
+   "t": "A St Patricks Eve Celebration with Martin Hayes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/16/A-St-Patricks-Eve-Celebration-with-Martin-Hayes-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-16",
+   "e": "2027-03-16",
+   "t": "SSP Sea to Sky International Piano Music Festival Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/16/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "wso",
    "s": "2027-03-16",
    "e": "2027-03-16",
    "t": "Visionary Dances",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/visionary-dances/2027-03-16/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-17",
+   "e": "2027-03-17",
+   "t": "SSP Sea to Sky International Piano Music Festival Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/17/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-18",
+   "e": "2027-03-18",
+   "t": "American Composers Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/18/American-Composers-Orchestra-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-18",
+   "e": "2027-03-18",
+   "t": "Anna Geniushene Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/18/Anna-Geniushene-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-18",
+   "e": "2027-03-18",
+   "t": "Das Rheingold",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/18/Das-Rheingold-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-19",
+   "e": "2027-03-19",
+   "t": "Die Walkure",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/19/Die-Walkure-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-19",
+   "e": "2027-03-19",
+   "t": "Musicians From Marlboro",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/19/Musicians-From-Marlboro-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-20",
+   "e": "2027-03-20",
+   "t": "Emanuel Ax Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/20/Emanuel-Ax-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-20",
+   "e": "2027-03-20",
+   "t": "Music Fest Rising Talents Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/20/Music-Fest-Rising-Talents-Festival-0530PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-21",
+   "e": "2027-03-21",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/21/American-Protege-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-21",
+   "e": "2027-03-21",
+   "t": "Nathan Carter",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/21/Nathan-Carter-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-21",
+   "e": "2027-03-21",
+   "t": "Siegfried",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/21/Siegfried-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-22",
+   "e": "2027-03-22",
+   "t": "Flute Reimagined Nikka Gershman and Polina Osetinskaya",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/22/Flute-Reimagined-Nikka-Gershman-and-Polina-Osetinskaya-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-22",
+   "e": "2027-03-22",
+   "t": "The Lisa Hilton Quintet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/22/The-Lisa-Hilton-Quintet-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1536,6 +2235,33 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-23",
+   "e": "2027-03-23",
+   "t": "AdaMa Quartet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/23/AdaMa-Quartet-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-23",
+   "e": "2027-03-23",
+   "t": "Gotterdammerung",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/23/Gotterdammerung-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-23",
+   "e": "2027-03-23",
+   "t": "Quatuor Ebene",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/23/Quatuor-Ebene-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "onp",
    "s": "2027-03-23",
    "e": "2027-04-13",
@@ -1545,12 +2271,165 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-24",
+   "e": "2027-03-24",
+   "t": "Masabane Cecilia Rangwanasha Soprano Simon Lepper Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/24/Masabane-Cecilia-Rangwanasha-Soprano-Simon-Lepper-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-24",
+   "e": "2027-03-24",
+   "t": "Quatuor Ebene",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/24/Quatuor-Ebene-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-24",
+   "e": "2027-03-24",
+   "t": "Yunchan Lim Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/24/Yunchan-Lim-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "met",
    "s": "2027-03-24",
    "e": "2027-04-10",
    "t": "Der Rosenkavalier",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-25",
+   "e": "2027-03-25",
+   "t": "National Band Orchestra Festival All Day",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/25/National-Band--Orchestra-Festival-All-Day-1000AM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-25",
+   "e": "2027-03-25",
+   "t": "Quatuor Ebene",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/25/Quatuor-Ebene-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-25",
+   "e": "2027-03-25",
+   "t": "Theotime Langlois de Swarte Violin Justin Taylor Harpsichord",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/25/Theotime-Langlois-de-Swarte-Violin-Justin-Taylor-Harpsichord-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-26",
+   "e": "2027-03-26",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/26/American-Protege-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-26",
+   "e": "2027-03-26",
+   "t": "National Band Orchestra Festival All Day",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/26/National-Band--Orchestra-Festival-All-Day-1000AM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-27",
+   "e": "2027-03-27",
+   "t": "NEPMTA Honors Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/27/NEPMTA-Honors-Recital-0430PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-27",
+   "e": "2027-03-27",
+   "t": "Rostropovich Centenary Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/27/Rostropovich-Centenary-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-28",
+   "e": "2027-03-28",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/28/American-Protege-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-28",
+   "e": "2027-03-28",
+   "t": "New England Symphonic Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/28/New-England-Symphonic-Ensemble-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-29",
+   "e": "2027-03-29",
+   "t": "Handel and K Richters Tamerlano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/29/Handel-and-K-Richters-Tamerlano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-29",
+   "e": "2027-03-29",
+   "t": "Yonsei Alumni Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/29/Yonsei-Alumni-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-30",
+   "e": "2027-03-30",
+   "t": "2027 Boston University Spotlight",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/30/2027-Boston-University-Spotlight-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-30",
+   "e": "2027-03-30",
+   "t": "National Concerts Band Orchestra Fest",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/30/National-Concerts-Band--Orchestra-Fest-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-30",
+   "e": "2027-03-30",
+   "t": "National Treble Chorus and The Harker School Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/30/National-Treble-Chorus-and-The-Harker-School-Orchestra-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1572,12 +2451,237 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-03-31",
+   "e": "2027-03-31",
+   "t": "New York Invitational Music Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/31/New-York-Invitational-Music-Festival-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-03-31",
+   "e": "2027-03-31",
+   "t": "The Sophia Rosoff Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/03/31/The-Sophia-Rosoff-Concert-Series-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "tre",
    "s": "2027-03-31",
    "e": "2027-04-03",
    "t": "La Gioconda",
    "c": "Amilcare Ponchielli",
    "u": "https://www.teatroreal.es/en/show/gioconda",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-01",
+   "e": "2027-04-01",
+   "t": "American Symphony Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/01/American-Symphony-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-01",
+   "e": "2027-04-01",
+   "t": "Michelle Chen Kuo and Christopher Kuo",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/01/Michelle-Chen-Kuo-and-Christopher-Kuo-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-02",
+   "e": "2027-04-02",
+   "t": "Quatuor Ebene",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/02/Quatuor-Ebene-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-02",
+   "e": "2027-04-02",
+   "t": "The Philadelphia Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/02/The-Philadelphia-Orchestra-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-02",
+   "e": "2027-04-02",
+   "t": "Young Maestro International Competition Winners Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/02/Young-Maestro-International-Competition-Winners-Concert-Series-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-03",
+   "e": "2027-04-03",
+   "t": "DCINY Vocal Colors",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/03/DCINY-Vocal-Colors-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-03",
+   "e": "2027-04-03",
+   "t": "Gaia Music Collective",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Gaia-Music-Collective-0500PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-03",
+   "e": "2027-04-03",
+   "t": "Music Fest Rising Talents Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Music-Fest-Rising-Talents-Festival-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-03",
+   "e": "2027-04-03",
+   "t": "New England Symphonic Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/03/New-England-Symphonic-Ensemble-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-03",
+   "e": "2027-04-03",
+   "t": "Quatuor Ebene",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Quatuor-Ebene-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-04",
+   "e": "2027-04-04",
+   "t": "Concert Festival Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Concert-Festival-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-04",
+   "e": "2027-04-04",
+   "t": "Instrumental Music Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Instrumental-Music-Festival-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-04",
+   "e": "2027-04-04",
+   "t": "Manu Delago Max ZT",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Manu-Delago-Max-ZT-0500PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-04",
+   "e": "2027-04-04",
+   "t": "National Youth Choir",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/04/National-Youth-Choir-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-04",
+   "e": "2027-04-04",
+   "t": "Quatuor Ebene",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Quatuor-Ebene-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-05",
+   "e": "2027-04-05",
+   "t": "Harmonic Convergence Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/05/Harmonic-Convergence-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-05",
+   "e": "2027-04-05",
+   "t": "The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/05/The-Met-Orchestra-Chamber-Ensemble-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-06",
+   "e": "2027-04-06",
+   "t": "2027 New York International Music Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/06/2027-New-York-International-Music-Festival-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-06",
+   "e": "2027-04-06",
+   "t": "Carnegie Hall Medal of Excellence Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/06/Carnegie-Hall-Medal-of-Excellence-Gala-0630PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-06",
+   "e": "2027-04-06",
+   "t": "Israeli Chamber Project",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/06/Israeli-Chamber-Project-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-07",
+   "e": "2027-04-07",
+   "t": "Kavakos Shaham Power Tamestit Soltani Weilerstein",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/07/Kavakos--Shaham--Power--Tamestit--Soltani--Weilerstein-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-07",
+   "e": "2027-04-07",
+   "t": "New York Artists Guild Competition Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/07/New-York-Artists-Guild-Competition-Winners-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-07",
+   "e": "2027-04-07",
+   "t": "Standard Time with Michael Feinstein",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/07/Standard-Time-with-Michael-Feinstein-0730PM",
    "seen": "2026-12-22"
   },
   {
@@ -1590,12 +2694,66 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-04-08",
+   "e": "2027-04-08",
+   "t": "Eastman NYC Debut Solo Piano Competition",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/08/Eastman-NYC-Debut-Solo-Piano-Competition-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-08",
+   "e": "2027-04-08",
+   "t": "Igor Levit Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/08/Igor-Levit-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-08",
+   "e": "2027-04-08",
+   "t": "Il Pomo dOro",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/08/Il-Pomo-dOro-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-04-08",
    "e": "2027-04-08",
    "t": "La Scala Academy's Ballet School Show",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/la-scala-academy-s-ballet-school-show.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-09",
+   "e": "2027-04-09",
+   "t": "Binghamton University State University of New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/09/Binghamton-University-State-University-of-New-York-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-09",
+   "e": "2027-04-09",
+   "t": "David Lang before and after nature",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/09/David-Lang-before-and-after-nature-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-09",
+   "e": "2027-04-09",
+   "t": "Igor Levit Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/09/Igor-Levit-Piano-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1608,12 +2766,102 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Crescendo-International-Competition-Winners-Recital-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "t": "Family Weekend Spring Fest",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Family-Weekend-Spring-Fest-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "t": "Igor Levit Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Igor-Levit-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "t": "Lyndon Woodside Oratorio Solo Competition Finals",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Lyndon-Woodside-Oratorio-Solo-Competition-Finals-0130PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-10",
+   "e": "2027-04-10",
+   "t": "Peter Fletcher Guitar",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Peter-Fletcher-Guitar-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "rgb",
    "s": "2027-04-10",
    "e": "2027-04-10",
    "t": "Les Contes d'Hoffmann",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/les-contes-dhoffmann.html?ID_Vorstellung=4567&m=147&back=day-100427",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-11",
+   "e": "2027-04-11",
+   "t": "Alaria Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Alaria-Chamber-Ensemble-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-11",
+   "e": "2027-04-11",
+   "t": "Concert Festival Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Concert-Festival-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-11",
+   "e": "2027-04-11",
+   "t": "Family Weekend Spring Fest",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Family-Weekend-Spring-Fest-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-11",
+   "e": "2027-04-11",
+   "t": "Igor Levit Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Igor-Levit-Piano-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-11",
+   "e": "2027-04-11",
+   "t": "Instrumental Music Festival National Youth Choir",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Instrumental-Music-Festival--National-Youth-Choir-0830PM",
    "seen": "2026-12-22"
   },
   {
@@ -1626,12 +2874,363 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-04-12",
+   "e": "2027-04-12",
+   "t": "Ensemble Connect",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/12/Ensemble-Connect-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-12",
+   "e": "2027-04-12",
+   "t": "National Band Orchestra Fest",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/12/National-Band--Orchestra-Fest-1100AM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-12",
+   "e": "2027-04-12",
+   "t": "National Masterwork Chorus and National Treble Chorus",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/12/National-Masterwork-Chorus-and-National-Treble-Chorus-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-13",
+   "e": "2027-04-13",
+   "t": "Boston Symphony Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/13/Boston-Symphony-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-13",
+   "e": "2027-04-13",
+   "t": "Columbia Players",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/13/Columbia-Players-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-13",
+   "e": "2027-04-13",
+   "t": "Juilliard at Zankel Hall",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/13/Juilliard-at-Zankel-Hall-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-14",
+   "e": "2027-04-14",
+   "t": "Boston Symphony Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/14/Boston-Symphony-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-14",
+   "e": "2027-04-14",
+   "t": "James Austin Smith Oboe Shai Wosner Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/14/James-Austin-Smith-Oboe-Shai-Wosner-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-15",
+   "e": "2027-04-15",
+   "t": "Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/15/Orchestra-of-St-Lukes-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-15",
+   "e": "2027-04-15",
+   "t": "SunLy Pierce MezzoSoprano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/15/SunLy-Pierce-MezzoSoprano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-16",
+   "e": "2027-04-16",
+   "t": "Lang Lang Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/16/Lang-Lang-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-16",
+   "e": "2027-04-16",
+   "t": "Rita Dove Author and Poet Njioma Chinyere Grevious Violin",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/16/Rita-Dove-Author-and-Poet-Njioma-Chinyere-Grevious-Violin-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/17/Crescendo-International-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "t": "National Concert Chorus and National Masterwork Chorus",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/17/National-Concert-Chorus-and-National-Masterwork-Chorus-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "t": "National Masterwork Chorus",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/17/National-Masterwork-Chorus-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "t": "Orpheus Chamber Orchestra Paul Huang Violin",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/17/Orpheus-Chamber-Orchestra-Paul-Huang-Violin-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-17",
+   "e": "2027-04-17",
+   "t": "Young Maestro International Competition Winners Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/17/Young-Maestro-International-Competition-Winners-Concert-Series-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-04-17",
    "e": "2027-04-30",
    "t": "The Rake's Progress",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/the-rake-s-progress.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "Carnegie Hall Citywide Chuanyuan Liu Countertenor Tongyao Li Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Carnegie-Hall-Citywide-Chuanyuan-Liu-Countertenor-Tongyao-Li-Piano-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "Carnegie Hall Citywide David Virelles Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Carnegie-Hall-Citywide-David-Virelles-Piano-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "Concert Festival Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Concert-Festival-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "Elite International Music Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Elite-International-Music-Competition-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "Harmonic Convergence Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Harmonic-Convergence-Concert-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "Members of the New York Piano Society",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Members-of-the-New-York-Piano-Society-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-18",
+   "e": "2027-04-18",
+   "t": "New England Symphonic Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/18/New-England-Symphonic-Ensemble-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-19",
+   "e": "2027-04-19",
+   "t": "Manhattan Concert Productions Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/19/Manhattan-Concert-Productions-Series-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-19",
+   "e": "2027-04-19",
+   "t": "Sound Espressivo Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/19/Sound-Espressivo-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-20",
+   "e": "2027-04-20",
+   "t": "Juilliard Orchestra David Robertson Conductor",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/20/Juilliard-Orchestra-David-Robertson-Conductor-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-20",
+   "e": "2027-04-20",
+   "t": "Marmen Quartet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/20/Marmen-Quartet-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-21",
+   "e": "2027-04-21",
+   "t": "New England Symphonic Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/21/New-England-Symphonic-Ensemble-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-21",
+   "e": "2027-04-21",
+   "t": "Sound Espressivo Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/21/Sound-Espressivo-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-22",
+   "e": "2027-04-22",
+   "t": "Claire Wells Violin",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/22/Claire-Wells-Violin-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-22",
+   "e": "2027-04-22",
+   "t": "The Cecilia Chorus of New York with Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/22/The-Cecilia-Chorus-of-New-York-with-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-23",
+   "e": "2027-04-23",
+   "t": "Chopin Academy of Music Student Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/23/Chopin-Academy-of-Music-Student-Recital-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-23",
+   "e": "2027-04-23",
+   "t": "Maxim Vengerov Violin Martha Argerich Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/23/Maxim-Vengerov-Violin-Martha-Argerich-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-24",
+   "e": "2027-04-24",
+   "t": "International Young Artists Competition Winners",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/24/International-Young-Artists-Competition-Winners-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-24",
+   "e": "2027-04-24",
+   "t": "Maxim Vengerov Violin Martha Argerich Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/24/Maxim-Vengerov-Violin-Martha-Argerich-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-25",
+   "e": "2027-04-25",
+   "t": "Crescendo International Competition Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/25/Crescendo-International-Competition-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-25",
+   "e": "2027-04-25",
+   "t": "International Young Artists Competition Winners",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/25/International-Young-Artists-Competition-Winners-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-25",
+   "e": "2027-04-25",
+   "t": "Maxim Vengerov Violin Martha Argerich Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/25/Maxim-Vengerov-Violin-Martha-Argerich-Piano-0700PM",
    "seen": "2026-12-22"
   },
   {
@@ -1644,12 +3243,129 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-04-26",
+   "e": "2027-04-26",
+   "t": "2026 Gerschen Cohen Violin Recital Tianyou Ma Violin",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/26/2026-Gerschen-Cohen-Violin-Recital-Tianyou-Ma-Violin-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-26",
+   "e": "2027-04-26",
+   "t": "The New York Pops 44th Birthday Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/26/The-New-York-Pops-44th-Birthday-Gala-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-27",
+   "e": "2027-04-27",
+   "t": "Harmonic Convergence Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/27/Harmonic-Convergence-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-27",
+   "e": "2027-04-27",
+   "t": "Piotr Anderszewski Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/27/Piotr-Anderszewski-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-27",
+   "e": "2027-04-27",
+   "t": "Yuki Ito Cello Megumi Nakamura Harp",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/27/Yuki-Ito-Cello-Megumi-Nakamura-Harp-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-28",
+   "e": "2027-04-28",
+   "t": "Sheku KannehMason Cello Benjamin Grosvenor Piano with Hilary Hahn Violin",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/28/Sheku-KannehMason-Cello-Benjamin-Grosvenor-Piano-with-Hilary-Hahn-Violin-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-28",
+   "e": "2027-04-28",
+   "t": "The Knights",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/28/The-Knights-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-28",
+   "e": "2027-04-28",
+   "t": "The Sophia Rosoff Concert Series 2027",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/28/The-Sophia-Rosoff-Concert-Series-2027-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-29",
+   "e": "2027-04-29",
+   "t": "An Evening of Music",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/29/An-Evening-of-Music-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-29",
+   "e": "2027-04-29",
+   "t": "Mannes Sounds Festival Finale Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/29/Mannes-Sounds-Festival-Finale-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-29",
+   "e": "2027-04-29",
+   "t": "The Gerda Lissner Foundation Vocal Competition Winners Concert 2027",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/29/The-Gerda-Lissner-Foundation-Vocal-Competition-Winners-Concert-2027-0630PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "tre",
    "s": "2027-04-29",
    "e": "2027-05-04",
    "t": "He who loves beauty",
    "c": "Benjamin Britten, Henry Purcell, John Dowland",
    "u": "https://www.teatroreal.es/en/show/he-who-loves-beauty",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-30",
+   "e": "2027-04-30",
+   "t": "Golden Key Music Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/30/Golden-Key-Music-Festival-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-04-30",
+   "e": "2027-04-30",
+   "t": "Yuja Wang Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/04/30/Yuja-Wang-Piano-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1662,12 +3378,102 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-01",
+   "e": "2027-05-01",
+   "t": "Distinguished Concerts International New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Distinguished-Concerts-International-New-York-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-01",
+   "e": "2027-05-01",
+   "t": "Golden Key Music Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Golden-Key-Music-Festival-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-01",
+   "e": "2027-05-01",
+   "t": "Jaehong Park Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Jaehong-Park-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-01",
+   "e": "2027-05-01",
+   "t": "National Childrens Chorus",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/01/National-Childrens-Chorus-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-02",
+   "e": "2027-05-02",
+   "t": "The English Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/02/The-English-Concert-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-02",
+   "e": "2027-05-02",
+   "t": "The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/02/The-Met-Orchestra-Chamber-Ensemble-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-03",
+   "e": "2027-05-03",
+   "t": "New York Youth Symphony Chamber Music Program",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/03/New-York-Youth-Symphony-Chamber-Music-Program-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-03",
+   "e": "2027-05-03",
+   "t": "Oratorio Society of New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/03/Oratorio-Society-of-New-York-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "onp",
    "s": "2027-05-03",
    "e": "2027-05-25",
    "t": "Idomeneo",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/idomeneo",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-04",
+   "e": "2027-05-04",
+   "t": "IBLA Foundation Winners",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/04/IBLA-Foundation-Winners-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-04",
+   "e": "2027-05-04",
+   "t": "Stewart Copeland Police Deranged",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/04/Stewart-Copeland-Police-Deranged-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1689,6 +3495,33 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-05",
+   "e": "2027-05-05",
+   "t": "Ensemble Connect Up Close",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/05/Ensemble-Connect-Up-Close-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-05",
+   "e": "2027-05-05",
+   "t": "Evgeny Kissin Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/05/Evgeny-Kissin-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-05",
+   "e": "2027-05-05",
+   "t": "Orchestra of St Lukes Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/05/Orchestra-of-St-Lukes-Chamber-Ensemble-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "oam",
    "s": "2027-05-05",
    "e": "2027-05-27",
@@ -1707,12 +3540,183 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-06",
+   "e": "2027-05-06",
+   "t": "Lisa Arnhold Memorial Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/06/Lisa-Arnhold-Memorial-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-06",
+   "e": "2027-05-06",
+   "t": "esperanza spalding",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/06/esperanza-spalding-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-07",
+   "e": "2027-05-07",
+   "t": "Musicians From Marlboro",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/07/Musicians-From-Marlboro-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-07",
+   "e": "2027-05-07",
+   "t": "The Choral Society and Orchestra of Grace Church in New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/07/The-Choral-Society-and-Orchestra-of-Grace-Church-in-New-York-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-07",
+   "e": "2027-05-07",
+   "t": "The Westerlies with Sam Amidon",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/07/The-Westerlies-with-Sam-Amidon-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-05-07",
    "e": "2027-05-09",
    "t": "Gala Fracci",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/gala-fracci.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-08",
+   "e": "2027-05-08",
+   "t": "George Harris Comedian",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/08/George-Harris-Comedian-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-08",
+   "e": "2027-05-08",
+   "t": "Golden Key Music Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/08/Golden-Key-Music-Festival-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-08",
+   "e": "2027-05-08",
+   "t": "Musical Explorers Family Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/08/Musical-Explorers-Family-Concert-1200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-08",
+   "e": "2027-05-08",
+   "t": "The Westerlies with Sam Amidon",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/08/The-Westerlies-with-Sam-Amidon-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-09",
+   "e": "2027-05-09",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/09/American-Protege-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-09",
+   "e": "2027-05-09",
+   "t": "Carnegie Hall Citywide Jazmine Saunders Soprano Michal Skowronek Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/09/Carnegie-Hall-Citywide-Jazmine-Saunders-Soprano-Michal-Skowronek-Piano-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-09",
+   "e": "2027-05-09",
+   "t": "Little Mozarts International Competition",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/09/Little-Mozarts-International-Competition-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-09",
+   "e": "2027-05-09",
+   "t": "MidAmerica Productions",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/09/MidAmerica-Productions-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-09",
+   "e": "2027-05-09",
+   "t": "Oxford Philharmonic Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/09/Oxford-Philharmonic-Orchestra-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-10",
+   "e": "2027-05-10",
+   "t": "Michel Pascal Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/10/Michel-Pascal-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-11",
+   "e": "2027-05-11",
+   "t": "Egle Uljas Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/11/Egle-Uljas-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-11",
+   "e": "2027-05-11",
+   "t": "Yunchan Lim Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/11/Yunchan-Lim-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-12",
+   "e": "2027-05-12",
+   "t": "Nikita Galaktionov Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/12/Nikita-Galaktionov-Piano-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-13",
+   "e": "2027-05-13",
+   "t": "Musical Life Competition First Place Winners Concert with Composers in Residen",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/13/Musical-Life-Competition-First-Place-Winners-Concert-with-Composers-in-Residen-0730PM",
    "seen": "2026-12-22"
   },
   {
@@ -1725,12 +3729,84 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-14",
+   "e": "2027-05-14",
+   "t": "Chopin Academy of Music Student Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/14/Chopin-Academy-of-Music-Student-Recital-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-15",
+   "e": "2027-05-15",
+   "t": "Little Mozarts International Competition",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Little-Mozarts-International-Competition-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-15",
+   "e": "2027-05-15",
+   "t": "Ringdown and Decoda",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Ringdown-and-Decoda-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-15",
+   "e": "2027-05-15",
+   "t": "Zade Dirani Live in Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Zade-Dirani-Live-in-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "orw",
    "s": "2027-05-15",
    "e": "2027-05-25",
    "t": "Capriccio",
    "c": "Richard Strauss",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-16",
+   "e": "2027-05-16",
+   "t": "Apex International Music Competition Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/16/Apex-International-Music-Competition-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-16",
+   "e": "2027-05-16",
+   "t": "Little Mozarts International Competition",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/16/Little-Mozarts-International-Competition-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-16",
+   "e": "2027-05-16",
+   "t": "The Metropolitan Youth Orchestra of New York Choral and Orchestral Programs",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/16/The-Metropolitan-Youth-Orchestra-of-New-York-Choral-and-Orchestral-Programs-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-16",
+   "e": "2027-05-16",
+   "t": "Winners of the International Young Gifted Musicians Festival The Passion of Mu",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/16/Winners-of-the-International-Young-Gifted-Musicians-Festival-The-Passion-of-Mu-0100PM",
    "seen": "2026-12-22"
   },
   {
@@ -1743,12 +3819,93 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-17",
+   "e": "2027-05-17",
+   "t": "Jessica Vosk",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/17/Jessica-Vosk-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-17",
+   "e": "2027-05-17",
+   "t": "Sejong Soloists",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/17/Sejong-Soloists-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-17",
+   "e": "2027-05-17",
+   "t": "Students of Bobby Banks",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/17/Students-of-Bobby-Banks-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-18",
+   "e": "2027-05-18",
+   "t": "Festival Chamber Music",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/18/Festival-Chamber-Music-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-18",
+   "e": "2027-05-18",
+   "t": "The Philadelphia Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/18/The-Philadelphia-Orchestra-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-18",
+   "e": "2027-05-18",
+   "t": "Young Concert Artists 2027 Season Finale",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/18/Young-Concert-Artists-2027-Season-Finale-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "tre",
    "s": "2027-05-18",
    "e": "2027-06-07",
    "t": "Tannhäuser",
    "c": "Richard Wagner",
    "u": "https://www.teatroreal.es/en/show/tannhauser",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-19",
+   "e": "2027-05-19",
+   "t": "AGBU Arts Performing Artists in Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/19/AGBU-Arts-Performing-Artists-in-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-19",
+   "e": "2027-05-19",
+   "t": "Satochiki",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/19/Satochiki-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-20",
+   "e": "2027-05-20",
+   "t": "Queen Teuta Quartet",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/20/Queen-Teuta-Quartet-0800PM",
    "seen": "2026-12-22"
   },
   {
@@ -1761,12 +3918,138 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-21",
+   "e": "2027-05-21",
+   "t": "Joyce DiDonato Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/21/Joyce-DiDonato-Master-Class-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-21",
+   "e": "2027-05-21",
+   "t": "Rakesh Chaurasia Bansuri",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/21/Rakesh-Chaurasia-Bansuri-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-21",
+   "e": "2027-05-21",
+   "t": "The Orchestra Now",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/21/The-Orchestra-Now-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-21",
+   "e": "2027-05-21",
+   "t": "Young Maestro International Competition Winners Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/21/Young-Maestro-International-Competition-Winners-Concert-Series-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "oam",
    "s": "2027-05-21",
    "e": "2027-05-29",
    "t": "The Drover's Wife",
    "c": "",
    "u": "https://opera.org.au/productions/the-drovers-wife-melbourne/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-22",
+   "e": "2027-05-22",
+   "t": "A R Rahman",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/22/A-R-Rahman-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-22",
+   "e": "2027-05-22",
+   "t": "Joyce DiDonato Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/22/Joyce-DiDonato-Master-Class-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-22",
+   "e": "2027-05-22",
+   "t": "Little Mozarts International Competition",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/22/Little-Mozarts-International-Competition-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "AFAF Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/AFAF-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "Apex International Music Competition Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Apex-International-Music-Competition-Winners-Concert-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "Carnegie Hall Citywide Soh Daiko",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Carnegie-Hall-Citywide-Soh-Daiko-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "Carnegie Hall Citywide The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Carnegie-Hall-Citywide-The-Met-Orchestra-Chamber-Ensemble-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "Evgeny Kissin Piano Maxim Vengerov Violin Gautier Capucon Cello",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Evgeny-Kissin-Piano-Maxim-Vengerov-Violin-Gautier-Capucon-Cello-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "Joyce DiDonato Master Class",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Joyce-DiDonato-Master-Class-0400PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-23",
+   "e": "2027-05-23",
+   "t": "Kaushiki Chakrabortys SIFAR",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Kaushiki-Chakrabortys-SIFAR-0300PM",
    "seen": "2026-12-22"
   },
   {
@@ -1779,12 +4062,93 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-24",
+   "e": "2027-05-24",
+   "t": "Musical Treasures from Bulgaria",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/24/Musical-Treasures-from-Bulgaria-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-25",
+   "e": "2027-05-25",
+   "t": "Rutgers University Annual Piano Gala",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/25/Rutgers-University-Annual-Piano-Gala-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-26",
+   "e": "2027-05-26",
+   "t": "Huw Montague Rendall Baritone CarrieAnn Matheson Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/26/Huw-Montague-Rendall-Baritone-CarrieAnn-Matheson-Piano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-26",
+   "e": "2027-05-26",
+   "t": "Standard Time with Michael Feinstein",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/26/Standard-Time-with-Michael-Feinstein-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-27",
+   "e": "2027-05-27",
+   "t": "Atlantida Chamber Orchestra Manuel Tevar Conductor",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/27/Atlantida-Chamber-Orchestra-Manuel-Tevar-Conductor-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "sca",
    "s": "2027-05-27",
    "e": "2027-06-08",
    "t": "Dawson / Morau Double Bill",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/dawson-morau-double-bill.html",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-28",
+   "e": "2027-05-28",
+   "t": "Chamber Orchestra of New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/28/Chamber-Orchestra-of-New-York-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-28",
+   "e": "2027-05-28",
+   "t": "Masterworks Premiere Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/28/Masterworks-Premiere-Concert-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-29",
+   "e": "2027-05-29",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/29/American-Protege-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-29",
+   "e": "2027-05-29",
+   "t": "MidAmerica Productions Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/29/MidAmerica-Productions-Concert-Series-0100PM",
    "seen": "2026-12-22"
   },
   {
@@ -1797,6 +4161,87 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-05-30",
+   "e": "2027-05-30",
+   "t": "Distinguished Concerts International New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/30/Distinguished-Concerts-International-New-York-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-30",
+   "e": "2027-05-30",
+   "t": "Little Mozarts International Competition",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/30/Little-Mozarts-International-Competition-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-30",
+   "e": "2027-05-30",
+   "t": "New York Youth Symphony",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/30/New-York-Youth-Symphony-0200PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-31",
+   "e": "2027-05-31",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/31/American-Protege-Winners-Recital-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-31",
+   "e": "2027-05-31",
+   "t": "MidAmerica Productions",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/31/MidAmerica-Productions-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-05-31",
+   "e": "2027-05-31",
+   "t": "MidAmerica Productions Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/05/31/MidAmerica-Productions-Concert-Series-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-01",
+   "e": "2027-06-01",
+   "t": "Manhattan Concert Productions Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/01/Manhattan-Concert-Productions-Series-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-01",
+   "e": "2027-06-01",
+   "t": "Nargiz Aliyarova Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/01/Nargiz-Aliyarova-Piano-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-01",
+   "e": "2027-06-01",
+   "t": "Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/01/Orchestra-of-St-Lukes-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "wso",
    "s": "2027-06-01",
    "e": "2027-06-01",
@@ -1806,12 +4251,327 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-06-02",
+   "e": "2027-06-02",
+   "t": "Gulf Coast Steinway Society Competition XII Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/02/Gulf-Coast-Steinway-Society-Competition-XII-Winners-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-03",
+   "e": "2027-06-03",
+   "t": "Oklahoma Youth Orchestra and Tulsa Youth Symphony",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/03/Oklahoma-Youth-Orchestra-and-Tulsa-Youth-Symphony-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-03",
+   "e": "2027-06-03",
+   "t": "The Met Orchestra Chamber Ensemble",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/03/The-Met-Orchestra-Chamber-Ensemble-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-04",
+   "e": "2027-06-04",
+   "t": "Lindeblad School of Music Showcase Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/04/Lindeblad-School-of-Music-Showcase-Concert-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-04",
+   "e": "2027-06-04",
+   "t": "The Philadelphia Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/04/The-Philadelphia-Orchestra-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-05",
+   "e": "2027-06-05",
+   "t": "Baroque To Rock featuring Alexander Markov Violin",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Baroque-To-Rock-featuring-Alexander-Markov-Violin-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-05",
+   "e": "2027-06-05",
+   "t": "Kristen Henry Soprano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Kristen-Henry-Soprano-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-05",
+   "e": "2027-06-05",
+   "t": "Lindeblad School of Music Showcase Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Lindeblad-School-of-Music-Showcase-Concert-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-05",
+   "e": "2027-06-05",
+   "t": "Lullaby Project Celebration Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Lullaby-Project-Celebration-Concert-0300PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-06",
+   "e": "2027-06-06",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/06/American-Protege-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-06",
+   "e": "2027-06-06",
+   "t": "MidAmerica Productions Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/06/MidAmerica-Productions-Concert-Series-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-07",
+   "e": "2027-06-07",
+   "t": "Prima Volta Music Competitions Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/07/Prima-Volta-Music-Competitions-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-08",
+   "e": "2027-06-08",
+   "t": "2027 New York Sounds of Summer Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/08/2027-New-York-Sounds-of-Summer-Festival-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-08",
+   "e": "2027-06-08",
+   "t": "Doorstep Music Recital 2027",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/08/Doorstep-Music-Recital-2027-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-08",
+   "e": "2027-06-08",
+   "t": "Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/08/Orchestra-of-St-Lukes-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-09",
+   "e": "2027-06-09",
+   "t": "Scholastic Art Writing Awards National Ceremony",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/09/Scholastic-Art--Writing-Awards-National-Ceremony-0600PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-09",
+   "e": "2027-06-09",
+   "t": "Tiffany Brewer Live The Esther Experience",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/09/Tiffany-Brewer-Live-The-Esther-Experience-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-10",
+   "e": "2027-06-10",
+   "t": "National Orchestra Invitational",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/10/National-Orchestra-Invitational-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-10",
+   "e": "2027-06-10",
+   "t": "Prima Volta Music Competitions Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/10/Prima-Volta-Music-Competitions-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-10",
+   "e": "2027-06-10",
+   "t": "The Met Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/10/The-Met-Orchestra-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-11",
+   "e": "2027-06-11",
+   "t": "Chopin Society of Atlanta Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/11/Chopin-Society-of-Atlanta-Winners-Recital-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-11",
+   "e": "2027-06-11",
+   "t": "InHarmony Childrens Youth Festival",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/11/InHarmony-Childrens--Youth-Festival-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-11",
+   "e": "2027-06-11",
+   "t": "The Met Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/11/The-Met-Orchestra-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-12",
+   "e": "2027-06-12",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/12/American-Protege-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-12",
+   "e": "2027-06-12",
+   "t": "National Concerts",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/12/National-Concerts-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-12",
+   "e": "2027-06-12",
+   "t": "The Met Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/12/The-Met-Orchestra-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-13",
+   "e": "2027-06-13",
+   "t": "Apex International Music Competition Winners Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/13/Apex-International-Music-Competition-Winners-Concert-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-13",
+   "e": "2027-06-13",
+   "t": "Distinguished Concerts International New York",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/13/Distinguished-Concerts-International-New-York-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-13",
+   "e": "2027-06-13",
+   "t": "MidAmerica Productions Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/13/MidAmerica-Productions-Concert-Series-0830PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-13",
+   "e": "2027-06-13",
+   "t": "Winners of the International Young Gifted Musicians Festival The Passion of Mu",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/13/Winners-of-the-International-Young-Gifted-Musicians-Festival-The-Passion-of-Mu-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "wso",
    "s": "2027-06-13",
    "e": "2027-06-13",
    "t": "Woolf Works",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/woolf-works/2027-06-13/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-14",
+   "e": "2027-06-14",
+   "t": "Prima Volta Music Competitions Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/14/Prima-Volta-Music-Competitions-Winners-Recital-0730PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-14",
+   "e": "2027-06-14",
+   "t": "Vienna Royal Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/14/Vienna-Royal-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-15",
+   "e": "2027-06-15",
+   "t": "National Concerts",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/15/National-Concerts-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-15",
+   "e": "2027-06-15",
+   "t": "Orchestra of St Lukes",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/15/Orchestra-of-St-Lukes-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-15",
+   "e": "2027-06-15",
+   "t": "The Chamber Music Center of New York Concert",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/15/The-Chamber-Music-Center-of-New-York-Concert-0700PM",
    "seen": "2026-12-22"
   },
   {
@@ -1833,6 +4593,60 @@
    "seen": "2026-12-22"
   },
   {
+   "h": "car",
+   "s": "2027-06-16",
+   "e": "2027-06-16",
+   "t": "The Sophia Rosoff Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/16/The-Sophia-Rosoff-Concert-Series-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-17",
+   "e": "2027-06-17",
+   "t": "Carnegie Hall Citywide Merz Trio",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/17/Carnegie-Hall-Citywide-Merz-Trio-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-17",
+   "e": "2027-06-17",
+   "t": "New York Symphonic Invitational",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/17/New-York-Symphonic-Invitational-0700PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-17",
+   "e": "2027-06-17",
+   "t": "Serenade Youth Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/17/Serenade-Youth-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-18",
+   "e": "2027-06-18",
+   "t": "Brian Lam Piano",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/18/Brian-Lam-Piano-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-18",
+   "e": "2027-06-18",
+   "t": "The Met Orchestra",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/18/The-Met-Orchestra-0800PM",
+   "seen": "2026-12-22"
+  },
+  {
    "h": "orw",
    "s": "2027-06-18",
    "e": "2027-06-29",
@@ -1848,6 +4662,42 @@
    "t": "Andrea Chénier",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/andrea-chenier/2027-06-18/",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-19",
+   "e": "2027-06-19",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/19/American-Protege-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-20",
+   "e": "2027-06-20",
+   "t": "American Protege Winners Recital",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/20/American-Protege-Winners-Recital-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-20",
+   "e": "2027-06-20",
+   "t": "MidAmerica Productions Concert Series",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/20/MidAmerica-Productions-Concert-Series-0100PM",
+   "seen": "2026-12-22"
+  },
+  {
+   "h": "car",
+   "s": "2027-06-20",
+   "e": "2027-06-20",
+   "t": "WorldStrides Honors Performance",
+   "c": "",
+   "u": "https://www.carnegiehall.org/Calendar/2027/06/20/WorldStrides-Honors-Performance-0830PM",
    "seen": "2026-12-22"
   },
   {
