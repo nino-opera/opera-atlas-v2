@@ -18,3 +18,14 @@ def check(k):
   print('SHOP',k,tickets[:6])
  except Exception as e: print('ERROR',k,str(e)[:120])
 with cf.ThreadPoolExecutor(4) as pool:list(pool.map(check,urls))
+for key,page,sel in [('reg','https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen','time'),('roh','https://'+urls['roh'],'h2'),('orw','https://'+urls['orw'],'.item-content'),('onp','https://www.operadeparis.fr/en/season-26-27/opera/il-trovatore','h1'),('wso','https://'+urls['wso'],'a[href*="2027-"]')]:
+ try:
+  s=get(page)
+  print('DETAIL',key,text(s.h1) if s.h1 else '',[(n.name,n.get('class'),n.get('datetime'),n.get('href'),text(n)[:42]) for n in s.select(sel)[:3]])
+  if key=='reg':
+   n=s.find(string=re.compile(r'2027-05-14'))
+   if n:print('REGDATE',[(p.name,p.get('class'),text(p)[:80]) for p in list(n.parents)[:5]])
+  if key in ['roh','orw']:
+   for n in s.select(sel)[:3]:print('PARENT',key,[(p.name,p.get('href'),[a['href'] for a in p.select('a[href]')][:2]) for p in list(n.parents)[:3]])
+  if key=='onp':print('FROM',[t for t in s.stripped_strings if 'from ' in t and len(t)<100])
+ except Exception as e:print('ERR',key,e)
