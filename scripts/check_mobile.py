@@ -22,7 +22,7 @@ def check(browser, base, width, height):
     page = browser.new_page(viewport=dict(width=width, height=height),
                             has_touch=True, is_mobile=True, reduced_motion='reduce')
     errors = []
-    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.on('pageerror', lambda e: errors.append((page.url,str(e),e.stack)))
     page.set_default_timeout(6000)
     page.route('https://**', external)
     page.add_init_script("""Object.defineProperty(window,'localStorage',{
@@ -72,6 +72,11 @@ def check(browser, base, width, height):
         page.tap('[data-lang="'+language+'"]')
         expect(page.locator('html')).to_have_attribute('lang', language)
         layout()
+    page.wait_for_load_state('networkidle')
+    page.goto(base+'maria-callas.html')
+    expect(page.locator('#main .artist-card').first).to_be_visible()
+    expect(page.locator('#main a[href*="youtube.com/results"]').first).to_be_visible()
+    layout()
     page.goto(base+'theatre-tbs.html?lite=1')
     expect(page.locator('#lite figure img')).to_have_count(3)
     expect(page.locator('#lite a[href="nino-surguladze.html?lite=1"]')).to_have_count(1)
@@ -84,6 +89,8 @@ def check(browser, base, width, height):
         assert len(halls)==13
         for venue,pictures in halls.items():
             page.goto(base+'theatre-'+venue+'.html')
+            if venue in ('car','oa','sca','onp','tre'):
+                expect(page.locator('#main a[href*="artsandculture.google.com/streetview/"]')).to_have_count(1)
             images=page.locator('#main .house-hall img')
             expect(images).to_have_count(len(pictures))
             for image in images.all():
