@@ -15,4 +15,9 @@ jobs:
         with:
           persist-credentials: false
       - run: python -m pip install playwright==1.56.0
-      - run: python -u scripts/check_globe.py
+      - name: Check published globe and the mobile gallery
+        env:
+          ATLAS_URL: https://nino-opera.github.io/opera-atlas-v2/globe/
+        run: python -u scripts/check_globe.py
+      - name: Test repository build before the next release
+        run: python -u scripts/check_globe.py
