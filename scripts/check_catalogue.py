@@ -1,0 +1,34 @@
+"""Offline checks of the deployable catalogue."""
+import json,re
+from pathlib import Path
+from urllib.parse import urlparse
+from xml.etree import ElementTree as ET
+def load(name):return json.loads(Path(name).read_text(encoding='utf8'))
+def check(node):
+ global translated
+ if isinstance(node,list):
+  for child in node:check(child)
+ if isinstance(node,dict):
+  if set(node)&{'ka','en','it'}:
+   assert all(isinstance(node.get(k),str) and node[k].strip() for k in ('ka','en','it')),node
+   assert not re.search('[ა-ჰ]',node['en']+node['it']),node
+   translated+=1
+  for child in node.values():check(child)
+translated=0
+for name in ['data.json','singers.json']:check(load(name))
+print('Trilingual fields',translated)
+urls=[node.text for node in ET.parse('sitemap.xml').iter() if node.tag.endswith('}loc')]
+assert urls==Path('sitemap.txt').read_text().splitlines()
+assert len(set(urls))==len(urls)
+for url in urls:
+ page=Path(url.split('/')[-1] or 'index.html').read_text()
+ assert 'rel="canonical" href="'+url+'"' in page and 'noindex' not in page
+ assert json.loads(re.search(r'application/ld\+json">(.*?)</script>',page)[1])['url']==url
+ for link in re.findall(r'href="([a-z0-9-]+\.html)"',page):assert Path(link).is_file()
+print('Sitemap pages',len(urls))
+events=load('programme.json')['events']
+for row in events:
+ if row.get('ticket'):
+  dest=urlparse(row['ticket'])
+  assert dest.scheme=='https' and dest.hostname in {'tkt.ge','www.tkt.ge','biletebi.ge','www.biletebi.ge','tickets.teatroreal.es','teatroregiotorino.vivaticket.it','opera.org.au'}
+print('Listings',len(events),'with ticket links',sum(bool(x.get('ticket')) for x in events))

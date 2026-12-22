@@ -105,6 +105,12 @@ def check(browser, base, width, height):
         go('events')
         page.select_option('#venue','tbs')
         expect(page.locator('#results .source-note a')).to_have_count(1)
+        for language in ('en','it','ka'):
+            page.tap('[data-lang="'+language+'"]')
+            page.select_option('#venue','tbs')
+            expect(page.locator('#results .source-note a')).to_have_count(1)
+            expect(page.locator('footer a')).to_have_text({'en':'Lite version','it':'Versione leggera','ka':'გამარტივებული ვერსია'}[language])
+            layout()
         print('Tbilisi listings',page.locator('#results article').count())
     print('Results', width, errors)
     page.close()

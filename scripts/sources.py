@@ -208,7 +208,9 @@ def collect(k):
    if not re.search('Performance Dates? *:',line,re.I):
     previous+=' '+line
     continue
-   title=next((t for t in titles if t.casefold() in previous.casefold()),None)
+   context=previous+' '+re.split('Performance Dates? *:',line,flags=re.I)[0]
+   title=max(titles,key=lambda t:context.casefold().rfind(t.casefold()))
+   if title.casefold() not in context.casefold():title=None
    previous=''
    if not title:continue
    match=re.search(r'([A-Za-z]+)\.? (\d+)(?:, (20\d\d))? *[-–] *(?:([A-Za-z]+)\.? )?(\d+), (20\d\d)',line)

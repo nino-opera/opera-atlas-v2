@@ -33,15 +33,27 @@ def listing(rows):
  return '<ul>'+''.join('<li>'+row+'</li>' for row in rows)+'</ul>'
 def photo(src):
  return 'https://raw.githubusercontent.com/nino-opera/opera-atlas/main/'+src if src.startswith('images/') else src
+feed=json.loads(read('programme.json'))
 def events(key=None):
- return listing(e(x['s']+(' – '+x['e'] if x.get('e') and x['e']!=x['s'] else '')+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n']) for x in sorted(data['events'],key=lambda x:x['s']) if not key or x['h']==key)
-template=read('index.html').replace('v=35','v=36')
+ # Show a selection per venue in the lightweight page. Keep every full listing in the interactive version.
+ rows=[]
+ cutoff=max(feed['checked'].values())
+ for venue in ([key] if key else houses):
+  selected=[x for x in feed['events'] if x['h']==venue and x['e']>=cutoff]
+  selected.sort(key=lambda x:(max(x['s'],cutoff),x['e']))
+  rows.extend(selected[:30 if key else 5])
+ def item(x):
+  day=x['s']+(' – '+x['e'] if x['e']!=x['s'] else '')+' '+x.get('time','')
+  return e(day.strip()+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n'])
+ return '<p>შერჩეული ღონისძიებები · '+e(cutoff)+'</p>'+listing(item(x) for x in sorted(rows,key=lambda x:x['s']))
+template=read('index.html').replace('v=36','v=37')
 tours=json.loads(re.search(r'^const tours=(.*);$',read('app.js'),re.M)[1])
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
 
 nav=listing(a(k,v) for k,v in labels.items())
-links='<!--search-links--><details><summary>გვერდები · Pages</summary>'+nav+'</details><!--/search-links-->'
+links='<!--search-links--><details><summary>გვერდები · Pages · Pagine</summary>'+nav+'</details><!--/search-links-->'
+
 template=template.replace('<section id="lite" class="section">','<section id="lite" class="section">'+links)
 lite=template[template.index('<section id="lite"'):template.index('<footer>')]
 bodies={'events':events(),'calendar':events(),'singers':listing(a('singer/'+x['id'],x['name']['ka']+' · '+x['name']['en']) for x in artists)}
@@ -106,7 +118,7 @@ for key,title in labels.items():
  page=template
  if key!='home':
   page=page.replace(lite,'<section id="lite" class="section"><h1>'+e(title)+'</h1><p>'+e(desc)+'</p>'+bodies[key]+nav+'</section>')
-  page=page.replace('</section><footer>', '<a class="cta" href="'+path+'">სრული ვერსია · Full site</a></section><footer>')
+  page=page.replace('</section><footer>', '<a class="cta" href="'+path+'">სრული ვერსია · Full site · Versione completa</a></section><footer>')
  meta='<title>'+e(title)+' | Opera Atlas</title><meta name="description" content="'+e(desc[:210])+'"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+canonical+'">'
  props={'og:title':title+' | Opera Atlas','og:type':'website','og:url':canonical,'og:description':desc[:210],'og:site_name':'Opera Atlas'}
  schema={'@context':'https://schema.org','@type':'WebPage','url':canonical,'name':title,'inLanguage':'ka'}
