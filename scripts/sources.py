@@ -9,7 +9,7 @@ def get(u):
  r=requests.get(u,headers=headers,timeout=25)
  r.raise_for_status()
  return bs4.BeautifulSoup(r.content,'html.parser',from_encoding='utf-8')
-import json
+import json,time
 from urllib.parse import urlparse
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
@@ -82,8 +82,15 @@ def collect(k):
    day=date(int(yy[1 if month>=8 else 2]),month,int(v[1]))
    a=n.select_one('a[href*="playbillinner"]')
    if a:
+    before=len(out)
     add(v[4],(day,day),'/'+a['href'].lstrip('/'),composer=v[5] if ':' not in v[5] else '')
-    if out and out[-1]['s']==day.isoformat() and re.fullmatch(r'\d\d:\d\d',v[6]):out[-1]['time']=v[6]
+    if len(out)==before:continue
+    for ticket in n.select('a[href]'):
+     href=urljoin(url,ticket['href'])
+     if urlparse(href).scheme=='https' and urlparse(href).hostname in ('tkt.ge','www.tkt.ge','biletebi.ge','www.biletebi.ge'):
+      out[-1]['ticket']=href
+      break
+    if out[-1]['s']==day.isoformat() and re.fullmatch(r'\d\d:\d\d',v[6]):out[-1]['time']=v[6]
  if k=='tre':
   for n in s.select('a[href*="/show/"]'):
    if n.select_one('.title') and n.select_one('.date'):
@@ -128,7 +135,7 @@ def collect(k):
    m=re.fullmatch(r'https://www.carnegiehall.org/Calendar/(20\d\d)/(\d\d)/(\d\d)/([A-Za-z0-9-]+)-\d{4}[AP]M/?',u)
    if m:
     day=date(*map(int,m.groups()[:3]))
-    if day<=today+timedelta(days=60):add(m[4].replace('-',' '),(day,day),u)
+    if day<=today+timedelta(days=180):add(m[4].replace('-',' '),(day,day),u)
  if k=='orw':
   months='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
   for t in s.find_all(string=re.compile('→.*20[23]')):
@@ -149,7 +156,7 @@ def collect(k):
   choices=[x for x in links if x.startswith(root+season+'opera/')]
   if not choices and y==2026:
    choices=[root+season+'opera/'+name for name in ('don-giovanni','idomeneo','lelisir-damore','turandot')]
-  for u in choices[:25]:
+  for u in choices[:50]:
    try:page=get(u)
    except requests.RequestException:continue
    if not page.title:continue
@@ -205,6 +212,8 @@ def main():
     current=[a for a in current if not (a['h']==x['h'] and norm(a['t'])==norm(x['t']) and
        (a['s']==x['s'] or (a['u']==x['u'] and a['s']!=a['e'] and x['s']!=x['e'])))]
     current.append(x)
+ for key in checked.keys()-refreshed:
+  print('::warning::No fresh listings for '+key+'; retained previous dates')
  assert refreshed,'No fresh listings'
  # Allow incomplete responses, but do not advertise a missing date indefinitely.
  current=[x for x in current if x['h'] not in refreshed or x['e']<today.isoformat() or
@@ -213,5 +222,5 @@ def main():
  print('SUMMARY',len(current),checked)
  houses=json.loads(Path('data.json').read_text())['houses']
  assert all(x['h'] in houses for x in current)
- path.write_text(json.dumps(dict(events=current,checked=checked,links={**{k:'https://'+u for k,u in urls.items()},'oam':'https://'+urls['oa']}),ensure_ascii=False,indent=1)+'\n')
+ path.write_text(json.dumps(dict(updatedAt=int(time.time()),events=current,checked=checked,links={**{k:'https://'+u for k,u in urls.items()},'oam':'https://'+urls['oa']}),ensure_ascii=False,indent=1)+'\n')
 if __name__=='__main__':main()
