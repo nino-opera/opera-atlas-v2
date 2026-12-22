@@ -83,15 +83,12 @@ def collect(k):
     add(title,(day,day),a['href'])
     if len(out)==before:continue
     item=out.pop()
-    # Stop before reaching a container shared by separate performances.
-    for block in ([row] if row else list(a.parents)[:5]):
-     if len(block.select('a[href*="/calendar/detail/"] h2.event-title'))>1:break
-     clock=re.match(r'^(?:[01]\d|2[0-3]):[0-5]\d\b',text(block))
-     if not clock:
-      clock=re.search(r'(?<!\d)(?:[01]\d|2[0-3]):[0-5]\d(?=\s*[-–—]\s*\d\d?:\d\d)',text(block))
-     if clock:
-      item['time']=clock[0]
-      break
+    group=a.find_parent(class_='event-group')
+    if group and heading and len(group.select('h2.event-title'))==1:
+     stamps={text(t) for t in group.select('.date-col .production-time')}
+     if len(stamps)==1:
+      clock=re.match(r'^(?:[01]\d|2[0-3]):[0-5]\d(?=$|\s|[-–—])',stamps.pop())
+      if clock:item['time']=clock[0]
     listings.setdefault(item['u'],{}).setdefault(item.get('time'),item)
    for variants in listings.values():
     if len(variants)>1:variants.pop(None,None)
