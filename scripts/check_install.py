@@ -24,6 +24,11 @@ with ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler) as server,syn
  expect(page.locator('.hall-preview')).to_have_count(14)
  expect(page.locator('#share-page')).to_be_visible()
  expect(page.locator('#install-app')).to_be_visible()
+ cached=page.evaluate("async()=>{const c=await caches.open((await caches.keys()).find(k=>k.startsWith('opera-atlas-v2-shell-')));return (await c.keys()).filter(r=>r.url.includes('/archive/')).length}")
+ print('Offline archive cache entries',cached)
+ assert cached>=40
+ server.shutdown()
+ server.server_close()
  context.set_offline(True)
  page.goto(url+'events.html')
  expect(page.locator('#results article').first).to_be_visible()
@@ -34,7 +39,9 @@ with ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler) as server,syn
  photos=page.locator('#main .zoom-photo img[src^="archive/"]')
  expect(photos).to_have_count(25)
  for photo in photos.all():
+  print('Opening',photo.get_attribute('src'))
   photo.scroll_into_view_if_needed()
+  page.wait_for_function('(im)=>im.complete && im.naturalWidth>0',arg=photo.element_handle(),timeout=5000)
   photo.evaluate('(image)=>image.decode()')
   assert photo.evaluate('(image)=>image.naturalWidth')>0
  photos.first.click()
