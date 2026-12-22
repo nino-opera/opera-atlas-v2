@@ -62,10 +62,35 @@ def check(browser, width, height, fallback=False):
         assert p.locator('#share').inner_text()=='Share'
         print('Shared link OK')
         assert not errors,errors
+    if width==390 and not grid.count() and browser.browser_type.name=='chromium':
+        p.evaluate("window.loss=app.renderer.getContext().getExtension('WEBGL_lose_context'); loss.loseContext()")
+        p.locator('#recovery[open]').wait_for()
+        assert grid.count()==0
+        p.wait_for_timeout(500)
+        p.evaluate("loss.restoreContext()")
+        p.wait_for_function("!app.stopped && !document.querySelector('#recovery').open")
+        p.locator('#sidebar-toggle').wait_for(state="attached")
+        print("WebGL recovery OK")
+        p.goto(base+'?lite=1&lang=ka')
+        p.locator('#back-globe').click()
+        p.locator('#ui-overlay.visible .sidebar-item').first.wait_for(state='attached')
+        assert 'lite=' not in p.url and grid.count()==0
+        print("Return from gallery OK")
+        assert not errors,errors
     p.close()
     print('Gallery OK',width)
 with sync_playwright() as pw:
     with pw.chromium.launch(args=['--enable-unsafe-swiftshader','--use-angle=swiftshader']) as b:
+        if not os.environ.get("ATLAS_URL"):
+            p=b.new_page()
+            p.route('**/earth_day_4096.jpg',lambda route:route.abort())
+            p.goto(base)
+            p.locator('#recovery[open]').wait_for()
+            assert not p.locator('#catalogue').count()
+            p.locator('#open-gallery').click()
+            p.locator('#back-globe').wait_for()
+            p.close()
+            print("Missing texture recovery options OK")
         check(b,1440,900)
         check(b,390,844)
     with pw.webkit.launch() as b:

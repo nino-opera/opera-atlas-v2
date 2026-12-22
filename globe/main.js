@@ -1045,13 +1045,36 @@ class OperaAtlas {
     // Textures
     this.textures = {};
 
-    if (location.search.includes("lite=1")) {this.catalogue();return;}
+    const params=new URLSearchParams(location.search);
+    if(['ka','en','it'].includes(params.get('lang')))this.currentLang=params.get('lang');
+    if (params.get('lite')==='1') {this.catalogue();return;}
     this.rose=displayColor(0xff759c);this.goldTint=displayColor(CONFIG.gold);
     this.init().catch(error => {
       console.error(error);
       this.loadingScreen.classList.add('hidden');
-      this.catalogue();
+      this.stopped=true;
+      this.recovery('failed');
     });
+  }
+
+  recovery(state) {
+    const box=document.getElementById('recovery');
+    if(!state){box.close();return}
+    const copy={
+      ka:['გლობუსი ჯერ კიდევ იტვირთება…','3D კავშირი შეწყდა. გლობუსი აღდგენისთანავე გამოჩნდება.','გლობუსი ვერ ჩაიტვირთა.','ხელახლა ცდა','ფოტოგალერეა','მთავარი გვერდი'],
+      en:['The globe is still loading…','3D paused. The globe will resume when graphics recover.','The globe could not load.','Retry','Photo gallery','Home'],
+      it:['Caricamento del globo in corso…','3D in pausa. Il globo riprenderà automaticamente.','Impossibile caricare il globo.','Riprova','Galleria','Home']
+    }[this.currentLang];
+    box.querySelector('p').textContent=copy[{slow:0,lost:1,failed:2}[state]];
+    const url=new URL(location.href);
+    url.searchParams.set('lite','1');
+    box.querySelector('button').textContent=copy[3];
+    box.querySelector('button').onclick=()=>location.reload();
+    box.querySelector('#open-gallery').href=url.href;
+    box.querySelector('#open-gallery').textContent=copy[4];
+    box.querySelector('#home').textContent=copy[5];
+    box.oncancel=e=>e.preventDefault();
+    if(!box.open)box.showModal();
   }
 
   catalogue() {
@@ -1061,14 +1084,19 @@ class OperaAtlas {
     this.applyLanguage();
     const grid=document.createElement('main');
     grid.id='catalogue';
-    grid.innerHTML='<header>OPERA ATLAS · 3D რეჟიმი მიუწვდომელია. ფოტოს გასადიდებლად აირჩიეთ თეატრი.</header>';
+    this.loadingScreen.classList.add('hidden');
+    const url=new URL(location.href);
+    url.searchParams.delete('lite');
+    const [back,home]={ka:['გლობუსზე დაბრუნება','მთავარი გვერდი'],en:['Back to globe','Home'],it:['Torna al globo','Home']}[this.currentLang];
+    grid.innerHTML='<header><a id="back-globe">← '+back+'</a><a href="../">'+home+'</a></header>';
+    grid.querySelector('#back-globe').href=url.href;
     for(const opera of OPERA_HOUSES){
       const card=document.createElement('button');
       const image=document.createElement('img');
       image.src='./'+opera.photos[0].src;
       image.alt='';
       image.loading='lazy';
-      card.append(image,opera.name.ka);
+      card.append(image,opera.name[this.currentLang]);
       card.onclick=()=>{
         this.galleryOpera=opera;
         this.currentPhotoIndex=0;
@@ -1190,14 +1218,27 @@ class OperaAtlas {
   }
 
   async init() {
+    const timer=setTimeout(()=>this.recovery('slow'),12000);
     try {
-      await Promise.race([this.loadTextures(),new Promise((_,reject)=>setTimeout(()=>reject(Error('Texture timeout')),15000))]);
-    } catch (err) {
-      console.error('[OperaAtlas] Texture loading failed:', err);
+      await this.loadTextures();
+    } finally {
+      clearTimeout(timer);
+      this.recovery(null);
     }
-    if (!this.textures.earthDay) throw Error('Earth texture missing');
     this.setupThreeJS();
-    this.renderer.domElement.addEventListener('webglcontextlost',()=>{this.stopped=true;this.catalogue()},{once:true});
+    const canvas=this.renderer.domElement;
+    canvas.addEventListener('webglcontextlost',event=>{
+      event.preventDefault();
+      this.stopped=true;
+      cancelAnimationFrame(this.frame);
+      this.recovery('lost');
+    });
+    canvas.addEventListener('webglcontextrestored',()=>{
+      if(!this.stopped)return;
+      this.stopped=false;
+      this.recovery(null);
+      this.animate();
+    });
     this.createEarth();
     if (this.effects.lighting) {
       this.createEarthShading();
@@ -1241,7 +1282,7 @@ class OperaAtlas {
           base + file,
           (texture) => {
             texture.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
-            texture.anisotropy = 16;
+            texture.anisotropy = 4;
             texture.wrapS = THREE.RepeatWrapping;
             texture.wrapT = THREE.ClampToEdgeWrapping;
             this.textures[name] = texture;
@@ -1281,7 +1322,7 @@ class OperaAtlas {
       preserveDrawingBuffer: false,
     });
     this.renderer.setSize(window.innerWidth, window.innerHeight);
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, window.innerWidth <= 700 ? 1.5 : 2));
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5, Math.sqrt(3200000 / (innerWidth * innerHeight || 1))));
     // No tone mapping: the real sRGB Blue Marble texture is shown with its true colors.
     this.renderer.toneMapping = THREE.NoToneMapping;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -2066,7 +2107,7 @@ class OperaAtlas {
     const height = window.innerHeight;
 
     this.renderer.setSize(width, height);
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, window.innerWidth <= 700 ? 1.5 : 2));
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5, Math.sqrt(3200000 / (innerWidth * innerHeight || 1))));
 
     // Force the projection (and sidebar view offset) to be rebuilt for the new size
     this.camera.aspect = width / height;
@@ -2637,7 +2678,7 @@ class OperaAtlas {
 
   animate() {
     if(this.stopped)return;
-    requestAnimationFrame(this.animate.bind(this));
+    this.frame=requestAnimationFrame(this.animate.bind(this));
 
     const delta = Math.min(this.clock.getDelta(), 0.1);
     const elapsed = this.clock.getElapsedTime();
