@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs><linearGradient id="v" x2="1" y2=".4"><stop stop-color="#100d15"/><stop offset=".55" stop-color="#2d1223"/><stop offset="1" stop-color="#681f36"/></linearGradient><clipPath id="round"><circle cx="916" cy="315" r="186"/></clipPath></defs>
+<rect width="1200" height="630" fill="url(#v)"/><g stroke="#d7a363" fill="none"><rect x="28" y="28" width="1144" height="574"/><path d="M100 149H485M100 486H485"/><g opacity=".32"><circle cx="916" cy="315" r="223"/><circle cx="916" cy="315" r="240"/><circle cx="916" cy="315" r="270"/></g></g>
+<image xlink:href="atlas.svg" x="676" y="75" width="480" height="480" clip-path="url(#round)"/>
+<g font-family="Playfair Display" font-size="144" letter-spacing="12"><text x="92" y="297" fill="#fff5e4">OPERA</text><text x="94" y="448" fill="#edc482" font-style="italic">ATLAS</text></g></svg>

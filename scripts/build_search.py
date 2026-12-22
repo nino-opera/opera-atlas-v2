@@ -46,7 +46,7 @@ def events(key=None):
   day=x['s']+(' – '+x['e'] if x['e']!=x['s'] else '')+' '+x.get('time','')
   return e(day.strip()+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n'])
  return '<p>შერჩეული ღონისძიებები · '+e(cutoff)+'</p>'+listing(item(x) for x in sorted(rows,key=lambda x:x['s']))
-template=read('index.html').replace('v=37','v=38')
+template=read('index.html').replace('v=38','v=39')
 tours=json.loads(re.search(r'^const tours=(.*);$',read('app.js'),re.M)[1])
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
@@ -79,7 +79,7 @@ for k,h in houses.items():
  descriptions[key]=history[k]['ka']
  bodies[key]=events(k)+a('houses',labels['houses'])
  if k in tours:
-  label='360° · თეატრის სახურავი' if k=='tre' else 'ვიდეოტური' if k in ('roh','wso') else 'ვირტუალური ტური'
+  label='360° · თეატრის სახურავი' if k=='tre' else 'შენობის ისტორია' if k=='tbs' else 'ვიდეო კულისებიდან' if k in ('eno','met','oam') else 'ვიდეოტური' if 'youtube.com' in tours[k] else 'ვირტუალური ტური'
   bodies[key]='<p><a href="'+e(tours[k])+'">'+label+'</a></p>'+bodies[key]
 # Native links and photos remain usable if the interactive app cannot start.
 def picture(src, label, credit=''):
@@ -129,6 +129,10 @@ for key,title in labels.items():
   schema['mainEntity']=people[key]
   props['og:image']=people[key]['image']
  if key=='home':schema.update({'@type':'WebSite','name':'Opera Atlas','inLanguage':['ka','en','it']})
+ props.setdefault('og:image',root+'identity/share.jpg')
+ props['og:image:alt']=title if key in people else 'Opera Atlas'
+ meta+='<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="identity/atlas-180.png"><link rel="icon" type="image/png" href="identity/atlas-192.png"><meta name="theme-color" content="#190f1a"><meta name="apple-mobile-web-app-title" content="Opera Atlas"><meta name="apple-mobile-web-app-capable" content="yes">'
+ meta+='<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+e(props['og:image'])+'">'
  meta+=''.join('<meta property="'+k+'" content="'+e(v)+'">' for k,v in props.items())
  meta+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>'
  out='index.html' if key=='home' else path

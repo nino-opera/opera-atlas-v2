@@ -355,3 +355,8 @@ html.gallery-open,html.gallery-open body{overflow:hidden;overscroll-behavior:non
  .production:nth-child(-n+6){animation:atlas-enter .36s var(--motion) backwards}
  .production:nth-child(2){animation-delay:45ms}.production:nth-child(3){animation-delay:90ms}
 }
+#app-tools{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:15px;letter-spacing:normal;margin:22px 0 10px}
+#app-tools button{border-radius:24px;padding:10px 18px;min-height:44px;color:var(--gold);border:1px solid #d6b77d66}
+#app-tools p{flex-basis:100%;max-width:720px;overflow-wrap:anywhere;user-select:text}
+#app-tools p:empty{display:none}
+@media(display-mode:standalone){footer{padding-bottom:calc(2rem + env(safe-area-inset-bottom))}}

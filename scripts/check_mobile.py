@@ -47,7 +47,7 @@ def check(browser, base, width, height):
             errors.append((page.url, over, details))
 
     layout()
-    expect(page.locator('.hall-preview')).to_have_count(9)
+    expect(page.locator('.hall-preview')).to_have_count(14)
     page.tap('[data-slide="1"]')
     page.locator('.production .save-show').first.tap()
     go('events')
@@ -104,7 +104,7 @@ def check(browser, base, width, height):
             page.goto(base+'theatre-'+venue+'.html')
             if venue in ('car','oa','sca','onp','tre'):
                 expect(page.locator('#main a[href*="artsandculture.google.com/streetview/"]')).to_have_count(1)
-            if venue in ('reg','orw','roh','wso'):
+            if venue in ('reg','orw','roh','wso','met','eno','rgb','oam'):
                 expect(page.locator('#main .tour-link a')).to_have_count(1)
             images=page.locator('#main .house-hall img')
             expect(images).to_have_count(len(pictures))

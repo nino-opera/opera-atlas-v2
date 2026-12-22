@@ -71,14 +71,19 @@ const programText=()=>({
   en:['Today','Clear filters','All composers','Previous month','Next month','View in calendar','Productions','Date'],
   it:['Oggi','Azzera filtri','Tutti i compositori','Mese precedente','Mese successivo','Vedi nel calendario','Produzioni','Data']
 })[lang];
-const tours={"car":"https://artsandculture.google.com/streetview/VAE3BGEridkgXg","onp":"https://artsandculture.google.com/streetview/yQGoOms_-6Cn6w","sca":"https://artsandculture.google.com/streetview/stage-pit/nAEO79eP6Q_OhA","oa":"https://artsandculture.google.com/streetview/sydney-opera-house/iwGQnazspnN7-w","tre":"https://artsandculture.google.com/streetview/teatro-real-roof/twG90Qy_5m6vfA","reg":"https://www.teatroregio.torino.it/i-nostri-spazi/visita-virtuale","orw":"https://www.operaliege.be/a-propos/visite-virtuelle/","wso":"https://www.youtube.com/watch?v=Uj4uqlnBv2E","roh":"https://www.youtube.com/watch?v=ktMGQYXCy8A"};
+const tours={"car":"https://artsandculture.google.com/streetview/VAE3BGEridkgXg","onp":"https://artsandculture.google.com/streetview/yQGoOms_-6Cn6w","sca":"https://artsandculture.google.com/streetview/stage-pit/nAEO79eP6Q_OhA","oa":"https://artsandculture.google.com/streetview/sydney-opera-house/iwGQnazspnN7-w","tre":"https://artsandculture.google.com/streetview/teatro-real-roof/twG90Qy_5m6vfA","reg":"https://www.teatroregio.torino.it/i-nostri-spazi/visita-virtuale","orw":"https://www.operaliege.be/a-propos/visite-virtuelle/","wso":"https://www.youtube.com/watch?v=Uj4uqlnBv2E","roh":"https://www.youtube.com/watch?v=ktMGQYXCy8A","met":"https://www.youtube.com/watch?v=-0KrNyLy7-c","eno":"https://www.youtube.com/watch?v=kTcS_QZyh-U","rgb":"https://www.youtube.com/watch?v=Q4wz9E_hCtI","oam":"https://www.youtube.com/watch?v=7Y5mpci3Nok","tbs":"https://www.youtube.com/watch?v=l-fevvZmn5U"};
+function tourTitle(k){
+ if(k==='tre')return L({ka:'360° · თეატრის სახურავი',en:'360° · Theatre rooftop',it:'360° · Tetto del teatro'});
+ if(k==='tbs')return L({ka:'შენობის ისტორია',en:'History of the building',it:'Storia dell’edificio'});
+ if(['eno','met','oam'].includes(k))return L({ka:'ვიდეო კულისებიდან',en:'Backstage video',it:'Video dietro le quinte'});
+ if(tours[k].includes('youtube.com'))return L({ka:'ვიდეოტური',en:'Video tour',it:'Videotour'});
+ return L({ka:'ვირტუალური ტური',en:'Virtual tour',it:'Visita virtuale'});
+}
 function virtualTour(k){
   if(!tours[k])return '';
-  const label=k==='tre'?L({ka:'360° · თეატრის სახურავი',en:'360° · Theatre rooftop',it:'360° · Tetto del teatro'}):
-    k==='wso'||k==='roh'?L({ka:'ვიდეოტური',en:'Video tour',it:'Videotour'}):
-    L({ka:'ვირტუალური ტური',en:'Virtual tour',it:'Visita virtuale'});
+  const label=tourTitle(k);
   const source=tours[k].includes('youtube.com')?'YouTube':tours[k].includes('artsandculture')?'Google Arts &amp; Culture':E(house(k));
-  return '<div class="tour-link"><span aria-hidden="true">'+(k==='roh'?'▷':'360°')+'</span><div>'+link(tours[k],label)+'<small>'+source+'</small></div></div>';
+  return '<div class="tour-link"><span aria-hidden="true">'+(tours[k].includes('youtube.com')?'▷':'360°')+'</span><div>'+link(tours[k],label)+'<small>'+source+'</small></div></div>';
 }
 const workNames=[
  ['ბოჰემა','La Bohème','La bohème'],['მაკნატუნა','The Nutcracker','Lo schiaccianoci'],
@@ -299,10 +304,10 @@ document.addEventListener('focusin',e=>{if(!e.target.closest('header'))setMenu(f
 
 function tourShelf(){
  const title=L({ka:'თეატრები შიგნიდან',en:'Inside the theatres',it:'Dentro i teatri'});
- const cards=['reg','onp','wso','orw','roh','sca','car','oa','tre'].map(k=>{
-  const p=(halls[k]||[])[0];
+ const cards=['tbs','reg','onp','met','wso','orw','roh','eno','sca','car','oa','oam','rgb','tre'].map(k=>{
+  const p=k==='tbs'?{file:'https://upload.wikimedia.org/wikipedia/commons/'+tbilisiPhotos[0].path,source:'https://commons.wikimedia.org/wiki/File:'+tbilisiPhotos[0].path.split('/').pop(),author:tbilisiPhotos[0].author,license:'CC BY-SA 4.0',terms:'https://creativecommons.org/licenses/by-sa/4.0/'}:(halls[k]||[])[0];
   if(!p)return '';
-  const format=k==='tre'?L({ka:'სახურავი',en:'Rooftop',it:'Tetto'}):['roh','wso'].includes(k)?L({ka:'ვიდეოტური',en:'Video tour',it:'Videotour'}):L({ka:'ვირტუალური ტური',en:'Virtual tour',it:'Visita virtuale'});
+  const format=tourTitle(k);
   return '<figure><a class="hall-preview" href="'+url(tours[k])+'" rel="noopener noreferrer" target="_blank"><img loading="lazy" decoding="async" alt="" src="'+E(p.file)+'"><span>'+E(format)+' ↗</span><strong>'+E(house(k))+'</strong></a><figcaption>'+link(p.source,p.author)+' · '+(p.terms?link(p.terms,p.license):E(p.license))+'</figcaption></figure>';
  }).join('');
  return cards?'<section class="section tour-shelf"><div><h2>'+title+'</h2><button data-slide="-1" aria-label="'+L({ka:'წინა ტური',en:'Previous tour',it:'Tour precedente'})+'">←</button><button data-slide="1" aria-label="'+L({ka:'შემდეგი ტური',en:'Next tour',it:'Tour successivo'})+'">→</button></div><div class="hall-strip">'+cards+'</div></section>':'';
@@ -778,7 +783,7 @@ function routeNow(){
   }
   return routeFor(location.pathname);
 }
-const originalPath=location.pathname;
+const originalPath=new URL(document.querySelector('link[rel=canonical]').href).pathname;
 const originalTitle=document.title;
 const originalDescription=document.querySelector('meta[name="description"]').content;
 const schemaNode=document.querySelector('script[type="application/ld+json"]');
@@ -828,7 +833,7 @@ else{
 document.querySelector('#query').addEventListener('input',()=>filter(route));['venue','voice','era','period'].forEach(id=>{
   const field=document.getElementById(id);
   if(field)field.addEventListener('change',()=>filter(route));
-});filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))));document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?house(venueKey):route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('footer a').textContent=L({ka:'გამარტივებული ვერსია',en:'Lite version',it:'Versione leggera'});document.querySelector('#updated').textContent=d.updated?L({ka:'არქივი',en:'Archive',it:'Archivio'})+' · '+formatRun({s:d.updated}):'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(route==='news')loadNews();syncPage()}
+});filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))));document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?house(venueKey):route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('footer a').textContent=L({ka:'გამარტივებული ვერსია',en:'Lite version',it:'Versione leggera'});document.querySelector('#updated').textContent=d.updated?L({ka:'არქივი',en:'Archive',it:'Archivio'})+' · '+formatRun({s:d.updated}):'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(route==='news')loadNews();syncPage();appTools()}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{
   lang=b.dataset.lang;
   try{window.localStorage.setItem('opera-language',lang)}catch(error){ /* Keep the in-memory selection. */ }
@@ -889,5 +894,35 @@ async function loadArchive(){
     document.getElementById('retry-archive').onclick=loadArchive;
   }finally{document.documentElement.classList.remove('starting');main.removeAttribute('aria-busy')}
 }
+let installPrompt;
+function appTools(){
+ let box=document.getElementById('app-tools');
+ if(!box){box=document.createElement('div');box.id='app-tools';document.querySelector('footer').appendChild(box)}
+ const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ const share=L({ka:'გაზიარება',en:'Share',it:'Condividi'});
+ const install=L({ka:'მთავარ ეკრანზე დამატება',en:'Add to Home Screen',it:'Aggiungi alla schermata Home'});
+ const guide=L({ka:'iPhone-ზე Safari-ში აირჩიეთ გაზიარება → მთავარ ეკრანზე დამატება. Android-ზე Chrome-ის მენიუში აირჩიეთ „აპის დაყენება“ ან „მთავარ ეკრანზე დამატება“.',en:'iPhone · Safari → Share → Add to Home Screen. Android · Chrome menu → Install app or Add to Home screen.',it:'iPhone · Safari → Condividi → Aggiungi alla schermata Home. Android · Menu di Chrome → Installa app o Aggiungi alla schermata Home.'});
+ box.innerHTML='<button id="share-page">↗ '+share+'</button>'+(standalone?'':'<button id="install-app">＋ '+install+'</button>')+'<p role="status"></p>';
+ const note=box.querySelector('p');
+ const button=box.querySelector('#install-app');
+ if(button)button.onclick=async()=>{
+  if(!installPrompt){note.textContent=note.textContent===guide?'':guide;return}
+  const event=installPrompt;installPrompt=null;
+  try{await event.prompt()}catch{note.textContent=guide}
+ };
+ box.querySelector('#share-page').onclick=async()=>{
+  const address=document.querySelector('link[rel=canonical]').href;
+  if(navigator.share){
+   try{await navigator.share({title:document.title,url:address});return}catch(err){if(err.name==='AbortError')return}
+  }
+  try{await navigator.clipboard.writeText(address);note.textContent=L({ka:'ბმული დაკოპირდა',en:'Link copied',it:'Link copiato'})}
+  catch{note.textContent=address}
+ };
+ if(!navigator.onLine)note.textContent=L({ka:'ოფლაინ რეჟიმი · შენახული მონაცემები',en:'Offline · Saved listings',it:'Offline · Dati salvati'});
+}
+window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event});
+window.addEventListener('appinstalled',()=>{const b=document.getElementById('install-app');if(b)b.remove()});
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+
 loadArchive();
 })();
