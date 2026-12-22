@@ -36,6 +36,10 @@ class Links(HTMLParser):
 for page in Path('.').glob('*.html'):Links().feed(page.read_text())
 for icon in data('manifest.webmanifest')['icons']:add(icon['src'],'asset')
 for item in data('archive/sources.json').values():add(item,'asset')
+for key,items in data('halls/credits.json').items():
+ for item in items:add(item['file'],'asset')
+for row in data('singers.json')['singers']:
+ if row['img']['src'].startswith('https://dspace.nplg.gov.ge/'):add(row['img']['src'],'portrait')
 for path in local:
  if path.suffix in ('.jpg','.jpeg','.png','.webp') and path.is_file() and path.is_relative_to(root):
   try:
@@ -71,7 +75,7 @@ def check(urls):
     code=res.status_code
     if code in (404,410):label='missing'
     elif 300<=code<400:label='redirect'
-    elif 200<=code<300 and ('asset' not in outgoing[u] or res.headers.get('Content-Type','').startswith('image/')):label='ok'
+    elif 200<=code<300 and (not outgoing[u].intersection({'asset','portrait'}) or res.headers.get('Content-Type','').startswith('image/')):label='ok'
     elif code in (401,403,429):label='restricted'
   except requests.RequestException:code='network'
   rows.append((label,str(code),u))
@@ -79,6 +83,9 @@ def check(urls):
  return rows
 with ThreadPoolExecutor(5) as pool:rows=[r for group in pool.map(check,by_host.values()) for r in group]
 stats=Counter(x[0] for x in rows)
+stats['skipped_after_limit']=sum(map(len,by_host.values()))-len(rows)
+for label,code,u in rows:
+ if 'portrait' in outgoing[u]:print('PORTRAIT',label,code,u)
 print('LOCAL',len(local),'ERRORS',len(problems),'EXTERNAL',len(rows),dict(stats))
 with open(os.environ.get('GITHUB_STEP_SUMMARY','summary.md'),'a') as report:
  print('## Opera Atlas link report',len(local),'local paths,',len(rows),'external checks',dict(stats),sep='\n\n',file=report)

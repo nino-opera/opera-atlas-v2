@@ -17,9 +17,12 @@ let d,s;
 const E=x=>String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const L=x=>typeof x==='string'?x:(x&&(x[lang]||x.en))||'';
 const T=i=>labels[lang][i];const url=x=>{try{let u=new URL(x);return u.protocol==='https:'?E(u.href):''}catch{return ''}};
-const img=x=>/^halls\/[a-z]+-\d+\.jpg$/.test(x)?x:x?url(x.startsWith('images/')?old+x:x):'';
+let mirrors={};
+const primary=x=>/^archive\/[a-z0-9-]+\.(?:jpg|webp|png)$/.test(mirrors[x])?mirrors[x]:'';
+const original=x=>x?url(x.startsWith('images/')?old+x:x):'';
+const img=x=>primary(x)||(/^halls\/[a-z]+-\d+\.jpg$/.test(x)?x:original(x));
 const link=(u,t=T(14))=>url(u)?'<a target="_blank" rel="noopener noreferrer" href="'+url(u)+'">'+E(t)+' ↗</a>':'';
-const pic=(u,a)=>img(u)?'<img loading="lazy" src="'+img(u)+'" alt="'+E(a)+'">':'<div class="portrait-placeholder" aria-label="'+E(a)+'">'+E(String(a||'').split(/\s+/).slice(0,2).map(x=>x[0]||'').join(''))+'</div>';
+const pic=(u,a)=>img(u)?'<img loading="lazy" decoding="async" '+(primary(u)?'data-origin="'+original(u)+'" ':'')+'src="'+img(u)+'" alt="'+E(a)+'">':'<div class="portrait-placeholder" aria-label="'+E(a)+'">'+E(String(a||'').split(/\s+/).slice(0,2).map(x=>x[0]||'').join(''))+'</div>';
 const tile=(title,body,meta='',u='')=>'<article class="tile"><small>'+E(meta)+'</small><h3>'+E(title)+'</h3><p>'+E(body)+'</p>'+link(u)+'</article>';
 const section=(title,body)=>'<section class="section"><h2>'+E(title)+'</h2>'+body+'</section>';
 const grid=a=>'<div class="grid">'+a.join('')+'</div>';
@@ -308,7 +311,7 @@ function tourShelf(){
   const p=k==='tbs'?{file:'https://upload.wikimedia.org/wikipedia/commons/'+tbilisiPhotos[0].path,source:'https://commons.wikimedia.org/wiki/File:'+tbilisiPhotos[0].path.split('/').pop(),author:tbilisiPhotos[0].author,license:'CC BY-SA 4.0',terms:'https://creativecommons.org/licenses/by-sa/4.0/'}:(halls[k]||[])[0];
   if(!p)return '';
   const format=tourTitle(k);
-  return '<figure><a class="hall-preview" href="'+url(tours[k])+'" rel="noopener noreferrer" target="_blank"><img loading="lazy" decoding="async" alt="" src="'+E(p.file)+'"><span>'+E(format)+' ↗</span><strong>'+E(house(k))+'</strong></a><figcaption>'+link(p.source,p.author)+' · '+(p.terms?link(p.terms,p.license):E(p.license))+'</figcaption></figure>';
+  return '<figure><a class="hall-preview" href="'+url(tours[k])+'" rel="noopener noreferrer" target="_blank"><img loading="lazy" decoding="async" alt="" src="'+(primary(p.file)||E(p.file))+'"><span>'+E(format)+' ↗</span><strong>'+E(house(k))+'</strong></a><figcaption>'+link(p.source,p.author)+' · '+(p.terms?link(p.terms,p.license):E(p.license))+'</figcaption></figure>';
  }).join('');
  return cards?'<section class="section tour-shelf"><div><h2>'+title+'</h2><button data-slide="-1" aria-label="'+L({ka:'წინა ტური',en:'Previous tour',it:'Tour precedente'})+'">←</button><button data-slide="1" aria-label="'+L({ka:'შემდეგი ტური',en:'Next tour',it:'Tour successivo'})+'">→</button></div><div class="hall-strip">'+cards+'</div></section>':'';
 }
@@ -352,7 +355,11 @@ function openGallery(trigger){
     caption.textContent=(photos.length>1?(index+1)+' / '+photos.length+'  ·  ':'')+im.alt;
     im.className='photo-enter';
     im.onerror=()=>{
-      if(preview&&preview!==im.src)im.src=preview;
+      const thumb=item.querySelector('img');
+      if(thumb&&thumb.dataset.origin&&im.src===preview){
+       im.onerror=()=>im.replaceWith(document.createTextNode(error));
+       im.src=thumb.dataset.origin;
+      }else if(preview&&preview!==im.src)im.src=preview;
       else im.replaceWith(document.createTextNode(error));
     };
     replaceContent(stage,im);
@@ -738,7 +745,16 @@ const venueHistory={"met":{"ka":"მეტროპოლიტენ ოპე�
 function venuePage(k){const h=d.houses[k];return section(house(k),venuePhoto(k)+'<p class="lead">'+E(L(venueHistory[k]))+'</p><p class="eyebrow">'+E(L(d.cities[h.c]))+'</p><a class="cta" href="houses.html">← '+E(T(2))+'</a> '+link('https://en.wikipedia.org/wiki/'+encodeURIComponent(h.w))+virtualTour(k)+interiorPanel(k)+'<h2>'+E(T(3))+'</h2>'+notice(k)+grid(d.events.filter(x=>x.h===k).sort(orderProgramme).map(x=>production(x))))}
 function liveNews(){return '<div id="live-news" aria-live="polite"><p>'+E({ka:'სიახლეები იტვირთება…',en:'Loading latest news…',it:'Caricamento delle notizie…'}[lang])+'</p></div>'}
 function loadNews(){const el=document.querySelector('#live-news');if(!el)return;fetch('live-news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(a=>{if(!el.isConnected)return;if(!Array.isArray(a)||!a.length){el.textContent={ka:'ახალი ამბები ჯერ არ არის.',en:'No recent headlines yet.',it:'Nessuna notizia recente.'}[lang];return;}el.innerHTML=section({ka:'უახლესი ამბები (ინგლისურად)',en:'Latest news',it:'Ultime notizie (in inglese)'}[lang],grid(a.map(x=>tile(x.title,'',x.date.slice(0,10)+' · '+x.source,x.url))))}).catch(()=>{if(el.isConnected)el.textContent={ka:'უახლესი ამბები დროებით მიუწვდომელია.',en:'Latest headlines temporarily unavailable.',it:'Ultime notizie temporaneamente non disponibili.'}[lang]})}
-document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||im.closest('.photo-dialog, #opera-map'))return;const p=document.createElement('div');p.className='portrait-placeholder';p.textContent=im.alt||'Opera Atlas';(im.closest('.zoom-photo')||im).replaceWith(p)},true);
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||im.closest('.photo-dialog, #opera-map'))return;
+ if(im.dataset.origin){
+  const src=im.dataset.origin;
+  delete im.dataset.origin;
+  const button=im.closest('[data-zoom]');
+  if(button)button.dataset.zoom=src;
+  im.src=src;
+  return;
+ }
+ const p=document.createElement('div');p.className='portrait-placeholder';p.textContent=im.alt||'Opera Atlas';(im.closest('.zoom-photo')||im).replaceWith(p)},true);
 // Preserve the previous search when returning from a profile or the calendar.
 const catalogues={houses:['query'],singers:['query','voice','era'],events:['query','venue','period','composer'],videos:['video-query','video-category']};
 let currentRoute='';
@@ -877,10 +893,10 @@ async function loadArchive(){
     const remote=Promise.race([fresh,schedule.then(local=>local&&local.events?
       new Promise(ok=>setTimeout(()=>ok(null),650)):fresh),new Promise(ok=>setTimeout(()=>ok(null),2200))]);
     const files=await Promise.all([requestArchiveFile('data.json'),requestArchiveFile('singers.json'),
-      remote,schedule,timed('halls/credits.json')]);
+      remote,schedule,timed('halls/credits.json'),timed('archive/sources.json')]);
     d=files[0];
     s=files[1];
-    halls=files[4]||{};
+    halls=files[4]||{};mirrors=files[5]||{};
     const feed=files.slice(2,4).filter(f=>f&&f.checked&&f.links&&Array.isArray(f.events))
       .sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0))[0];
     mergeProgramme(feed);

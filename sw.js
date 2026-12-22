@@ -1,8 +1,21 @@
-const prefix='opera-atlas-v2-shell-', version=prefix+'39';
+const prefix='opera-atlas-v2-shell-', version=prefix+'40';
 const base=new URL(self.registration.scope);
-const core=['./','events.html','houses.html','calendar.html','singers.html','style.css?v=39','app.js?v=39',
+const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=40','app.js?v=40',
  'programme.json','data.json','singers.json','halls/credits.json','manifest.webmanifest','identity/atlas-192.png','identity/atlas-512.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(core.map(p=>new Request(new URL(p,base),{cache:'reload'}))))));
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+ const c=await caches.open(version);
+ await c.addAll(core.map(p=>new Request(new URL(p,base),{cache:'reload'})));
+ const manifest=await (await c.match(new URL('archive/sources.json',base))).json();
+ const photos=Object.values(manifest).filter(p=>/^archive\/[a-z0-9-]+\.(jpg|png|webp)$/.test(p));
+ // Optional photographs should never block use of the catalogue on slow networks.
+ if(self.navigator.connection&&self.navigator.connection.saveData)return;
+ await Promise.allSettled(photos.map(async p=>{
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),15000);
+  try{await c.add(new Request(new URL(p,base),{signal:controller.signal}))}
+  finally{clearTimeout(timer)}
+ }));
+})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith(prefix)&&key!==version)await caches.delete(key);
  await self.clients.claim();
@@ -11,12 +24,12 @@ self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==base.origin||!u.pathname.startsWith(base.pathname)||req.headers.has('Range'))return;
  const path=u.pathname.slice(base.pathname.length);
- if(!/^([a-z0-9-]+\.html|app\.js|style\.css|manifest\.webmanifest|(?:halls\/credits|data|singers|programme|live-news)\.json|halls\/[a-z]+-\d+\.jpg|identity\/atlas-\d+\.png)?$/.test(path))return;
+ if(!/^([a-z0-9-]+\.html|app\.js|style\.css|manifest\.webmanifest|(?:halls\/credits|data|singers|programme|live-news)\.json|archive\/(?:sources\.json|[a-z0-9-]+\.(?:jpg|png|webp))|halls\/[a-z]+-\d+\.jpg|identity\/atlas-\d+\.png)?$/.test(path))return;
  if(!['app.js','style.css'].includes(path))u.search='';
  e.respondWith((async()=>{
   const cache=await caches.open(version);
   const old=await cache.match(u);
-  if(old&&path.startsWith('halls/'))return old;
+  if(old&&(path.startsWith('halls/')||(path.startsWith('archive/')&&!path.endsWith('.json'))))return old;
   try{
    const fresh=await fetch(req);
    if(fresh.ok&&!fresh.redirected){

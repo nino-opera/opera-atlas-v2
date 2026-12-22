@@ -30,5 +30,16 @@ with ThreadingHTTPServer(('127.0.0.1',0),SimpleHTTPRequestHandler) as server,syn
  assert page.locator('#app-tools p').inner_text()
  page.goto(url+'calendar.html')
  expect(page.locator('.calendar-grid')).to_be_visible()
- print('Offline programme and calendar ready')
+ page.goto(url+'nino-surguladze.html')
+ photos=page.locator('#main .zoom-photo img[src^="archive/"]')
+ expect(photos).to_have_count(25)
+ for photo in photos.all():
+  photo.scroll_into_view_if_needed()
+  photo.evaluate('(image)=>image.decode()')
+  assert photo.evaluate('(image)=>image.naturalWidth')>0
+ photos.first.click()
+ expect(page.locator('dialog img')).to_be_visible()
+ page.locator('.photo-next').click()
+ expect(page.locator('.photo-caption')).to_contain_text('2 / 25')
+ print('Offline programme, calendar and 25 Nino photos ready')
  browser.close()

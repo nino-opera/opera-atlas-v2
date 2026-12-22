@@ -31,7 +31,9 @@ def a(key,text):
  return '<a href="'+paths[key]+'">'+e(text)+'</a>'
 def listing(rows):
  return '<ul>'+''.join('<li>'+row+'</li>' for row in rows)+'</ul>'
+mirrors=json.loads(read('archive/sources.json'))
 def photo(src):
+ if src in mirrors:return mirrors[src]
  return 'https://raw.githubusercontent.com/nino-opera/opera-atlas/main/'+src if src.startswith('images/') else src
 feed=json.loads(read('programme.json'))
 def events(key=None):
@@ -46,7 +48,7 @@ def events(key=None):
   day=x['s']+(' – '+x['e'] if x['e']!=x['s'] else '')+' '+x.get('time','')
   return e(day.strip()+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n'])
  return '<p>შერჩეული ღონისძიებები · '+e(cutoff)+'</p>'+listing(item(x) for x in sorted(rows,key=lambda x:x['s']))
-template=read('index.html').replace('v=38','v=39')
+template=read('index.html').replace('v=39','v=40')
 tours=json.loads(re.search(r'^const tours=(.*);$',read('app.js'),re.M)[1])
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
@@ -71,8 +73,8 @@ for x in artists:
  labels[key]=x['name']['ka']+' | '+x['name']['en']
  descriptions[key]=x['blurb']['ka']
  bodies[key]='<p>'+e(x['country']['ka'])+'</p>'+a('singers',labels['singers'])
- people[key]={'@type':'Person','name':x['name']['ka'],'alternateName':x['name']['en'],'image':photo(x['img']['src'])}
-people['nino']={'@type':'Person','name':'ნინო სურგულაძე','alternateName':'Nino Surguladze','image':photo(n['img'])}
+ people[key]={'@type':'Person','name':x['name']['ka'],'alternateName':x['name']['en'],'image':urljoin(root,photo(x['img']['src']))}
+people['nino']={'@type':'Person','name':'ნინო სურგულაძე','alternateName':'Nino Surguladze','image':urljoin(root,photo(n['img']))}
 for k,h in houses.items():
  key='house/'+k
  labels[key]=('თბილისის ოპერისა და ბალეტის თეატრი | ' if k=='tbs' else data['cities'][h['c']]['ka']+' · ')+h['n']
@@ -98,7 +100,7 @@ bodies['nino']+='<h2>'+e(n['rev']['title']['ka'])+'</h2>'+''.join(picture(photo(
 hall=''
 for path,author,caption in re.findall(r"\{path:'([^']+)',author:'([^']+)',ka:'([^']+)'",read('app.js')):
  credit='<a href="https://commons.wikimedia.org/wiki/File:'+e(path.split('/')[-1])+'">'+e(author)+'</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
- hall+=picture('https://upload.wikimedia.org/wikipedia/commons/'+path,caption,credit)
+ hall+=picture(photo('https://upload.wikimedia.org/wikipedia/commons/'+path),caption,credit)
 assert hall
 bodies['house/tbs']='<h2>თეატრის ინტერიერი</h2>'+hall+'<h2>რეპერტუარი</h2>'+bodies['house/tbs']
 for k,photos in json.loads(read('halls/credits.json')).items():
