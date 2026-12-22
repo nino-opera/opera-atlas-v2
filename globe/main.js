@@ -847,6 +847,7 @@ class OperaAtlas {
       }catch{return null}finally{clearTimeout(timer)}
     };
     const [schedule,manual]=await Promise.all([read('programme.json'),read('data.json')]);
+    this.feedError=!schedule||!manual;
     this.scheduled=schedule||this.scheduled||[];
     this.manual=manual||this.manual||[];
     const rows=this.scheduled.map(x=>({...x}));
@@ -854,7 +855,7 @@ class OperaAtlas {
     for(const x of this.manual){
       const other=rows.find(a=>a.h===x.h&&a.s===x.s&&(normalize(a.t)===normalize(x.t)||a.u===x.u));
       const star=['car-nino','oa-tann'].includes(x.id)&&/Nino Surguladze/i.test(x.t+' '+x.n?.en);
-      if(other){if(star)other.star=true}
+      if(other){if(star)other.star=true;other.n=x.n;other.c ||= x.c}
       else rows.push({...x,star});
     }
     const today={};
@@ -866,6 +867,7 @@ class OperaAtlas {
     this.artistHalls=new Set(this.shows.filter(x=>x.star).map(x=>x.h));
     this.markArtists();
     if(this.selectedMarker)this.fillShows(this.selectedMarker.opera);
+    if(document.querySelector('#season').open)this.renderSeason();
   }
 
   markArtists(){
@@ -880,6 +882,93 @@ class OperaAtlas {
     });
   }
 
+  programmeWords(){
+    return {
+      ka:['რეპერტუარი','ყველა თვე','ძიება სათაურით ან სახელით','გლობუსზე დაბრუნება','დახურვა','მეტის ჩვენება','შედეგი ვერ მოიძებნა','რეპერტუარი იტვირთება…','მონაცემები სრულად ვერ ჩაიტვირთა','ხელახლა ცდა','ამჟამად სპექტაკლები არ არის მითითებული'],
+      en:['Programme','All months','Search by title or name','Back to globe','Close','Show more','No matches','Loading programme…','Some data could not be loaded','Retry','No upcoming performances listed'],
+      it:['Programma','Tutti i mesi','Cerca per titolo o nome','Torna al globo','Chiudi','Mostra altro','Nessun risultato','Caricamento…','Dati incompleti','Riprova','Nessuno spettacolo in programma']
+    }[this.currentLang];
+  }
+
+  openSeason(opera,focusShow){
+    const box=document.querySelector('#season'),t=this.programmeWords();
+    const find=box.querySelector('input'),month=box.querySelector('select');
+    this.seasonOpera=opera;
+    box.querySelector('h2').textContent=opera.name[this.currentLang];
+    box.querySelector('small').textContent=t[0]+' · '+this.words().local;
+    find.value=focusShow?.t||'';
+    find.placeholder=t[2];find.setAttribute('aria-label',t[2]);
+    month.replaceChildren();month.setAttribute('aria-label',t[1]);
+    box.querySelector('.back-map').textContent='← '+t[3];
+    box.querySelector('.back-map').onclick=()=>{box.close();this.closeInfoPanel()};
+    box.querySelector('.dismiss-season').setAttribute('aria-label',t[4]);
+    box.querySelector('.dismiss-season').onclick=()=>box.close();
+    box.onkeydown=e=>e.stopPropagation();
+    box.onclick=e=>{if(e.target===box)box.close()};
+    this.seasonLimit=24;
+    find.oninput=month.onchange=()=>{this.seasonLimit=24;this.renderSeason(true)};
+    this.renderSeason(true);
+    box.showModal();
+  }
+
+  renderSeason(reset=false){
+    const box=document.querySelector('#season'),t=this.programmeWords(),w=this.words();
+    const month=box.querySelector('select'),list=box.querySelector('.season-list');
+    const locale={ka:'ka-GE',en:'en-GB',it:'it-IT'}[this.currentLang];
+    const rows=(this.shows||[]).filter(x=>x.h===ids[this.seasonOpera.id]);
+    const months=new Set(),previous=month.value;
+    const today=new Intl.DateTimeFormat('sv-SE',{timeZone:zones[ids[this.seasonOpera.id]]}).format(new Date()).slice(0,7);
+    for(const x of rows){
+      const d=new Date(x.s+'T12:00:00Z');
+      for(let i=0;i<120 && d.toISOString().slice(0,7)<=(x.e||x.s).slice(0,7);i++){
+        const key=d.toISOString().slice(0,7);
+        if(key>=today)months.add(key);
+        d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+1);
+      }
+    }
+    month.replaceChildren(new Option(t[1],''));
+    for(const key of [...months].sort()){
+      const date=new Date(key+'-01T12:00:00Z');
+      month.add(new Option(date.toLocaleDateString(locale,{month:'long',year:'numeric',timeZone:'UTC'}),key));
+    }
+    if(months.has(previous))month.value=previous;
+    const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    const terms=clean(box.querySelector('input').value.trim()).split(/\s+/);
+    const matches=rows.filter(x=>{
+      if(month.value&&(x.s.slice(0,7)>month.value||(x.e||x.s).slice(0,7)<month.value))return false;
+      const text=clean([x.t,x.c,...Object.values(x.n||{}),x.star?w.star:''].join(' '));
+      return terms.every(term=>text.includes(term));
+    });
+    const add=(parent,tag,text)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
+    const date=s=>new Date(s+'T12:00:00Z').toLocaleDateString(locale,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    const top=list.scrollTop;
+    list.replaceChildren();
+    box.querySelector('output').textContent=matches.length+' / '+rows.length;
+    if(this.feedError){
+      add(list,'p',t[8]);
+      const retry=add(list,'button',t[9]);
+      retry.onclick=()=>{retry.disabled=true;this.refreshShows()};
+    }
+    if(!matches.length&&!this.feedError)add(list,'p',!this.scheduled?t[7]:rows.length?t[6]:t[10]);
+    for(const x of matches.slice(0,this.seasonLimit)){
+      const card=add(list,'article','');
+      if(x.star)add(card,'strong','★ '+w.star);
+      add(card,'time',x.e&&x.e!==x.s?w.period+' · '+date(x.s)+' – '+date(x.e):date(x.s)+(x.time?' · '+x.time:''));
+      add(card,'h3',x.t);
+      if(x.c)add(card,'div',x.c);
+      const note=x.n?.[this.currentLang]||x.n?.en;
+      if(note)add(card,'p',note);
+      if(/^https:\/\//i.test(x.ticket||'')){
+        const a=add(card,'a',w.ticket+' ↗');a.href=x.ticket;a.target='_blank';a.rel='noopener noreferrer';
+      }
+    }
+    if(matches.length>this.seasonLimit){
+      const more=add(list,'button',t[5]);
+      more.onclick=()=>{this.seasonLimit+=24;this.renderSeason()};
+    }
+    list.scrollTop=reset?0:top;
+  }
+
   fillShows(opera){
     const w=this.words(),list=document.querySelector('#shows');
     document.querySelector('#share').textContent=w.share;
@@ -892,13 +981,14 @@ class OperaAtlas {
     const date=s=>new Date(s+'T12:00:00Z').toLocaleDateString(this.currentLang==='ka'?'ka-GE':this.currentLang==='en'?'en-GB':'it-IT',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
     list.replaceChildren();
     const child=(parent,tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
-    child(list,'h3',rows.length?w.soon+' · '+w.local:w.empty);
+    child(list,'h3',rows.length?w.soon+' · '+w.local:!this.scheduled?this.programmeWords()[7]:this.programmeWords()[this.feedError?8:10]);
     for(const x of show){
       const row=child(list,'article','');
       if(x.star)child(row,'strong','★ '+w.star);
       child(row,'time',x.e&&x.e!==x.s?w.period+' · '+date(x.s)+' – '+date(x.e):date(x.s)+(x.time?' · '+x.time:''));
-      const detail=child(row,'a',x.t);
-      if(/^https:\/\//i.test(x.u)){detail.href=x.u;detail.target='_blank';detail.rel='noopener'}
+      const detail=child(row,'button',x.t);
+      detail.className='open-show';
+      detail.onclick=()=>this.openSeason(opera,x);
       if(x.ticket&&/^https:\/\//i.test(x.ticket)){
         const a=child(row,'a',w.ticket+' ↗');a.className='tickets';a.href=x.ticket;a.target='_blank';a.rel='noopener';
       }
@@ -2459,8 +2549,8 @@ class OperaAtlas {
     this.changePhoto(0);
     
     const link=document.querySelector('#programme');
-    link.href='https://nino-opera.github.io/opera-atlas-v2/theatre-'+ids[opera.id]+'.html';
-    link.textContent={ka:'რეპერტუარი',it:'Programma',en:'Programme'}[this.currentLang]+' ↗';
+    link.textContent=this.programmeWords()[0]+' →';
+    link.onclick=()=>this.openSeason(opera);
     document.getElementById('panel-title').textContent = opera.name[this.currentLang];
     document.getElementById('panel-location').querySelector('span').textContent = opera.city[this.currentLang];
     document.getElementById('panel-description').textContent = opera.description[this.currentLang];

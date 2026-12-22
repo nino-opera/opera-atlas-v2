@@ -1149,6 +1149,33 @@
 #night,#share,#routes,#programme{color:#efd08c;border-radius:9px;background:#111217ed;font:500 14px/1.4 'DM Sans','Noto Sans Georgian',sans-serif;border:1px solid #a8864877;cursor:pointer;pointer-events:auto;padding:10px 12px}
 #night[aria-pressed=true],#routes[aria-pressed=true]{background:#efcf8c;color:#18130d}
 .cta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#season{margin:auto;width:min(630px,96vw);max-width:96vw;border:1px solid #92784e88;border-radius:20px;background:#131316;color:#fff8ed;padding:0;box-shadow:0 24px 90px #0009}
+#season::backdrop{background:#05060bb5;backdrop-filter:blur(6px)}
+#season[open]{animation:season-in .32s cubic-bezier(.2,.8,.3,1)}
+@keyframes season-in{from{opacity:0;transform:translateY(22px)}}
+@media(prefers-reduced-motion:reduce){#season[open]{animation:none}}
+#season section{display:flex;flex-direction:column;height:min(82vh,800px);height:min(85dvh,800px);font:16px/1.55 'Noto Sans Georgian',sans-serif;overflow-wrap:anywhere}
+#season header,#season footer{padding:16px 20px;background:linear-gradient(110deg,#302125,#171719)}
+#season header{position:relative;padding-right:62px}
+#season small,#season time,#season output{color:#eec989;font-size:14px}
+#season h2,#season h3{font:500 22px/1.4 'Noto Serif Georgian',Georgia,serif;margin:4px 0}
+#season button,#season a,#season input,#season select,#shows .open-show{font:inherit;color:#f6d69d;background:#211d1c;border:1px solid #91794c88;border-radius:10px;padding:9px 12px;min-height:44px;cursor:pointer}
+#season .dismiss-season{position:absolute;top:12px;right:12px;width:44px;font-size:22px;padding:0}
+#season .filters{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;padding:12px 16px;border-bottom:1px solid #ffffff20}
+#season input,#season select{min-width:0;width:100%;font-size:16px;color:#fff;background:#101013}
+#season input::placeholder{color:#b9b5af}
+#season .season-list{flex:1;overflow:auto;overscroll-behavior:contain;padding:0 18px 16px;scrollbar-color:#98744c transparent}
+#season article{padding:17px 0;border-bottom:1px solid #ffffff23}
+#season article div,#season p{color:#d1cfca;font-size:15px}
+#season p,#season a,.season-list button{margin-top:10px}
+#season strong{display:block;color:#ffa4bd;font-weight:500}
+#season footer{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#season a,#season .back-map{display:inline-block;background:#f1d199;color:#1a1310;text-decoration:none}
+#season button:hover,#season a:hover{filter:brightness(1.15)}
+#shows .open-show{padding:0;text-align:left;border:none;background:none;color:#fff8ef;min-height:32px;overflow-wrap:anywhere}
+#shows .open-show:hover{color:#edca84}
+@media(max-width:540px){#season .filters{grid-template-columns:1fr;padding:8px 12px}#season h2,#season h3{font-size:18px}#season footer{padding:10px;font-size:14px}#season section{height:90vh;height:90dvh}}
+@media(max-height:490px){#season .filters{grid-template-columns:1fr 1fr}#season header,#season footer{padding-block:5px}#season small{display:none}#season section{height:92vh}}
 #programme{margin:0}
 #shows h3{color:#d8bb86;font:500 13px/1.6 'Noto Sans Georgian',sans-serif}
 #shows article{padding:10px 0;border-bottom:1px solid #ffffff21;display:grid;gap:5px}
@@ -1241,7 +1268,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
           <span></span>
         </div>
-        <div class="cta"><a id="programme" target="_blank" rel="noopener"></a><button id="share"></button></div>
+        <div class="cta"><button id="programme" aria-haspopup="dialog" aria-controls="season"></button><button id="share"></button></div>
         <section id="shows"></section>
         <div class="panel-divider"></div>
         <p class="panel-description" id="panel-description"></p>
@@ -1285,6 +1312,14 @@
   <!-- Canvas Container -->
   <div id="canvas-container"></div>
 
+  <dialog id="season" aria-labelledby="season-name">
+    <section>
+      <header><small></small><h2 id="season-name"></h2><button class="dismiss-season" autofocus>×</button></header>
+      <div class="filters"><input type="search"><select></select></div>
+      <div class="season-list" tabindex="0"></div>
+      <footer><button class="back-map"></button><output></output></footer>
+    </section>
+  </dialog>
   <dialog id="recovery" aria-labelledby="recovery-note">
     <p id="recovery-note"></p>
     <nav><button type="button"></button><a id="open-gallery"></a><a id="home" href="../"></a></nav>
@@ -1297,6 +1332,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js?v=3"></script>
+  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./main.js?v=4"></script>
 </body>
 </html>

@@ -33,10 +33,22 @@ def check(browser, width, height, fallback=False):
         p.locator('[data-id=tbilisi]').click()
         p.locator('#info-panel.visible').wait_for()
         assert 'თბილისის' in p.locator('#panel-title').inner_text()
-        assert 'theatre-tbs.html' in p.locator('#programme').get_attribute('href')
+        assert p.locator('button#programme').count()==1
         assert 'venue=tbilisi' in p.url
         assert p.locator('#count').inner_text()=='1 / 4'
         p.wait_for_function("app.shows.length>0")
+        original=p.url
+        p.locator('#programme').click()
+        p.locator('#season article').first.wait_for()
+        assert p.url==original and len(p.context.pages)==1
+        assert p.evaluate("document.querySelector('#season').scrollWidth<=document.querySelector('#season').clientWidth+1")
+        p.locator('#season select').select_option(index=1)
+        assert p.locator('#season article').count()>0
+        p.locator('#season input').fill('ZZZmissing')
+        assert p.locator('#season article').count()==0
+        p.locator('#season .dismiss-season').click()
+        assert p.locator('#info-panel.visible').count()==1
+        print('Programme filters OK',width)
         print("Artist halls",p.evaluate("Array.from(app.artistHalls)"))
         assert p.locator('.sidebar-item.guest').count()==p.evaluate('app.artistHalls.size')
         if width==1440:
@@ -60,6 +72,13 @@ def check(browser, width, height, fallback=False):
         p.locator('#shows article').first.wait_for()
         assert p.locator('#panel-title').inner_text()=='Carnegie Hall'
         assert p.locator('#share').inner_text()=='Share'
+        p.locator('#programme').click()
+        p.locator('#season input').fill('Surguladze')
+        p.locator('#season article strong').first.wait_for()
+        assert 'Orbelian' in p.locator('#season .season-list').inner_text()
+        p.locator('#season .back-map').click()
+        assert 'venue=' not in p.url and not p.locator('#info-panel.visible').count()
+        print('Programme and globe return OK')
         print('Shared link OK')
         assert not errors,errors
     if width==390 and not grid.count() and browser.browser_type.name=='chromium':
