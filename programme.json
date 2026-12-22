@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797958143,
+ "updatedAt": 1797958250,
  "events": [
   {
    "h": "met",
@@ -217,6 +217,7 @@
    "t": "Les Pêcheurs de perles",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-25/",
+   "time": "16:00",
    "seen": "2026-12-22"
   },
   {
@@ -327,6 +328,7 @@
    "t": "La Damnation de Faust",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-27/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -367,6 +369,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-28/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -409,6 +412,7 @@
    "t": "La Damnation de Faust",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -438,6 +442,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-30/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -465,6 +470,7 @@
    "t": "Die Fleder­maus",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/",
+   "time": "18:00",
    "seen": "2026-12-22"
   },
   {
@@ -474,6 +480,7 @@
    "t": "Die Fleder­maus",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-01/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -493,6 +500,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-02/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -520,6 +528,7 @@
    "t": "Werther",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-04/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -529,6 +538,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-05/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -566,6 +576,7 @@
    "t": "Werther",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-07/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -575,6 +586,7 @@
    "t": "The Bartered Bride",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-08/",
+   "time": "19:30",
    "seen": "2026-12-22"
   },
   {
@@ -747,6 +759,7 @@
    "t": "The Bartered Bride",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-11/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -776,6 +789,7 @@
    "t": "Fidelio",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-12/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -825,6 +839,7 @@
    "t": "Werther",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-13/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -834,6 +849,7 @@
    "t": "The Bartered Bride",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-14/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -863,6 +879,7 @@
    "t": "Fidelio",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-15/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1018,6 +1035,7 @@
    "t": "Don Carlos",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-17/",
+   "time": "17:00",
    "seen": "2026-12-22"
   },
   {
@@ -1047,6 +1065,7 @@
    "t": "Fidelio",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-18/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1076,6 +1095,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-19/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1115,6 +1135,7 @@
    "t": "Don Carlos",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-20/",
+   "time": "17:00",
    "seen": "2026-12-22"
   },
   {
@@ -1144,6 +1165,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-21/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1193,6 +1215,7 @@
    "t": "Living Legacies",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-01-22/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1299,6 +1322,7 @@
    "t": "Don Carlos",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-24/",
+   "time": "17:00",
    "seen": "2026-12-22"
   },
   {
@@ -1348,6 +1372,7 @@
    "t": "Recital Jonas Kaufmann",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-01-26/",
+   "time": "20:00",
    "seen": "2026-12-22"
   },
   {
@@ -1366,6 +1391,7 @@
    "t": "Don Carlos",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-27/",
+   "time": "17:30",
    "seen": "2026-12-22"
   },
   {
@@ -1415,6 +1441,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-28/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1581,6 +1608,7 @@
    "t": "Living Legacies",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-01/",
+   "time": "18:30",
    "seen": "2026-12-22"
   },
   {
@@ -1639,6 +1667,7 @@
    "t": "Vienna Opera Ball",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/vienna-opera-ball/2027-02-03/",
+   "time": "20:00",
    "seen": "2026-12-22"
   },
   {
@@ -1786,6 +1815,7 @@
    "t": "Living Legacies",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-06/",
+   "time": "20:00",
    "seen": "2026-12-22"
   },
   {
@@ -1825,6 +1855,7 @@
    "t": "Living Legacies",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-07/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1854,6 +1885,7 @@
    "t": "Der Rosen­kavalier",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/der-rosenkavalier/2027-02-08/",
+   "time": "17:30",
    "seen": "2026-12-22"
   },
   {
@@ -1924,6 +1956,7 @@
    "t": "Turandot",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-10/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -1993,6 +2026,7 @@
    "t": "Living Legacies",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-11/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -2281,6 +2315,7 @@
    "t": "Turandot",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-17/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -2358,6 +2393,7 @@
    "t": "Der Rosen­kavalier",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/der-rosenkavalier/2027-02-19/",
+   "time": "18:00",
    "seen": "2026-12-22"
   },
   {
@@ -2454,6 +2490,7 @@
    "t": "Un ballo in maschera",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/un-ballo-in-maschera/2027-02-21/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -2483,6 +2520,7 @@
    "t": "Norma",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/norma/2027-02-22/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -2512,6 +2550,7 @@
    "t": "Turandot",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-23/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -2551,6 +2590,7 @@
    "t": "Un ballo in maschera",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/un-ballo-in-maschera/2027-02-24/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
@@ -2611,6 +2651,7 @@
    "t": "Norma",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/norma/2027-02-26/",
+   "time": "19:00",
    "seen": "2026-12-22"
   },
   {
