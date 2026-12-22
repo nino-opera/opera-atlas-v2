@@ -41,6 +41,14 @@ def collect(k):
  url='https://'+urls[k]
  s=get(url) if k not in ('car','onp') else None
  out=[]
+ def shop(page,base,host,path):
+  found=set()
+  for a in page.select('a[href]'):
+   target=urljoin(base,a['href'])
+   parsed=urlparse(target)
+   if parsed.scheme=='https' and parsed.netloc==host and parsed.path.startswith(path) and not re.search('sold out|not available',text(a),re.I):
+    found.add(target)
+  if len(found)==1:out[-1]['ticket']=found.pop()
  def add(title,dates,u,venue=k,composer=''):
   if not dates or not title:return
   start,end=dates
@@ -71,6 +79,20 @@ def collect(k):
    if not n.time or 'Opera & Ballet' not in text(n):continue
    day=date.fromisoformat(n.time['datetime'][:10])
    add(list(n.stripped_strings)[-1],(day,day),a['href'] if a else url)
+  season=f'/en/opera-e-balletto-{y}-{y+1}/'
+  for path in dict.fromkeys(a['href'] for a in s.select('a[href]') if a['href'].startswith(season)):
+   try:page=get(urljoin(url,path))
+   except requests.RequestException:continue
+   if not page.h1:continue
+   for node in page.select('var.atc_date_start'):
+    raw=text(node)
+    if not re.fullmatch(r'20\d\d-\d\d-\d\d \d\d:\d\d:\d\d',raw):continue
+    day=date.fromisoformat(raw[:10])
+    before=len(out)
+    add(text(page.h1),(day,day),path)
+    if len(out)>before:
+     out[-1]['time']=raw[11:16]
+     shop(page,url,'teatroregiotorino.vivaticket.it','/eng/event/')
  if k=='tbs':
   months='იან თებ მარ აპრ მაი ივნ ივლ აგვ სექ ოქტ ნოე დეკ'.split()
   for n in s.select('.season.active .tab-pane-block'):
@@ -97,6 +119,13 @@ def collect(k):
     ends=[period(text(x)) for x in n.select('.date span')]
     if not ends or not all(ends):continue
     add(text(n.select_one('.title')),(ends[0][0],ends[-1][1]),n['href'],composer=text(n.select_one('.position')) if n.select_one('.position') else '')
+  for row in out:
+   try:page=get(row['u'])
+   except requests.RequestException:continue
+   candidates={urljoin(row['u'],a['href']) for a in page.select('a[href]') if text(a).lower()=='buy your tickets'}
+   if len(candidates)==1:
+    ticket=candidates.pop()
+    if ticket.startswith('https://tickets.teatroreal.es/selection/event/date') and 'productId=' in ticket:row['ticket']=ticket
  if k=='rgb':
   for a in s.select('a.performanceLink'):
    m=re.search('back=day-(\\d{6})',a['href'])
@@ -120,7 +149,10 @@ def collect(k):
    years=set(re.findall(r'\b20\d\d\b',' '.join(text(el) for el in detail.select('main time,main .date,main .dates'))))
    if years:
     span=period(dates+' '+max(years))
-    if span and all(str(d.year) in years for d in span):add(v[0],span,a['href'],city)
+    if span and all(str(d.year) in years for d in span):
+     before=len(out)
+     add(v[0],span,a['href'],city)
+     if len(out)>before:shop(detail,a['href'],'opera.org.au','/buy-tickets/purchase/')
  if k=='roh':
   for title in s.select('h2'):
    p=title.parent
@@ -135,7 +167,11 @@ def collect(k):
    m=re.fullmatch(r'https://www.carnegiehall.org/Calendar/(20\d\d)/(\d\d)/(\d\d)/([A-Za-z0-9-]+)-\d{4}[AP]M/?',u)
    if m:
     day=date(*map(int,m.groups()[:3]))
-    if day<=today+timedelta(days=180):add(m[4].replace('-',' '),(day,day),u)
+    if today<=day<=today+timedelta(days=365):
+     add(m[4].replace('-',' '),(day,day),u)
+     clock=re.search(r'-(\d{2})(\d{2})([AP])M/?$',u)
+     if clock and out and out[-1]['u']==u:
+      out[-1]['time']=f"{int(clock[1])%12+(12 if clock[3]=='P' else 0):02d}:{clock[2]}" 
  if k=='orw':
   months='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
   for t in s.find_all(string=re.compile('→.*20[23]')):
@@ -154,8 +190,8 @@ def collect(k):
   r.raise_for_status()
   season=f'/en/season-{y%100}-{(y+1)%100}/'
   choices=[x for x in links if x.startswith(root+season+'opera/')]
-  if not choices and y==2026:
-   choices=[root+season+'opera/'+name for name in ('don-giovanni','idomeneo','lelisir-damore','turandot')]
+  if y==2026:
+   choices=list(dict.fromkeys(choices+[root+season+'opera/'+name for name in ('don-giovanni','idomeneo','lelisir-damore','turandot','il-trovatore','romeo-et-juliette','werther','katia-kabanova','la-clemenza-di-tito')]))
   for u in choices[:50]:
    try:page=get(u)
    except requests.RequestException:continue
@@ -164,10 +200,11 @@ def collect(k):
    dates=[' '.join(t.split()) for t in page.stripped_strings if len(t)<85 and re.search(r'from .*20[23]',t,re.I)]
    for t in dates[:1]:add(title,period(t),u)
  if k=='met':
-  titles=['La Bohème','Tosca','Samson Et Dalila','The Magic Flute','Maria Stuarda','Otello','Aida','Manon','Der Rosenkavalier','Parsifal']
+  titles=['Silent Night','Eric and Dominique Laffont Competition','Diamond Jubilee: 60 Years at Lincoln Center','Symphony No. 8','La Bohème','Tosca','Samson Et Dalila','The Magic Flute','Maria Stuarda','Otello','Aida','Manon','Der Rosenkavalier','Parsifal']
   previous=''
   for p in s.select('article p,.entry-content p'):
    line=text(p)
+   if 'Screening Date' in line:previous='';continue
    if not re.search('Performance Dates? *:',line,re.I):
     previous+=' '+line
     continue
@@ -175,6 +212,12 @@ def collect(k):
    previous=''
    if not title:continue
    match=re.search(r'([A-Za-z]+)\.? (\d+)(?:, (20\d\d))? *[-–] *(?:([A-Za-z]+)\.? )?(\d+), (20\d\d)',line)
+   if not match:
+    single=re.search(r'([A-Za-z]+)\.? (\d+), (20\d\d)$',line)
+    if single:
+     m,d,yr=single.groups()
+     day=parse_date(d,m,yr)
+     add(title,(day,day),url)
    if match:
     b,a,c,e,d,f=match.groups()
     add(title,(parse_date(a,b,c or f),parse_date(d,e or b,f)),url)
@@ -210,7 +253,7 @@ def main():
     x['seen']=today.isoformat()
     # A run may be rescheduled, but distinct single performances must be kept.
     current=[a for a in current if not (a['h']==x['h'] and norm(a['t'])==norm(x['t']) and
-       (a['s']==x['s'] or (a['u']==x['u'] and a['s']!=a['e'] and x['s']!=x['e'])))]
+       ((a['s']==x['s'] and (not a.get('time') or not x.get('time') or a['time']==x['time'])) or (a['u']==x['u'] and a['s']!=a['e'] and x['s']!=x['e'])))]
     current.append(x)
  for key in checked.keys()-refreshed:
   print('::warning::No fresh listings for '+key+'; retained previous dates')
