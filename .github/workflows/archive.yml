@@ -1,0 +1,21 @@
+name: Mirror selected catalogue photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/cache_archive.py']
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install requests pillow
+      - run: python -u scripts/cache_archive.py
+      - run: |
+          git config user.name opera-atlas-bot
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add archive
+          git diff --cached --quiet || (git commit -m "Store verified archive photographs and original source mapping" && git pull --rebase origin main && git push)
