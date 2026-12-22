@@ -35,7 +35,8 @@ def photo(src):
  return 'https://raw.githubusercontent.com/nino-opera/opera-atlas/main/'+src if src.startswith('images/') else src
 def events(key=None):
  return listing(e(x['s']+(' – '+x['e'] if x.get('e') and x['e']!=x['s'] else '')+' · '+x['t']+' · ')+a('house/'+x['h'],houses[x['h']]['n']) for x in sorted(data['events'],key=lambda x:x['s']) if not key or x['h']==key)
-template=read('index.html')
+template=read('index.html').replace('v=35','v=36')
+tours=json.loads(re.search(r'^const tours=(.*);$',read('app.js'),re.M)[1])
 template=re.sub(r'<!--search-links-->.*?<!--/search-links-->','',template,flags=re.S)
 template=re.sub(r'(<meta name="viewport"[^>]+>).*?(?=<link rel="stylesheet")',r'\1@META@',template,flags=re.S)
 
@@ -65,6 +66,9 @@ for k,h in houses.items():
  labels[key]=('თბილისის ოპერისა და ბალეტის თეატრი | ' if k=='tbs' else data['cities'][h['c']]['ka']+' · ')+h['n']
  descriptions[key]=history[k]['ka']
  bodies[key]=events(k)+a('houses',labels['houses'])
+ if k in tours:
+  label='360° · თეატრის სახურავი' if k=='tre' else '360° ვირტუალური ტური'
+  bodies[key]='<p><a href="https://artsandculture.google.com/streetview/'+e(tours[k])+'">'+label+'</a></p>'+bodies[key]
 # Native links and photos remain usable if the interactive app cannot start.
 def picture(src, label, credit=''):
  return '<figure><a href="'+e(src)+'"><img loading="lazy" src="'+e(src)+'" alt="'+e(label)+'"></a><figcaption>'+e(label)+' '+credit+'</figcaption></figure>'
@@ -106,6 +110,9 @@ for key,title in labels.items():
  meta='<title>'+e(title)+' | Opera Atlas</title><meta name="description" content="'+e(desc[:210])+'"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+canonical+'">'
  props={'og:title':title+' | Opera Atlas','og:type':'website','og:url':canonical,'og:description':desc[:210],'og:site_name':'Opera Atlas'}
  schema={'@context':'https://schema.org','@type':'WebPage','url':canonical,'name':title,'inLanguage':'ka'}
+ if key.startswith('house/'):
+  h=houses[key.split('/')[1]]
+  schema['mainEntity']={'@type':'PerformingArtsTheater','name':h['n'],'url':canonical,'address':{'@type':'PostalAddress','addressLocality':data['cities'][h['c']]['ka']}}
  if key in people:
   schema['mainEntity']=people[key]
   props['og:image']=people[key]['image']
