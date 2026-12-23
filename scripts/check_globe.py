@@ -20,6 +20,10 @@ def check(browser, width, height, fallback=False):
         print(browser.browser_type.name,width,'gallery mode',grid.count())
         assert fallback or browser.browser_type.name=='webkit'
         assert grid.count()==30
+        if fallback:
+            assert p.evaluate(r"""performance.getEntriesByType('resource').every(e=>
+                !/\/(three[.]js|gsap[.]min[.]js|textures\/)/.test(e.name))""")
+            print('Photo mode skips all 3D downloads')
         grid.first.click()
     else:
         print(browser.browser_type.name,width,'3D mode')
@@ -40,6 +44,7 @@ def check(browser, width, height, fallback=False):
         if width==1440:
             p.locator("#night").click()
             assert p.locator("#night").get_attribute("aria-pressed")=="true"
+            p.wait_for_function("!!app.cityLightsMesh && !!app.cloudsMesh")
             p.locator("#night").click()
         p.locator('#world-bill').click()
         p.locator('#season .place').first.wait_for()
@@ -169,6 +174,23 @@ def check(browser, width, height, fallback=False):
         assert not errors,errors
     p.close()
     print('Gallery OK',width)
+def check_public_maps():
+    import xml.etree.ElementTree as ET
+    from urllib.parse import urljoin
+    from urllib.request import urlopen
+    expected=Path('sitemap.txt').read_text().splitlines()
+    for name in ('sitemap.xml','sitemap.txt'):
+        url=urljoin(base,'../'+name)
+        with urlopen(url,timeout=20) as response:
+            raw=response.read()
+            print(name,response.status,response.headers.get('Content-Type'),response.geturl())
+        if name.endswith('.xml'):
+            found=[e.text for e in ET.fromstring(raw).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+        else:
+            found=raw.decode('utf-8-sig').splitlines()
+        assert len(found)==len(expected) and set(found)==set(expected),name
+        print(name,len(set(found)),'unique published URLs match repository')
+
 with sync_playwright() as pw:
     with pw.chromium.launch(args=['--enable-unsafe-swiftshader','--use-angle=swiftshader']) as b:
         if not os.environ.get("ATLAS_URL"):
@@ -186,3 +208,6 @@ with sync_playwright() as pw:
     with pw.webkit.launch() as b:
         check(b,390,844)
         check(b,320,568,True)
+
+if os.environ.get('ATLAS_URL') and Path('sitemap.txt').is_file():
+    check_public_maps()

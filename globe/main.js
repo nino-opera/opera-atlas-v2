@@ -1165,7 +1165,6 @@ class OperaAtlas {
     this.renderer = null;
 
     // Objects
-    this.earthGroup = new THREE.Group();
     this.markers = [];
 
     this.leaderLines = [];
@@ -1229,10 +1228,8 @@ class OperaAtlas {
     this.isDragging = false;
     this.previousMouse = { x: 0, y: 0 };
 
-    this.mouse = new THREE.Vector2();
 
     // Performance
-    this.clock = new THREE.Clock();
 
     // Textures
     this.textures = {};
@@ -1240,7 +1237,6 @@ class OperaAtlas {
     const params=new URLSearchParams(location.search);
     if(['ka','en','it'].includes(params.get('lang')))this.currentLang=params.get('lang');
     if (params.get('lite')==='1') {this.catalogue();return;}
-    this.rose=displayColor(0xff759c);this.goldTint=displayColor(CONFIG.gold);
     this.init().catch(error => {
       console.error(error);
       this.loadingScreen.classList.add('hidden');
@@ -1478,6 +1474,11 @@ class OperaAtlas {
   async init() {
     const timer=setTimeout(()=>this.recovery('slow'),12000);
     try {
+      if(!await atlasGraphics || !window.THREE || !window.gsap)throw new Error('3D libraries unavailable');
+      this.earthGroup = new THREE.Group();
+      this.mouse = new THREE.Vector2();
+      this.clock = new THREE.Clock();
+      this.rose=displayColor(0xff759c);this.goldTint=displayColor(CONFIG.gold);
       await this.loadTextures();
     } finally {
       clearTimeout(timer);
@@ -1501,12 +1502,6 @@ class OperaAtlas {
     if (this.effects.lighting) {
       this.createEarthShading();
     }
-    if (this.effects.cityLights && this.textures.earthNight) {
-      this.createCityLights();
-    }
-    if (this.effects.clouds && this.textures.earthClouds) {
-      this.createClouds();
-    }
     if (this.effects.atmosphere) {
       this.createAtmosphere();
     }
@@ -1524,17 +1519,34 @@ class OperaAtlas {
 
     // Start loading animation
     this.simulateLoading();
+    // Optional layers should never hold up the first frame or the controls.
+    if(this.effects.clouds)this.loadLayer('earth_clouds_1024.png','earthClouds',()=>this.createClouds());
+    if(this.effects.cityLights && !navigator.connection?.saveData){
+      this.ensureLights();
+    }
   }
 
   // ============================================
   // TEXTURE LOADING - Local NASA Blue Marble textures
   // ============================================
 
+  ensureLights(){
+    if(this.cityLightsMesh || this.loadingLights)return;
+    this.loadingLights=this.loadLayer('earth_lights_2048.png','earthNight',()=>this.createCityLights())
+      .finally(()=>{this.loadingLights=null});
+  }
+
+  async loadLayer(file,key,create){
+    try{
+      if(await this.loadTexture(file,key))create();
+    }catch(error){console.warn('Optional layer unavailable',file,error)}
+  }
+
   async loadTextures() {
     const loader = new THREE.TextureLoader();
     const base = './' + 'textures/';
 
-    const loadTexture = (file, name, srgb = true) => {
+    this.loadTexture = (file, name, srgb = true) => {
       return new Promise((resolve) => {
         loader.load(
           base + file,
@@ -1556,12 +1568,7 @@ class OperaAtlas {
       });
     };
 
-    await Promise.all([
-      loadTexture('earth_day_4096.jpg', 'earthDay', true),
-      loadTexture('earth_lights_2048.png', 'earthNight', true),
-      loadTexture('earth_clouds_1024.png', 'earthClouds', true),
-    ]);
-
+    await this.loadTexture('earth_day_4096.jpg','earthDay');
     if (!this.textures.earthDay) {
       throw new Error('Earth day texture could not be loaded');
     }
@@ -2974,6 +2981,7 @@ class OperaAtlas {
     night.textContent=this.words().night;
     night.onclick=()=>{
       this.night=!this.night;
+      if(this.night && this.effects.cityLights)this.ensureLights();
       night.setAttribute('aria-pressed',this.night);
       gsap.to(this.sunLight.position,{x:this.night?370:300,y:this.night?95:150,z:this.night?-405:400,duration:this.reducedMotion?0:1.5,overwrite:true});
     };
