@@ -349,7 +349,7 @@ const CONFIG = {
   // Camera
   initialDistance: 380,
   minDistance: 150,
-  maxDistance: 700,
+  maxDistance: 1500,
   // Animation
   rotationSpeed: 0.0001,
   cloudRotationSpeed: 0.00015,
@@ -1179,7 +1179,8 @@ class OperaAtlas {
     this.selectedMarker = null;
     this.hoveredMarker = null;
     this.isAnimating = false;
-    this.autoRotate = true;
+    this.reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.autoRotate = !this.reducedMotion;
     // Rotation that brings Europe / Georgia (lat 41.7, lng 44.8) to face the camera.
     this.targetRotation = { x: 0.55, y: 3.9304 };
     this.currentRotation = { x: 0.55, y: 3.9304 };
@@ -1610,7 +1611,10 @@ class OperaAtlas {
           float limb = mix(0.68, 1.0, pow(NdotV, 0.5));
           float light = mix(0.145, 1.0, day) * limb;
 
-          gl_FragColor = vec4(vec3(light), 1.0);
+          // Cooler shadows and a thin blue edge beneath the atmosphere.
+          float haze = 0.44 * pow(1.0 - clamp(NdotV,0.0,1.0), 2.2);
+          vec3 tint = mix(vec3(0.59,0.74,1.0), vec3(1.0), day);
+          gl_FragColor = vec4(light * tint * mix(vec3(1.),vec3(0.48,0.78,1.32),haze), 1.0);
         }
       `,
       transparent: true,
@@ -2255,6 +2259,7 @@ class OperaAtlas {
     const next = typeof force === 'boolean' ? force : !this.sidebarOpen;
     if (next === this.sidebarOpen) return;
     this.sidebarOpen = next;
+    if (!this.selectedMarker && this.isWideLayout()) this.refreshPanelLayout();
     this.sidebar.classList.toggle('collapsed', !this.sidebarOpen);
     this.sidebarToggle.classList.toggle('collapsed', !this.sidebarOpen);
     this.sidebarToggle.setAttribute('aria-expanded', String(this.sidebarOpen));
@@ -2317,9 +2322,34 @@ class OperaAtlas {
     this.updateViewOffset(1);
   }
 
+  overviewDistance() {
+    return this.getFitZoom(this.computeLayout({panelOpen:false, sidebarOpen:this.sidebarOpen}));
+  }
+
+  stopFlight() {
+    gsap.killTweensOf(this.targetRotation);
+    gsap.killTweensOf(this,'targetZoom');
+    this.isAnimating = false;
+  }
+
+  resetView() {
+    clearTimeout(this.panelTimer);
+    if (this.selectedMarker) this.closeInfoPanel();
+    this.stopFlight();
+    this.autoRotate = !this.reducedMotion;
+    this.targetZoom = this.overviewDistance();
+    const tau = 2*Math.PI;
+    const y = 3.9304 + tau*Math.round((this.currentRotation.y-3.9304)/tau);
+    this.isAnimating = true;
+    gsap.to(this.targetRotation, {x:0.55, y, duration:this.reducedMotion ? 0 : 1.1,
+      ease:'power2.inOut', onComplete:()=>{this.isAnimating=false}});
+  }
+
   refreshPanelLayout() {
+    gsap.killTweensOf(this,'targetZoom');
     const panelOpen = !!(this.infoPanel && !this.infoPanel.hidden && this.infoPanel.classList.contains('visible'));
     if (!panelOpen) {
+      this.targetZoom = this.overviewDistance();
       this.uiOverlay.classList.remove('sidebar-overlay');
       return;
     }
@@ -2330,6 +2360,7 @@ class OperaAtlas {
 
   onMouseDown(event) {
     if (event.target.closest('.sidebar, .marker-label, .info-panel, .header, .legend, .footer-info, .language-selector')) return;
+    this.stopFlight();
     this.isDragging = true;
     this.previousMouse.x = event.clientX;
     this.previousMouse.y = event.clientY;
@@ -2360,6 +2391,7 @@ class OperaAtlas {
   }
 
   onTouchStart(event) {
+    this.stopFlight();
     if (event.touches.length === 2) {
       this.isDragging=false;
       const [a,b]=event.touches;
@@ -2550,7 +2582,10 @@ class OperaAtlas {
     // Highlight sidebar item
     this.highlightSidebarItem(marker.opera.id);
 
-    setTimeout(() => this.showInfoPanel(marker), 400);
+    clearTimeout(this.panelTimer);
+    this.panelTimer = setTimeout(() => {
+      if (this.selectedMarker === marker) this.showInfoPanel(marker);
+    }, this.reducedMotion ? 0 : 220);
   }
 
   highlightSidebarItem(id) {
@@ -2603,22 +2638,14 @@ class OperaAtlas {
     while (targetY - this.targetRotation.y > Math.PI) targetY -= Math.PI * 2;
     while (targetY - this.targetRotation.y < -Math.PI) targetY += Math.PI * 2;
 
+    const arc = Math.hypot(targetX-this.targetRotation.x, targetY-this.targetRotation.y);
+    const duration = this.reducedMotion ? 0 : clamp(0.48 + arc*0.44, 0.55, 1.65);
     gsap.to(this.targetRotation, {
-      x: targetX,
-      y: targetY,
-      duration: 1.8,
-      ease: 'power3.inOut',
+      x:targetX, y:targetY, duration, ease:'power2.inOut',
+      onComplete:()=>{this.isAnimating=false}
     });
-
-    // The render loop smoothly lerps currentZoom toward targetZoom, and camera.position
-    // always follows the zoom, so no separate camera.position tween is needed.
-    gsap.killTweensOf(this,'targetZoom');
-    const from=this.currentZoom;
-    gsap.fromTo(this,{targetZoom:from},{targetZoom:Math.min(700,from*1.12),duration:.58,ease:'sine.out',
-      onComplete:()=>{if(marker.isSelected)gsap.to(this,{targetZoom:distance,duration:1.25,ease:'power2.inOut'})}
-    });
-
-    setTimeout(() => { this.isAnimating = false; }, 1800);
+    // The camera interpolates to the new framing as the panel slides in.
+    this.targetZoom = distance;
   }
 
   showInfoPanel(marker) {
@@ -2682,7 +2709,9 @@ class OperaAtlas {
   }
 
   closeInfoPanel() {
-    if (!this.infoPanel.classList.contains('visible')) return;
+    if (!this.selectedMarker && !this.infoPanel.classList.contains('visible')) return;
+    clearTimeout(this.panelTimer);
+    this.stopFlight();
 
     const url=new URL(location.href);
     url.searchParams.delete('venue');history.replaceState(null,'',url);
@@ -2697,7 +2726,7 @@ class OperaAtlas {
 
     gsap.killTweensOf(this,'targetZoom');
     // Back to the overview distance
-    this.targetZoom = clamp(CONFIG.initialDistance, CONFIG.minDistance, CONFIG.maxDistance);
+    this.targetZoom = this.overviewDistance();
 
     this.hideTimer=setTimeout(() => {
       this.infoPanel.hidden = true;
@@ -2770,6 +2799,10 @@ class OperaAtlas {
 
     document.documentElement.lang=this.currentLang;
     document.querySelectorAll('[data-label]').forEach(el=>el.setAttribute('aria-label',t[el.dataset.label]));
+    const reset=document.querySelector('#reset-view');
+    reset.title={ka:'საწყის ხედზე დაბრუნება',en:'Reset globe view',it:'Ripristina la vista'}[this.currentLang];
+    reset.setAttribute('aria-label',reset.title);
+    reset.onclick=()=>this.resetView();
     const bill=document.querySelector('#world-bill');
     bill.textContent=this.billWords()[0];
     bill.onclick=()=>this.openSeason(null);
@@ -2778,7 +2811,7 @@ class OperaAtlas {
     night.onclick=()=>{
       this.night=!this.night;
       night.setAttribute('aria-pressed',this.night);
-      gsap.to(this.sunLight.position,{x:this.night?370:300,y:this.night?95:150,z:this.night?-405:400,duration:1.5,overwrite:true});
+      gsap.to(this.sunLight.position,{x:this.night?370:300,y:this.night?95:150,z:this.night?-405:400,duration:this.reducedMotion?0:1.5,overwrite:true});
     };
     const openLabel = t['sidebar.open'] || 'Open menu';
     if (this.sidebarToggle) this.sidebarToggle.setAttribute('aria-label', openLabel);
@@ -2802,7 +2835,7 @@ class OperaAtlas {
   finishLoading() {
     gsap.to(this.loadingScreen, {
       opacity: 0,
-      duration: 1,
+      duration: this.reducedMotion ? 0 : 0.65,
       ease: 'power3.inOut',
       onComplete: () => {
         this.loadingScreen.classList.add('hidden');
@@ -2817,9 +2850,10 @@ class OperaAtlas {
     if(this.selectedMarker)return;
 
     // Camera starts further back and glides in to the initial distance
-    this.currentZoom = 780;
+    this.targetZoom = this.overviewDistance();
+    this.currentZoom = this.targetZoom * (this.reducedMotion ? 1 : 1.22);
     this.camera.position.set(0, 0, this.currentZoom);
-    this.targetZoom = CONFIG.initialDistance;
+    if(this.reducedMotion) return;
     this.currentRotation.x = 0.25;
     this.currentRotation.y = 3.9304 - 0.55;
 
@@ -2827,14 +2861,14 @@ class OperaAtlas {
     this.introTween = gsap.to(this.targetRotation, {
       x: 0.55,
       y: 3.9304,
-      duration: 3.6,
+      duration: 2.1,
       ease: 'power2.out',
     });
 
     this.markers.forEach((marker, i) => {
-      marker.group.scale.set(0, 0, 0);
-      gsap.to(marker.group.scale, {
-        x: 1, y: 1, z: 1,
+      marker.enter = 0;
+      gsap.to(marker, {
+        enter: 1,
         duration: 0.7,
         delay: .5 + i * 0.04,
         ease: 'back.out(1.5)',
@@ -2848,7 +2882,7 @@ class OperaAtlas {
     gsap.fromTo(this.sidebar, { x: -360, opacity: 0 }, {
       x: 0, opacity: 1,
       duration: 1,
-      delay: 1.2,
+      delay: 0.25,
       ease: 'power3.out',
       clearProps: 'transform,opacity',
     });
@@ -2864,28 +2898,28 @@ class OperaAtlas {
     if(document.hidden||this.viewer?.open||document.getElementById('season').open||document.getElementById('nearby').open)return;
 
     const delta = Math.min(this.clock.getDelta(), 0.1);
-    const elapsed = this.clock.getElapsedTime();
+    const elapsed = this.reducedMotion ? 0 : this.clock.getElapsedTime();
 
     // Hold the globe still while a theatre is selected so its marker stays in view
     if (this.autoRotate && !this.isDragging && !this.isAnimating && !this.selectedMarker) {
       this.targetRotation.y += CONFIG.rotationSpeed * delta * 60;
     }
 
-    this.currentRotation.x = lerp(this.currentRotation.x, this.targetRotation.x, 1-Math.exp(-5*delta));
-    this.currentRotation.y = lerp(this.currentRotation.y, this.targetRotation.y, 1-Math.exp(-5*delta));
-    this.currentZoom = lerp(this.currentZoom, this.targetZoom, 1-Math.exp(-5*delta));
+    this.currentRotation.x = lerp(this.currentRotation.x, this.targetRotation.x, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));
+    this.currentRotation.y = lerp(this.currentRotation.y, this.targetRotation.y, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));
+    this.currentZoom = lerp(this.currentZoom, this.targetZoom, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));
 
     this.earthGroup.rotation.x = this.currentRotation.x;
     this.earthGroup.rotation.y = this.currentRotation.y;
 
     // Clouds drift slowly and independently of the surface
     if (this.cloudsMesh) {
-      this.cloudsMesh.rotation.y += delta * .003;
+      if (!this.reducedMotion) this.cloudsMesh.rotation.y += delta * .003;
       this.cloudsMesh.material.opacity=lerp(this.cloudsMesh.material.opacity,this.night?.12:.34,.04);
     }
 
     // Keep the globe centered in the free area when the sidebar is open on desktop
-    this.updateViewOffset(0.12);
+    this.updateViewOffset(this.reducedMotion ? 1 : 1-Math.exp(-8*delta));
 
     // The camera always orbits on the +Z axis, looking at the globe centre
     this.camera.position.set(0, 0, this.currentZoom);
@@ -2966,11 +3000,12 @@ class OperaAtlas {
   getFitZoom(layout) {
     const { width, height, wide, bottomSheet, freeLeft, freeRight, freeTop, freeBottom } = layout;
     const freeW = Math.max(120, freeRight - freeLeft);
-    const usableH = Math.max(140, freeBottom - freeTop) - (wide ? 88 : 70);
+    const sheet = bottomSheet && freeBottom < height;
+    const usableH = Math.max(140, freeBottom - freeTop - (sheet ? 58 : 150));
 
     // Horizontal margin on both sides plus a little vertical breathing room
     let allowedR = Math.min(freeW / 2 - 26, usableH / 2 - 12);
-    if (!wide && bottomSheet) {
+    if (sheet) {
       // On phones the globe may slip behind the bottom sheet; the selected marker
       // is kept centred in the strip that stays visible above it.
       allowedR = Math.max(allowedR, Math.min(width * 0.36, usableH * 0.6));
@@ -2979,7 +3014,7 @@ class OperaAtlas {
 
     const halfFov = (this.camera.fov * Math.PI) / 360;
     const fit = (CONFIG.earthRadius * (height / 2)) / (Math.tan(halfFov) * allowedR);
-    const zoomCap = !wide && bottomSheet ? 560 : CONFIG.maxDistance;
+    const zoomCap = CONFIG.maxDistance;
     return Math.max(CONFIG.earthRadius * 2.5, Math.min(Math.hypot(fit,CONFIG.earthRadius), zoomCap));
   }
 
@@ -2997,7 +3032,7 @@ class OperaAtlas {
 
     if (panelOpen && !layout.wide && layout.bottomSheet) {
       const freeTop = Math.max(0, Math.min(height, layout.freeBottom));
-      targetY = clamp((height - freeTop) / 2, 0, height * 0.3);
+      targetY = clamp((height - freeTop - 54) / 2, 0, height * 0.3);
     } else if (layout.wide || panelOpen) {
       // Desktop push layout, or the side panel on portrait tablets: centre the globe
       // in the strip that stays clear of the panel (and the pushed sidebar).
@@ -3052,6 +3087,9 @@ class OperaAtlas {
       marker.ringMaterial.uniforms.uTime.value = time;
       marker.selectorMaterial.uniforms.uTime.value = time;
 
+      // Compensate for perspective on small screens without enlarging nearby pins.
+      const size = clamp((this.currentZoom-CONFIG.earthRadius)*2.5/innerHeight, 1, 2.45);
+      marker.group.scale.setScalar(size*(marker.enter ?? 1));
       marker.group.lookAt(this.camera.position);
       marker.sprite.material.rotation = -this.camera.rotation.z;
     });

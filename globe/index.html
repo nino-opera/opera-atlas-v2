@@ -1220,6 +1220,38 @@
 .marker-label.grouped{border-color:#e8bc67!important;background:#251909ed!important}
 .marker-label:focus-visible{outline:2px solid white}
 #season .selected-note,#shows .selected-note{color:#d3c2a6;font-size:14px;padding:8px 0}
+
+/* Globe controls */
+#ui-overlay .legend{
+  flex-flow:row nowrap;align-items:center;gap:5px;bottom:max(14px,env(safe-area-inset-bottom));
+  padding:5px;border-radius:16px;background:rgba(12,13,18,.93);
+  border:1px solid #e8c17b40;box-shadow:0 6px 22px #0006
+}
+.legend .legend-item{display:none}
+#ui-overlay .legend button{
+  display:flex;align-items:center;justify-content:center;align-self:stretch;
+  padding:9px 14px;min-height:44px;pointer-events:auto;cursor:pointer;
+  border-radius:11px;transition:background .25s,color .25s,transform .18s
+}
+#ui-overlay .legend button:active{transform:scale(.96)}
+#ui-overlay .legend button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#reset-view{min-width:44px;background:#1c1c21;color:#f6d99f;border:1px solid #ead09a36}
+#ui-overlay .legend button[aria-pressed=true]{background:#473921;color:#ffe5ad;border-color:#c69c51}
+@media(hover:hover){#ui-overlay .legend button:hover{filter:brightness(1.22)}}
+@media(max-width:1129px){.footer-info{display:none}}
+@media(max-width:700px){
+  #ui-overlay .legend{left:50%;transform:translateX(-50%);max-width:calc(100vw - 12px);width:max-content;gap:3px}
+  #ui-overlay .legend button{padding:6px clamp(4px,1.9vw,12px);font-size:clamp(12px,3.25vw,14px);line-height:1.3}
+  #ui-overlay .legend #reset-view{padding:0}
+}
+@media(max-width:359px){#ui-overlay .legend button{padding-inline:3px}}
+@media(min-width:701px) and (max-width:920px){
+  #ui-overlay:has(#info-panel.visible) .legend{visibility:hidden}
+}
+@media(max-width:800px) and (max-height:500px){
+  #ui-overlay .legend button{min-height:36px;padding-block:4px}
+  #ui-overlay .legend{bottom:6px}
+}
 </style>
 </head>
 <body>
@@ -1261,6 +1293,7 @@
     <div class="legend" aria-label="რუკის ლეგენდა">
       <button id="world-bill" aria-haspopup="dialog" aria-controls="season">აფიშა</button>
       <button id="night" aria-pressed="false">ღამის ხედი</button><button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
+      <button id="reset-view" aria-label="საწყის ხედზე დაბრუნება"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.4 10a9 9 0 1 1 .7 6"/><circle cx="12" cy="12" r="2"/></svg></button>
       <div class="legend-item">
         <div class="legend-marker" aria-hidden="true"></div>
         <span class="legend-text" data-i18n="legend.opera_houses">ოპერის თეატრები</span>
@@ -1355,6 +1388,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./world.js?v=6"></script><script defer src="./main.js?v=7"></script>
+  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./world.js?v=6"></script><script defer src="./main.js?v=8"></script>
 </body>
 </html>

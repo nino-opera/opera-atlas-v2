@@ -27,6 +27,15 @@ def check(browser, width, height, fallback=False):
         assert p.evaluate('app.arcs.length')==29
         assert p.evaluate("app.markers.filter(m=>m.opera.zone).length===16")
         assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('/photos/world/'))")
+        p.evaluate("app.targetZoom=200")
+        p.locator('#reset-view').click()
+        assert p.evaluate("Math.abs(app.targetZoom-app.overviewDistance())<0.1")
+        assert p.evaluate("""()=>{
+          const r=document.querySelector('.legend').getBoundingClientRect();
+          const radius=120*innerHeight/(2*Math.tan(Math.PI/8)*Math.sqrt(app.targetZoom**2-120**2));
+          return r.left>=0 && r.right<=innerWidth+1 && radius<innerWidth/2 && radius+innerHeight/2<r.top
+        }""")
+        print('Globe framing and reset OK',width)
         if width==1440:
             p.locator("#night").click()
             assert p.locator("#night").get_attribute("aria-pressed")=="true"
