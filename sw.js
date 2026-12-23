@@ -1,4 +1,4 @@
-const prefix='opera-atlas-v2-shell-', version=prefix+'41';
+const prefix='opera-atlas-v2-shell-', version=prefix+'42';
 const base=new URL(self.registration.scope);
 const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41',
  'programme.json','data.json','singers.json','halls/credits.json','manifest.webmanifest','identity/atlas-192.png','identity/atlas-512.png'];

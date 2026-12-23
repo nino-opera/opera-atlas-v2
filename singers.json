@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-23",
+  "updated": "2026-12-23",
   "singers": [
     {
       "id": "cecilia-bartoli",
@@ -44,6 +44,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cecilia_Bartoli_2008.jpg/250px-Cecilia_Bartoli_2008.jpg",
         "smw": 250,
         "smh": 258
+      },
+      "guide": {
+        "number": 10,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "როსინი",
+          "en": "Rossini",
+          "it": "Rossini"
+        },
+        "opera": "Il barbiere di Siviglia",
+        "role": {
+          "ka": "როზინა",
+          "en": "Rosina",
+          "it": "Rosina"
+        },
+        "aria": {
+          "ka": "Una voce poco fa",
+          "en": "Una voce poco fa",
+          "it": "Una voce poco fa"
+        },
+        "source": "https://www.treccani.it/enciclopedia/cecilia-bartoli_%28Enciclopedia-Italiana%29/",
+        "search": "Cecilia Bartoli Il barbiere di Siviglia Una voce poco fa"
       }
     },
     {
@@ -88,6 +116,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Maria_Callas_1957_Milano.jpg/250px-Maria_Callas_1957_Milano.jpg",
         "smw": 250,
         "smh": 252
+      },
+      "guide": {
+        "number": 23,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ბელინი",
+          "en": "Bellini",
+          "it": "Bellini"
+        },
+        "opera": "Norma",
+        "role": {
+          "ka": "ნორმა",
+          "en": "Norma",
+          "it": "Norma"
+        },
+        "aria": {
+          "ka": "Casta diva",
+          "en": "Casta diva",
+          "it": "Casta diva"
+        },
+        "source": "https://www.warnerclassics.com/release/maria-callas-live-casta-diva",
+        "search": "Maria Callas Norma Casta diva"
       }
     },
     {
@@ -130,6 +186,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Luciano_Pavarotti_2004.jpg/250px-Luciano_Pavarotti_2004.jpg",
         "smw": 250,
         "smh": 357
+      },
+      "guide": {
+        "number": 39,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "Turandot",
+        "role": {
+          "ka": "კალაფი",
+          "en": "Calaf",
+          "it": "Calaf"
+        },
+        "aria": {
+          "ka": "Nessun dorma",
+          "en": "Nessun dorma",
+          "it": "Nessun dorma"
+        },
+        "source": "https://www.classicfm.com/discover-music/periods-genres/opera/best-opera-singers-all-time/",
+        "search": "Luciano Pavarotti Turandot Nessun dorma"
       }
     },
     {
@@ -210,6 +294,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Enrico_Caruso_tenor.jpg/250px-Enrico_Caruso_tenor.jpg",
         "smw": 250,
         "smh": 323
+      },
+      "guide": {
+        "number": 35,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "ლეონკავალო",
+          "en": "Leoncavallo",
+          "it": "Leoncavallo"
+        },
+        "opera": "Pagliacci",
+        "role": {
+          "ka": "კანიო",
+          "en": "Canio",
+          "it": "Canio"
+        },
+        "aria": {
+          "ka": "Vesti la giubba",
+          "en": "Vesti la giubba",
+          "it": "Vesti la giubba"
+        },
+        "source": "https://www.metopera.org/user-information/nightly-met-opera-streams/articles/two-of-a-kind/",
+        "search": "Enrico Caruso Pagliacci Vesti la giubba"
       }
     },
     {
@@ -343,6 +455,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Dame_Joan_Sutherland_21_Allan_Warren.jpg/250px-Dame_Joan_Sutherland_21_Allan_Warren.jpg",
         "smw": 250,
         "smh": 330
+      },
+      "guide": {
+        "number": 28,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "დონიცეტი",
+          "en": "Donizetti",
+          "it": "Donizetti"
+        },
+        "opera": "Lucia di Lammermoor",
+        "role": {
+          "ka": "ლუჩია",
+          "en": "Lucia",
+          "it": "Lucia"
+        },
+        "aria": {
+          "ka": "შეშლილობის სცენა · Il dolce suono",
+          "en": "Mad scene · Il dolce suono",
+          "it": "Scena della follia · Il dolce suono"
+        },
+        "source": "https://www.metopera.org/discover/archives/notes-from-the-archives/from-the-archives-lucia-di-lammermoor-at-the-met/",
+        "search": "Joan Sutherland Lucia di Lammermoor Mad scene · Il dolce suono"
       }
     },
     {
@@ -387,6 +527,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Photo_Naples%2C_San_Carlo_Theatre%2C_1955-56_season%2C_Portrait_of_the_Italian_tenor_Franco_Corelli_on_the_occasion_of_the_performance_of_Giuseppe_Verdi%27s_Aida_1956_-_Touring_Club_Italiano_11_5273.jpg/250px-thumbnail.jpg",
         "smw": 250,
         "smh": 349
+      },
+      "guide": {
+        "number": 38,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "Turandot",
+        "role": {
+          "ka": "კალაფი",
+          "en": "Calaf",
+          "it": "Calaf"
+        },
+        "aria": {
+          "ka": "Non piangere, Liù",
+          "en": "Non piangere, Liù",
+          "it": "Non piangere, Liù"
+        },
+        "source": "https://archives.metopera.org/MetOperaSearch/record.jsp?dockey=0371922",
+        "search": "Franco Corelli Turandot Non piangere, Liù"
       }
     },
     {
@@ -477,6 +645,34 @@
         "sm": "images/stars/nicolai-ghiaurov-1960-250.jpg",
         "smw": 250,
         "smh": 362
+      },
+      "guide": {
+        "number": 45,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ბანი",
+          "en": "Bass",
+          "it": "Basso"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Don Carlo",
+        "role": {
+          "ka": "ფილიპე II",
+          "en": "Philip II",
+          "it": "Filippo II"
+        },
+        "aria": {
+          "ka": "Ella giammai m’amò",
+          "en": "Ella giammai m’amò",
+          "it": "Ella giammai m’amò"
+        },
+        "source": "https://archives.metopera.org/MetOperaSearch/record.jsp?dockey=0377092",
+        "search": "Nicolai Ghiaurov Don Carlo Ella giammai m’amò"
       }
     },
     {
@@ -567,6 +763,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Tito_Gobbi_Allan_Warren.jpg/250px-Tito_Gobbi_Allan_Warren.jpg",
         "smw": 250,
         "smh": 262
+      },
+      "guide": {
+        "number": 41,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ბარიტონი",
+          "en": "Baritone",
+          "it": "Baritono"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "Tosca",
+        "role": {
+          "ka": "სკარპია",
+          "en": "Scarpia",
+          "it": "Scarpia"
+        },
+        "aria": {
+          "ka": "I მოქმედების ფინალი · Te Deum",
+          "en": "Act I finale · Te Deum",
+          "it": "Finale dell’atto I · Te Deum"
+        },
+        "source": "https://www.warnerclassics.com/release/maria-callas-tosca",
+        "search": "Tito Gobbi Tosca Act I finale · Te Deum"
       }
     },
     {
@@ -612,6 +836,34 @@
         "sm": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg/250px-Montserrat_Caball%C3%A9_i_Folch_cropped_%281982%29.jpg",
         "smw": 250,
         "smh": 313
+      },
+      "guide": {
+        "number": 26,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "დონიცეტი",
+          "en": "Donizetti",
+          "it": "Donizetti"
+        },
+        "opera": "Lucrezia Borgia",
+        "role": {
+          "ka": "ლუკრეცია ბორჯა",
+          "en": "Lucrezia Borgia",
+          "it": "Lucrezia Borgia"
+        },
+        "aria": {
+          "ka": "Com’è bello! Quale incanto",
+          "en": "Com’è bello! Quale incanto",
+          "it": "Com’è bello! Quale incanto"
+        },
+        "source": "https://annals.liceubarcelona.cat/miniatures/1/25268_cmp.pdf#page=7",
+        "search": "Montserrat Caballé Lucrezia Borgia Com’è bello! Quale incanto"
       }
     },
     {
@@ -863,6 +1115,2059 @@
           "it": "Ritratto del baritono George Gagnidze con una giacca di velluto scuro",
           "ka": "ბარიტონ გია გაგნიძის პორტრეტი მუქ ხავერდის პიჯაკში"
         }
+      }
+    },
+    {
+      "id": "anna-netrebko",
+      "name": {
+        "ka": "ანა ნეტრებკო",
+        "en": "Anna Netrebko",
+        "it": "Anna Netrebko"
+      },
+      "sort": "Netrebko",
+      "aliases": [
+        "Anna Netrebko",
+        "ანა ნეტრებკო",
+        "anna netrebko"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Macbeth — ლედი მაკბეტი.",
+        "en": "Verdi · Macbeth — Lady Macbeth.",
+        "it": "Verdi · Macbeth — Lady Macbeth."
+      },
+      "img": null,
+      "guide": {
+        "number": 1,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Macbeth",
+        "role": {
+          "ka": "ლედი მაკბეტი",
+          "en": "Lady Macbeth",
+          "it": "Lady Macbeth"
+        },
+        "aria": {
+          "ka": "La luce langue",
+          "en": "La luce langue",
+          "it": "La luce langue"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/657b5982-8dd8-52e6-8494-a715290275e8",
+        "search": "Anna Netrebko Macbeth La luce langue"
+      }
+    },
+    {
+      "id": "lise-davidsen",
+      "name": {
+        "ka": "ლიზე დავიდსენი",
+        "en": "Lise Davidsen",
+        "it": "Lise Davidsen"
+      },
+      "sort": "Davidsen",
+      "aliases": [
+        "Lise Davidsen",
+        "ლიზე დავიდსენი",
+        "lise davidsen"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · La forza del destino — ლეონორა.",
+        "en": "Verdi · La forza del destino — Leonora.",
+        "it": "Verdi · La forza del destino — Leonora."
+      },
+      "img": null,
+      "guide": {
+        "number": 2,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "La forza del destino",
+        "role": {
+          "ka": "ლეონორა",
+          "en": "Leonora",
+          "it": "Leonora"
+        },
+        "aria": {
+          "ka": "Pace, pace, mio Dio!",
+          "en": "Pace, pace, mio Dio!",
+          "it": "Pace, pace, mio Dio!"
+        },
+        "source": "https://www.metopera.org/season/in-cinemas/2023-24-season/la-forza-del-destino/transcript/",
+        "search": "Lise Davidsen La forza del destino Pace, pace, mio Dio!"
+      }
+    },
+    {
+      "id": "sondra-radvanovsky",
+      "name": {
+        "ka": "სონდრა რადვანოვსკი",
+        "en": "Sondra Radvanovsky",
+        "it": "Sondra Radvanovsky"
+      },
+      "sort": "Radvanovsky",
+      "aliases": [
+        "Sondra Radvanovsky",
+        "სონდრა რადვანოვსკი",
+        "sondra radvanovsky"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ბელინი · Norma — ნორმა.",
+        "en": "Bellini · Norma — Norma.",
+        "it": "Bellini · Norma — Norma."
+      },
+      "img": null,
+      "guide": {
+        "number": 3,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ბელინი",
+          "en": "Bellini",
+          "it": "Bellini"
+        },
+        "opera": "Norma",
+        "role": {
+          "ka": "ნორმა",
+          "en": "Norma",
+          "it": "Norma"
+        },
+        "aria": {
+          "ka": "Casta diva",
+          "en": "Casta diva",
+          "it": "Casta diva"
+        },
+        "source": "https://www.metopera.org/user-information/nightly-met-opera-streams/articles/modern-day-diva/",
+        "search": "Sondra Radvanovsky Norma Casta diva"
+      }
+    },
+    {
+      "id": "asmik-grigorian",
+      "name": {
+        "ka": "ასმიკ გრიგორიანი",
+        "en": "Asmik Grigorian",
+        "it": "Asmik Grigorian"
+      },
+      "sort": "Grigorian",
+      "aliases": [
+        "Asmik Grigorian",
+        "ასმიკ გრიგორიანი",
+        "asmik grigorian"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "რ. შტრაუსი · Salome — სალომე.",
+        "en": "R. Strauss · Salome — Salome.",
+        "it": "R. Strauss · Salome — Salomè."
+      },
+      "img": null,
+      "guide": {
+        "number": 4,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "რ. შტრაუსი",
+          "en": "R. Strauss",
+          "it": "R. Strauss"
+        },
+        "opera": "Salome",
+        "role": {
+          "ka": "სალომე",
+          "en": "Salome",
+          "it": "Salomè"
+        },
+        "aria": {
+          "ka": "სალომეს ფინალური მონოლოგი",
+          "en": "Salome’s final monologue",
+          "it": "Monologo finale di Salomè"
+        },
+        "source": "https://www.salzburgerfestspiele.at/en/a/asmik-grigorian",
+        "search": "Asmik Grigorian Salome Salome’s final monologue"
+      }
+    },
+    {
+      "id": "angela-gheorghiu",
+      "name": {
+        "ka": "ანჯელა გეორგიუ",
+        "en": "Angela Gheorghiu",
+        "it": "Angela Gheorghiu"
+      },
+      "sort": "Gheorghiu",
+      "aliases": [
+        "Angela Gheorghiu",
+        "ანჯელა გეორგიუ",
+        "angela gheorghiu"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · La traviata — ვიოლეტა.",
+        "en": "Verdi · La traviata — Violetta.",
+        "it": "Verdi · La traviata — Violetta."
+      },
+      "img": null,
+      "guide": {
+        "number": 5,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "La traviata",
+        "role": {
+          "ka": "ვიოლეტა",
+          "en": "Violetta",
+          "it": "Violetta"
+        },
+        "aria": {
+          "ka": "Addio del passato",
+          "en": "Addio del passato",
+          "it": "Addio del passato"
+        },
+        "source": "https://angelagheorghiu.com/timelines/",
+        "search": "Angela Gheorghiu La traviata Addio del passato"
+      }
+    },
+    {
+      "id": "ailyn-perez",
+      "name": {
+        "ka": "აილინ პერესი",
+        "en": "Ailyn Pérez",
+        "it": "Ailyn Pérez"
+      },
+      "sort": "Pérez",
+      "aliases": [
+        "Ailyn Pérez",
+        "აილინ პერესი",
+        "ailyn perez"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "პუჩინი · Madama Butterfly — ჩიო-ჩიო-სანი.",
+        "en": "Puccini · Madama Butterfly — Cio-Cio-San.",
+        "it": "Puccini · Madama Butterfly — Cio-Cio-San."
+      },
+      "img": null,
+      "guide": {
+        "number": 6,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "Madama Butterfly",
+        "role": {
+          "ka": "ჩიო-ჩიო-სანი",
+          "en": "Cio-Cio-San",
+          "it": "Cio-Cio-San"
+        },
+        "aria": {
+          "ka": "Un bel dì, vedremo",
+          "en": "Un bel dì, vedremo",
+          "it": "Un bel dì, vedremo"
+        },
+        "source": "https://www.teatroreal.es/en/show/madama-butterfly-0",
+        "search": "Ailyn Pérez Madama Butterfly Un bel dì, vedremo"
+      }
+    },
+    {
+      "id": "lisette-oropesa",
+      "name": {
+        "ka": "ლიზეტ ოროპესა",
+        "en": "Lisette Oropesa",
+        "it": "Lisette Oropesa"
+      },
+      "sort": "Oropesa",
+      "aliases": [
+        "Lisette Oropesa",
+        "ლიზეტ ოროპესა",
+        "lisette oropesa"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "დონიცეტი · Lucia di Lammermoor — ლუჩია.",
+        "en": "Donizetti · Lucia di Lammermoor — Lucia.",
+        "it": "Donizetti · Lucia di Lammermoor — Lucia."
+      },
+      "img": null,
+      "guide": {
+        "number": 7,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "დონიცეტი",
+          "en": "Donizetti",
+          "it": "Donizetti"
+        },
+        "opera": "Lucia di Lammermoor",
+        "role": {
+          "ka": "ლუჩია",
+          "en": "Lucia",
+          "it": "Lucia"
+        },
+        "aria": {
+          "ka": "Regnava nel silenzio",
+          "en": "Regnava nel silenzio",
+          "it": "Regnava nel silenzio"
+        },
+        "source": "https://lisetteoropesa.com/roles/lucia",
+        "search": "Lisette Oropesa Lucia di Lammermoor Regnava nel silenzio"
+      }
+    },
+    {
+      "id": "diana-damrau",
+      "name": {
+        "ka": "დიანა დამრაუ",
+        "en": "Diana Damrau",
+        "it": "Diana Damrau"
+      },
+      "sort": "Damrau",
+      "aliases": [
+        "Diana Damrau",
+        "დიანა დამრაუ",
+        "diana damrau"
+      ],
+      "voice": "soprano",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "მოცარტი · Die Zauberflöte — ღამის დედოფალი.",
+        "en": "Mozart · Die Zauberflöte — Queen of the Night.",
+        "it": "Mozart · Die Zauberflöte — Regina della Notte."
+      },
+      "img": null,
+      "guide": {
+        "number": 8,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "მოცარტი",
+          "en": "Mozart",
+          "it": "Mozart"
+        },
+        "opera": "Die Zauberflöte",
+        "role": {
+          "ka": "ღამის დედოფალი",
+          "en": "Queen of the Night",
+          "it": "Regina della Notte"
+        },
+        "aria": {
+          "ka": "Der Hölle Rache",
+          "en": "Der Hölle Rache",
+          "it": "Der Hölle Rache"
+        },
+        "source": "https://www.metopera.org/discover/artists/soprano/diana-damrau/",
+        "search": "Diana Damrau Die Zauberflöte Der Hölle Rache"
+      }
+    },
+    {
+      "id": "elina-garanca",
+      "name": {
+        "ka": "ელინა გარანჩა",
+        "en": "Elīna Garanča",
+        "it": "Elīna Garanča"
+      },
+      "sort": "Garanča",
+      "aliases": [
+        "Elīna Garanča",
+        "ელინა გარანჩა",
+        "elina garanca"
+      ],
+      "voice": "mezzo",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ბიზე · Carmen — კარმენი.",
+        "en": "Bizet · Carmen — Carmen.",
+        "it": "Bizet · Carmen — Carmen."
+      },
+      "img": null,
+      "guide": {
+        "number": 9,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "ბიზე",
+          "en": "Bizet",
+          "it": "Bizet"
+        },
+        "opera": "Carmen",
+        "role": {
+          "ka": "კარმენი",
+          "en": "Carmen",
+          "it": "Carmen"
+        },
+        "aria": {
+          "ka": "ჰაბანერა · L’amour est un oiseau rebelle",
+          "en": "Habanera · L’amour est un oiseau rebelle",
+          "it": "Habanera · L’amour est un oiseau rebelle"
+        },
+        "source": "https://www.metopera.org/discover/artists/mezzo-soprano/Elina-Garanca/",
+        "search": "Elīna Garanča Carmen Habanera · L’amour est un oiseau rebelle"
+      }
+    },
+    {
+      "id": "joyce-didonato",
+      "name": {
+        "ka": "ჯოის დიდონატო",
+        "en": "Joyce DiDonato",
+        "it": "Joyce DiDonato"
+      },
+      "sort": "DiDonato",
+      "aliases": [
+        "Joyce DiDonato",
+        "ჯოის დიდონატო",
+        "joyce didonato"
+      ],
+      "voice": "mezzo",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "როსინი · La Cenerentola — ანჯელინა.",
+        "en": "Rossini · La Cenerentola — Angelina.",
+        "it": "Rossini · La Cenerentola — Angelina."
+      },
+      "img": null,
+      "guide": {
+        "number": 11,
+        "gender": "female",
+        "era": "contemporary",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "როსინი",
+          "en": "Rossini",
+          "it": "Rossini"
+        },
+        "opera": "La Cenerentola",
+        "role": {
+          "ka": "ანჯელინა",
+          "en": "Angelina",
+          "it": "Angelina"
+        },
+        "aria": {
+          "ka": "Non più mesta",
+          "en": "Non più mesta",
+          "it": "Non più mesta"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/79e5efdc-81b3-5690-86ff-80c3505c3528",
+        "search": "Joyce DiDonato La Cenerentola Non più mesta"
+      }
+    },
+    {
+      "id": "jonas-kaufmann",
+      "name": {
+        "ka": "იონას კაუფმანი",
+        "en": "Jonas Kaufmann",
+        "it": "Jonas Kaufmann"
+      },
+      "sort": "Kaufmann",
+      "aliases": [
+        "Jonas Kaufmann",
+        "იონას კაუფმანი",
+        "jonas kaufmann"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "მასნე · Werther — ვერთერი.",
+        "en": "Massenet · Werther — Werther.",
+        "it": "Massenet · Werther — Werther."
+      },
+      "img": null,
+      "guide": {
+        "number": 12,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "მასნე",
+          "en": "Massenet",
+          "it": "Massenet"
+        },
+        "opera": "Werther",
+        "role": {
+          "ka": "ვერთერი",
+          "en": "Werther",
+          "it": "Werther"
+        },
+        "aria": {
+          "ka": "Pourquoi me réveiller",
+          "en": "Pourquoi me réveiller",
+          "it": "Pourquoi me réveiller"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/b1a0ab8a-4354-569b-bce8-eb5365c614f9",
+        "search": "Jonas Kaufmann Werther Pourquoi me réveiller"
+      }
+    },
+    {
+      "id": "jonathan-tetelman",
+      "name": {
+        "ka": "ჯონათან ტეტელმანი",
+        "en": "Jonathan Tetelman",
+        "it": "Jonathan Tetelman"
+      },
+      "sort": "Tetelman",
+      "aliases": [
+        "Jonathan Tetelman",
+        "ჯონათან ტეტელმანი",
+        "jonathan tetelman"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "პუჩინი · Madama Butterfly — პინკერტონი.",
+        "en": "Puccini · Madama Butterfly — Pinkerton.",
+        "it": "Puccini · Madama Butterfly — Pinkerton."
+      },
+      "img": null,
+      "guide": {
+        "number": 13,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "Madama Butterfly",
+        "role": {
+          "ka": "პინკერტონი",
+          "en": "Pinkerton",
+          "it": "Pinkerton"
+        },
+        "aria": {
+          "ka": "Addio, fiorito asil",
+          "en": "Addio, fiorito asil",
+          "it": "Addio, fiorito asil"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/eea37d22-a6d1-520f-8e08-ddbc683313b8",
+        "search": "Jonathan Tetelman Madama Butterfly Addio, fiorito asil"
+      }
+    },
+    {
+      "id": "piotr-beczala",
+      "name": {
+        "ka": "პიოტრ ბეჩალა",
+        "en": "Piotr Beczała",
+        "it": "Piotr Beczała"
+      },
+      "sort": "Beczała",
+      "aliases": [
+        "Piotr Beczała",
+        "პიოტრ ბეჩალა",
+        "piotr becza a",
+        "Piotr Beczala"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "დვორჟაკი · Rusalka — პრინცი.",
+        "en": "Dvořák · Rusalka — Prince.",
+        "it": "Dvořák · Rusalka — Principe."
+      },
+      "img": null,
+      "guide": {
+        "number": 14,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "დვორჟაკი",
+          "en": "Dvořák",
+          "it": "Dvořák"
+        },
+        "opera": "Rusalka",
+        "role": {
+          "ka": "პრინცი",
+          "en": "Prince",
+          "it": "Principe"
+        },
+        "aria": {
+          "ka": "რუსალკასა და პრინცის ფინალური დუეტი",
+          "en": "Final duet of Rusalka and the Prince",
+          "it": "Duetto finale di Rusalka e del Principe"
+        },
+        "source": "https://www.metopera.org/globalassets/user-information/nightly-opera-streams/week-44/playbills/feb-8-rusalka.pdf#page=15",
+        "search": "Piotr Beczała Rusalka Final duet of Rusalka and the Prince"
+      }
+    },
+    {
+      "id": "juan-diego-florez",
+      "name": {
+        "ka": "ხუან დიეგო ფლორესი",
+        "en": "Juan Diego Flórez",
+        "it": "Juan Diego Flórez"
+      },
+      "sort": "Flórez",
+      "aliases": [
+        "Juan Diego Flórez",
+        "ხუან დიეგო ფლორესი",
+        "juan diego florez"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "დონიცეტი · La fille du régiment — ტონიო.",
+        "en": "Donizetti · La fille du régiment — Tonio.",
+        "it": "Donizetti · La fille du régiment — Tonio."
+      },
+      "img": null,
+      "guide": {
+        "number": 15,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "დონიცეტი",
+          "en": "Donizetti",
+          "it": "Donizetti"
+        },
+        "opera": "La fille du régiment",
+        "role": {
+          "ka": "ტონიო",
+          "en": "Tonio",
+          "it": "Tonio"
+        },
+        "aria": {
+          "ka": "Ah! mes amis … Pour mon âme",
+          "en": "Ah! mes amis … Pour mon âme",
+          "it": "Ah! mes amis … Pour mon âme"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/16314f8d-63ef-5eb6-911e-5aa7729944ac",
+        "search": "Juan Diego Flórez La fille du régiment Ah! mes amis … Pour mon âme"
+      }
+    },
+    {
+      "id": "roberto-alagna",
+      "name": {
+        "ka": "რობერტო ალანია",
+        "en": "Roberto Alagna",
+        "it": "Roberto Alagna"
+      },
+      "sort": "Alagna",
+      "aliases": [
+        "Roberto Alagna",
+        "რობერტო ალანია",
+        "roberto alagna"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ბიზე · Carmen — დონ ჟოზე.",
+        "en": "Bizet · Carmen — Don José.",
+        "it": "Bizet · Carmen — Don José."
+      },
+      "img": null,
+      "guide": {
+        "number": 16,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "ბიზე",
+          "en": "Bizet",
+          "it": "Bizet"
+        },
+        "opera": "Carmen",
+        "role": {
+          "ka": "დონ ჟოზე",
+          "en": "Don José",
+          "it": "Don José"
+        },
+        "aria": {
+          "ka": "La fleur que tu m’avais jetée",
+          "en": "La fleur que tu m’avais jetée",
+          "it": "La fleur que tu m’avais jetée"
+        },
+        "source": "https://www.operadeparis.fr/en/artists/roberto-alagna",
+        "search": "Roberto Alagna Carmen La fleur que tu m’avais jetée"
+      }
+    },
+    {
+      "id": "javier-camarena",
+      "name": {
+        "ka": "ხავიერ კამარენა",
+        "en": "Javier Camarena",
+        "it": "Javier Camarena"
+      },
+      "sort": "Camarena",
+      "aliases": [
+        "Javier Camarena",
+        "ხავიერ კამარენა",
+        "javier camarena"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ბელინი · I puritani — არტურო.",
+        "en": "Bellini · I puritani — Arturo.",
+        "it": "Bellini · I puritani — Arturo."
+      },
+      "img": null,
+      "guide": {
+        "number": 17,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "ბელინი",
+          "en": "Bellini",
+          "it": "Bellini"
+        },
+        "opera": "I puritani",
+        "role": {
+          "ka": "არტურო",
+          "en": "Arturo",
+          "it": "Arturo"
+        },
+        "aria": {
+          "ka": "A te, o cara",
+          "en": "A te, o cara",
+          "it": "A te, o cara"
+        },
+        "source": "https://www.teatroreal.es/en/show/i-puritani",
+        "search": "Javier Camarena I puritani A te, o cara"
+      }
+    },
+    {
+      "id": "benjamin-bernheim",
+      "name": {
+        "ka": "ბენჟამენ ბერნჰაიმი",
+        "en": "Benjamin Bernheim",
+        "it": "Benjamin Bernheim"
+      },
+      "sort": "Bernheim",
+      "aliases": [
+        "Benjamin Bernheim",
+        "ბენჟამენ ბერნჰაიმი",
+        "benjamin bernheim"
+      ],
+      "voice": "tenor",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "გუნო · Roméo et Juliette — რომეო.",
+        "en": "Gounod · Roméo et Juliette — Roméo.",
+        "it": "Gounod · Roméo et Juliette — Romeo."
+      },
+      "img": null,
+      "guide": {
+        "number": 18,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "გუნო",
+          "en": "Gounod",
+          "it": "Gounod"
+        },
+        "opera": "Roméo et Juliette",
+        "role": {
+          "ka": "რომეო",
+          "en": "Roméo",
+          "it": "Romeo"
+        },
+        "aria": {
+          "ka": "Ah! lève-toi, soleil!",
+          "en": "Ah! lève-toi, soleil!",
+          "it": "Ah! lève-toi, soleil!"
+        },
+        "source": "https://www.operadeparis.fr/en/artists/benjamin-bernheim",
+        "search": "Benjamin Bernheim Roméo et Juliette Ah! lève-toi, soleil!"
+      }
+    },
+    {
+      "id": "ludovic-tezier",
+      "name": {
+        "ka": "ლუდოვიკ ტეზიე",
+        "en": "Ludovic Tézier",
+        "it": "Ludovic Tézier"
+      },
+      "sort": "Tézier",
+      "aliases": [
+        "Ludovic Tézier",
+        "ლუდოვიკ ტეზიე",
+        "ludovic tezier"
+      ],
+      "voice": "baritone",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Simon Boccanegra — სიმონ ბოკანეგრა.",
+        "en": "Verdi · Simon Boccanegra — Simon Boccanegra.",
+        "it": "Verdi · Simon Boccanegra — Simon Boccanegra."
+      },
+      "img": null,
+      "guide": {
+        "number": 19,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ბარიტონი",
+          "en": "Baritone",
+          "it": "Baritono"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Simon Boccanegra",
+        "role": {
+          "ka": "სიმონ ბოკანეგრა",
+          "en": "Simon Boccanegra",
+          "it": "Simon Boccanegra"
+        },
+        "aria": {
+          "ka": "საბჭოს სცენა · Plebe! Patrizi! Popolo!",
+          "en": "Council scene · Plebe! Patrizi! Popolo!",
+          "it": "Scena del consiglio · Plebe! Patrizi! Popolo!"
+        },
+        "source": "https://www.operadeparis.fr/artistes/ludovic-tezier",
+        "search": "Ludovic Tézier Simon Boccanegra Council scene · Plebe! Patrizi! Popolo!"
+      }
+    },
+    {
+      "id": "quinn-kelsey",
+      "name": {
+        "ka": "ქუინ კელსი",
+        "en": "Quinn Kelsey",
+        "it": "Quinn Kelsey"
+      },
+      "sort": "Kelsey",
+      "aliases": [
+        "Quinn Kelsey",
+        "ქუინ კელსი",
+        "quinn kelsey"
+      ],
+      "voice": "baritone",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Rigoletto — რიგოლეტო.",
+        "en": "Verdi · Rigoletto — Rigoletto.",
+        "it": "Verdi · Rigoletto — Rigoletto."
+      },
+      "img": null,
+      "guide": {
+        "number": 20,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ბარიტონი",
+          "en": "Baritone",
+          "it": "Baritono"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Rigoletto",
+        "role": {
+          "ka": "რიგოლეტო",
+          "en": "Rigoletto",
+          "it": "Rigoletto"
+        },
+        "aria": {
+          "ka": "Cortigiani, vil razza dannata",
+          "en": "Cortigiani, vil razza dannata",
+          "it": "Cortigiani, vil razza dannata"
+        },
+        "source": "https://www.metopera.org/about/press-releases/new-production-of-verdis-rigoletto-directed-by-bartlett-sher-premieres-on-new-years-eve/",
+        "search": "Quinn Kelsey Rigoletto Cortigiani, vil razza dannata"
+      }
+    },
+    {
+      "id": "bryn-terfel",
+      "name": {
+        "ka": "ბრინ ტერფელი",
+        "en": "Bryn Terfel",
+        "it": "Bryn Terfel"
+      },
+      "sort": "Terfel",
+      "aliases": [
+        "Bryn Terfel",
+        "ბრინ ტერფელი",
+        "bryn terfel"
+      ],
+      "voice": "bass-baritone",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვაგნერი · Die Walküre — ვოტანი.",
+        "en": "Wagner · Die Walküre — Wotan.",
+        "it": "Wagner · Die Walküre — Wotan."
+      },
+      "img": null,
+      "guide": {
+        "number": 21,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ბას-ბარიტონი",
+          "en": "Bass-baritone",
+          "it": "Basso-baritono"
+        },
+        "composer": {
+          "ka": "ვაგნერი",
+          "en": "Wagner",
+          "it": "Wagner"
+        },
+        "opera": "Die Walküre",
+        "role": {
+          "ka": "ვოტანი",
+          "en": "Wotan",
+          "it": "Wotan"
+        },
+        "aria": {
+          "ka": "ვოტანის გამოთხოვება · Leb wohl",
+          "en": "Wotan’s farewell · Leb wohl",
+          "it": "Addio di Wotan · Leb wohl"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/120ca344-c97d-5bb1-8525-1370d9292c8a",
+        "search": "Bryn Terfel Die Walküre Wotan’s farewell · Leb wohl"
+      }
+    },
+    {
+      "id": "rene-pape",
+      "name": {
+        "ka": "რენე პაპე",
+        "en": "René Pape",
+        "it": "René Pape"
+      },
+      "sort": "Pape",
+      "aliases": [
+        "René Pape",
+        "რენე პაპე",
+        "rene pape"
+      ],
+      "voice": "bass",
+      "era": "contemporary",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "მოცარტი · Die Zauberflöte — ზარასტრო.",
+        "en": "Mozart · Die Zauberflöte — Sarastro.",
+        "it": "Mozart · Die Zauberflöte — Sarastro."
+      },
+      "img": null,
+      "guide": {
+        "number": 22,
+        "gender": "male",
+        "era": "contemporary",
+        "voice": {
+          "ka": "ბანი",
+          "en": "Bass",
+          "it": "Basso"
+        },
+        "composer": {
+          "ka": "მოცარტი",
+          "en": "Mozart",
+          "it": "Mozart"
+        },
+        "opera": "Die Zauberflöte",
+        "role": {
+          "ka": "ზარასტრო",
+          "en": "Sarastro",
+          "it": "Sarastro"
+        },
+        "aria": {
+          "ka": "In diesen heil’gen Hallen",
+          "en": "In diesen heil’gen Hallen",
+          "it": "In diesen heil’gen Hallen"
+        },
+        "source": "https://www.metopera.org/discover/artists/baritone-and-bass/rene-pape/",
+        "search": "René Pape Die Zauberflöte In diesen heil’gen Hallen"
+      }
+    },
+    {
+      "id": "renata-tebaldi",
+      "name": {
+        "ka": "რენატა ტებალდი",
+        "en": "Renata Tebaldi",
+        "it": "Renata Tebaldi"
+      },
+      "sort": "Tebaldi",
+      "aliases": [
+        "Renata Tebaldi",
+        "რენატა ტებალდი",
+        "renata tebaldi"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "პუჩინი · La bohème — მიმი.",
+        "en": "Puccini · La bohème — Mimì.",
+        "it": "Puccini · La bohème — Mimì."
+      },
+      "img": null,
+      "guide": {
+        "number": 24,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "La bohème",
+        "role": {
+          "ka": "მიმი",
+          "en": "Mimì",
+          "it": "Mimì"
+        },
+        "aria": {
+          "ka": "Sì, mi chiamano Mimì",
+          "en": "Sì, mi chiamano Mimì",
+          "it": "Sì, mi chiamano Mimì"
+        },
+        "source": "https://archives.metopera.org/MetOperaSearch/record.jsp?dockey=0370960",
+        "search": "Renata Tebaldi La bohème Sì, mi chiamano Mimì"
+      }
+    },
+    {
+      "id": "leontyne-price",
+      "name": {
+        "ka": "ლეონტინ პრაისი",
+        "en": "Leontyne Price",
+        "it": "Leontyne Price"
+      },
+      "sort": "Price",
+      "aliases": [
+        "Leontyne Price",
+        "ლეონტინ პრაისი",
+        "leontyne price"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Aida — აიდა.",
+        "en": "Verdi · Aida — Aida.",
+        "it": "Verdi · Aida — Aida."
+      },
+      "img": null,
+      "guide": {
+        "number": 25,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Aida",
+        "role": {
+          "ka": "აიდა",
+          "en": "Aida",
+          "it": "Aida"
+        },
+        "aria": {
+          "ka": "O patria mia",
+          "en": "O patria mia",
+          "it": "O patria mia"
+        },
+        "source": "https://www.metopera.org/discover/archives/notes-from-the-archives/leontyne-price-a-legendary-met-career/",
+        "search": "Leontyne Price Aida O patria mia"
+      }
+    },
+    {
+      "id": "leyla-gencer",
+      "name": {
+        "ka": "ლეილა გენჯერი",
+        "en": "Leyla Gencer",
+        "it": "Leyla Gencer"
+      },
+      "sort": "Gencer",
+      "aliases": [
+        "Leyla Gencer",
+        "ლეილა გენჯერი",
+        "leyla gencer"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "დონიცეტი · Anna Bolena — ანა ბოლენა.",
+        "en": "Donizetti · Anna Bolena — Anna Bolena.",
+        "it": "Donizetti · Anna Bolena — Anna Bolena."
+      },
+      "img": null,
+      "guide": {
+        "number": 27,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "დონიცეტი",
+          "en": "Donizetti",
+          "it": "Donizetti"
+        },
+        "opera": "Anna Bolena",
+        "role": {
+          "ka": "ანა ბოლენა",
+          "en": "Anna Bolena",
+          "it": "Anna Bolena"
+        },
+        "aria": {
+          "ka": "Al dolce guidami castel natio",
+          "en": "Al dolce guidami castel natio",
+          "it": "Al dolce guidami castel natio"
+        },
+        "source": "https://classical.music.apple.com/au/recording/gaetano-donizetti-1797-pp85-350540086",
+        "search": "Leyla Gencer Anna Bolena Al dolce guidami castel natio"
+      }
+    },
+    {
+      "id": "birgit-nilsson",
+      "name": {
+        "ka": "ბირგიტ ნილსონი",
+        "en": "Birgit Nilsson",
+        "it": "Birgit Nilsson"
+      },
+      "sort": "Nilsson",
+      "aliases": [
+        "Birgit Nilsson",
+        "ბირგიტ ნილსონი",
+        "birgit nilsson"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვაგნერი · Tristan und Isolde — იზოლდა.",
+        "en": "Wagner · Tristan und Isolde — Isolde.",
+        "it": "Wagner · Tristan und Isolde — Isotta."
+      },
+      "img": null,
+      "guide": {
+        "number": 29,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "ვაგნერი",
+          "en": "Wagner",
+          "it": "Wagner"
+        },
+        "opera": "Tristan und Isolde",
+        "role": {
+          "ka": "იზოლდა",
+          "en": "Isolde",
+          "it": "Isotta"
+        },
+        "aria": {
+          "ka": "Liebestod · Mild und leise",
+          "en": "Liebestod · Mild und leise",
+          "it": "Liebestod · Mild und leise"
+        },
+        "source": "https://archives.metopera.org/MetOperaSearch/record.jsp?dockey=0371620",
+        "search": "Birgit Nilsson Tristan und Isolde Liebestod · Mild und leise"
+      }
+    },
+    {
+      "id": "edita-gruberova",
+      "name": {
+        "ka": "ედიტა გრუბეროვა",
+        "en": "Edita Gruberová",
+        "it": "Edita Gruberová"
+      },
+      "sort": "Gruberová",
+      "aliases": [
+        "Edita Gruberová",
+        "ედიტა გრუბეროვა",
+        "edita gruberova"
+      ],
+      "voice": "soprano",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "დონიცეტი · Roberto Devereux — ელისაბედი.",
+        "en": "Donizetti · Roberto Devereux — Elisabeth.",
+        "it": "Donizetti · Roberto Devereux — Elisabetta."
+      },
+      "img": null,
+      "guide": {
+        "number": 30,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "სოპრანო",
+          "en": "Soprano",
+          "it": "Soprano"
+        },
+        "composer": {
+          "ka": "დონიცეტი",
+          "en": "Donizetti",
+          "it": "Donizetti"
+        },
+        "opera": "Roberto Devereux",
+        "role": {
+          "ka": "ელისაბედი",
+          "en": "Elisabeth",
+          "it": "Elisabetta"
+        },
+        "aria": {
+          "ka": "Vivi, ingrato",
+          "en": "Vivi, ingrato",
+          "it": "Vivi, ingrato"
+        },
+        "source": "https://www.staatsoper.de/ueber-uns/edita-gruberova",
+        "search": "Edita Gruberová Roberto Devereux Vivi, ingrato"
+      }
+    },
+    {
+      "id": "elena-obraztsova",
+      "name": {
+        "ka": "ელენა ობრაზცოვა",
+        "en": "Elena Obraztsova",
+        "it": "Elena Obraztsova"
+      },
+      "sort": "Obraztsova",
+      "aliases": [
+        "Elena Obraztsova",
+        "ელენა ობრაზცოვა",
+        "elena obraztsova"
+      ],
+      "voice": "mezzo",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Aida — ამნერისი.",
+        "en": "Verdi · Aida — Amneris.",
+        "it": "Verdi · Aida — Amneris."
+      },
+      "img": null,
+      "guide": {
+        "number": 31,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Aida",
+        "role": {
+          "ka": "ამნერისი",
+          "en": "Amneris",
+          "it": "Amneris"
+        },
+        "aria": {
+          "ka": "IV მოქმედება · განკითხვის სცენა",
+          "en": "Act IV · Judgment scene",
+          "it": "Atto IV · Scena del giudizio"
+        },
+        "source": "https://operawire.com/artist-profile-ussr-superstar-elena-obraztsova/",
+        "search": "Elena Obraztsova Aida Act IV · Judgment scene"
+      }
+    },
+    {
+      "id": "fiorenza-cossotto",
+      "name": {
+        "ka": "ფიორენცა კოსოტო",
+        "en": "Fiorenza Cossotto",
+        "it": "Fiorenza Cossotto"
+      },
+      "sort": "Cossotto",
+      "aliases": [
+        "Fiorenza Cossotto",
+        "ფიორენცა კოსოტო",
+        "fiorenza cossotto"
+      ],
+      "voice": "mezzo",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "მასკანი · Cavalleria rusticana — სანტუცა.",
+        "en": "Mascagni · Cavalleria rusticana — Santuzza.",
+        "it": "Mascagni · Cavalleria rusticana — Santuzza."
+      },
+      "img": null,
+      "guide": {
+        "number": 32,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "მასკანი",
+          "en": "Mascagni",
+          "it": "Mascagni"
+        },
+        "opera": "Cavalleria rusticana",
+        "role": {
+          "ka": "სანტუცა",
+          "en": "Santuzza",
+          "it": "Santuzza"
+        },
+        "aria": {
+          "ka": "Voi lo sapete, o mamma",
+          "en": "Voi lo sapete, o mamma",
+          "it": "Voi lo sapete, o mamma"
+        },
+        "source": "https://www.deutschegrammophon.com/en/catalogue/products/mascagni-cavalleria-rusticana-karajan-1784",
+        "search": "Fiorenza Cossotto Cavalleria rusticana Voi lo sapete, o mamma"
+      }
+    },
+    {
+      "id": "christa-ludwig",
+      "name": {
+        "ka": "კრისტა ლუდვიგი",
+        "en": "Christa Ludwig",
+        "it": "Christa Ludwig"
+      },
+      "sort": "Ludwig",
+      "aliases": [
+        "Christa Ludwig",
+        "კრისტა ლუდვიგი",
+        "christa ludwig"
+      ],
+      "voice": "mezzo",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "რ. შტრაუსი · Der Rosenkavalier — ოქტავიანი.",
+        "en": "R. Strauss · Der Rosenkavalier — Octavian.",
+        "it": "R. Strauss · Der Rosenkavalier — Ottaviano."
+      },
+      "img": null,
+      "guide": {
+        "number": 33,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "რ. შტრაუსი",
+          "en": "R. Strauss",
+          "it": "R. Strauss"
+        },
+        "opera": "Der Rosenkavalier",
+        "role": {
+          "ka": "ოქტავიანი",
+          "en": "Octavian",
+          "it": "Ottaviano"
+        },
+        "aria": {
+          "ka": "II მოქმედება · ვარდის გადაცემის სცენა",
+          "en": "Act II · Presentation of the Rose",
+          "it": "Atto II · Presentazione della rosa"
+        },
+        "source": "https://www.salzburgerfestspiele.at/en/p/der-rosenkavalier-1961",
+        "search": "Christa Ludwig Der Rosenkavalier Act II · Presentation of the Rose"
+      }
+    },
+    {
+      "id": "marilyn-horne",
+      "name": {
+        "ka": "მერილინ ჰორნი",
+        "en": "Marilyn Horne",
+        "it": "Marilyn Horne"
+      },
+      "sort": "Horne",
+      "aliases": [
+        "Marilyn Horne",
+        "მერილინ ჰორნი",
+        "marilyn horne"
+      ],
+      "voice": "mezzo",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "როსინი · L’italiana in Algeri — იზაბელა.",
+        "en": "Rossini · L’italiana in Algeri — Isabella.",
+        "it": "Rossini · L’italiana in Algeri — Isabella."
+      },
+      "img": null,
+      "guide": {
+        "number": 34,
+        "gender": "female",
+        "era": "historic",
+        "voice": {
+          "ka": "მეცო-სოპრანო",
+          "en": "Mezzo-soprano",
+          "it": "Mezzosoprano"
+        },
+        "composer": {
+          "ka": "როსინი",
+          "en": "Rossini",
+          "it": "Rossini"
+        },
+        "opera": "L’italiana in Algeri",
+        "role": {
+          "ka": "იზაბელა",
+          "en": "Isabella",
+          "it": "Isabella"
+        },
+        "aria": {
+          "ka": "Cruda sorte! Amor tiranno!",
+          "en": "Cruda sorte! Amor tiranno!",
+          "it": "Cruda sorte! Amor tiranno!"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/2f4e4ba9-14c4-53fa-a078-6b7affff004b",
+        "search": "Marilyn Horne L’italiana in Algeri Cruda sorte! Amor tiranno!"
+      }
+    },
+    {
+      "id": "jussi-bjorling",
+      "name": {
+        "ka": "იუსი ბიორლინგი",
+        "en": "Jussi Björling",
+        "it": "Jussi Björling"
+      },
+      "sort": "Björling",
+      "aliases": [
+        "Jussi Björling",
+        "იუსი ბიორლინგი",
+        "jussi bjorling"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "პუჩინი · La bohème — როდოლფო.",
+        "en": "Puccini · La bohème — Rodolfo.",
+        "it": "Puccini · La bohème — Rodolfo."
+      },
+      "img": null,
+      "guide": {
+        "number": 36,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "პუჩინი",
+          "en": "Puccini",
+          "it": "Puccini"
+        },
+        "opera": "La bohème",
+        "role": {
+          "ka": "როდოლფო",
+          "en": "Rodolfo",
+          "it": "Rodolfo"
+        },
+        "aria": {
+          "ka": "Che gelida manina",
+          "en": "Che gelida manina",
+          "it": "Che gelida manina"
+        },
+        "source": "https://www.opera-arias.com/recordings/la-boheme-1956-cd-beecham/",
+        "search": "Jussi Björling La bohème Che gelida manina"
+      }
+    },
+    {
+      "id": "mario-del-monaco",
+      "name": {
+        "ka": "მარიო დელ მონაკო",
+        "en": "Mario del Monaco",
+        "it": "Mario del Monaco"
+      },
+      "sort": "Monaco",
+      "aliases": [
+        "Mario del Monaco",
+        "მარიო დელ მონაკო",
+        "mario del monaco"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ჯორდანო · Andrea Chénier — ანდრე შენიე.",
+        "en": "Giordano · Andrea Chénier — Andrea Chénier.",
+        "it": "Giordano · Andrea Chénier — Andrea Chénier."
+      },
+      "img": null,
+      "guide": {
+        "number": 37,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ტენორი",
+          "en": "Tenor",
+          "it": "Tenore"
+        },
+        "composer": {
+          "ka": "ჯორდანო",
+          "en": "Giordano",
+          "it": "Giordano"
+        },
+        "opera": "Andrea Chénier",
+        "role": {
+          "ka": "ანდრე შენიე",
+          "en": "Andrea Chénier",
+          "it": "Andrea Chénier"
+        },
+        "aria": {
+          "ka": "Un dì all’azzurro spazio",
+          "en": "Un dì all’azzurro spazio",
+          "it": "Un dì all’azzurro spazio"
+        },
+        "source": "https://www.musicweb-international.com/classrev/2016/Mar/Giordano_Chenier_PACO128.htm",
+        "search": "Mario del Monaco Andrea Chénier Un dì all’azzurro spazio"
+      }
+    },
+    {
+      "id": "placido-domingo",
+      "name": {
+        "ka": "პლასიდო დომინგო",
+        "en": "Plácido Domingo",
+        "it": "Plácido Domingo"
+      },
+      "sort": "Domingo",
+      "aliases": [
+        "Plácido Domingo",
+        "პლასიდო დომინგო",
+        "placido domingo"
+      ],
+      "voice": "tenor",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Otello — ოტელო · ტენორი.",
+        "en": "Verdi · Otello — Otello · tenor.",
+        "it": "Verdi · Otello — Otello · tenore."
+      },
+      "img": null,
+      "guide": {
+        "number": 40,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ტენორი, მოგვიანებით ბარიტონიც",
+          "en": "Tenor, later also baritone",
+          "it": "Tenore, in seguito anche baritono"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Otello",
+        "role": {
+          "ka": "ოტელო · ტენორი",
+          "en": "Otello · tenor",
+          "it": "Otello · tenore"
+        },
+        "aria": {
+          "ka": "Dio! mi potevi scagliar",
+          "en": "Dio! mi potevi scagliar",
+          "it": "Dio! mi potevi scagliar"
+        },
+        "source": "https://ondemand.metopera.org/performance/detail/9c821e91-adf6-5241-9e1b-ed8e2499da58",
+        "search": "Plácido Domingo Otello Dio! mi potevi scagliar"
+      }
+    },
+    {
+      "id": "ettore-bastianini",
+      "name": {
+        "ka": "ეტორე ბასტიანინი",
+        "en": "Ettore Bastianini",
+        "it": "Ettore Bastianini"
+      },
+      "sort": "Bastianini",
+      "aliases": [
+        "Ettore Bastianini",
+        "ეტორე ბასტიანინი",
+        "ettore bastianini"
+      ],
+      "voice": "baritone",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "ვერდი · Il trovatore — გრაფი დი ლუნა.",
+        "en": "Verdi · Il trovatore — Count di Luna.",
+        "it": "Verdi · Il trovatore — Conte di Luna."
+      },
+      "img": null,
+      "guide": {
+        "number": 42,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ბარიტონი",
+          "en": "Baritone",
+          "it": "Baritono"
+        },
+        "composer": {
+          "ka": "ვერდი",
+          "en": "Verdi",
+          "it": "Verdi"
+        },
+        "opera": "Il trovatore",
+        "role": {
+          "ka": "გრაფი დი ლუნა",
+          "en": "Count di Luna",
+          "it": "Conte di Luna"
+        },
+        "aria": {
+          "ka": "Il balen del suo sorriso",
+          "en": "Il balen del suo sorriso",
+          "it": "Il balen del suo sorriso"
+        },
+        "source": "https://www.salzburgerfestspiele.at/en/p/il-trovatore-1962",
+        "search": "Ettore Bastianini Il trovatore Il balen del suo sorriso"
+      }
+    },
+    {
+      "id": "dietrich-fischer-dieskau",
+      "name": {
+        "ka": "დიტრიხ ფიშერ-დისკაუ",
+        "en": "Dietrich Fischer-Dieskau",
+        "it": "Dietrich Fischer-Dieskau"
+      },
+      "sort": "Fischer-Dieskau",
+      "aliases": [
+        "Dietrich Fischer-Dieskau",
+        "დიტრიხ ფიშერ-დისკაუ",
+        "dietrich fischer dieskau"
+      ],
+      "voice": "baritone",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "მოცარტი · Don Giovanni — დონ ჟუანი.",
+        "en": "Mozart · Don Giovanni — Don Giovanni.",
+        "it": "Mozart · Don Giovanni — Don Giovanni."
+      },
+      "img": null,
+      "guide": {
+        "number": 43,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ბარიტონი",
+          "en": "Baritone",
+          "it": "Baritono"
+        },
+        "composer": {
+          "ka": "მოცარტი",
+          "en": "Mozart",
+          "it": "Mozart"
+        },
+        "opera": "Don Giovanni",
+        "role": {
+          "ka": "დონ ჟუანი",
+          "en": "Don Giovanni",
+          "it": "Don Giovanni"
+        },
+        "aria": {
+          "ka": "Deh, vieni alla finestra",
+          "en": "Deh, vieni alla finestra",
+          "it": "Deh, vieni alla finestra"
+        },
+        "source": "https://www.deutschegrammophon.com/en/catalogue/products/mozart-don-giovanni-fricsay-7752",
+        "search": "Dietrich Fischer-Dieskau Don Giovanni Deh, vieni alla finestra"
+      }
+    },
+    {
+      "id": "cesare-siepi",
+      "name": {
+        "ka": "ჩეზარე სიეპი",
+        "en": "Cesare Siepi",
+        "it": "Cesare Siepi"
+      },
+      "sort": "Siepi",
+      "aliases": [
+        "Cesare Siepi",
+        "ჩეზარე სიეპი",
+        "cesare siepi"
+      ],
+      "voice": "bass",
+      "era": "historic",
+      "born": null,
+      "died": null,
+      "country": {
+        "ka": "",
+        "en": "",
+        "it": ""
+      },
+      "blurb": {
+        "ka": "მოცარტი · Don Giovanni — დონ ჟუანი.",
+        "en": "Mozart · Don Giovanni — Don Giovanni.",
+        "it": "Mozart · Don Giovanni — Don Giovanni."
+      },
+      "img": null,
+      "guide": {
+        "number": 44,
+        "gender": "male",
+        "era": "historic",
+        "voice": {
+          "ka": "ბანი",
+          "en": "Bass",
+          "it": "Basso"
+        },
+        "composer": {
+          "ka": "მოცარტი",
+          "en": "Mozart",
+          "it": "Mozart"
+        },
+        "opera": "Don Giovanni",
+        "role": {
+          "ka": "დონ ჟუანი",
+          "en": "Don Giovanni",
+          "it": "Don Giovanni"
+        },
+        "aria": {
+          "ka": "Fin ch’han dal vino",
+          "en": "Fin ch’han dal vino",
+          "it": "Fin ch’han dal vino"
+        },
+        "source": "https://www.salzburgerfestspiele.at/p/don-giovanni-1954",
+        "search": "Cesare Siepi Don Giovanni Fin ch’han dal vino"
       }
     }
   ]

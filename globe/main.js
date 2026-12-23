@@ -1235,7 +1235,7 @@ class OperaAtlas {
     const words=stageWords[this.currentLang];
     const box=document.querySelector('#singer-directory'),lang=this.currentLang;
     const w={ka:['მომღერლები','სახელი, ქვეყანა ან ხმის ტიპი','ყველა ხმა','პროფილი','ვიდეოები','ნინოს აფიშა','ჩატვირთვა…','ჩატვირთვა ვერ მოხერხდა','შედეგი არ მოიძებნა','დახურვა'],en:['Singers','Name, country or voice','All voices','Profile','Videos','Nino’s programme','Loading…','Unable to load','No results','Close'],it:['Cantanti','Nome, paese o voce','Tutte le voci','Profilo','Video','Programma di Nino','Caricamento…','Caricamento non riuscito','Nessun risultato','Chiudi']}[lang];
-    const voices={soprano:['სოპრანო','Soprano','Soprano'],mezzo:['მეცოსოპრანო','Mezzo-soprano','Mezzosoprano'],tenor:['ტენორი','Tenor','Tenore'],baritone:['ბარიტონი','Baritone','Baritono'],bass:['ბასი','Bass','Basso']};
+    const voices={soprano:['სოპრანო','Soprano','Soprano'],mezzo:['მეცოსოპრანო','Mezzo-soprano','Mezzosoprano'],tenor:['ტენორი','Tenor','Tenore'],baritone:['ბარიტონი','Baritone','Baritono'],bass:['ბანი','Bass','Basso'],'bass-baritone':['ბას-ბარიტონი','Bass-baritone','Basso-baritono']};
     const voice=v=>voices[v]?.[['ka','en','it'].indexOf(lang)]||v;
     const find=box.querySelector('input'),filter=box.querySelector('select'),list=box.querySelector('.singer-list');
     w[1]=words[5];box.querySelector('h2').textContent=venue?venue.name[lang]:w[0];find.placeholder=w[1];find.setAttribute('aria-label',w[1]);filter.setAttribute('aria-label',w[2]);
@@ -1243,7 +1243,7 @@ class OperaAtlas {
     box.onclick=e=>{if(e.target===box)box.close()};box.onkeydown=e=>e.stopPropagation();
     find.value='';list.textContent=w[6];box.showModal();
     try{
-      if(!this.singerData){const res=await fetch('../singers.json');if(!res.ok)throw Error('singers');this.singerData=(await res.json()).singers;}
+      if(!this.singerData){const res=await fetch('../singers.json',{cache:'no-cache'});if(!res.ok)throw Error('singers');this.singerData=(await res.json()).singers;}
       if(!box.open)return;
       const data=this.singerData,loc=x=>x?.[lang]||x?.en||'';
       filter.replaceChildren(new Option(w[2],''));
@@ -1252,9 +1252,10 @@ class OperaAtlas {
       const link=(p,t,url)=>{const a=add(p,'a',t);a.href=url;return a};
       const render=()=>{
         list.replaceChildren();
-        const q=find.value.trim().toLocaleLowerCase();
+        const clean=v=>String(v||'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+        const q=clean(find.value.trim());
         const venues=x=>(stages[x.id]||[]).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
-        const rows=data.filter(x=>(!venue||venues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&[...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...venues(x).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ').toLocaleLowerCase().includes(q));
+        const rows=data.filter(x=>(!venue||venues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&clean([...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...(x.guide?[x.guide.opera,...Object.values(x.guide.role),...Object.values(x.guide.aria),...Object.values(x.guide.composer)]:[]),...venues(x).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ')).includes(q));
         for(const x of rows){
           const card=add(list,'article'),name=loc(x.name),pic=x.img;
           if(pic?.src){
@@ -1271,9 +1272,13 @@ class OperaAtlas {
               img.replaceWith(badge);
             };
             img.src=external?remote:'../archive/'+x.id+'.jpg';
+          }else{
+            const badge=add(card,'span',name.split(' ').map(word=>word[0]).join('').slice(0,2));badge.className='monogram';badge.setAttribute('aria-hidden','true');
           }
-          add(card,'h3',name);add(card,'small',[voice(x.voice),loc(x.country),x.born?[x.born,x.died].filter(Boolean).join('–'):''].filter(Boolean).join(' · '));add(card,'p',loc(x.blurb));
+          add(card,'h3',name);add(card,'small',[x.guide?loc(x.guide.voice):voice(x.voice),loc(x.country),x.born?[x.born,x.died].filter(Boolean).join('–'):''].filter(Boolean).join(' · '));add(card,'p',loc(x.blurb));
+          if(x.guide){const g=x.guide;add(card,'p',loc(g.composer)+' · '+g.opera+' — '+loc(g.role)+' · '+loc(g.aria));}
           const nav=add(card,'nav');
+          if(x.guide)link(nav,({ka:'წყარო',en:'Source',it:'Fonte'})[lang],x.guide.source);
           if(venues(x).length){
             const map=add(nav,'button',words[0]+' · '+new Set(venues(x)).size);
             map.className='show-stages';
@@ -1287,7 +1292,7 @@ class OperaAtlas {
             });
           }
           link(nav,w[3],'../'+encodeURIComponent(x.id)+'.html');
-          link(nav,w[4],'https://www.youtube.com/results?search_query='+encodeURIComponent(x.name.en+' opera'));
+          link(nav,w[4],'https://www.youtube.com/results?search_query='+encodeURIComponent(x.guide?.search||x.name.en+' opera'));
           if(pic?.file&&pic.file.startsWith('https://'))link(nav,[pic.author,pic.lic].filter(Boolean).join(' · ')||'Wikimedia Commons',pic.file);
           else if(pic?.author)add(nav,'small',[pic.author,pic.lic].filter(Boolean).join(' · '));
           if(x.id==='nino-surguladze'){const b=add(nav,'button',w[5]);b.onclick=()=>{box.close();this.openSeason(null);document.querySelector('#season .artist-only').click()};}

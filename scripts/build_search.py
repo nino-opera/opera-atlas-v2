@@ -72,8 +72,14 @@ for x in artists:
  if key=='singer/nino-surguladze':continue
  labels[key]=x['name']['ka']+' | '+x['name']['en']
  descriptions[key]=x['blurb']['ka']
- bodies[key]='<p>'+e(x['country']['ka'])+'</p>'+a('singers',labels['singers'])
- people[key]={'@type':'Person','name':x['name']['ka'],'alternateName':x['name']['en'],'image':urljoin(root,photo(x['img']['src']))}
+ bodies[key]=('<p>'+e(x['country']['ka'])+'</p>' if x['country']['ka'] else '')+a('singers',labels['singers'])
+ people[key]={'@type':'Person','name':x['name']['ka'],'alternateName':x['name']['en']}
+ if x.get('img') and x['img'].get('src'):people[key]['image']=urljoin(root,photo(x['img']['src']))
+ g=x.get('guide')
+ if g:
+  from urllib.parse import quote
+  guide='<h2>მოსასმენი გზამკვლევი</h2><p>'+e(g['voice']['ka']+' · '+g['composer']['ka']+' — '+g['opera'])+'<br>პარტია: '+e(g['role']['ka'])+'<br>არია ან სცენა: '+e(g['aria']['ka'])+'</p><p><a href="'+e(g['source'])+'">წყარო</a> · <a href="https://www.youtube.com/results?search_query='+quote(g['search'])+'">მოძებნეთ შესრულება YouTube-ზე</a></p>'
+  bodies[key]=guide+bodies[key]
 people['nino']={'@type':'Person','name':'ნინო სურგულაძე','alternateName':'Nino Surguladze','image':urljoin(root,photo(n['img']))}
 for k,h in houses.items():
  key='house/'+k
@@ -89,9 +95,10 @@ def picture(src, label, credit=''):
 for artist in artists:
  key='singer/'+artist['id']
  if key not in people:continue
- im=artist['img']
+ im=artist.get('img')
  def source(href,label):
   return '<a href="'+e(href)+'">'+e(label)+'</a>' if href else e(label)
+ if not im or not im.get('src'):continue
  credit=source(im.get('file'),im.get('author',''))+' · '+source(im.get('lic_u'),im.get('lic',''))
  bodies[key]=picture(photo(im['src']),labels[key],credit)+bodies[key]
 bodies['nino']=picture(photo(n['img']),labels['nino'])+bodies['nino']
@@ -129,7 +136,7 @@ for key,title in labels.items():
   schema['mainEntity']={'@type':'PerformingArtsTheater','name':h['n'],'url':canonical,'address':{'@type':'PostalAddress','addressLocality':data['cities'][h['c']]['ka']}}
  if key in people:
   schema['mainEntity']=people[key]
-  props['og:image']=people[key]['image']
+  if people[key].get('image'):props['og:image']=people[key]['image']
  if key=='home':schema.update({'@type':'WebSite','name':'Opera Atlas','inLanguage':['ka','en','it']})
  props.setdefault('og:image',root+'identity/share.jpg')
  props['og:image:alt']=title if key in people else 'Opera Atlas'
