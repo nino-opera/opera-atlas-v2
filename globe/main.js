@@ -929,6 +929,43 @@ class OperaAtlas {
     }[this.currentLang];
   }
 
+  async openSingers(){
+    const box=document.querySelector('#singer-directory'),lang=this.currentLang;
+    const w={ka:['მომღერლები','სახელი, ქვეყანა ან ხმის ტიპი','ყველა ხმა','პროფილი','ვიდეოები','ნინოს აფიშა','ჩატვირთვა…','ჩატვირთვა ვერ მოხერხდა','შედეგი არ მოიძებნა','დახურვა'],en:['Singers','Name, country or voice','All voices','Profile','Videos','Nino’s programme','Loading…','Unable to load','No results','Close'],it:['Cantanti','Nome, paese o voce','Tutte le voci','Profilo','Video','Programma di Nino','Caricamento…','Caricamento non riuscito','Nessun risultato','Chiudi']}[lang];
+    const voices={soprano:['სოპრანო','Soprano','Soprano'],mezzo:['მეცოსოპრანო','Mezzo-soprano','Mezzosoprano'],tenor:['ტენორი','Tenor','Tenore'],baritone:['ბარიტონი','Baritone','Baritono'],bass:['ბასი','Bass','Basso']};
+    const voice=v=>voices[v]?.[['ka','en','it'].indexOf(lang)]||v;
+    const find=box.querySelector('input'),filter=box.querySelector('select'),list=box.querySelector('.singer-list');
+    box.querySelector('h2').textContent=w[0];find.placeholder=w[1];find.setAttribute('aria-label',w[1]);filter.setAttribute('aria-label',w[2]);
+    box.querySelector('.dismiss-season').setAttribute('aria-label',w[9]);box.querySelector('.dismiss-season').onclick=()=>box.close();
+    box.onclick=e=>{if(e.target===box)box.close()};box.onkeydown=e=>e.stopPropagation();
+    find.value='';list.textContent=w[6];box.showModal();
+    try{
+      if(!this.singerData){const res=await fetch('../singers.json');if(!res.ok)throw Error('singers');this.singerData=(await res.json()).singers;}
+      if(!box.open)return;
+      const data=this.singerData,loc=x=>x?.[lang]||x?.en||'';
+      filter.replaceChildren(new Option(w[2],''));
+      for(const v of new Set(data.map(x=>x.voice)))filter.add(new Option(voice(v),v));
+      const add=(p,tag,t)=>{const e=document.createElement(tag);e.textContent=t||'';p.append(e);return e};
+      const link=(p,t,url)=>{const a=add(p,'a',t);a.href=url;return a};
+      const render=()=>{
+        list.replaceChildren();
+        const q=find.value.trim().toLocaleLowerCase();
+        const rows=data.filter(x=>(!filter.value||x.voice===filter.value)&&[...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice].join(' ').toLocaleLowerCase().includes(q));
+        for(const x of rows){
+          const card=add(list,'article'),name=loc(x.name),pic=x.img;
+          if(pic?.src){const img=add(card,'img');img.alt=name;img.loading='lazy';img.decoding='async';img.src=pic.src.startsWith('https://')?(pic.sm||pic.src):'https://raw.githubusercontent.com/nino-opera/opera-atlas/main/'+pic.src;img.onerror=()=>img.remove();}
+          add(card,'h3',name);add(card,'small',[voice(x.voice),loc(x.country),x.born?[x.born,x.died].filter(Boolean).join('–'):''].filter(Boolean).join(' · '));add(card,'p',loc(x.blurb));
+          const nav=add(card,'nav');link(nav,w[3],'../#'+(x.to==='nino'?'nino':'singer/'+encodeURIComponent(x.id)));
+          link(nav,w[4],'https://www.youtube.com/results?search_query='+encodeURIComponent(x.name.en+' opera'));
+          if(pic?.file&&pic.file.startsWith('https://'))link(nav,[pic.author,pic.lic].filter(Boolean).join(' · ')||'Wikimedia Commons',pic.file);
+          if(x.id==='nino-surguladze'){const b=add(nav,'button',w[5]);b.onclick=()=>{box.close();this.openSeason(null);document.querySelector('#season .artist-only').click()};}
+        }
+        if(!rows.length)list.textContent=w[8];
+      };
+      find.oninput=filter.onchange=render;render();
+    }catch(e){list.textContent=w[7];}
+  }
+
   openSeason(opera,focusShow){
     const box=document.querySelector('#season'),t=this.programmeWords();
     const find=box.querySelector('input'),month=box.querySelector('select');
@@ -1530,7 +1567,7 @@ class OperaAtlas {
     const resume=()=>{
       if(this.frame==null && !this.stopped && !document.hidden)this.animate();
     };
-    this.occludingDialogs=['viewer','season','nearby'].map(id=>document.getElementById(id));
+    this.occludingDialogs=['viewer','season','nearby','singer-directory'].map(id=>document.getElementById(id));
     for(const dialog of this.occludingDialogs)dialog.addEventListener('close',resume);
     document.addEventListener('visibilitychange',resume);
     this.setupLanguageSelector();
@@ -2434,7 +2471,7 @@ class OperaAtlas {
     for(const event of ['pointerdown','keydown','wheel']) {
       window.addEventListener(event,resume,{capture:true,passive:true});
     }
-    const dialogs=['viewer','season','nearby'].map(id=>document.getElementById(id));
+    const dialogs=['viewer','season','nearby','singer-directory'].map(id=>document.getElementById(id));
     const restore=()=>{
       clearHint();
       for(const dialog of dialogs)if(dialog.open)dialog.close();
@@ -2977,6 +3014,8 @@ class OperaAtlas {
     const bill=document.querySelector('#world-bill');
     bill.textContent=this.billWords()[0];
     bill.onclick=()=>this.openSeason(null);
+    const singers=document.querySelector('#open-singers');
+    if(singers){singers.textContent={ka:'მომღერლები',en:'Singers',it:'Cantanti'}[this.currentLang];singers.onclick=()=>this.openSingers();}
     const night=document.querySelector('#night');
     night.textContent=this.words().night;
     night.onclick=()=>{
