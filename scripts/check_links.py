@@ -39,7 +39,8 @@ for item in data('archive/sources.json').values():add(item,'asset')
 for key,items in data('halls/credits.json').items():
  for item in items:add(item['file'],'asset')
 for row in data('singers.json')['singers']:
- if row['img']['src'].startswith('https://dspace.nplg.gov.ge/'):add(row['img']['src'],'portrait')
+ src=(row.get('img') or {}).get('src','')
+ if src.startswith('https://dspace.nplg.gov.ge/'):add(src,'portrait')
 for path in local:
  if path.suffix in ('.jpg','.jpeg','.png','.webp') and path.is_file() and path.is_relative_to(root):
   try:

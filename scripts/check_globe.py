@@ -104,6 +104,11 @@ def check(browser, width, height, fallback=False):
         p.locator('#open-singers').click()
         p.locator('.show-stages').first.wait_for()
         assert p.locator('.show-stages').count()==20
+        assert p.locator('#singer-directory article').count()==56
+        p.locator('#singer-directory input').fill('Lise Davidsen')
+        assert p.locator('#singer-directory article').count()==1
+        assert 'Pace, pace, mio Dio!' in p.locator('#singer-directory article').inner_text()
+        p.locator('#singer-directory input').fill('')
         p.locator('#singer-directory input').fill('La Scala')
         assert p.locator('.show-stages').count()>=4
         p.locator('#singer-directory input').fill('სურგულაძე')

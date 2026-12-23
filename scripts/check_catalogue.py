@@ -17,6 +17,12 @@ def check(node):
 translated=0
 for name in ['data.json','singers.json']:check(load(name))
 print('Trilingual fields',translated)
+artists=load('singers.json')['singers']
+assert len({a['id'] for a in artists})==len(artists)
+guides=[a['guide'] for a in artists if 'guide' in a]
+assert {g['number'] for g in guides}==set(range(1,46))
+assert all(urlparse(g['source']).scheme=='https' and g['opera'] and g['search'] for g in guides)
+print('Singers',len(artists),'listening guides',len(guides))
 urls=[node.text for node in ET.parse('sitemap.xml').iter() if node.tag.endswith('}loc')]
 assert urls==Path('sitemap.txt').read_text().splitlines()
 assert len(set(urls))==len(urls)

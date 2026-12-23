@@ -1134,11 +1134,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Macbeth — ლედი მაკბეტი.",
         "en": "Verdi · Macbeth — Lady Macbeth.",
@@ -1191,11 +1187,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · La forza del destino — ლეონორა.",
         "en": "Verdi · La forza del destino — Leonora.",
@@ -1248,11 +1240,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ბელინი · Norma — ნორმა.",
         "en": "Bellini · Norma — Norma.",
@@ -1305,11 +1293,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "რ. შტრაუსი · Salome — სალომე.",
         "en": "R. Strauss · Salome — Salome.",
@@ -1362,11 +1346,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · La traviata — ვიოლეტა.",
         "en": "Verdi · La traviata — Violetta.",
@@ -1419,11 +1399,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "პუჩინი · Madama Butterfly — ჩიო-ჩიო-სანი.",
         "en": "Puccini · Madama Butterfly — Cio-Cio-San.",
@@ -1476,11 +1452,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "დონიცეტი · Lucia di Lammermoor — ლუჩია.",
         "en": "Donizetti · Lucia di Lammermoor — Lucia.",
@@ -1533,11 +1505,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "მოცარტი · Die Zauberflöte — ღამის დედოფალი.",
         "en": "Mozart · Die Zauberflöte — Queen of the Night.",
@@ -1590,11 +1558,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ბიზე · Carmen — კარმენი.",
         "en": "Bizet · Carmen — Carmen.",
@@ -1647,11 +1611,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "როსინი · La Cenerentola — ანჯელინა.",
         "en": "Rossini · La Cenerentola — Angelina.",
@@ -1704,11 +1664,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "მასნე · Werther — ვერთერი.",
         "en": "Massenet · Werther — Werther.",
@@ -1761,11 +1717,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "პუჩინი · Madama Butterfly — პინკერტონი.",
         "en": "Puccini · Madama Butterfly — Pinkerton.",
@@ -1819,11 +1771,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "დვორჟაკი · Rusalka — პრინცი.",
         "en": "Dvořák · Rusalka — Prince.",
@@ -1876,11 +1824,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "დონიცეტი · La fille du régiment — ტონიო.",
         "en": "Donizetti · La fille du régiment — Tonio.",
@@ -1933,11 +1877,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ბიზე · Carmen — დონ ჟოზე.",
         "en": "Bizet · Carmen — Don José.",
@@ -1990,11 +1930,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ბელინი · I puritani — არტურო.",
         "en": "Bellini · I puritani — Arturo.",
@@ -2047,11 +1983,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "გუნო · Roméo et Juliette — რომეო.",
         "en": "Gounod · Roméo et Juliette — Roméo.",
@@ -2104,11 +2036,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Simon Boccanegra — სიმონ ბოკანეგრა.",
         "en": "Verdi · Simon Boccanegra — Simon Boccanegra.",
@@ -2161,11 +2089,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Rigoletto — რიგოლეტო.",
         "en": "Verdi · Rigoletto — Rigoletto.",
@@ -2218,11 +2142,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვაგნერი · Die Walküre — ვოტანი.",
         "en": "Wagner · Die Walküre — Wotan.",
@@ -2275,11 +2195,7 @@
       "era": "contemporary",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "მოცარტი · Die Zauberflöte — ზარასტრო.",
         "en": "Mozart · Die Zauberflöte — Sarastro.",
@@ -2332,11 +2248,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "პუჩინი · La bohème — მიმი.",
         "en": "Puccini · La bohème — Mimì.",
@@ -2389,11 +2301,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Aida — აიდა.",
         "en": "Verdi · Aida — Aida.",
@@ -2446,11 +2354,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "დონიცეტი · Anna Bolena — ანა ბოლენა.",
         "en": "Donizetti · Anna Bolena — Anna Bolena.",
@@ -2503,11 +2407,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვაგნერი · Tristan und Isolde — იზოლდა.",
         "en": "Wagner · Tristan und Isolde — Isolde.",
@@ -2560,11 +2460,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "დონიცეტი · Roberto Devereux — ელისაბედი.",
         "en": "Donizetti · Roberto Devereux — Elisabeth.",
@@ -2617,11 +2513,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Aida — ამნერისი.",
         "en": "Verdi · Aida — Amneris.",
@@ -2674,11 +2566,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "მასკანი · Cavalleria rusticana — სანტუცა.",
         "en": "Mascagni · Cavalleria rusticana — Santuzza.",
@@ -2731,11 +2619,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "რ. შტრაუსი · Der Rosenkavalier — ოქტავიანი.",
         "en": "R. Strauss · Der Rosenkavalier — Octavian.",
@@ -2788,11 +2672,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "როსინი · L’italiana in Algeri — იზაბელა.",
         "en": "Rossini · L’italiana in Algeri — Isabella.",
@@ -2845,11 +2725,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "პუჩინი · La bohème — როდოლფო.",
         "en": "Puccini · La bohème — Rodolfo.",
@@ -2902,11 +2778,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ჯორდანო · Andrea Chénier — ანდრე შენიე.",
         "en": "Giordano · Andrea Chénier — Andrea Chénier.",
@@ -2959,11 +2831,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Otello — ოტელო · ტენორი.",
         "en": "Verdi · Otello — Otello · tenor.",
@@ -3016,11 +2884,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "ვერდი · Il trovatore — გრაფი დი ლუნა.",
         "en": "Verdi · Il trovatore — Count di Luna.",
@@ -3073,11 +2937,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "მოცარტი · Don Giovanni — დონ ჟუანი.",
         "en": "Mozart · Don Giovanni — Don Giovanni.",
@@ -3130,11 +2990,7 @@
       "era": "historic",
       "born": null,
       "died": null,
-      "country": {
-        "ka": "",
-        "en": "",
-        "it": ""
-      },
+      "country": {},
       "blurb": {
         "ka": "მოცარტი · Don Giovanni — დონ ჟუანი.",
         "en": "Mozart · Don Giovanni — Don Giovanni.",

@@ -72,7 +72,7 @@ for x in artists:
  if key=='singer/nino-surguladze':continue
  labels[key]=x['name']['ka']+' | '+x['name']['en']
  descriptions[key]=x['blurb']['ka']
- bodies[key]=('<p>'+e(x['country']['ka'])+'</p>' if x['country']['ka'] else '')+a('singers',labels['singers'])
+ bodies[key]=('<p>'+e(x['country']['ka'])+'</p>' if x.get('country',{}).get('ka') else '')+a('singers',labels['singers'])
  people[key]={'@type':'Person','name':x['name']['ka'],'alternateName':x['name']['en']}
  if x.get('img') and x['img'].get('src'):people[key]['image']=urljoin(root,photo(x['img']['src']))
  g=x.get('guide')
