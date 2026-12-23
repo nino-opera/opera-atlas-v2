@@ -117,9 +117,11 @@ def check(browser, width, height, fallback=False):
         assert p.evaluate('app.journey.ids.size===72 && app.journey.stops.length===72')
         assert p.locator('.sidebar-item:not([style*="display: none"])').count()==72
         assert p.locator('#tour-dates option').count()==72
+        assert p.locator('#tour-country option').count()==23
+        assert p.locator('#tour-dates optgroup').count()==23
         p.locator('#journey button').last.click()
         assert 'ბათუმი' in p.locator('#journey').inner_text()
-        # Retain the selected-performance itinerary for existing legacy links.
+        # Retain compatibility for the internal selected-performance itinerary.
         p.evaluate('app.openSelectedNino()')
         assert p.evaluate('app.journey.ids.size>=15 && app.legs.length===15')
         p.locator('#journey button').last.click()
@@ -146,10 +148,18 @@ def check(browser, width, height, fallback=False):
         assert p.evaluate("['archive-5','archive-8','archive-44','archive-45','archive-46','archive-70','archive-71'].every(id=>app.journey.ids.has(id))")
         p.locator('#tour-dates').select_option('5')
         assert 'ტოკიო' in p.locator('#journey').inner_text()
-        p.locator('#tour-dates').select_option('44')
-        assert 'ველინგტონი' in p.locator('#journey').inner_text()
-        p.locator('#tour-dates').select_option('71')
-        assert 'ბეირუთი' in p.locator('#journey').inner_text()
+        p.locator('#tour-country').select_option('New Zealand')
+        assert p.evaluate('app.journey.index===44')
+        for city,index in [('ველინგტონი',44),('კრაისტჩერჩი',45),('ოკლენდი',46),('ბეით-მერი',70),('ბეირუთი',71)]:
+            if index==70:
+                p.locator('#tour-country').select_option('Lebanon')
+                assert p.evaluate('app.journey.index===70')
+            else:
+                p.locator('#tour-dates').select_option(str(index))
+            assert city in p.locator('#journey').inner_text()
+            if browser.browser_type.name=='chromium':
+                p.wait_for_function(f'app.journey.stops[{index}].marker.group.visible && app.journey.stops[{index}].marker.placed && !app.isAnimating',timeout=30000)
+        assert p.locator('#tour-country').input_value()=='Lebanon'
         p.locator('#journey button').nth(1).click()
         p.wait_for_selector('main article')
         assert '2 / 394' in p.locator('#count').inner_text()

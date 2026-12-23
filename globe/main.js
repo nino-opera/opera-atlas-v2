@@ -879,12 +879,16 @@ const guestStages=[
 }));
 const globePlaces=OPERA_HOUSES.concat(guestStages);
 const archiveText={ka:'არქივი',en:'Archive',it:'Archivio'};
+const archiveItalianCountries={'Georgia':'Georgia','Japan':'Giappone','South Korea':'Corea del Sud','China':'Cina','Monaco':'Monaco','Italy':'Italia','Spain':'Spagna','UK':'Regno Unito','USA':'Stati Uniti','Colombia':'Colombia','New Zealand':'Nuova Zelanda','Germany':'Germania','Austria':'Austria','Belgium':'Belgio','France':'Francia','Netherlands':'Paesi Bassi','Norway':'Norvegia','Latvia':'Lettonia','Hungary':'Ungheria','Croatia':'Croazia','Romania':'Romania','Turkey':'Turchia','Lebanon':'Libano'};
+const archiveVenueCity={chicago:'Chicago',sandiego:'San Diego',tokyo:'Tokyo',hongkong:'Hong Kong',milan:'Milan',london:'London',newyork:'New York',rome:'Rome',turin:'Turin',verona:'Verona',naples:'Naples',liege:'Liège',barcelona:'Barcelona',madrid:'Madrid',tbilisi:'Tbilisi',carnegie:'New York',eno:'London'};
+const archiveIndexForVenue=id=>window.archivePlaces?.findIndex(p=>p[2]===archiveVenueCity[id])??-1;
 const archiveIndex=Number(location.hash.match(/^#archive-([0-9]+)$/)?.[1]);
 const archiveMode=!!window.archivePlaces?.[archiveIndex];
 if(window.archivePlaces?.length){
   stages.archive=window.archivePlaces.map(([ka,country,en,region,lat,lng,count],i)=>{
     const id='archive-'+i;
-    globePlaces.push({id,archive:i,career:true,photos:[],archiveCount:count,coords:{lat,lng},name:{ka,en,it:en},city:{ka:ka+', '+country,en:en+', '+region,it:en+', '+region}});
+    const archiveCountry={ka:country,en:region,it:archiveItalianCountries[region]||region};
+    globePlaces.push({id,archive:i,career:true,photos:[],archiveCount:count,archiveCountry,coords:{lat,lng},name:{ka,en,it:en},city:{ka:ka+', '+country,en:en+', '+region,it:en+', '+archiveCountry.it}});
     return [id,''];
   });
 }
@@ -898,8 +902,7 @@ class OperaAtlas {
     if(archiveMode)this.openNino(archiveIndex);
     else if(target)this.selectMarker(target);
     else if(location.hash==='#nino'||location.hash.startsWith('#nino-')){
-      const i=stages['nino-surguladze'].findIndex(([id])=>'#nino-'+id===location.hash);
-      if(i>=0)this.openSelectedNino(i);else this.openNino();
+      this.openNino(Math.max(0,archiveIndexForVenue(location.hash.slice(6))));
     }
     document.addEventListener('visibilitychange',()=>{if(document.hidden)this.playTour(false)});
     document.addEventListener('pointerdown',e=>{
@@ -1067,7 +1070,7 @@ class OperaAtlas {
       if(id!==o.id)return;
       const entry=document.createElement('section'),button=document.createElement('button');
       button.textContent=this.stageTitle(title)+' →';
-      button.onclick=()=>{box.close();this.openSelectedNino(i)};
+      button.onclick=()=>{box.close();this.openNino(Math.max(0,archiveIndexForVenue(id)))};
       entry.append(button);
       if(source){
         const link=document.createElement('a');
@@ -1134,12 +1137,37 @@ class OperaAtlas {
     archive.textContent=archiveText[this.currentLang];
     archive.href='archive.html?lang='+this.currentLang;
     select.setAttribute('aria-label',j.singer.id==='archive'?({ka:'ქალაქის არჩევა',en:'Choose city',it:'Scegli città'})[this.currentLang]:labels[4]);
-    select.replaceChildren(...j.stops.map((s,i)=>{
-      const o=s.marker.opera;
-      if(o.archive!=null)return new Option(o.city[this.currentLang]+' · '+this.archiveCountLabel(o),i);
-      const city=o.city[this.currentLang].split(',')[0];
-      return new Option((s.upcoming?'◆ '+labels[3]+' · ':'')+city+' · '+this.stageTitle(s.title).split(' · ')[0],i);
-    }));
+    const countrySelect=document.querySelector('#tour-country'),lang=this.currentLang;
+    const isArchive=j.singer.id==='archive';
+    countrySelect.hidden=!isArchive;
+    if(isArchive){
+      const groups=new Map();
+      j.stops.forEach((s,i)=>{
+        const o=s.marker.opera,key=o.archiveCountry.en;
+        if(!groups.has(key))groups.set(key,{label:o.archiveCountry[lang],indexes:[]});
+        groups.get(key).indexes.push(i);
+      });
+      // The country picker focuses the first documented city in that country.
+      // The city picker always exposes every city, grouped by country.
+      countrySelect.setAttribute('aria-label',({ka:'ქვეყნის არჩევა',en:'Choose country',it:'Scegli paese'})[lang]);
+      countrySelect.replaceChildren(...Array.from(groups,([key,g])=>new Option(g.label+' · '+g.indexes.length,key)));
+      countrySelect.value=j.stops[j.index].marker.opera.archiveCountry.en;
+      countrySelect.onpointerdown=()=>this.playTour(false);
+      countrySelect.onchange=()=>{this.playTour(false);this.visitStage(groups.get(countrySelect.value).indexes[0])};
+      select.replaceChildren(...Array.from(groups.values(),g=>{
+        const group=document.createElement('optgroup');group.label=g.label;
+        g.indexes.forEach(i=>{
+          const o=j.stops[i].marker.opera;
+          group.append(new Option(o.name[lang]+' · '+this.archiveCountLabel(o),i));
+        });
+        return group;
+      }));
+    }else{
+      select.replaceChildren(...j.stops.map((s,i)=>{
+        const city=s.marker.opera.city[lang].split(',')[0];
+        return new Option((s.upcoming?'◆ '+labels[3]+' · ':'')+city+' · '+this.stageTitle(s.title).split(' · ')[0],i);
+      }));
+    }
     select.value=String(j.index);
     select.onchange=()=>{this.playTour(false);this.visitStage(Number(select.value))};
     select.onpointerdown=()=>this.playTour(false);
@@ -1253,7 +1281,9 @@ class OperaAtlas {
     detail.querySelector('strong').textContent=j.singer.name[lang]+' · '+(j.index+1)+'/'+j.stops.length;
     detail.querySelector('span').textContent=(upcoming?'◆ '+this.ninoLabels()[3]+' · ':'')+[marker.opera.archive!=null?marker.opera.city[lang]:marker.opera.city[lang].split(',')[0],caption].filter(Boolean).join(' · ')+' →';
     detail.title=marker.opera.name[lang];
-    detail.onclick=()=>this.selectMarker(marker);
+    detail.onclick=()=>marker.opera.archive!=null
+      ?location.assign('archive.html?city='+marker.opera.archive+'&lang='+this.currentLang)
+      :this.selectMarker(marker);
     document.querySelector('#reset-view').setAttribute('aria-label',w[4]);
   }
 
@@ -1533,9 +1563,11 @@ class OperaAtlas {
     const boxes=groups.map(m=>[m.px-14,m.py-14,m.px+14,m.py+14]);
     for(const m of groups){
       const guest=this.journey?.nino&&m===this.journey.stops[this.journey.index].marker?m.star:m.cluster.some(k=>k.star);
-      m.ringMaterial.uniforms.uColor.value.copy(guest?this.rose:this.goldTint);
+      const activeArchive=m.opera.archive!=null&&m===this.journey?.stops[this.journey.index].marker;
+      m.ringMaterial.uniforms.uColor.value.copy(guest||activeArchive?this.rose:this.goldTint);
+      m.label.classList.toggle('active-archive',activeArchive);
       if(m.isHovered||(!m.isSelected&&panel&&W<700))continue;
-      const city=m.opera.city[this.currentLang].split(',')[0];
+      const city=m.opera.archive!=null?m.opera.name[this.currentLang]:m.opera.city[this.currentLang].split(',')[0];
       const title=(guest?'◆ ':this.journey||m.opera.career?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
       if(m.labelTitle!==title){
         m.label.querySelector('span').textContent=title;
@@ -3184,7 +3216,9 @@ class OperaAtlas {
 
   selectMarker(marker) {
     if(marker.opera.archive!=null){
-      location.href='archive.html?city='+marker.opera.archive+'&lang='+this.currentLang;
+      this.playTour(false);
+      if(this.journey?.singer.id==='archive')this.visitStage(marker.opera.archive);
+      else this.openNino(marker.opera.archive);
       return;
     }
     this.playTour(false);
@@ -3207,10 +3241,9 @@ class OperaAtlas {
     this.viewMoved=true;
     if(marker.opera.career){
       this.isAnimating=false;
-      const i=stages['nino-surguladze'].findIndex(([id])=>id===marker.opera.id);
-      if(!this.journey?.nino)this.openSelectedNino(i);
-      else this.visitStage(this.journey.index);
-      this.careerPlace(marker);
+      const i=archiveIndexForVenue(marker.opera.id);
+      if(i>=0)this.openNino(i);
+      else this.careerPlace(marker);
       return;
     }
     this.selectedMarker = marker;
@@ -3489,7 +3522,7 @@ class OperaAtlas {
     bill.textContent=this.billWords()[0];
     bill.onclick=()=>this.openSeason(null);
     const direct=document.querySelector('#nino-world');
-    direct.textContent=this.ninoLabels()[0]+(stages.archive?.length?' · '+stages.archive.length:'');
+    direct.textContent=this.ninoLabels()[0]+(stages.archive?.length?' · '+stages.archive.length+' '+({ka:'ადგილი',en:'places',it:'località'})[this.currentLang]:'');
     direct.onclick=()=>this.openNino();
     const singers=document.querySelector('#open-singers');
     if(singers){singers.textContent={ka:'მომღერლები',en:'Singers',it:'Cantanti'}[this.currentLang];singers.onclick=()=>this.openSingers();}
