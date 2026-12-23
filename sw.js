@@ -1,6 +1,6 @@
-const prefix='opera-atlas-v2-shell-', version=prefix+'43';
+const prefix='opera-atlas-v2-shell-', version=prefix+'44';
 const base=new URL(self.registration.scope);
-const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41',
+const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41','app.js?v=42','globe/archive.html','globe/places.js','globe/performances.json',
  'programme.json','data.json','singers.json','halls/credits.json','manifest.webmanifest','identity/atlas-192.png','identity/atlas-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(version);
@@ -28,7 +28,7 @@ self.addEventListener('fetch',e=>{
  const req=e.request,u=new URL(req.url);
  if(req.method!=='GET'||u.origin!==base.origin||!u.pathname.startsWith(base.pathname)||req.headers.has('Range'))return;
  const path=u.pathname.slice(base.pathname.length);
- if(!/^([a-z0-9-]+\.html|app\.js|style\.css|manifest\.webmanifest|(?:halls\/credits|data|singers|programme|live-news)\.json|archive\/(?:sources\.json|[a-z0-9-]+\.(?:jpg|png|webp))|halls\/[a-z]+-\d+\.jpg|identity\/atlas-\d+\.png)?$/.test(path))return;
+ if(!/^(globe\/(?:archive\.html|places\.js|performances\.json)|[a-z0-9-]+\.html|app\.js|style\.css|manifest\.webmanifest|(?:halls\/credits|data|singers|programme|live-news)\.json|archive\/(?:sources\.json|[a-z0-9-]+\.(?:jpg|png|webp))|halls\/[a-z]+-\d+\.jpg|identity\/atlas-\d+\.png)?$/.test(path))return;
  if(!['app.js','style.css'].includes(path))u.search='';
  e.respondWith((async()=>{
   const cache=await caches.open(version);

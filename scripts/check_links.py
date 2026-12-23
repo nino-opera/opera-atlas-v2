@@ -34,6 +34,7 @@ class Links(HTMLParser):
    add(a.get('content','').removeprefix('https://nino-opera.github.io/opera-atlas-v2/'),'preview')
 
 for page in Path('.').glob('*.html'):Links().feed(page.read_text())
+for asset in ['globe/archive.html','globe/places.js','globe/performances.json']:add(asset,'asset')
 for icon in data('manifest.webmanifest')['icons']:add(icon['src'],'asset')
 for item in data('archive/sources.json').values():add(item,'asset')
 for key,items in data('halls/credits.json').items():
@@ -94,5 +95,7 @@ with open(os.environ.get('GITHUB_STEP_SUMMARY','summary.md'),'a') as report:
   if label!='ok':
    print(label,code,u)
    print('-',label,code,u.replace(' ','%20'),file=report)
- for kind,u in problems:print('-',kind,u,file=report)
+ for kind,u in problems:
+  print('LOCAL ISSUE',kind,u)
+  print('-',kind,u,file=report)
 if problems or stats['missing']:raise SystemExit('Missing or unreadable targets. Inspect the job summary.')
