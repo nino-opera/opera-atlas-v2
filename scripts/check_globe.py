@@ -49,10 +49,18 @@ def check(browser, width, height, fallback=False):
             p.locator("#night").click()
         p.locator('#world-bill').click()
         p.locator('#season .place').first.wait_for()
+        p.wait_for_function("app.frame===null",timeout=8000)
+        p.evaluate("window.oldOptions=document.querySelector('#season select').firstElementChild")
+        p.locator('#season input').fill('თბილისი')
+        assert p.locator('#season article').count()>0
+        p.locator('#season input').fill('')
+        assert p.evaluate("window.oldOptions===document.querySelector('#season select').firstElementChild")
         p.locator('.artist-only').click()
         assert p.locator('#season article strong').count()>0
         p.locator('.pin').first.click()
         p.locator('.dismiss-season').click()
+        p.wait_for_function("app.frame!=null",timeout=8000)
+        print("Globe pause/resume and filter reuse OK",width)
         p.locator('#world-bill').click()
         p.locator('.saved-only').click()
         assert p.locator('#season article').count()==1

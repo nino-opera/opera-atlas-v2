@@ -933,6 +933,7 @@ class OperaAtlas {
     const box=document.querySelector('#season'),t=this.programmeWords();
     const find=box.querySelector('input'),month=box.querySelector('select');
     const labels=this.billWords();
+    this.seasonCache=null;
     this.seasonOpera=opera;
     this.billFilter='';
     if(!this.savedEvents){
@@ -971,41 +972,54 @@ class OperaAtlas {
     const month=box.querySelector('select'),list=box.querySelector('.season-list');
     const locale={ka:'ka-GE',en:'en-GB',it:'it-IT'}[this.currentLang];
     const labels=this.billWords();
-    const venues=new Map(this.markers.map(m=>[ids[m.opera.id],m]));
-    const keyOf=x=>JSON.stringify([x.h,x.s,x.time||'',x.t]);
     box.querySelector('.artist-only').setAttribute('aria-pressed',this.billFilter==='guest');
     box.querySelector('.saved-only').setAttribute('aria-pressed',this.billFilter==='saved');
-    const rows=(this.shows||[]).filter(x=>venues.has(x.h)&&(!this.seasonOpera||x.h===ids[this.seasonOpera.id]));
-    const months=new Set(),previous=month.value;
-    const localMonths={};
-    for(const x of rows){
-      const today=localMonths[x.h]??=new Intl.DateTimeFormat('sv-SE',{timeZone:zones[x.h]}).format(new Date()).slice(0,7);
-      const d=new Date(x.s+'T12:00:00Z');
-      for(let i=0;i<120 && d.toISOString().slice(0,7)<=(x.e||x.s).slice(0,7);i++){
-        const key=d.toISOString().slice(0,7);
-        if(key>=today)months.add(key);
-        d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+1);
-      }
-    }
-    month.replaceChildren(new Option(t[1],''));
-    for(const key of [...months].sort()){
-      const date=new Date(key+'-01T12:00:00Z');
-      month.add(new Option(date.toLocaleDateString(locale,{month:'long',year:'numeric',timeZone:'UTC'}),key));
-    }
-    if(months.has(previous))month.value=previous;
     const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    // Rebuild on opening or feed replacement, never on each keystroke.
+    if(this.seasonCache?.feed!==this.shows || this.seasonCache?.lang!==this.currentLang){
+      const venues=new Map(this.markers.map(m=>[ids[m.opera.id],m]));
+      const rows=(this.shows||[]).filter(x=>venues.has(x.h)&&(!this.seasonOpera||x.h===ids[this.seasonOpera.id]));
+      const months=new Set(),previous=month.value;
+      const localMonths={};
+      for(const x of rows){
+        const today=localMonths[x.h]??=new Intl.DateTimeFormat('sv-SE',{timeZone:zones[x.h]}).format(new Date()).slice(0,7);
+        const d=new Date(x.s+'T12:00:00Z');
+        for(let i=0;i<120 && d.toISOString().slice(0,7)<=(x.e||x.s).slice(0,7);i++){
+          const key=d.toISOString().slice(0,7);
+          if(key>=today)months.add(key);
+          d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+1);
+        }
+      }
+      month.replaceChildren(new Option(t[1],''));
+      for(const key of [...months].sort()){
+        const date=new Date(key+'-01T12:00:00Z');
+        month.add(new Option(date.toLocaleDateString(locale,{month:'long',year:'numeric',timeZone:'UTC'}),key));
+      }
+      if(months.has(previous))month.value=previous;
+      const keys=new Map(),search=new Map();
+      const venueText=new Map();
+      for(const [id,{opera}] of venues){
+        venueText.set(id,clean([...Object.values(opera.name),...Object.values(opera.city)].join(' ')));
+      }
+      for(const x of rows){
+        keys.set(x,JSON.stringify([x.h,x.s,x.time||'',x.t]));
+        search.set(x,venueText.get(x.h)+' '+clean([x.t,x.c,...Object.values(x.n||{}),x.star?w.star:''].join(' ')));
+      }
+      const formatter=new Intl.DateTimeFormat(locale,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+      this.seasonCache={feed:this.shows,lang:this.currentLang,venues,rows,keys,search,formatter};
+    }
+    const {venues,rows,keys,search,formatter}=this.seasonCache;
+    const selectedMonth=month.value;
     const terms=clean(box.querySelector('input').value.trim()).split(/\s+/);
     const matches=rows.filter(x=>{
-      if(month.value&&(x.s.slice(0,7)>month.value||(x.e||x.s).slice(0,7)<month.value))return false;
+      if(selectedMonth&&(x.s.slice(0,7)>selectedMonth||(x.e||x.s).slice(0,7)<selectedMonth))return false;
       if(this.billFilter==='guest'&&!x.star)return false;
-      if(this.billFilter==='saved'&&!this.savedEvents.has(keyOf(x)))return false;
+      if(this.billFilter==='saved'&&!this.savedEvents.has(keys.get(x)))return false;
       if(!terms[0])return true;
-      const venue=venues.get(x.h).opera;
-      const text=clean([...Object.values(venue.name),...Object.values(venue.city),x.t,x.c,...Object.values(x.n||{}),x.star?w.star:''].join(' '));
-      return terms.every(term=>text.includes(term));
+      return terms.every(term=>search.get(x).includes(term));
     });
     const add=(parent,tag,text)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
-    const date=s=>new Date(s+'T12:00:00Z').toLocaleDateString(locale,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    const date=s=>formatter.format(new Date(s+'T12:00:00Z'));
     const top=list.scrollTop;
     list.replaceChildren();
     box.querySelector('output').textContent=matches.length+' / '+rows.length;
@@ -1018,7 +1032,7 @@ class OperaAtlas {
     if(!matches.length&&!this.feedError)add(list,'p',!this.scheduled?t[7]:rows.length?(this.billFilter==='saved'&&!this.savedEvents.size?labels[6]:t[6]):t[10]);
     for(const x of matches.slice(0,this.seasonLimit)){
       const card=add(list,'article','');
-      const pin=add(card,'button',''),eventKey=keyOf(x);
+      const pin=add(card,'button',''),eventKey=keys.get(x);
       pin.className='pin';
       const paint=()=>{
         const active=this.savedEvents.has(eventKey);
@@ -1513,6 +1527,12 @@ class OperaAtlas {
     this.setupGallery();
     this.setupLightbox();
     this.setupEventListeners();
+    const resume=()=>{
+      if(this.frame==null && !this.stopped && !document.hidden)this.animate();
+    };
+    this.occludingDialogs=['viewer','season','nearby'].map(id=>document.getElementById(id));
+    for(const dialog of this.occludingDialogs)dialog.addEventListener('close',resume);
+    document.addEventListener('visibilitychange',resume);
     this.setupLanguageSelector();
     this.applyLanguage();
     this.animate();
@@ -1833,11 +1853,6 @@ class OperaAtlas {
     const geometry = new THREE.BufferGeometry();
     const positions = new Float32Array(starCount * 3);
     const colors = new Float32Array(starCount * 3);
-    const sizes = new Float32Array(starCount);
-    const baseSizes = new Float32Array(starCount);
-    const phases = new Float32Array(starCount);
-    const speeds = new Float32Array(starCount);
-
     const radius = 2000;
 
     for (let i = 0; i < starCount; i++) {
@@ -1866,20 +1881,10 @@ class OperaAtlas {
         colors[i * 3 + 2] = 1.0;
       }
 
-      const baseSize = Math.random() * 1.2 + 0.4;
-      sizes[i] = baseSize;
-      baseSizes[i] = baseSize;
-      phases[i] = Math.random() * Math.PI * 2;
-      speeds[i] = 0.3 + Math.random() * 1.2;
     }
 
     geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
     geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3));
-    geometry.setAttribute('size', new THREE.BufferAttribute(sizes, 1));
-    geometry.setAttribute('baseSize', new THREE.BufferAttribute(baseSizes, 1));
-    geometry.setAttribute('phase', new THREE.BufferAttribute(phases, 1));
-    geometry.setAttribute('speed', new THREE.BufferAttribute(speeds, 1));
-
     const starMaterial = new THREE.PointsMaterial({
       size: 1,
       vertexColors: true,
@@ -1891,19 +1896,6 @@ class OperaAtlas {
     });
 
     this.starField = new THREE.Points(geometry, starMaterial);
-    this.starField.onBeforeRender = () => {
-      const time = this.clock.getElapsedTime();
-      const sizes = this.starField.geometry.attributes.size;
-      const baseSizeAttr = this.starField.geometry.attributes.baseSize;
-      const phases = this.starField.geometry.attributes.phase.array;
-      const speeds = this.starField.geometry.attributes.speed.array;
-
-      for (let i = 0; i < baseSizeAttr.array.length; i++) {
-        sizes.array[i] = baseSizeAttr.array[i] * (0.8 + 0.2 * Math.sin(time * speeds[i] + phases[i]));
-      }
-      sizes.needsUpdate = true;
-    };
-
     this.scene.add(this.starField);
 
     // Subtle nebulae - very faint
@@ -3066,9 +3058,9 @@ class OperaAtlas {
   // ============================================
 
   animate() {
-    if(this.stopped)return;
+    this.frame=null;
+    if(this.stopped || document.hidden || this.occludingDialogs.some(dialog=>dialog.open))return;
     this.frame=requestAnimationFrame(this.nextFrame??=this.animate.bind(this));
-    if(document.hidden||this.viewer?.open||document.getElementById('season').open||document.getElementById('nearby').open)return;
 
     const delta = Math.min(this.clock.getDelta(), 0.1);
     const elapsed = this.reducedMotion ? 0 : this.clock.getElapsedTime();
@@ -3290,7 +3282,7 @@ document.addEventListener('DOMContentLoaded', () => {
   window.app = app;
 });
 
-document.addEventListener('visibilitychange', () => {});
+
 
 window.OperaAtlas = OperaAtlas;
 })();
