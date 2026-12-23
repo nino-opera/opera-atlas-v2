@@ -909,6 +909,420 @@
   }
  ],
  "nino": {
+  "press": {
+   "title": {
+    "ka": "ნინო სურგულაძე — პრესა და კრიტიკა",
+    "en": "Nino Surguladze — Press & criticism",
+    "it": "Nino Surguladze — Stampa e critica"
+   },
+   "intro": {
+    "ka": "24 ამონარიდი ოთხი ოპერიდან. ტექსტები წარმოდგენილია პრესის მოწოდებული არქივიდან; მითითებული თარიღები, სადაც ეს აღნიშნულია, ნინოს პოსტების თარიღებია და არა აუცილებლად რეცენზიების გამოქვეყნების თარიღები. თარგმანები: ქართული, ინგლისური და იტალიური.",
+    "en": "24 excerpts from four operas. Texts are drawn from the supplied press archive; dates marked as posts are Nino’s posting dates, not necessarily the original publication dates. Translations are available in Georgian, English and Italian.",
+    "it": "24 estratti da quattro opere. I testi provengono dall’archivio stampa fornito; le date dei post indicano la pubblicazione da parte di Nino, non necessariamente quella delle recensioni originali. Traduzioni in georgiano, inglese e italiano."
+   },
+   "groups": [
+    {
+     "title": {
+      "ka": "Aida · ამნერისი",
+      "en": "Aida · Amneris",
+      "it": "Aida · Amneris"
+     },
+     "entries": [
+      {
+       "id": 1,
+       "byline": "MTG Lirica",
+       "context": {
+        "ka": "ბარის Teatro Petruzzelli",
+        "en": "Teatro Petruzzelli, Bari",
+        "it": "Teatro Petruzzelli, Bari"
+       },
+       "text": {
+        "ka": "…ამნერისი ნინო სურგულაძე იყო. გამორჩეული ბრწყინვალებისა და ხარისხის ხმა დიდებულ, სრულყოფილად განსახიერებულ პერსონაჟს ქმნის. მისი ამნერისი ძლიერი და ამაყია, ამაყობს ფარაონის ასულის სტატუსით. მაღალი ნოტები სავსე და ძლიერია, საშუალო და დაბალი რეგისტრები კი მჟღერი და განსაკუთრებული ზემოქმედებისაა. სურგულაძე შესანიშნავი ინტერპრეტატორია და ამნერისის ტანჯვას, მძვინვარებასა და მბრძანებლურ ეჭვიანობას უაღრესად შთამბეჭდავი ფრაზირებით გადმოსცემს.",
+        "en": "…Nino Surguladze was Amneris. Her voice, of exceptional luster and quality, gives life to a magnificent, fully realized character. Forceful and haughty, her Amneris revels in her rank as Pharaoh’s daughter. The high notes are full and powerful, the middle and lower registers resonant and tremendously effective. Surguladze is a remarkable interpreter, conveying Amneris’s torment, fury and imperious jealousy with searing intensity in her phrasing.",
+        "it": "...Amneris era Nino Surguladze. Voce di smalto e qualità superiori, che segna un grande e felice personaggio. E’ forte, tronfia del suo ruolo di figlia de Faraoni, gli acuti sono pieni e possenti e il registro centrale e grave sonoro e di forte impatto. L’interprete è notevole e rende le smanie, il furore e l’imperiosa gelosia con accenti davvero penetranti"
+       },
+       "originalLanguage": "it",
+       "original": "...Amneris era Nino Surguladze. Voce di smalto e qualità superiori, che segna un grande e felice personaggio. E’ forte, tronfia del suo ruolo di figlia de Faraoni, gli acuti sono pieni e possenti e il registro centrale e grave sonoro e di forte impatto. L’interprete è notevole e rende le smanie, il furore e l’imperiosa gelosia con accenti davvero penetranti"
+      },
+      {
+       "id": 2,
+       "byline": "MTG Lirica",
+       "context": {
+        "ka": "ბოლონიის Teatro Comunale · 2017",
+        "en": "Teatro Comunale, Bologna · 2017",
+        "it": "Teatro Comunale, Bologna · 2017"
+       },
+       "text": {
+        "ka": "ამნერისის როლში ნინო სურგულაძე დადგმის შეზღუდვების მიუხედავად სცენაზე ძლიერად დომინირებს. მისი სიმღერა გამომსახველია, ტემბრი კი მრგვალი და ერთგვაროვანი.",
+        "en": "As Amneris, Nino Surguladze commands the stage despite the constraints of the staging. Her singing is expressive, her tone round and even.",
+        "it": "Amneris è Nino Surguladze, che offre una presenza scenica forte nonostante i limiti registici ed è vocalmente espressiva, dal timbro rotondo ed uniforme."
+       },
+       "originalLanguage": "it",
+       "original": "Amneris è Nino Surguladze, che offre una presenza scenica forte nonostante i limiti registici ed è vocalmente espressiva, dal timbro rotondo ed uniforme.",
+       "url": "http://www.mtglirica.com"
+      },
+      {
+       "id": 3,
+       "byline": "Hans Reul / brf.be",
+       "context": {
+        "ka": "ლიეჟის ოპერა · 2019",
+        "en": "Liège Opera · 2019",
+        "it": "Opera di Liegi · 2019"
+       },
+       "text": {
+        "ka": "…ამის საპირისპიროდ, ნინო სურგულაძე, აიდას მეტოქე ამნერისის როლში, ბრწყინავდა ფართო დიაპაზონისა და ლამაზი ჟღერადობის მეცო-სოპრანოთი…",
+        "en": "…Nino Surguladze, by contrast, shone as Aida’s rival Amneris, with a mezzo-soprano voice of great breadth and beauty…",
+        "it": "…Brillava invece Nino Surguladze, nei panni di Amneris, rivale di Aida, con una voce di mezzosoprano ampia e di rara bellezza sonora…"
+       },
+       "originalLanguage": "de",
+       "original": "... Hingegen glänzte mit einer klangschönen und großen Mezzostimme Nino Surguladze als Aidas Gegenspielerin Amneris..."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ka": "Nabucco · ფენენა",
+      "en": "Nabucco · Fenena",
+      "it": "Nabucco · Fenena"
+     },
+     "entries": [
+      {
+       "id": 4,
+       "byline": "Giovani Appassionati",
+       "context": {
+        "ka": "ვერონის არენა · „ნაბუკო“",
+        "en": "Arena di Verona · Nabucco",
+        "it": "Arena di Verona · Nabucco"
+       },
+       "text": {
+        "ka": "…არენაზე მისი პირველი „ნაბუკოდან“ ზუსტად ათი წლის შემდეგ ნინო სურგულაძე კვლავ შესანიშნავი ფენენა იყო. მიუხედავად პარტიის სიმოკლისა, იგი მრავალ სირთულეს შეიცავს, პირველ რიგში კი პრაქტიკულად სოპრანოსთვის დამახასიათებელ დიაპაზონს. ეს გამორჩეული ქართველი მეცო-სოპრანო ძლიერი ინდივიდუალობისა და არაჩვეულებრივი სამსახიობო შესაძლებლობების წყალობით ფენენას თავისებურ, ნათლად გამოკვეთილ პერსონაჟად აქცევს. არია „Oh, dischiuso il…“",
+        "en": "…Exactly ten years after her first Nabucco at the Arena, Nino Surguladze was once again an excellent Fenena. For all its brevity, the role presents many challenges, chief among them a range that is practically a soprano’s. With her striking personality and exceptional gifts as an actress, this superb Georgian mezzo-soprano knows how to give Fenena a distinct identity. The aria “Oh, dischiuso il…”",
+        "it": "...Esattamente dieci anni dopo il suo primo Nabucco areniano Nino Surguladze era nuovamente un’eccellente Fenena, un personaggio che pur non essendo così lungo, presenta tante difficoltà, prima di tutto l’estensione, praticamente sopranile. Il bravissimo mezzosoprano georgiano sa come creare un personaggio tutt’altro che anonimo, grazie ad una personalità spiccata e a capacità d’attrice fuori dal comune. L’aria “Oh, dischiuso il"
+       },
+       "originalLanguage": "it",
+       "original": "...Esattamente dieci anni dopo il suo primo Nabucco areniano Nino Surguladze era nuovamente un’eccellente Fenena, un personaggio che pur non essendo così lungo, presenta tante difficoltà, prima di tutto l’estensione, praticamente sopranile. Il bravissimo mezzosoprano georgiano sa come creare un personaggio tutt’altro che anonimo, grazie ad una personalità spiccata e a capacità d’attrice fuori dal comune. L’aria “Oh, dischiuso il",
+       "note": {
+        "ka": "ამონარიდი წყაროში არიის სათაურთან წყდება.",
+        "en": "The excerpt ends mid-title in the source.",
+        "it": "L’estratto si interrompe nel titolo dell’aria."
+       }
+      },
+      {
+       "id": 5,
+       "byline": "Arena di Verona · Nabucco",
+       "context": {
+        "ka": "ვერონის არენა",
+        "en": "Arena di Verona",
+        "it": "Arena di Verona"
+       },
+       "text": {
+        "ka": "…რუბენს პელიცარის გულუხვი შესრულება ისმაელის როლში და ნინო სურგულაძის მომხიბვლელი, დამატყვევებელი ვოკალი ფენენას როლში… უპირობო ქებას იმსახურებს ქართველი მეცო-სოპრანო ნინო სურგულაძეც ფენენას როლში. მისი ვოკალი სავსე იყო, მაგრამ არა გადაჭარბებული; უფრო მეტიც, ფრაზირებასა და გამომსახველობით არჩევანში ისეთი ზომიერება გამოავლინა, რომ წარმოაჩინა…",
+        "en": "…a generous performance from Rubens Pellizzari as Ismaele, and seductive, beguiling singing from Nino Surguladze as Fenena… Unqualified praise, too, for the Georgian mezzo-soprano Nino Surguladze in the role of Fenena. Her singing was full-bodied yet never excessive. Indeed, I would say she was so judicious in her phrasing and expressive choices as to bring out…",
+        "it": "...un generoso Rubens Pellizzari nel ruolo di Ismaele, una seducente ed ammaliante vocalità per Nino Surguladze nel ruolo di Fenena... Plauso senza se e senza ma anche per il mezzosoprano georgiano Nino Surguladze nei panni di Fenena che ha messo in campo una vocalità piena, non strabordante, anzi direi molto misurata negli accenti e nelle intenzioni tali da far emergere"
+       },
+       "originalLanguage": "it",
+       "original": "...un generoso Rubens Pellizzari nel ruolo di Ismaele, una seducente ed ammaliante vocalità per Nino Surguladze nel ruolo di Fenena... Plauso senza se e senza ma anche per il mezzosoprano georgiano Nino Surguladze nei panni di Fenena che ha messo in campo una vocalità piena, non strabordante, anzi direi molto misurata negli accenti e nelle intenzioni tali da far emergere",
+       "note": {
+        "ka": "წყაროში ავტორი და გამოცემა მითითებული არ არის; წინადადება წყდება.",
+        "en": "No byline or publication is visible; the excerpt ends mid-sentence.",
+        "it": "Nell’estratto non sono visibili autore e testata; il testo si interrompe."
+       }
+      },
+      {
+       "id": 6,
+       "byline": "Gianni Villani / Le Salon Musical",
+       "context": {
+        "ka": "ვერონის არენა",
+        "en": "Arena di Verona",
+        "it": "Arena di Verona"
+       },
+       "text": {
+        "ka": "…ნინო სურგულაძე. როდესაც ნამდვილი ხელოვანი გამოდის, თუნდაც ისეთ მცირე როლში, როგორიც ესაა, ამას პირველივე ნოტებიდან ხვდები. ანსამბლები ჰარმონიულად ჟღერს, საერთო გამომსახველობითი ხაზი იქმნება და ყველაფერი ბუნებრივად მიედინება. რა სასიამოვნოა მისი მოსმენა ფინალურ არიაში. შეფასება: 8.",
+        "en": "…Nino Surguladze. When an artist comes along, even in a role as small as this one, you know it from the very first notes. The ensembles come together, the singers find a shared sense of expression, and everything flows. What a pleasure it is to hear her in the final aria. Rating: 8.",
+        "it": "... Nino Surguladze: poi quando arriva un’artista, anche in un ruolo contenuto come questo, te ne rendi conto dalle prime note. I concertati diventano armoniosi, vi è una linea comune di espressione, insomma tutto cammina bene e nell’aria finale è un piacere ascoltarla. Voto 8"
+       },
+       "originalLanguage": "it",
+       "original": "... Nino Surguladze: poi quando arriva un’artista, anche in un ruolo contenuto come questo, te ne rendi conto dalle prime note. I concertati diventano armoniosi, vi è una linea comune di espressione, insomma tutto cammina bene e nell’aria finale è un piacere ascoltarla. Voto 8"
+      }
+     ]
+    },
+    {
+     "title": {
+      "ka": "Rigoletto · მადალენა",
+      "en": "Rigoletto · Maddalena",
+      "it": "Rigoletto · Maddalena"
+     },
+     "entries": [
+      {
+       "id": 7,
+       "byline": "Luigi Raso / L’Ape musicale",
+       "context": {
+        "ka": "„რიგოლეტოს“ ძალა",
+        "en": "The power of Rigoletto",
+        "it": "La potenza di Rigoletto"
+       },
+       "text": {
+        "ka": "ნინო სურგულაძე მომხიბვლელი მადალენაა. მისი მშვენიერი, მუქი და გაპრიალებული ტემბრი, სცენაზე თავისუფალი ყოფნა ამ პარტიას იდეალურად შეესაბამება და სრულად დამაჯერებელია…",
+        "en": "Nino Surguladze is a captivating Maddalena. With her beautifully burnished tone and easy stage manner, she is ideally suited to the part and thoroughly convincing in it…",
+        "it": "Nino Surguladze è una Maddalena accattivante, dal bel timbro brunito, spigliata in scena, appropriata e convincente nella sua parte...."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze è una Maddalena accattivante, dal bel timbro brunito, spigliata in scena, appropriata e convincente nella sua parte....",
+       "note": {
+        "ka": "სრული რეცენზიის ბმულის მისამართი წყაროში არ ჩანს.",
+        "en": "The full-review URL is not visible in the source.",
+        "it": "L’indirizzo della recensione completa non è visibile nella fonte."
+       }
+      },
+      {
+       "id": 8,
+       "byline": "Carlo Farina / 2a News.it",
+       "context": {
+        "ka": "San Carlo Opera Festival · 2018",
+        "en": "San Carlo Opera Festival · 2018",
+        "it": "San Carlo Opera Festival · 2018"
+       },
+       "text": {
+        "ka": "ამ „რიგოლეტოს“ საერთაშორისო დონის შემსრულებლები ჰყავს: მანტუის ჰერცოგის როლში საიმირ პირგუს არტურო ჩაკონ-კრუსი ენაცვლება, რიგოლეტოს პარტიას ჯორჯ პეტიანი და ანჟელ ოდენა ინაწილებენ, ჯილდას კი — პატრიცია ჩოფი, რომელიც შვიდი წლის შემდეგ ბრუნდება სან-კარლოში, და მარინა მონსო. ნინო სურგულაძე და როსანა რინალდი შეასრულებენ…",
+        "en": "The cast of this Rigoletto is of international stature. Saimir Pirgu alternates with Arturo Chacón-Cruz as the Duke of Mantua, George Petean and Àngel Òdena share the title role, and Patrizia Ciofi, returning to the San Carlo after seven years, alternates with Marina Monzó as Gilda. Nino Surguladze and Rossana Rinaldi will appear in the role of…",
+        "it": "Di levatura internazionale gli interpreti di questo Rigoletto, tra cui Saimir Pirgu nel ruolo del Duca di Mantova in alternanza con Arturo, Chacón-Cruz, George Petean e Àngel Òdena in quelli di Rigoletto, Patrizia Ciofi (che torna al San Carlo dopo 7 anni di assenza) e Marina Monzó nel ruolo di Gilda, mentre Nino Surguladze e Rossana Rinaldi saranno impegnate nel"
+       },
+       "originalLanguage": "it",
+       "original": "Di levatura internazionale gli interpreti di questo Rigoletto, tra cui Saimir Pirgu nel ruolo del Duca di Mantova in alternanza con Arturo, Chacón-Cruz, George Petean e Àngel Òdena in quelli di Rigoletto, Patrizia Ciofi (che torna al San Carlo dopo 7 anni di assenza) e Marina Monzó nel ruolo di Gilda, mentre Nino Surguladze e Rossana Rinaldi saranno impegnate nel",
+       "note": {
+        "ka": "წყაროში წინადადება წყდება. ეს არის სპექტაკლის შემადგენლობის აღწერა.",
+        "en": "The source ends mid-sentence. This excerpt describes the cast.",
+        "it": "La fonte si interrompe a metà frase. L’estratto descrive il cast."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ka": "Le trouvère · აზუჩენა · 2018",
+      "en": "Le trouvère · Azucena · 2018",
+      "it": "Le trouvère · Azucena · 2018"
+     },
+     "entries": [
+      {
+       "id": 9,
+       "byline": "Simone Tornei / Gliamicidellamusica.net",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ტემბრის ერთგვაროვნება, ხმის ემისიის არისტოკრატული ხასიათი და პერსონაჟის სამღვდელო პლასტიკა, რეჟისურის იდეის თანახმად, იყო მახასიათებლები ბოშა აზუჩენასი, ყინულის ამ ბაღის კიდევ ერთი მარგალიტისა. მეცოსოპრანო ნინო სურგულაძე ამ თვისებათა ინკარნაცია იყო, მან თავის სასარგებლოდ გამოიყენა პერსონაჟის პლასტიკურობა და ბოლომდე წარმოაჩინა თავისი ვოკალური მონაცემები: სრული კონტროლი ხმის მთელს დიაპაზონზე და ბუნებრივად და საუცხოოდ პროეცირებული მაღალი ნოტები, რომლებიც ყოველთვის ძალდაუტანებლები და რბილი სიძლიერის ხალიჩაზე დაყრდნობილ-განფენილნი იყვნენ.",
+        "en": "With her even tone, regal delivery and the solemn, statuesque bearing the director gave her, Azucena, the Romani woman, was another pearl in this garden of ice. Mezzo-soprano Nino Surguladze embodied her, turning the physical demands of the role to her advantage and making full use of her vocal gifts. What stands out is the evenness of sound across her entire range. The high notes project naturally, never heavy or shrill, resting on a cushion of supple power.",
+        "it": "L’omogeneità del timbro, la regalità dell’emissione e la ieraticità plastica del personaggio come disegnato dalla regia, hanno reso il personaggio di Azucena la bohémienne, un’altra perla in questo giardino di ghiaccio; il mezzosoprano Nino Surguladze ne è stata l’incarnazione ed ha saputo trarre vantaggio dalla plasticità del personaggio sfruttando appieno le doti canore in cui domina una uguaglianza sonora in tutta l’estensione e dove gli acuti trovano una naturale proiezione senza mai essere pesanti o stridenti, ma appoggiano su un tappeto di morbida potenza."
+       },
+       "originalLanguage": "it",
+       "original": "L’omogeneità del timbro, la regalità dell’emissione e la ieraticità plastica del personaggio come disegnato dalla regia, hanno reso il personaggio di Azucena la bohémienne, un’altra perla in questo giardino di ghiaccio; il mezzosoprano Nino Surguladze ne è stata l’incarnazione ed ha saputo trarre vantaggio dalla plasticità del personaggio sfruttando appieno le doti canore in cui domina una uguaglianza sonora in tutta l’estensione e dove gli acuti trovano una naturale proiezione senza mai essere pesanti o stridenti, ma appoggiano su un tappeto di morbida potenza."
+      },
+      {
+       "id": 10,
+       "byline": "Giancarlo Landini / L’Opera",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ნინო სურგულაძე დიდებული ანტი-აზუჩენაა, და სრულყოფილებამდე ახდენს პერსონაჟის განსახიერებას სტილიზებული სიმღერითა და ჟესტიკულაციით. იგი მთლიანად ჩაფლულია დადგმაში და მიმართულებაში, რომელიც შორს არის იმ ჩვეული შესრულებისგან რომელიც აქამდე მოგვისმენია და გვიხილავს ამ პარტიაში.",
+        "en": "Nino Surguladze is a magnificent anti-Azucena. In both her singing and her gestures, she realizes this stylized character to perfection. Her portrayal is entirely in tune with the staging and the conducting, yet far removed from what we are accustomed to seeing and hearing in this role.",
+        "it": "Nino Surguladze è una magnifica anti-Azucena, nella misura in cui realizza alla perfezione un personaggio stilizzato nel canto e nel gesto. Pienamente inserito nella regia e nella direzione e lontano da quello che abitualmente si è visto ed ascoltato in questa parte."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze è una magnifica anti-Azucena, nella misura in cui realizza alla perfezione un personaggio stilizzato nel canto e nel gesto. Pienamente inserito nella regia e nella direzione e lontano da quello che abitualmente si è visto ed ascoltato in questa parte."
+      },
+      {
+       "id": 11,
+       "byline": "Davide Marchetti / The.blogartpost",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ნინო სურგულაძემ წარმატებით შეასხა ხორცი და ასესხა ხმა ბოშა აზუჩენას. მისი ლამაზი მუქი ფერის ხმა ერთგვაროვანია და ადვილად გადადის პარტიტურით გათვალისწინებულ ყველაზე მაღალი ტესიტურის ზონაში. საშემსრულებლო თვალსაზრისით მან ნათლად და სრულყოფილად გვაგრძნობინა დედის დრამა, რომელიც კიდევ უფრო მკვეთრად წარმოაჩინა რეჟისურის მიერ გათვალისწინებულმა სამსახიობო თამაშმა სამღვდელო ხასიათის, მაღალი სტილის პლასტიკისა და ჟესტების თანხლებით.",
+        "en": "Nino Surguladze brought the Romani woman Azucena vividly to life in both voice and gesture. Her beautifully burnished voice is even throughout and rises effortlessly to the highest reaches of the score. She conveys the mother’s anguish to perfection. The ritual solemnity of the acting required of her makes that anguish all the more intense.",
+        "it": "Nino Surguladze con successo dava voce e corpo alla zingara Azucena. La voce dal bel colore brunito appare omogenea e raggiunge senza difficoltà le zone più acute previste dalla partitura. Interpretativamente riesce perfettamente a far trasparire il dramma della madre, reso ancora più intenso dalla recitazione ieratica che le è stata richiesta."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze con successo dava voce e corpo alla zingara Azucena. La voce dal bel colore brunito appare omogenea e raggiunge senza difficoltà le zone più acute previste dalla partitura. Interpretativamente riesce perfettamente a far trasparire il dramma della madre, reso ancora più intenso dalla recitazione ieratica che le è stata richiesta."
+      },
+      {
+       "id": 12,
+       "byline": "William Fratti / OperaeOpera",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ნინო სურგულაძე ელეგანტური და დახვეწილი აზუჩენაა, თბილი, ერთგვაროვანი და ხავერდისებური ხმით, რომელიც ყოველთვის და სრულადაა დამორჩილებული საშემსრულებლო მოთხოვნებს.",
+        "en": "Nino Surguladze is an elegant, refined Azucena. Her voice is supple, even and velvety, always responsive to the demands of her interpretation.",
+        "it": "Nino Surguladze è una Azucena elegante e raffinata, morbida e omogenea, dalla voce vellutata sempre piegata ai voleri dell’interpretazione."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze è una Azucena elegante e raffinata, morbida e omogenea, dalla voce vellutata sempre piegata ai voleri dell’interpretazione."
+      },
+      {
+       "id": 13,
+       "byline": "Maria Teresa Giovagnoli / MTG Lirica",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ის არის აზუჩენა რომელიც იწვის სიმღერაში, უდახვეწილესი შემსრულებელი, თავდაჯერებულად და ბრავურით აჟღერებს ხმას ყველა რეგისტრში, განსაკუთრებით თავს კარგად მაღალ რეგისტრში გრძნობს, ინტენსიურად დრამატულია თავის მონათხრობში შვილთან, მეორე აქტში (c’est là qui l’ont traînée), იგი ახერხებს მთლიანად დაიპყროს მაყურებელი რომელიც მას სუნთქვაშეკრული უსმენს, და დასასრულისას თავს ათავისუფლებს ხანგრძლივი აპლოდისმენტით ღია სცენაზე.",
+        "en": "Her Azucena sings with fire. An interpreter of extraordinary refinement, she spans the full range of the part with assurance and daring, perhaps most at ease in its upper reaches. She brings intense drama to “C’est là qu’ils l’ont traînée,” the scene in Act II in which she tells her son her story. She holds the entire audience spellbound. They listen with bated breath, then break into long, wholehearted applause before the curtain falls.",
+        "it": "è una Azucena infuocata nel canto, raffinatissima interprete di una parte che corre in tutto il registro con sicurezza e spavalderia, forse più a suo agio nella parte alta del rigo. Intensamente drammatica nella scena del racconto al figlio nel secondo atto (c’est là qui l’ont traînée), riesce a soggiogare l’intero pubblico che l’ascolta trattenendo il fiato, liberandosi al termine in un lungo e convinto applauso a scena aperta."
+       },
+       "originalLanguage": "it",
+       "original": "è una Azucena infuocata nel canto, raffinatissima interprete di una parte che corre in tutto il registro con sicurezza e spavalderia, forse più a suo agio nella parte alta del rigo. Intensamente drammatica nella scena del racconto al figlio nel secondo atto (c’est là qui l’ont traînée), riesce a soggiogare l’intero pubblico che l’ascolta trattenendo il fiato, liberandosi al termine in un lungo e convinto applauso a scena aperta."
+      },
+      {
+       "id": 14,
+       "byline": "Jorge Coli / Revista CONCERTO",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ქართველი მეცო-სოპრანო ნინო სურგულაძე, მდიდრული, ღრმა ტემბრის მქონე შესანიშნავი მსახიობი, ყველაზე გულისამაჩუყებელ აზუჩენას განასახიერებს.",
+        "en": "The Georgian-born mezzo-soprano Nino Surguladze, a superb actress with a deep, sumptuous timbre, gave us the most moving Azucena of all.",
+        "it": "Nino Surguladze, mezzosoprano nata in Georgia, dal timbro sontuoso e profondo, eccellente attrice, ha saputo incarnare la più commovente delle Azucene."
+       },
+       "originalLanguage": "pt",
+       "original": "Nino Surguladze, mezzo soprano nascida na Georgia, com um timbre suntuoso, profundo, excelente atriz, soube encarnar a mais comovente das Azucenas."
+      },
+      {
+       "id": 15,
+       "byline": "Davide Anakini / Delteatro.it",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ინტენსიური და უარისტოკრატიულესი ნინო სურგულაძის აზუჩენა.",
+        "en": "Nino Surguladze gives us an Azucena of great intensity and extraordinary nobility.",
+        "it": "Un’Azucena intensa e di straordinaria nobiltà, quella di Nino Surguladze."
+       },
+       "originalLanguage": "ka",
+       "original": "ინტენსიური და უარისტოკრატიულესი ნინო სურგულაძის აზუჩენა.",
+       "note": {
+        "ka": "ავტორის სახელის ფორმა გადმოტანილია ქართული ტექსტიდან.",
+        "en": "Byline transliterated from the Georgian text.",
+        "it": "Nome dell’autore traslitterato dal testo georgiano."
+       }
+      },
+      {
+       "id": 16,
+       "byline": "Harry Rose / Parterre Box presents La Cieca",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ტრუბადურის ფრანგულ ვერსიაში იტალიურთან შედარებით მეტ მნიშვნელობას იძენს აზუჩენა, რომელიც პერსონაჟთა შორის ერთგვარი შემაკავშირებელი რგოლის ფუნქციას ასრულებს. ეს განსაკუთრებით იმ შემთხვევაში ხდება, თუ ამ როლს ისე იმღერებ როგორც ნინო სურგულაძე მღეროდა, რომელიც შურისძიების წყურვილით აღსავსე ბოშის მელოდიურ ფრაზებს გულუხვად ძერწავდა თავისი მუქი მეცოთი. სასიამოვნო უშუალობით, ჟესტისა და ხმის ჭკვიანური გამოყენებით და უნატიფესი პიანისიმოებისა და მრგვინვარე მაღალი ნოტების ერთნაირად ყურადღებით შესრულებით, სურგულაძემ აზუჩენას ხასიათს სიცოცხლე, მრავალმხრივობა და ცხადი შინაგანი კონფლიქტი შესძინა. თუმცა მისი კოლეგებიც კარგები იყვნენ, მაგრამ მათ აკლდათ სურგულაძის განსაკუთრებული ნაპერწკალი.",
+        "en": "In this mode, Azucena assumes a greater importance as a sort of generational conduit amongst the characters, especially as performed by NINO SURGULADZE, whose inky mezzo unrolled the vengeful gypsy’s lines with crackling generosity.\n\nWith a refreshing immediacy, incisiveness of both gesture and voice, and thread-of-voice piannissimi as attentively executed as trumpeting high notes, Surguladze gave Azucena a vivid complexity and tangible conflict. If her colleagues were similarly capable, they lacked her spark.",
+        "it": "In questa versione Azucena acquista maggiore importanza come una sorta di collegamento generazionale fra i personaggi, soprattutto nell’interpretazione di Nino Surguladze, il cui mezzosoprano dal colore scuro dispiega con vibrante generosità le frasi della zingara vendicatrice.\n\nCon una rinfrescante immediatezza, l’incisività del gesto e della voce, pianissimi sottili come un filo eseguiti con la stessa cura degli acuti squillanti, Surguladze ha conferito ad Azucena una viva complessità e un conflitto tangibile. Pur essendo altrettanto capaci, i colleghi non avevano la sua scintilla."
+       },
+       "originalLanguage": "en",
+       "original": "In this mode, Azucena assumes a greater importance as a sort of generational conduit amongst the characters, especially as performed by NINO SURGULADZE, whose inky mezzo unrolled the vengeful gypsy’s lines with crackling generosity. With a refreshing immediacy, incisiveness of both gesture and voice, and thread-of-voice piannissimi as attentively executed as trumpeting high notes, Surguladze gave Azucena a vivid complexity and tangible conflict. If her colleagues were similarly capable, they lacked her spark."
+      },
+      {
+       "id": 17,
+       "byline": "Fabio Tranc / Il Trillo Parlante",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ამბის ყველაზე ორიგინალური პერსონაჟი უდავოდ აზუჩენაა — შესანიშნავ ფორმაში მყოფი ნინო სურგულაძის შესრულებით. ის მაგნიტივით მიმზიდველია როგორც კავატინაში, შესანიშნავი ტრელებით, ისე შემდგომ, მძაფრი დაძაბულობით სავსე მონათხრობში, როდესაც საკუთარი შვილის კოცონში შეცდომით ჩაგდების ამბავს აღწერს. მესამე მოქმედების ტერცეტში ვერდი მას იმ კანტაბილეთი აჯილდოებს, რომელიც იტალიურ ვერსიაში არ არსებობს. პარიზში ეს როლი ასევე შეასრულა ცნობილმა პოლინ ვიარდომ, ლეგენდარული მარია მალიბრანის დამ; მის ამ როლში გამოსახულ ფერად გრავიურას დღემდე ინახავენ. ნინო სურგულაძე მეტად შთამბეჭდავია შვილთან მოკლე ფინალურ დუეტშიც.",
+        "en": "Surely the most original character in the story is Azucena, the Romani woman, sung by Nino Surguladze in splendid form. She is magnetic in the cavatina, with its excellent trills, and equally so in the harrowing account that follows, when she describes how she mistakenly cast her own child onto the pyre. In the Act III trio, Verdi honors her with a cantabile absent from the Italian version. The role was also sung in Paris by Pauline Viardot, the distinguished sister of the legendary Maria Malibran. A color engraving of her in the role survives. Nino Surguladze is deeply evocative, too, in the brief final duet with her son.",
+        "it": "Certo il personaggio più originale della vicenda è Azucena, la bohémienne una NINO SURGULADZE in splendida forma. Magnetica sia nella cavatina, ottimi itrilli, che nel successivo racconto ad alta tensione quando descrive l’errore nell’aver spinto sul rogo il proprio figlio per errore. Nel terzetto del terzo atto è omaggiata da Verdi di un cantabile non presente nella versione italiana. Il ruolo fu cantato a Parigi anche Pauline Viardot l’importante sorella della mitica Maria Malibran ed esiste una incisione a colori di lei in questo ruolo. Nino Surguladze è molto evocativa anche nel duettino finale con il figlio."
+       },
+       "originalLanguage": "it",
+       "original": "Certo il personaggio più originale della vicenda è Azucena, la bohémienne una NINO SURGULADZE in splendida forma. Magnetica sia nella cavatina, ottimi itrilli, che nel successivo racconto ad alta tensione quando descrive l’errore nell’aver spinto sul rogo il proprio figlio per errore. Nel terzetto del terzo atto è omaggiata da Verdi di un cantabile non presente nella versione italiana. Il ruolo fu cantato a Parigi anche Pauline Viardot l’importante sorella della mitica Maria Malibran ed esiste una incisione a colori di lei in questo ruolo. Nino Surguladze è molto evocativa anche nel duettino finale con il figlio.",
+       "note": {
+        "ka": "იტალიურ წყაროში ავტორი წერია როგორც Fabio Tranc; ქართულ წარწერაში — ტრანკიდა.",
+        "en": "The Italian source gives Fabio Tranc; the Georgian caption uses Trankida.",
+        "it": "La fonte italiana riporta Fabio Tranc; la didascalia georgiana usa Trankida."
+       }
+      },
+      {
+       "id": 18,
+       "byline": "Patrizia Monteverdi / OpéraClick",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ნინო სურგულაძე დიდებული აზუჩენაა. მისი მუქი და ბრწყინვალე ტემბრი ერთგვაროვნებას ინარჩუნებს ხმის ყველა რეგისტრში. საუცხოა აგრეთვე ემისია: თვით ყველაზე დაბალი ნოტებიც კი სავსე, მჟღერი და ბუნებრივია. მაღალი ნოტები საიმედო და ძალდაუტანებელია, ხოლო გამჭრიახი, ჭკვიანური სამსახიობო თამაში თითქმის თავის სასარგებლოდ იყენებს რეჟისურის მიერ თავსმოხვეულ სტატიკურობას.",
+        "en": "Nino Surguladze is a magnificent Azucena. Her timbre, at once dark and brilliant, retains its evenness in every register. Her vocal production is superb. Even the lowest notes ring out full, resonant and natural. Her high notes are secure and never forced, and her incisive portrayal almost seems to benefit from the stillness the director imposes on her.",
+        "it": "Nino Surguladze è una magnifica Azucena. Il timbro scuro e brillante mantiene la sua omogeneità in tutti i registri. Ottima l'emissione: anche le note più basse suonano piene, sonore e naturali. Gli acuti sono sicuri e mai forzati e l'incisiva interpretazione quasi si giova della forzata immobilità impostale dalla regia."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze è una magnifica Azucena. Il timbro scuro e brillante mantiene la sua omogeneità in tutti i registri. Ottima l'emissione: anche le note più basse suonano piene, sonore e naturali. Gli acuti sono sicuri e mai forzati e l'incisiva interpretazione quasi si giova della forzata immobilità impostale dalla regia."
+      },
+      {
+       "id": 19,
+       "byline": "George Loomis / The New York Times",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "…ნინო სურგულაძემ (აზუჩენა)… დამატყვევებელი შესრულება შემოგვთავაზა.",
+        "en": "... NINO SURGULADZE (Azucena)... gave engrossing performances.",
+        "it": "…Nino Surguladze (Azucena)… ha offerto un’interpretazione avvincente."
+       },
+       "originalLanguage": "en",
+       "original": "... NINO SURGULADZE (Azucena)... gave engrossing performances."
+      },
+      {
+       "id": 20,
+       "byline": "Javier del Olivo / Platea Magazine",
+       "posted": "2018-10-25",
+       "text": {
+        "ka": "ფუფუნებაა გყავდეს ნინო სურგულაძე აზუჩენას როლში. ამასთან, უილსონმა მოუვლელი და მოხუცი ბოშა გარდაქმნა ფიფქიის დედინაცვლად და მომღერლის ფიგურასა და წარმოსადეგობას გაუსვა ხაზი. ეს კონტრასტი შოკს მოჰგვრიდა დადგმის შესახებ ყველაზე თავშეკავებული აზრის მქონე ადამიანსაც კი. ვოკალურად იგი უნაკლო იყო, სრულიად განსხვავებული იმ გაცრეცილი და უკვე არცთუ სუფთა ხმის პატრონი მომღერლებისგან, რომლებიც ჩვეულებრივ გვესმის ხოლმე აზუჩენას როლში. ამის საპირისპიროდ, სურგულაძის მიერ ნაჩვენებმა ახალგაზრდობამ პეწი შემატა მის ნამუშევარს. იგი უნაკლო იყო მთელს ტესიტურაში და განსაკუთრებით შთამბეჭდავი \"C’est la qu’ils l’ont trainée\" მონათხრობსა და ციხის საკნის სცენაში, რომელშიც უილსონისეული სტატიზმი და სიმღერის დრამატიზმი ერთდროულად სულის შემაშფოთებელიც იყო და მიმზიდველიც. დიდებული გამოსვლა!",
+        "en": "What a luxury to have Nino Surguladze as Azucena. Wilson transformed the grimy, prematurely aged Romani woman into Snow White’s stepmother, setting off the singer’s figure and bearing. The contrast must also have startled those most skeptical of the production.\n\nVocally she was impeccable, a far cry from the Azucenas we so often hear, whose voices show more wear and have lost some of their polish. Surguladze brought a freshness that lent beauty to her performance. Flawless throughout the tessitura, she was particularly outstanding in her narration, “C’est là qu’ils l’ont traînée,” and in the prison scene. There, the contrast between the stillness Wilson imposed and the drama of the singing and of the moment was at once unsettling and compelling. A great performance.",
+        "it": "È un lusso avere Nino Surguladze nel ruolo di Azucena. Wilson ha trasformato la zingara trasandata e invecchiata anzitempo nella matrigna di Biancaneve, esaltando la figura e il portamento della cantante. Un contrasto che avrà colpito anche i più scettici nei confronti della produzione.\n\nVocalmente è stata impeccabile, lontana dalle Azucene che siamo soliti ascoltare, con voci più usurate e meno levigate. Surguladze ha invece mostrato una freschezza che ha impreziosito la sua interpretazione. Impeccabile in tutta la tessitura, si è distinta soprattutto nel racconto «C’est là qu’ils l’ont traînée» e nella scena del carcere, dove il contrasto tra l’immobilità imposta da Wilson e il dramma del canto e del momento è risultato insieme perturbante e avvincente. Una grande interpretazione."
+       },
+       "originalLanguage": "es",
+       "original": "Es un lujo contar con NINO SURGULADZE para el papel de Azucena. Además Wilson transformó a la mugrienta y avejentada zíngara en la madrastra de Blancanieves, realzando la figura y porte de la cantante. Un contraste que también chocaría mucho a los más reticentes con la producción. Vocalmente estuvo impecable, lejos de esas Azucenas que solemos oír, con instrumentos más trabajados y ya no tan pulcros. En cambio Surguladze mostró una frescura que embelleció su trabajo. Impecable en toda la tesitura, especialmente destacable fue su narración “C’est la qu’ils l’ont trainee” y la escena de la cárcel donde el contraste entre el estatismo impuesto por Wilson y el dramatismo del canto y el momento resultó perturbador y atractivo a la vez. Una gran actuación."
+      }
+     ]
+    },
+    {
+     "title": {
+      "ka": "Il trovatore · აზუჩენა · ბოლონია, 2019",
+      "en": "Il trovatore · Azucena · Bologna, 2019",
+      "it": "Il trovatore · Azucena · Bologna, 2019"
+     },
+     "entries": [
+      {
+       "id": 21,
+       "byline": "Alessandro Cammarano / Le Salon Musical",
+       "posted": "2019-01-24",
+       "text": {
+        "ka": "ბრავო ნინო სურგულაძეს, მძვინვარე აზუჩენას, პირველყოფილ დედას, შურისმაძიებელ სულს, რომელიც მუდამ პოულობს მომენტის შესაფერის დრამატულ ძალას.",
+        "en": "Brava, Nino Surguladze! A ferocious Azucena, a mother in the most primal sense, an avenging spirit, always able to find just the right measure of dramatic force.",
+        "it": "Brava Nino Surguladze, Azucena ferina, madre primordiale, spirito vendicatore, capace di trovare sempre la giusta forza drammatica."
+       },
+       "originalLanguage": "it",
+       "original": "Brava Nino Surguladze, Azucena ferina, madre primordiale, spirito vendicatore, capace di trovare sempre la giusta forza drammatica.",
+       "url": "https://www.lesalonmusical.it/bologna-al-trovatore-si-addice-il-kabuki/"
+      },
+      {
+       "id": 22,
+       "byline": "Marco Sonaglia / GBOPERA",
+       "posted": "2019-01-31",
+       "text": {
+        "ka": "მართლაც დამაჯერებელი იყო ნინო სურგულაძე, რომლისთვისაც ეს სპექტაკლი იტალიურ ენაზე აზუჩენას როლში დებიუტი იყო. მდიდარი და ყველა რეგისტრში ერთგვაროვანი ხმით დაჯილდოებულმა, მან დრამატული ექსცესების გარეშე (კერძოდ \"Condotta ell’era in ceppi\"-ს დროს) შემოხაზა პერსონაჟი და თანაბრად კარგად წარმოჩინდა გულისამაჩუყებელი ლირიზმით \"Giorni poveri vivea\" და \"Ai nostri monti\"-ში.",
+        "en": "Nino Surguladze, singing the role in Italian for the first time, is a thoroughly convincing Azucena. Gifted with a rich, even voice, she drew the character without dramatic excess, particularly in “Condotta ell’era in ceppi.” Equally admirable was the touching lyricism she brought to “Giorni poveri vivea” and “Ai nostri monti.”",
+        "it": "Nino Surguladze, al suo debutto del ruolo in italiano, è un’Azucena veramente convincente. Dotata di una voce ricca e omogenea, ha delineato il personaggio senza eccessi drammatici (in particolare “Condotta ell’era in ceppi”). Altrettanto apprezzabile, per il toccante lirismo, in “Giorni poveri vivea “e“ Ai nostri monti”."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze, al suo debutto del ruolo in italiano, è un’Azucena veramente convincente. Dotata di una voce ricca e omogenea, ha delineato il personaggio senza eccessi drammatici (in particolare “Condotta ell’era in ceppi”). Altrettanto apprezzabile, per il toccante lirismo, in “Giorni poveri vivea “e“ Ai nostri monti”.",
+       "url": "http://www.gbopera.it/2019/01/bologna-teatro-comunale-il-trovatore/"
+      },
+      {
+       "id": 23,
+       "byline": "Paolo De Matteis / Amadeus",
+       "posted": "2019-02-01",
+       "text": {
+        "ka": "ნინო სურგულაძე განასახიერებს ულამაზესი მუქი ტემბრით, ზუსტი ემისიითა და ძლიერი ხმით დაჯილდოებულ აზუჩენას.",
+        "en": "Nino Surguladze brings to Azucena an exquisitely beautiful timbre, dark and burnished, and sings with precision and power.",
+        "it": "Nino Surguladze veste i panni di un’Azucena dotata di un bellissimo timbro, bruno e scuro, e di un’emissione precisa e potente."
+       },
+       "originalLanguage": "it",
+       "original": "Nino Surguladze veste i panni di un’Azucena dotata di un bellissimo timbro, bruno e scuro, e di un’emissione precisa e potente.",
+       "url": "https://www.belviveremedia.com/amadeus/amadeus-news/luci-e-ombre-per-il-trovatore-di-wilson-al-comunale-di-bologna"
+      },
+      {
+       "id": 24,
+       "byline": "Giovanni Giacomelli / Bellininews",
+       "posted": "2019-02-02",
+       "text": {
+        "ka": "მწვერვალი მიღწეულ იქნა მოდულაციების წარმოუდგენელი შესაძლებლობებითა და მართლაც რომ იშვიათი ექსპრესიულობით შემკული ნინო სურგულაძის, აზუჩენას ინტერპრეტაციით.",
+        "en": "The high point comes with Nino Surguladze’s interpretation of Azucena. Her ability to modulate her voice is extraordinary, and one rarely hears singing of such expressiveness.",
+        "it": "L'apice viene raggiunto con l'interpretazione di NINO SURGULADZE, Azucena, dotata di un'incredibile capacità modulatoria e di un'espressività che raramente capita di ascoltare."
+       },
+       "originalLanguage": "it",
+       "original": "L'apice viene raggiunto con l'interpretazione di NINO SURGULADZE, Azucena, dotata di un'incredibile capacità modulatoria e di un'espressività che raramente capita di ascoltare.",
+       "url": "http://bellininews.it/articoli/Manrico%20Bologna%202019.htm"
+      }
+     ]
+    }
+   ]
+  },
   "awards": [
    {
     "en": "Presidential Order of Excellence (Georgia)",

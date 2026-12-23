@@ -413,10 +413,29 @@ function openGallery(trigger){
   }
 }
 document.querySelector('#main').addEventListener('click',e=>{
+  if(e.target.closest('[data-press-jump]')){const target=document.querySelector('#nino-press-reviews h2');if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}return;}
   const item=e.target.closest('[data-zoom]');
   if(item)openGallery(item);
 });
-function nino(){let n=d.nino;return '<section class="hero"><div class="copy"><div class="eyebrow">'+E(voiceName('mezzo'))+'</div><h1>'+E(T(1))+'</h1><p class="lead">'+E(L(((n.bio||[])[0]||{}).p))+'</p></div>'+zoomPic(n.img,T(1))+'</section>'+section(T(15),(n.bio||[]).map(x=>'<h3>'+E(L(x.h))+'</h3><p class="bio">'+E(L(x.p))+'</p>').join(''))+section(T(16),grid(n.awards.map(x=>tile(L(x),''))))+section(T(17),'<div class="timeline">'+n.timeline.map(x=>'<article><small>'+E(x.y)+'</small><p>'+E(L(x.t))+'</p>'+(x.l||[]).map(y=>link(y[1],y[0])).join(' · ')+'</article>').join('')+'</div>')+section(T(21),'<p>'+E(L(n.roles))+'</p>')+section(T(20),grid((n.upcoming||[]).map(x=>tile(L(x.t),'','',x.u))))+section(T(19),grid((n.gallery||[]).map(x=>'<figure class="tile">'+zoomPic(x.src,L(x.c||x.alt)||T(1))+'<figcaption>'+E(L(x.c||x.alt)||T(1))+'</figcaption></figure>')))+section(T(18),grid((n.videos||[]).map(x=>tile(L(x.t),'','',x.u||'https://www.youtube.com/results?search_query='+encodeURIComponent(x.q||'')))))+section(L((n.rev||{}).title),'<p>'+E(L((n.rev||{}).note))+'</p>'+grid(((n.rev||{}).cards||[]).map(x=>'<article class="tile">'+zoomPic(x.img,L(x.cap)||'Amneris')+'<p>'+E(L(x.cap||x.t||x.caption||x.c))+'</p>'+(x.q||[]).map(q=>'<blockquote>'+E(L(q.t)||q.o)+'<cite>'+E(q.a)+' · '+E(q.s)+'</cite></blockquote>').join('')+link(x.u||x.url)+'</article>')))}
+// Text archive supplied by the artist; source originals and posting dates are retained.
+function ninoPress(){
+  const archive=d.nino.press;
+  if(!archive||!archive.groups)return '';
+  const post=L({ka:'პოსტი',en:'Posted',it:'Post'});
+  const originalLabel=L({ka:'ორიგინალი',en:'Original text',it:'Testo originale'});
+  const sourceLabel=L({ka:'წყარო',en:'Source',it:'Fonte'});
+  const paragraphs=value=>String(value||'').split(/\n\n+/).map(p=>'<p>'+E(p)+'</p>').join('');
+  const source=u=>/^https?:\/\//i.test(u||'')?'<p><a href="'+E(u)+'" target="_blank" rel="noopener noreferrer">'+E(sourceLabel)+'</a></p>':'';
+  const article=r=>'<article class="tile press-review"><h4>'+E(r.byline)+'</h4>'+
+    (r.context?'<p class="press-meta">'+E(L(r.context))+'</p>':'')+
+    (r.posted?'<p class="press-meta">'+E(post)+' · '+E(formatRun({s:r.posted}))+'</p>':'')+
+    '<blockquote>'+paragraphs(L(r.text))+'</blockquote>'+
+    (r.note?'<p class="press-meta">'+E(L(r.note))+'</p>':'')+source(r.url)+
+    (r.original&&r.originalLanguage!==lang?'<details><summary>'+E(originalLabel)+' ('+E(r.originalLanguage.toUpperCase())+')</summary><div lang="'+E(r.originalLanguage)+'">'+paragraphs(r.original)+'</div></details>':'')+'</article>';
+  return '<section id="nino-press-reviews" class="section press-archive"><h2 tabindex="-1">'+E(L(archive.title))+'</h2><p>'+E(L(archive.intro))+'</p>'+
+    archive.groups.map(group=>'<h3>'+E(L(group.title))+'</h3><div class="press-list">'+group.entries.map(article).join('')+'</div>').join('')+'</section>';
+}
+function nino(){let n=d.nino;return '<section class="hero"><div class="copy"><div class="eyebrow">'+E(voiceName('mezzo'))+'</div><h1>'+E(T(1))+'</h1><p class="lead">'+E(L(((n.bio||[])[0]||{}).p))+'</p>'+(n.press?'<button type="button" class="cta" data-press-jump>'+E(T(6))+'</button>':'')+'</div>'+zoomPic(n.img,T(1))+'</section>'+section(T(15),(n.bio||[]).map(x=>'<h3>'+E(L(x.h))+'</h3><p class="bio">'+E(L(x.p))+'</p>').join(''))+section(T(16),grid(n.awards.map(x=>tile(L(x),''))))+section(T(17),'<div class="timeline">'+n.timeline.map(x=>'<article><small>'+E(x.y)+'</small><p>'+E(L(x.t))+'</p>'+(x.l||[]).map(y=>link(y[1],y[0])).join(' · ')+'</article>').join('')+'</div>')+section(T(21),'<p>'+E(L(n.roles))+'</p>')+section(T(20),grid((n.upcoming||[]).map(x=>tile(L(x.t),'','',x.u))))+section(T(19),grid((n.gallery||[]).map(x=>'<figure class="tile">'+zoomPic(x.src,L(x.c||x.alt)||T(1))+'<figcaption>'+E(L(x.c||x.alt)||T(1))+'</figcaption></figure>')))+section(T(18),grid((n.videos||[]).map(x=>tile(L(x.t),'','',x.u||'https://www.youtube.com/results?search_query='+encodeURIComponent(x.q||'')))))+section(L((n.rev||{}).title),'<p>'+E(L((n.rev||{}).note))+'</p>'+grid(((n.rev||{}).cards||[]).map(x=>'<article class="tile">'+zoomPic(x.img,L(x.cap)||'Amneris')+'<p>'+E(L(x.cap||x.t||x.caption||x.c))+'</p>'+(x.q||[]).map(q=>'<blockquote>'+E(L(q.t)||q.o)+'<cite>'+E(q.a)+' · '+E(q.s)+'</cite></blockquote>').join('')+link(x.u||x.url)+'</article>')))+ninoPress()}
 const voiceLabels={
   soprano:{ka:'სოპრანო',en:'Soprano',it:'Soprano'},
   mezzo:{ka:'მეცო-სოპრანო',en:'Mezzo-soprano',it:'Mezzosoprano'},
@@ -905,7 +924,7 @@ else{
 document.querySelector('#query').addEventListener('input',()=>filter(route));['venue','voice','era','period'].forEach(id=>{
   const field=document.getElementById(id);
   if(field)field.addEventListener('change',()=>filter(route));
-});filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))));document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?house(venueKey):route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('footer a').textContent=L({ka:'გამარტივებული ვერსია',en:'Lite version',it:'Versione leggera'});document.querySelector('#updated').textContent=d.updated?L({ka:'არქივი',en:'Archive',it:'Archivio'})+' · '+formatRun({s:d.updated}):'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(route==='news')loadNews();syncPage();appTools()}
+});filter(route)}else main.innerHTML=(route==='news'?liveNews():'')+section(T(routes.indexOf(route)),grid(d[route].map(x=>tile(x.w||house(x.h),L(x.t),[x.d,x.src].filter(Boolean).join(' · '),x.u))))+(route==='reviews'?ninoPress():'');document.title=(artist?L(artist.name):venueKey&&d.houses[venueKey]?house(venueKey):route==='home'?'Opera Atlas':route==='map'?mapLabel():route==='calendar'?calendarLabel():route==='videos'?videoLabel():T(routes.indexOf(route)))+' | Opera Atlas 2.0';document.querySelector('footer a').textContent=L({ka:'გამარტივებული ვერსია',en:'Lite version',it:'Versione leggera'});document.querySelector('#updated').textContent=d.updated?L({ka:'არქივი',en:'Archive',it:'Archivio'})+' · '+formatRun({s:d.updated}):'';if(route==='home')bindCover();if(venueKey||route==='home')loadVenuePhotos();if(route==='news')loadNews();syncPage();appTools()}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{
   lang=b.dataset.lang;
   try{window.localStorage.setItem('opera-language',lang)}catch(error){ /* Keep the in-memory selection. */ }

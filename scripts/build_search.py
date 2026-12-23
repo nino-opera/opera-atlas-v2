@@ -104,6 +104,27 @@ for artist in artists:
 bodies['nino']=picture(photo(n['img']),labels['nino'])+bodies['nino']
 bodies['nino']+='<h2>ფოტოგალერეა</h2>'+''.join(picture(photo(item['src']),(item.get('c') or item['alt'])['ka']) for item in n['gallery'])
 bodies['nino']+='<h2>'+e(n['rev']['title']['ka'])+'</h2>'+''.join(picture(photo(item['img']),item['cap']['ka'])+''.join('<blockquote>'+e(q['t'].get('ka') or q['o'])+'<br><cite>'+e(q['a']+' · '+q['s'])+'</cite></blockquote>' for q in item['q']) for item in n['rev']['cards'])
+# Press archive is also rendered as searchable text without JavaScript.
+def press_archive(archive):
+ if not archive:return ''
+ out='<section class="press-archive" id="nino-press-reviews"><h2>'+e(archive['title']['ka'])+'</h2><p>'+e(archive['intro']['ka'])+'</p>'
+ for group in archive['groups']:
+  out+='<h3>'+e(group['title']['ka'])+'</h3><div class="press-list">'
+  for r in group['entries']:
+   article='<article class="tile press-review"><h4>'+e(r['byline'])+'</h4>'
+   if r.get('context'):article+='<p class="press-meta">'+e(r['context']['ka'])+'</p>'
+   if r.get('posted'):article+='<p class="press-meta">პოსტი · '+e(r['posted'])+'</p>'
+   article+='<blockquote>'+''.join('<p>'+e(p)+'</p>' for p in r['text']['ka'].split('\n\n'))+'</blockquote>'
+   if r.get('note'):article+='<p class="press-meta">'+e(r['note']['ka'])+'</p>'
+   if r.get('url','').startswith(('http://','https://')):article+='<p><a href="'+e(r['url'])+'" target="_blank" rel="noopener noreferrer">წყარო</a></p>'
+   if r.get('original') and r.get('originalLanguage')!='ka':article+='<details><summary>ორიგინალი ('+e(r['originalLanguage'].upper())+')</summary><p lang="'+e(r['originalLanguage'])+'">'+e(r['original'])+'</p></details>'
+   out+=article+'</article>'
+  out+='</div>'
+ return out+'</section>'
+press=press_archive(n.get('press'))
+bodies['nino']+=press
+bodies['reviews']+=press
+
 hall=''
 for path,author,caption in re.findall(r"\{path:'([^']+)',author:'([^']+)',ka:'([^']+)'",read('app.js')):
  credit='<a href="https://commons.wikimedia.org/wiki/File:'+e(path.split('/')[-1])+'">'+e(author)+'</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
