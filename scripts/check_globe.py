@@ -50,9 +50,11 @@ def check(browser, width, height, fallback=False):
         assert p.locator('.show-stages').count()>=4
         p.locator('#singer-directory input').fill('სურგულაძე')
         p.locator('.show-stages').click()
-        assert p.evaluate('app.journey.ids.size===5 && app.legs.length===5')
-        assert p.locator('.sidebar-item:not([style*="display: none"])').count()==5
+        assert p.evaluate('app.journey.ids.size>=10 && app.legs.length===10')
+        assert p.locator('.sidebar-item:not([style*="display: none"])').count()>=10
         p.locator('#journey button').last.click()
+        assert 'Olga' in p.locator('#journey').inner_text()
+        p.locator('#tour-dates').select_option('5')
         assert 'Nabucco' in p.locator('#journey').inner_text()
         p.locator('#journey button').nth(1).click()
         p.locator('#venue-artists').click()
@@ -61,6 +63,15 @@ def check(browser, width, height, fallback=False):
         p.locator('.panel-close').click()
         p.locator('#reset-view').click()
         assert p.evaluate('!app.journey && !app.legs.length && app.arcs.every(a=>a.line.visible)')
+        p.locator('#nino-world').click()
+        assert p.evaluate('app.journey.nino && !app.playing')
+        p.locator('#tour-play').click()
+        assert p.evaluate('app.playing')
+        if width==390:
+            p.wait_for_function('app.journey.index===1',timeout=15000)
+        p.locator('#tour-play').click()
+        assert p.evaluate('!app.playing')
+        p.locator('#reset-view').click()
         print('Artist map, timeline, theatre directory and reset OK')
         if width==1440:
             p.locator("#night").click()

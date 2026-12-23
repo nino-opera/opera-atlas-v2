@@ -791,15 +791,20 @@ function displayColor(hex) {
 // Nino: data.json > nino.timeline. Undated associations: singers.json biographies.
 const stages={
   'nino-surguladze':[
-    ['milan','2003 · Moïse et Pharaon'],
-    ['verona','2014/15 · Nabucco'],
-    ['liege','2018 · Carmen'],
-    ['liege','2019 · Aida'],
-    ['liege','2021 · La forza del destino'],
-    ['barcelona','2021 · Rigoletto'],
-    ['madrid','2022 · The Fiery Angel'],
-    ['madrid','2024 · Madama Butterfly'],
-    ['liege','2024 · Káťa Kabanová']
+    ['milan','2003 · Moïse et Pharaon · Marie'],
+    ['london','2006 · Eugene Onegin · Olga','https://www.rohcollections.org.uk/performance.aspx?performance=19826'],
+    ['newyork','2010 · Rigoletto · Maddalena','https://archives.metopera.org/MetOperaSearch/search.jsp?q=Nino+Surguladze'],
+    ['rome','2010 · Moïse et Pharaon · Sinaide','https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/'],
+    ['turin','2013 · Eugene Onegin · Olga','https://www.teatroregio.torino.it/en/news/operaonthesofa-evgenij-onegin-prima-della-prima'],
+    ['verona','2014/15 · Nabucco · Fenena',null,'https://www.youtube.com/watch?v=lag_TysgT7E'],
+    ['naples','2016 · Aida · Amneris','https://www.culturaspettacolo.it/2016/07/12/al-via-la-iii-edizione-di-san-carlo-opera-festival-dal-14-luglio-al-4-ottobre-2016-al-teatro-san-carlo-di-napoli/'],
+    ['liege','2018 · Carmen · Carmen'],
+    ['liege','2019 · Aida · Amneris','https://www.operaliege.be/en/artists/nino-surguladze-2/'],
+    ['liege','2021 · La forza del destino · Preziosilla','https://www.operaliege.be/en/artists/nino-surguladze-2/'],
+    ['barcelona','2021 · Rigoletto · Maddalena'],
+    ['madrid','2022 · The Fiery Angel · Innkeeper','https://www.teatroreal.es/en/show/fiery-angel'],
+    ['madrid','2024 · Madama Butterfly · Suzuki'],
+    ['liege','2024 · Káťa Kabanová · Kabanicha','https://www.operaliege.be/en/artists/nino-surguladze-2/']
   ],
   'enrico-caruso':[['newyork']],
   'beniamino-gigli':[['newyork']],
@@ -863,6 +868,11 @@ class OperaAtlas {
     if(['ka','it','en'].includes(q.get('lang')))this.setLanguage(q.get('lang'));
     const target=this.markers.find(m=>m.opera.id===q.get('venue'));
     if(target)this.selectMarker(target);
+    else if(location.hash==='#nino')this.openNino();
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)this.playTour(false)});
+    document.addEventListener('pointerdown',e=>{
+      if(this.playing&&!e.target.closest('#tour-play'))this.playTour(false);
+    },true);
     document.querySelector('#share').onclick=async()=>{
       const title=this.galleryOpera.name[this.currentLang],url=location.href;
       try{
@@ -930,6 +940,19 @@ class OperaAtlas {
       return (x.e||x.s)>=today[x.h];
     }).sort((a,b)=>a.s.localeCompare(b.s)||(a.time||'').localeCompare(b.time||''));
     this.artistHalls=new Set(this.shows.filter(x=>x.star).map(x=>x.h));
+    const j=this.journey;
+    if(j?.nino){
+      const active=j.stops[j.index];
+      j.stops=j.stops.filter(s=>!s.upcoming).concat(this.ninoStops());
+      j.ids=new Set(j.stops.map(s=>s.marker.opera.id));
+      this.filterSidebar(this.sidebarSearch.value);
+      if(active.upcoming){
+        const i=j.stops.findIndex(s=>s.title===active.title&&s.marker===active.marker);
+        if(i<0){this.playTour(false);this.visitStage(0)}
+        else j.index=i;
+      }
+      this.renderJourney();
+    }
     this.markArtists();
     if(this.selectedMarker)this.fillShows(this.selectedMarker.opera);
     if(document.querySelector('#season').open)this.renderSeason();
@@ -941,7 +964,9 @@ class OperaAtlas {
       el.classList.toggle('guest',!!star);
       if(star){
         const badge=el.querySelector('.guest-name')||document.createElement('span');
-        badge.className='guest-name';badge.textContent='★ '+(this.journey?.singer.name[this.currentLang]||this.words().star);
+        badge.className='guest-name';
+        const upcoming=this.journey?.nino&&this.artistHalls.has(ids[el.dataset.id]);
+        badge.textContent=(upcoming?'◆ '+this.ninoLabels()[3]+' · ':'★ ')+(this.journey?.singer.name[this.currentLang]||this.words().star);
         el.querySelector('.sidebar-item-info').append(badge);
       }else el.querySelector('.guest-name')?.remove();
     });
@@ -971,9 +996,95 @@ class OperaAtlas {
     }[this.currentLang];
   }
 
+  ninoLabels(){
+    return {
+      ka:['ნინოს მსოფლიო სცენები','ტურის დაწყება','პაუზა','მომავალი','გამოსვლის არჩევა','წყარო','ვიდეო','ფოტოები და ბიოგრაფია','სასტუმროს დიასახლისი'],
+      en:['Nino’s world stages','Play tour','Pause','Upcoming','Choose performance','Source','Video','Photos and biography','Innkeeper'],
+      it:['Le scene di Nino','Avvia tour','Pausa','In programma','Scegli esibizione','Fonte','Video','Foto e biografia','Locandiera']
+    }[this.currentLang];
+  }
+
+  ninoStops(){
+    const dates=[];
+    for(const show of this.shows||[]){
+      if(!show.star)continue;
+      const marker=this.markers.find(m=>ids[m.opera.id]===show.h);
+      if(marker)dates.push({marker,title:show.s+' · '+show.t,upcoming:true,source:show.u});
+    }
+    return dates;
+  }
+
+  openNino(){
+    this.startJourney({id:'nino-surguladze',name:{ka:'ნინო სურგულაძე',en:'Nino Surguladze',it:'Nino Surguladze'}});
+  }
+
+  playTour(play){
+    clearTimeout(this.tourTimer);
+    this.playing=!!play && !!this.journey?.nino;
+    const button=document.querySelector('#tour-play');
+    button.textContent=this.playing?'Ⅱ':'▶';
+    button.setAttribute('aria-pressed',String(this.playing));
+    button.setAttribute('aria-label',this.ninoLabels()[this.playing?2:1]);
+    button.title=button.getAttribute('aria-label');
+    if(!this.playing)return;
+    const j=this.journey;
+    this.tourTimer=setTimeout(()=>{
+      if(document.hidden||this.selectedMarker||j!==this.journey||j.index+1>=j.stops.length){
+        this.playTour(false);
+        return;
+      }
+      this.visitStage(j.index+1);
+      this.playTour(j.index+1<j.stops.length);
+    },6500);
+  }
+
+  tourControls(){
+    const j=this.journey,labels=this.ninoLabels();
+    const controls=document.querySelector('#tour-controls');
+    controls.hidden=!j?.nino;
+    if(!j?.nino)return;
+    const play=document.querySelector('#tour-play'),select=document.querySelector('#tour-dates');
+    select.setAttribute('aria-label',labels[4]);
+    select.replaceChildren(...j.stops.map((s,i)=>{
+      const city=s.marker.opera.city[this.currentLang].split(',')[0];
+      return new Option((s.upcoming?'◆ '+labels[3]+' · ':'')+city+' · '+s.title.split(' · ')[0],i);
+    }));
+    select.value=String(j.index);
+    select.onchange=()=>{this.playTour(false);this.visitStage(Number(select.value))};
+    select.onpointerdown=()=>this.playTour(false);
+    play.onclick=()=>{
+      if(!this.playing && j.index===j.stops.length-1)this.visitStage(0);
+      this.playTour(!this.playing);
+    };
+    if(!this.playing)this.playTour(false);
+    else play.setAttribute('aria-label',labels[2]);
+  }
+
+  performanceNote(opera){
+    const box=document.querySelector('#performance-note'),j=this.journey;
+    box.replaceChildren();
+    box.hidden=!j?.nino;
+    if(box.hidden)return;
+    const labels=this.ninoLabels(),stop=j.stops[j.index];
+    const heading=document.createElement('strong');
+    heading.textContent=this.words().star+' · '+(stop.upcoming?labels[3]+' · ':'')+stop.title.replace('Innkeeper',labels[8]);
+    box.append(heading);
+    const link=(label,url)=>{
+      const a=document.createElement('a');
+      a.textContent=label+' ↗';a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+      box.append(a);
+    };
+    if(stop.source?.startsWith('https://'))link(labels[5],stop.source);
+    if(stop.video)link(labels[6],stop.video);
+    link(labels[7],'../nino-surguladze.html');
+  }
+
   stopJourney(){
     if(!this.journey)return;
+    this.playTour(false);
     this.journey=null;
+    this.tourControls();
+    if(location.hash==='#nino')history.replaceState(history.state,'',location.pathname+location.search);
     this.markArtists();
     document.querySelector('.legend').classList.remove('touring');
     this.arcs.forEach(a=>{a.line.visible=true;a.dot.visible=false});
@@ -989,11 +1100,13 @@ class OperaAtlas {
 
   startJourney(singer,index=0){
     this.stopJourney();
-    const stops=stages[singer.id].map(([id,title])=>({
-      marker:this.markers.find(m=>m.opera.id===id),title
+    const stops=stages[singer.id].map(([id,title,source,video])=>({
+      marker:this.markers.find(m=>m.opera.id===id),title,source,video
     })).filter(s=>s.marker);
     if(!stops.length)return;
-    this.journey={singer,stops,ids:new Set(stops.map(s=>s.marker.opera.id)),index};
+    const nino=singer.id==='nino-surguladze';
+    if(nino)stops.push(...this.ninoStops());
+    this.journey={singer,stops,nino,ids:new Set(stops.map(s=>s.marker.opera.id)),index};
     this.sidebarSearch.value='';
     this.filterSidebar('');
     if(!this.isWideLayout())this.toggleSidebar(false);
@@ -1003,7 +1116,7 @@ class OperaAtlas {
     if(singer.id==='nino-surguladze'){
       for(let i=1;i<stops.length;i++){
         const from=stops[i-1].marker,to=stops[i].marker;
-        if(from===to)continue;
+        if(from===to||stops[i].upcoming)continue;
         this.legs.push({...this.makeArc(from,to),step:i});
       }
       if(!this.arcsVisible)document.querySelector('#routes').click();
@@ -1025,6 +1138,9 @@ class OperaAtlas {
     this.isAnimating=true;
     this.animateToMarker(j.stops[j.index].marker);
     this.targetZoom=this.overviewDistance();
+    if(j.nino && !this.reducedMotion){
+      gsap.to(this,{targetZoom:Math.max(190,this.targetZoom*.61),duration:1.65,delay:1.1,ease:'power2.inOut'});
+    }
     this.renderJourney();
   }
 
@@ -1033,14 +1149,17 @@ class OperaAtlas {
     if(!j)return;
     this.markArtists();
     const lang=this.currentLang,w=stageWords[lang],bar=document.querySelector('#journey');
-    const {marker,title}=j.stops[j.index];
+    this.tourControls();
+    const {marker,title,upcoming}=j.stops[j.index];
+    const caption=title?.replace('Innkeeper',this.ninoLabels()[8]);
+    bar.classList.toggle('upcoming',!!upcoming);
     const [prev,detail,next]=bar.querySelectorAll('button');
     prev.hidden=next.hidden=j.stops.length===1;
     prev.setAttribute('aria-label',w[2]);next.setAttribute('aria-label',w[3]);
-    prev.onclick=()=>this.visitStage(j.index-1);
-    next.onclick=()=>this.visitStage(j.index+1);
+    prev.onclick=()=>{this.playTour(false);this.visitStage(j.index-1)};
+    next.onclick=()=>{this.playTour(false);this.visitStage(j.index+1)};
     detail.querySelector('strong').textContent=j.singer.name[lang]+' · '+(j.index+1)+'/'+j.stops.length;
-    detail.querySelector('span').textContent=[marker.opera.city[lang].split(',')[0],title].filter(Boolean).join(' · ')+' →';
+    detail.querySelector('span').textContent=(upcoming?'◆ '+this.ninoLabels()[3]+' · ':'')+[marker.opera.city[lang].split(',')[0],caption].filter(Boolean).join(' · ')+' →';
     detail.title=marker.opera.name[lang];
     detail.onclick=()=>this.selectMarker(marker);
     document.querySelector('#reset-view').setAttribute('aria-label',w[4]);
@@ -1125,7 +1244,7 @@ class OperaAtlas {
       catch{this.savedEvents=new Set()}
     }
     const guest=box.querySelector('.artist-only'),saved=box.querySelector('.saved-only');
-    guest.textContent='★ '+(this.journey?.singer.name[this.currentLang]||this.words().star);
+    guest.textContent='★ '+this.words().star;
     saved.textContent='♥ '+labels[3];
     for(const [button,mode] of [[guest,'guest'],[saved,'saved']]){
       button.onclick=()=>{
@@ -1300,7 +1419,7 @@ class OperaAtlas {
       const v=pos.project(this.camera);
       m.px=(1+v.x)*W/2;m.py=(1-v.y)*H/2;
       if(m.px<0||m.px>W||m.py<0||m.py>H)continue;
-      m.star=this.journey?true:this.artistHalls?.has(ids[m.opera.id]);
+      m.star=(!this.journey||this.journey.nino)&&this.artistHalls?.has(ids[m.opera.id]);
       projected.push(m);
     }
     const score=m=>m.isSelected?5:m===this.journey?.stops[this.journey.index].marker?4:m.star?3:m.opera.id==='tbilisi'?2:1;
@@ -1312,11 +1431,11 @@ class OperaAtlas {
     }
     const boxes=groups.map(m=>[m.px-14,m.py-14,m.px+14,m.py+14]);
     for(const m of groups){
-      const guest=m.cluster.some(k=>k.star);
+      const guest=this.journey?.nino&&m===this.journey.stops[this.journey.index].marker?m.star:m.cluster.some(k=>k.star);
       m.ringMaterial.uniforms.uColor.value.copy(guest?this.rose:this.goldTint);
       if(m.isHovered||(!m.isSelected&&panel&&W<700))continue;
       const city=m.opera.city[this.currentLang].split(',')[0];
-      const title=(guest?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
+      const title=(guest?'◆ ':this.journey?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
       if(m.labelTitle!==title){
         m.label.querySelector('span').textContent=title;
         m.label.classList.toggle('grouped',m.cluster.length>1);
@@ -2790,6 +2909,7 @@ class OperaAtlas {
   }
 
   onWheel(event) {
+    this.playTour(false);
     event.preventDefault();
     gsap.killTweensOf(this,'targetZoom');
     this.viewMoved=true;
@@ -2901,6 +3021,8 @@ class OperaAtlas {
   }
 
   selectMarker(marker) {
+    this.playTour(false);
+    this.stopFlight();
     if(this.journey){
       if(!this.journey.ids.has(marker.opera.id))this.stopJourney();
       else if(this.journey.stops[this.journey.index].marker!==marker){
@@ -3024,6 +3146,7 @@ class OperaAtlas {
       this.currentPhotoIndex = 0;
       this.infoPanel.querySelector('.panel-content').scrollTop = 0;
     }
+    this.performanceNote(opera);
     this.fillShows(opera);
     this.galleryOpera = opera;
     this.changePhoto(0);
@@ -3175,6 +3298,9 @@ class OperaAtlas {
     const bill=document.querySelector('#world-bill');
     bill.textContent=this.billWords()[0];
     bill.onclick=()=>this.openSeason(null);
+    const direct=document.querySelector('#nino-world');
+    direct.textContent=this.ninoLabels()[0];
+    direct.onclick=()=>this.openNino();
     const singers=document.querySelector('#open-singers');
     if(singers){singers.textContent={ka:'მომღერლები',en:'Singers',it:'Cantanti'}[this.currentLang];singers.onclick=()=>this.openSingers();}
     this.renderJourney();
@@ -3221,7 +3347,7 @@ class OperaAtlas {
     this.uiOverlay.classList.add('visible');
     this.setupMobileBack();
     this.setupAtlas();
-    if(this.selectedMarker)return;
+    if(this.selectedMarker||this.journey)return;
 
     // Camera starts further back and glides in to the initial distance
     this.targetZoom = this.overviewDistance();
