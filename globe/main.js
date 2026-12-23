@@ -2608,6 +2608,7 @@ class OperaAtlas {
         <input type="text" class="sidebar-search" id="sidebar-search" placeholder="Search..." data-i18n-placeholder="sidebar.search">
       </div>
       <div class="sidebar-list" id="sidebar-list"></div>
+      <label class="glide-control"><span></span><select id="glide-mode"></select></label>
       <div class="sidebar-footer">
         <span data-i18n="legend.opera_houses">Opera Houses</span>
         <span class="sidebar-count" id="sidebar-count">9</span>
@@ -2619,6 +2620,17 @@ class OperaAtlas {
     this.sidebarSearch = document.getElementById('sidebar-search');
     this.sidebarClose = document.getElementById('sidebar-close');
 
+    this.glideMode=this.reducedMotion?'off':'normal';
+    try{
+      const saved=localStorage.getItem('atlas.glide');
+      if(['off','normal','strong'].includes(saved))this.glideMode=saved;
+    }catch{}
+    this.glideControl=document.querySelector('#glide-mode');
+    this.glideControl.onchange=()=>{
+      this.glide=null;
+      this.glideMode=this.glideControl.value;
+      try{localStorage.setItem('atlas.glide',this.glideMode)}catch{}
+    };
     this.sidebarSearch.addEventListener('input', (e) => this.filterSidebar(e.target.value));
     this.sidebarClose.addEventListener('click', () => this.toggleSidebar());
 
@@ -2892,6 +2904,7 @@ class OperaAtlas {
   }
 
   onMouseDown(event) {
+    if(event.sourceCapabilities?.firesTouchEvents || performance.now()<this.ignoreMouseUntil)return;
     if (event.target.closest('.sidebar, .marker-label, .info-panel, .header, .legend, .footer-info, .language-selector')) return;
     if (event.button !== 0) return;
     this.stopFlight();
@@ -2943,7 +2956,7 @@ class OperaAtlas {
     if (event.touches.length === 1 && !event.target.closest('.sidebar, .marker-label, .info-panel')) {
       this.gestureDistance = 0;
       this.isDragging = true;
-      this.touchSample={time:event.timeStamp,x:0,y:0};
+      this.touchSample={time:event.timeStamp,x:0,y:0,interval:0};
       this.previousMouse.x = event.touches[0].clientX;
       this.previousMouse.y = event.touches[0].clientY;
       this.autoRotate = false;
@@ -2976,7 +2989,8 @@ class OperaAtlas {
     const v=this.touchSample;
     if(v && (deltaX||deltaY)){
       const dt=Math.max(8,event.timeStamp-v.time);
-      const weight=1-Math.exp(-dt/42);
+      v.interval=v.interval?Math.min(dt,v.interval*.4+dt*.6):dt;
+      const weight=1-Math.exp(-dt/60);
       v.x=lerp(v.x,deltaY*4/dt,weight);
       v.y=lerp(v.y,deltaX*4/dt,weight);
       v.time=event.timeStamp;
@@ -2988,11 +3002,18 @@ class OperaAtlas {
   onTouchEnd(event) {
     const v=this.touchSample;
     this.touchSample=null;
-    if(v && this.isDragging && !this.reducedMotion && event?.type==='touchend' &&
-       !event.touches.length && this.gestureDistance>6 && event.timeStamp-v.time<85){
+    if(this.gestureDistance>5)this.ignoreMouseUntil=performance.now()+450;
+    if(v && this.isDragging && this.glideMode!=='off' && event?.type==='touchend' &&
+       !event.touches.length && this.gestureDistance>6){
+      // Some phones deliver the release one slow frame after the last move.
+      const releaseWindow=clamp(v.interval*1.8,180,550);
       const speed=Math.hypot(v.x,v.y);
-      const scale=Math.min(1,2.6/speed);
-      if(speed>.14)this.glide={x:v.x*scale,y:v.y*scale};
+      if(speed>.025 && event.timeStamp-v.time<releaseWindow){
+        const strong=this.glideMode==='strong';
+        const boost=Math.min(1,this.gestureDistance/60);
+        const magnitude=Math.min(strong?3.6:2.8,speed*1.12+boost*.44);
+        this.glide={x:v.x*magnitude/speed,y:v.y*magnitude/speed,drag:strong?1.65:2.45};
+      }
     }
     this.isDragging = false;
     this.pinch = 0;
@@ -3378,6 +3399,16 @@ class OperaAtlas {
   }
 
   applyLanguage() {
+    if(this.glideControl){
+      const [heading,...levels]={
+        ka:['ინერცია','გამორთული','ჩვეულებრივი','ძლიერი'],
+        en:['Globe inertia','Off','Normal','Strong'],
+        it:['Inerzia','Disattivata','Normale','Forte']
+      }[this.currentLang];
+      this.glideControl.previousElementSibling.textContent=heading;
+      this.glideControl.replaceChildren(...['off','normal','strong'].map((v,i)=>new Option(levels[i],v)));
+      this.glideControl.value=this.glideMode;
+    }
     const t = TRANSLATIONS[this.currentLang];
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
@@ -3509,8 +3540,8 @@ class OperaAtlas {
 
     const v=this.glide;
     if(v){
-      // Exact integral of exponential drag. Cap the extra travel at ~34 degrees.
-      const decay=Math.exp(-4.4*delta),step=(1-decay)/4.4;
+      // Integrate the release velocity independently of display refresh rate.
+      const decay=Math.exp(-v.drag*delta),step=(1-decay)/v.drag;
       this.targetRotation.y+=v.y*step;
       this.targetRotation.x=clamp(this.targetRotation.x+v.x*step,-Math.PI/2+.1,Math.PI/2-.1);
       v.x*=decay;

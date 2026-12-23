@@ -69,6 +69,29 @@ def check(browser, width, height, fallback=False):
               app.onTouchMove(gesture(65,150,250));
               app.onTouchEnd(gesture(80));
               if(app.glide)return false;
+              const slow=()=>{
+                app.onTouchStart(gesture(0,70));
+                app.onTouchMove(gesture(320,105));
+                app.onTouchMove(gesture(620,140));
+                app.onTouchEnd(gesture(900));
+              };
+              slow();
+              if(!app.glide || app.glide.y<.5)return false;
+              const drag=app.glide.drag;
+              app.onMouseDown({sourceCapabilities:{firesTouchEvents:true}});
+              if(!app.glide)return false;
+              const select=document.querySelector('#glide-mode');
+              const setMode=value=>{
+                select.value=value;
+                select.dispatchEvent(new Event('change'));
+              };
+              setMode('strong');
+              slow();
+              if(!app.glide||app.glide.drag>=drag)return false;
+              setMode('off');
+              slow();
+              if(app.glide)return false;
+              setMode('normal');
               app.resetView();
               return true;
             }""")
