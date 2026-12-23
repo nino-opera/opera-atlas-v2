@@ -2354,6 +2354,7 @@ class OperaAtlas {
     this.renderer.domElement.addEventListener('touchstart', this.onTouchStart.bind(this), { passive: false });
     this.renderer.domElement.addEventListener('touchmove', this.onTouchMove.bind(this), { passive: false });
     this.renderer.domElement.addEventListener('touchend', this.onTouchEnd.bind(this));
+    this.renderer.domElement.addEventListener('touchcancel', () => { this.gestureDistance=Infinity; this.onTouchEnd(); });
 
     this.renderer.domElement.addEventListener('wheel', this.onWheel.bind(this), { passive: false });
     this.renderer.domElement.addEventListener('click', this.onClick.bind(this));
@@ -2518,7 +2519,9 @@ class OperaAtlas {
 
   onMouseDown(event) {
     if (event.target.closest('.sidebar, .marker-label, .info-panel, .header, .legend, .footer-info, .language-selector')) return;
+    if (event.button !== 0) return;
     this.stopFlight();
+    this.gestureDistance = 0;
     this.isDragging = true;
     this.previousMouse.x = event.clientX;
     this.previousMouse.y = event.clientY;
@@ -2535,6 +2538,7 @@ class OperaAtlas {
     const deltaX = event.clientX - this.previousMouse.x;
     const deltaY = event.clientY - this.previousMouse.y;
 
+    this.gestureDistance = (this.gestureDistance || 0) + Math.hypot(deltaX, deltaY);
     if(deltaX || deltaY)this.viewMoved=true;
     this.targetRotation.y += deltaX * 0.004;
     this.targetRotation.x += deltaY * 0.004;
@@ -2553,11 +2557,13 @@ class OperaAtlas {
     this.stopFlight();
     if (event.touches.length === 2) {
       this.isDragging=false;
+      this.gestureDistance=Infinity;
       const [a,b]=event.touches;
       this.pinch=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);
       return;
     }
     if (event.touches.length === 1 && !event.target.closest('.sidebar, .marker-label, .info-panel')) {
+      this.gestureDistance = 0;
       this.isDragging = true;
       this.previousMouse.x = event.touches[0].clientX;
       this.previousMouse.y = event.touches[0].clientY;
@@ -2581,6 +2587,7 @@ class OperaAtlas {
     const deltaX = event.touches[0].clientX - this.previousMouse.x;
     const deltaY = event.touches[0].clientY - this.previousMouse.y;
 
+    this.gestureDistance = (this.gestureDistance || 0) + Math.hypot(deltaX, deltaY);
     if(deltaX || deltaY)this.viewMoved=true;
     this.targetRotation.y += deltaX * 0.004;
     this.targetRotation.x += deltaY * 0.004;
@@ -2592,6 +2599,7 @@ class OperaAtlas {
 
   onTouchEnd() {
     this.isDragging = false;
+    this.pinch = 0;
   }
 
   onWheel(event) {
@@ -2603,7 +2611,7 @@ class OperaAtlas {
   }
 
   onClick(event) {
-    if (Math.abs(event.clientX - this.previousMouse.x) > 5 ||
+    if (this.gestureDistance > 5 || Math.abs(event.clientX - this.previousMouse.x) > 5 ||
         Math.abs(event.clientY - this.previousMouse.y) > 5) {
       return;
     }
@@ -3103,6 +3111,11 @@ class OperaAtlas {
     });
     this.updateUniforms(elapsed);
     this.updateMarkerLabelPositions();
+    for (const marker of this.markers) {
+      if (!marker.group.visible) continue;
+      marker.group.lookAt(this.camera.position);
+      marker.sprite.material.rotation = -this.camera.rotation.z;
+    }
     this.updateTooltipPosition();
 
     this.renderer.render(this.scene, this.camera);
@@ -3248,15 +3261,13 @@ class OperaAtlas {
       this.cityLightsMaterial.uniforms.uSunDirection.value.copy(sunDirection).normalize();
     }
 
+    const size = clamp((this.currentZoom-CONFIG.earthRadius)*2.5/innerHeight, 1, 2.45);
     this.markers.forEach(marker => {
       marker.ringMaterial.uniforms.uTime.value = time;
       marker.selectorMaterial.uniforms.uTime.value = time;
 
       // Compensate for perspective on small screens without enlarging nearby pins.
-      const size = clamp((this.currentZoom-CONFIG.earthRadius)*2.5/innerHeight, 1, 2.45);
       marker.group.scale.setScalar(size*(marker.enter ?? 1));
-      marker.group.lookAt(this.camera.position);
-      marker.sprite.material.rotation = -this.camera.rotation.z;
     });
 
     if (this.nebulae) {
