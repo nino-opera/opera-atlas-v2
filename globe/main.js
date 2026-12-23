@@ -793,18 +793,24 @@ const stages={
   'nino-surguladze':[
     ['milan','2003 · Moïse et Pharaon · Marie'],
     ['london','2006 · Eugene Onegin · Olga','https://www.rohcollections.org.uk/performance.aspx?performance=19826'],
+    ['chicago','2007/08 · Eugene Onegin · Olga','https://www.concertonet.com/scripts/review.php?ID_review=4565'],
     ['newyork','2010 · Rigoletto · Maddalena','https://archives.metopera.org/MetOperaSearch/search.jsp?q=Nino+Surguladze'],
     ['rome','2010 · Moïse et Pharaon · Sinaide','https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/'],
+    ['sandiego','2011-05 · Carmen','https://www.sdopera.org/about/performance-history/2010-11-season/'],
+    ['tokyo','2011-09 · Carmen','https://ebravo.jp/archives/1482'],
     ['turin','2013 · Eugene Onegin · Olga','https://www.teatroregio.torino.it/en/news/operaonthesofa-evgenij-onegin-prima-della-prima'],
     ['verona','2014/15 · Nabucco · Fenena',null,'https://www.youtube.com/watch?v=lag_TysgT7E'],
     ['naples','2016 · Aida · Amneris','https://www.culturaspettacolo.it/2016/07/12/al-via-la-iii-edizione-di-san-carlo-opera-festival-dal-14-luglio-al-4-ottobre-2016-al-teatro-san-carlo-di-napoli/'],
-    ['liege','2018 · Carmen · Carmen'],
+    ['hongkong','2017-10 · Aida · Amneris','https://operahongkong.org/aida2017/'],
+    ['liege','2018 · Carmen'],
     ['liege','2019 · Aida · Amneris','https://www.operaliege.be/en/artists/nino-surguladze-2/'],
     ['liege','2021 · La forza del destino · Preziosilla','https://www.operaliege.be/en/artists/nino-surguladze-2/'],
     ['barcelona','2021 · Rigoletto · Maddalena'],
     ['madrid','2022 · The Fiery Angel · Innkeeper','https://www.teatroreal.es/en/show/fiery-angel'],
     ['madrid','2024 · Madama Butterfly · Suzuki'],
-    ['liege','2024 · Káťa Kabanová · Kabanicha','https://www.operaliege.be/en/artists/nino-surguladze-2/']
+    ['liege','2024 · Káťa Kabanová · Kabanicha','https://www.operaliege.be/en/artists/nino-surguladze-2/'],
+    ['hongkong','2025-10 · Aida · Amneris','https://operahongkong.org/aida/'],
+    ['beijing','Undated · Aida · Amneris','https://orchestrasinfonicasiciliana.it/sites/default/files/allegati/2025-08/MCdomani-Bio-Surguladze%20Nino_0.pdf#page=2']
   ],
   'enrico-caruso':[['newyork']],
   'beniamino-gigli':[['newyork']],
@@ -860,6 +866,18 @@ for(const opera of OPERA_HOUSES){
     opera.photos.push({src:'../'+key,key,caption});
   }
 }
+// Additional career locations use city-centre coordinates. These entries do not
+// imply that a venue gallery or an automatically refreshed schedule exists.
+const guestStages=[
+  ['chicago',41.8781,-87.6298,'ჩიკაგო, აშშ','Chicago, USA','Chicago, Stati Uniti','ჩიკაგოს ლირიკული ოპერა','Lyric Opera of Chicago'],
+  ['sandiego',32.7157,-117.1611,'სან-დიეგო, აშშ','San Diego, USA','San Diego, Stati Uniti','სან-დიეგოს ოპერა','San Diego Opera'],
+  ['tokyo',35.6762,139.6503,'ტოკიო, იაპონია','Tokyo, Japan','Tokyo, Giappone','ტოკიოს ბუნკა კაიკანი','Tokyo Bunka Kaikan'],
+  ['hongkong',22.3193,114.1694,'ჰონგკონგი, ჩინეთი','Hong Kong, China','Hong Kong, Cina','ჰონგკონგის ოპერა','Opera Hong Kong'],
+  ['beijing',39.9042,116.4074,'პეკინი, ჩინეთი','Beijing, China','Pechino, Cina','საშემსრულებლო ხელოვნების ეროვნული ცენტრი','National Centre for the Performing Arts']
+].map(([id,lat,lng,ka,en,it,name,venue])=>({
+  id,coords:{lat,lng},city:{ka,en,it},name:{ka:name,en:venue,it:venue},photos:[],career:true
+}));
+const globePlaces=OPERA_HOUSES.concat(guestStages);
 class OperaAtlas {
   setupAtlas(){
     this.shows=[];
@@ -868,7 +886,10 @@ class OperaAtlas {
     if(['ka','it','en'].includes(q.get('lang')))this.setLanguage(q.get('lang'));
     const target=this.markers.find(m=>m.opera.id===q.get('venue'));
     if(target)this.selectMarker(target);
-    else if(location.hash==='#nino')this.openNino();
+    else if(location.hash==='#nino'||location.hash.startsWith('#nino-')){
+      const i=stages['nino-surguladze'].findIndex(([id])=>'#nino-'+id===location.hash);
+      this.openNino(Math.max(0,i));
+    }
     document.addEventListener('visibilitychange',()=>{if(document.hidden)this.playTour(false)});
     document.addEventListener('pointerdown',e=>{
       if(this.playing&&!e.target.closest('#tour-play'))this.playTour(false);
@@ -1014,8 +1035,53 @@ class OperaAtlas {
     return dates;
   }
 
-  openNino(){
-    this.startJourney({id:'nino-surguladze',name:{ka:'ნინო სურგულაძე',en:'Nino Surguladze',it:'Nino Surguladze'}});
+  careerPlace(marker){
+    const o=marker.opera,lang=this.currentLang;
+    const box=document.querySelector('#nearby');
+    const heading=document.createElement('h2'),city=document.createElement('p');
+    heading.textContent=o.name[lang];
+    city.textContent=this.words().star+' · '+o.city[lang];
+    box.replaceChildren(heading,city);
+    if(o.id==='beijing'){
+      const note=document.createElement('p');
+      note.textContent={
+        ka:'ბიოგრაფიაში პეკინი შეტანილია ბოლო და სამომავლო გამოსვლების საერთო სიაში. თარიღი და სპექტაკლის ჩატარება ცალკე ვერ დადასტურდა.',
+        en:'The biography lists Beijing among recent and future engagements. The date and whether the performance took place are unconfirmed.',
+        it:'La biografia cita Pechino tra gli impegni recenti e futuri. La data e lo svolgimento non sono confermati.'
+      }[lang];
+      box.append(note);
+    }
+    box.setAttribute('aria-label',heading.textContent);
+    stages['nino-surguladze'].forEach(([id,title,source],i)=>{
+      if(id!==o.id)return;
+      const entry=document.createElement('section'),button=document.createElement('button');
+      button.textContent=this.stageTitle(title)+' →';
+      button.onclick=()=>{box.close();this.openNino(i)};
+      entry.append(button);
+      if(source){
+        const link=document.createElement('a');
+        link.textContent=this.ninoLabels()[5]+' ↗';
+        link.href=source;link.target='_blank';link.rel='noopener noreferrer';
+        entry.append(link);
+      }
+      box.append(entry);
+    });
+    const close=document.createElement('button');
+    close.textContent=TRANSLATIONS[lang]['panel.close'];
+    close.onclick=()=>box.close();
+    box.append(close);
+    box.onkeydown=e=>e.stopPropagation();
+    box.showModal();
+  }
+
+  stageTitle(title){
+    return title?.replace('Innkeeper',this.ninoLabels()[8]).replace('Undated',{
+      ka:'დასაზუსტებელია',en:'Unconfirmed',it:'Da confermare'
+    }[this.currentLang]);
+  }
+
+  openNino(index=0){
+    this.startJourney({id:'nino-surguladze',name:{ka:'ნინო სურგულაძე',en:'Nino Surguladze',it:'Nino Surguladze'}},index);
   }
 
   playTour(play){
@@ -1047,7 +1113,7 @@ class OperaAtlas {
     select.setAttribute('aria-label',labels[4]);
     select.replaceChildren(...j.stops.map((s,i)=>{
       const city=s.marker.opera.city[this.currentLang].split(',')[0];
-      return new Option((s.upcoming?'◆ '+labels[3]+' · ':'')+city+' · '+s.title.split(' · ')[0],i);
+      return new Option((s.upcoming?'◆ '+labels[3]+' · ':'')+city+' · '+this.stageTitle(s.title).split(' · ')[0],i);
     }));
     select.value=String(j.index);
     select.onchange=()=>{this.playTour(false);this.visitStage(Number(select.value))};
@@ -1067,7 +1133,7 @@ class OperaAtlas {
     if(box.hidden)return;
     const labels=this.ninoLabels(),stop=j.stops[j.index];
     const heading=document.createElement('strong');
-    heading.textContent=this.words().star+' · '+(stop.upcoming?labels[3]+' · ':'')+stop.title.replace('Innkeeper',labels[8]);
+    heading.textContent=this.words().star+' · '+(stop.upcoming?labels[3]+' · ':'')+this.stageTitle(stop.title);
     box.append(heading);
     const link=(label,url)=>{
       const a=document.createElement('a');
@@ -1084,7 +1150,7 @@ class OperaAtlas {
     this.playTour(false);
     this.journey=null;
     this.tourControls();
-    if(location.hash==='#nino')history.replaceState(history.state,'',location.pathname+location.search);
+    if(location.hash.startsWith('#nino'))history.replaceState(history.state,'',location.pathname+location.search);
     this.markArtists();
     document.querySelector('.legend').classList.remove('touring');
     this.arcs.forEach(a=>{a.line.visible=true;a.dot.visible=false});
@@ -1116,7 +1182,7 @@ class OperaAtlas {
     if(singer.id==='nino-surguladze'){
       for(let i=1;i<stops.length;i++){
         const from=stops[i-1].marker,to=stops[i].marker;
-        if(from===to||stops[i].upcoming)continue;
+        if(from===to||stops[i].upcoming||stops[i].title.startsWith('Undated'))continue;
         this.legs.push({...this.makeArc(from,to),step:i});
       }
       if(!this.arcsVisible)document.querySelector('#routes').click();
@@ -1151,7 +1217,7 @@ class OperaAtlas {
     const lang=this.currentLang,w=stageWords[lang],bar=document.querySelector('#journey');
     this.tourControls();
     const {marker,title,upcoming}=j.stops[j.index];
-    const caption=title?.replace('Innkeeper',this.ninoLabels()[8]);
+    const caption=this.stageTitle(title);
     bar.classList.toggle('upcoming',!!upcoming);
     const [prev,detail,next]=bar.querySelectorAll('button');
     prev.hidden=next.hidden=j.stops.length===1;
@@ -1187,7 +1253,7 @@ class OperaAtlas {
       const render=()=>{
         list.replaceChildren();
         const q=find.value.trim().toLocaleLowerCase();
-        const venues=x=>(stages[x.id]||[]).map(([id])=>OPERA_HOUSES.find(o=>o.id===id)).filter(Boolean);
+        const venues=x=>(stages[x.id]||[]).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
         const rows=data.filter(x=>(!venue||venues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&[...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...venues(x).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ').toLocaleLowerCase().includes(q));
         for(const x of rows){
           const card=add(list,'article'),name=loc(x.name),pic=x.img;
@@ -1216,8 +1282,8 @@ class OperaAtlas {
             const details=add(card,'details');
             add(details,'summary',words[1]);
             stages[x.id].forEach(([id,title],i)=>{
-              const o=OPERA_HOUSES.find(v=>v.id===id);
-              if(o)add(details,'button',[title,loc(o.name)].filter(Boolean).join(' · ')+' →').onclick=()=>start(i);
+              const o=globePlaces.find(v=>v.id===id);
+              if(o)add(details,'button',[this.stageTitle(title),loc(o.name)].filter(Boolean).join(' · ')+' →').onclick=()=>start(i);
             });
           }
           link(nav,w[3],'../'+encodeURIComponent(x.id)+'.html');
@@ -1435,7 +1501,7 @@ class OperaAtlas {
       m.ringMaterial.uniforms.uColor.value.copy(guest?this.rose:this.goldTint);
       if(m.isHovered||(!m.isSelected&&panel&&W<700))continue;
       const city=m.opera.city[this.currentLang].split(',')[0];
-      const title=(guest?'◆ ':this.journey?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
+      const title=(guest?'◆ ':this.journey||m.opera.career?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
       if(m.labelTitle!==title){
         m.label.querySelector('span').textContent=title;
         m.label.classList.toggle('grouped',m.cluster.length>1);
@@ -1641,7 +1707,7 @@ class OperaAtlas {
       layer.add(line,dot);
       return {points,dot,line,marker};
     };
-    for(const marker of this.markers)if(marker!==root)this.arcs.push(this.makeArc(root,marker));
+    for(const marker of this.markers)if(marker!==root&&!marker.opera.career)this.arcs.push(this.makeArc(root,marker));
     const toggle = document.querySelector('#routes');
     toggle.onclick = () => {
       this.arcsVisible = layer.visible = !layer.visible;
@@ -2274,7 +2340,7 @@ class OperaAtlas {
   // ============================================
 
   createMarkers() {
-    OPERA_HOUSES.forEach((opera, index) => {
+    globePlaces.forEach((opera, index) => {
       const position = latLngToVector3(opera.coords.lat, opera.coords.lng, CONFIG.earthRadius * 1.025);
 
       const markerGroup = new THREE.Group();
@@ -2571,7 +2637,7 @@ class OperaAtlas {
 
   updateSidebarList() {
     const t = TRANSLATIONS[this.currentLang];
-    this.sidebarList.innerHTML = OPERA_HOUSES.map((opera, index) => `
+    this.sidebarList.innerHTML = globePlaces.map((opera, index) => `
       <button class="sidebar-item" data-id="${opera.id}" style="animation-delay: ${index * 0.05}s" aria-label="${opera.name[this.currentLang]}, ${opera.city[this.currentLang]}">
         <div class="sidebar-item-marker">
           <div class="sidebar-marker-dot"></div>
@@ -2598,7 +2664,7 @@ class OperaAtlas {
       });
     });
 
-    document.getElementById('sidebar-count').textContent = OPERA_HOUSES.length;
+    document.getElementById('sidebar-count').textContent = globePlaces.length;
     this.applyLanguage();
 
     // Keep an active search filter after the list is rebuilt (e.g. on language change)
@@ -2614,7 +2680,7 @@ class OperaAtlas {
     let count=0;
 
     items.forEach((item,i)=>{
-      const o=OPERA_HOUSES[i];
+      const o=globePlaces[i];
       o.keywords??=clean([...Object.values(o.city),...Object.values(o.name)].join(' '));
       const matches=(!this.journey||this.journey.ids.has(o.id))&&terms.every(q=>o.keywords.includes(q));
       item.style.display=matches?'flex':'none';
@@ -2941,7 +3007,7 @@ class OperaAtlas {
     choices.replaceChildren();
     for(const m of nearby){
       const btn=document.createElement('button'),img=new Image(),text=document.createElement('span'),city=document.createElement('small');
-      img.alt='';img.loading='lazy';img.src='./'+m.opera.photos[0].src;
+      img.alt='';img.loading='lazy';if(m.opera.photos.length)img.src='./'+m.opera.photos[0].src;else img.hidden=true;
       text.textContent=m.opera.name[this.currentLang];
       city.textContent=m.opera.city[this.currentLang];
       text.append(city);btn.append(img,text);
@@ -3034,11 +3100,19 @@ class OperaAtlas {
     gsap.killTweensOf(this.targetRotation);
     this.isAnimating = true;
 
-    if (this.selectedMarker && this.selectedMarker !== marker) {
+    if (!marker.opera.career && this.selectedMarker && this.selectedMarker !== marker) {
       this.deselectMarker(this.selectedMarker);
     }
 
     this.viewMoved=true;
+    if(marker.opera.career){
+      this.isAnimating=false;
+      const i=stages['nino-surguladze'].findIndex(([id])=>id===marker.opera.id);
+      if(!this.journey?.nino)this.openNino(i);
+      else this.visitStage(this.journey.index);
+      this.careerPlace(marker);
+      return;
+    }
     this.selectedMarker = marker;
     marker.isSelected = true;
     marker.ringMaterial.uniforms.uIsSelected.value = 1;

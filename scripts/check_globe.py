@@ -29,7 +29,7 @@ def check(browser, width, height, fallback=False):
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
-        assert p.locator('.sidebar-item').count()==30
+        assert p.locator('.sidebar-item').count()==35
         assert p.evaluate('app.arcs.length')==29
         assert p.evaluate("app.markers.filter(m=>m.opera.zone).length===16")
         assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('/photos/world/'))")
@@ -50,11 +50,11 @@ def check(browser, width, height, fallback=False):
         assert p.locator('.show-stages').count()>=4
         p.locator('#singer-directory input').fill('სურგულაძე')
         p.locator('.show-stages').click()
-        assert p.evaluate('app.journey.ids.size>=10 && app.legs.length===10')
+        assert p.evaluate('app.journey.ids.size>=15 && app.legs.length===15')
         assert p.locator('.sidebar-item:not([style*="display: none"])').count()>=10
         p.locator('#journey button').last.click()
         assert 'Olga' in p.locator('#journey').inner_text()
-        p.locator('#tour-dates').select_option('5')
+        p.locator('#tour-dates').select_option('8')
         assert 'Nabucco' in p.locator('#journey').inner_text()
         p.locator('#journey button').nth(1).click()
         p.locator('#venue-artists').click()
@@ -71,6 +71,14 @@ def check(browser, width, height, fallback=False):
             p.wait_for_function('app.journey.index===1',timeout=15000)
         p.locator('#tour-play').click()
         assert p.evaluate('!app.playing')
+        p.locator('#reset-view').click()
+        p.locator('#nino-world').click()
+        assert p.evaluate("['tokyo','hongkong','beijing','chicago','sandiego','newyork'].every(id=>app.journey.ids.has(id))")
+        p.locator('#tour-dates').select_option('6')
+        assert 'ტოკიო' in p.locator('#journey').inner_text()
+        p.locator('#journey button').nth(1).click()
+        assert 'Carmen' in p.locator('#nearby').inner_text()
+        p.locator('#nearby section button').first.click()
         p.locator('#reset-view').click()
         print('Artist map, timeline, theatre directory and reset OK')
         if width==1440:
