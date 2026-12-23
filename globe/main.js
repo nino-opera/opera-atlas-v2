@@ -1283,7 +1283,7 @@ class OperaAtlas {
         const selectedVenues=x=>(stages[x.id]||[]).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
         const cityStages=x=>x.id==='nino-surguladze'&&stages.archive?.length?stages.archive:stages[x.id]||[];
         const venues=x=>cityStages(x).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
-        const rows=data.filter(x=>(!venue||selectedVenues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&clean([...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...(x.guide?[x.guide.opera,...Object.values(x.guide.role),...Object.values(x.guide.aria),...Object.values(x.guide.composer)]:[]),...venues(x).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ')).includes(q));
+        const rows=data.filter(x=>(!venue||selectedVenues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&clean([...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...(x.guide?[x.guide.opera,...Object.values(x.guide.role),...Object.values(x.guide.aria),...Object.values(x.guide.composer)]:[]),...venues(x).concat(selectedVenues(x)).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ')).includes(q));
         for(const x of rows){
           const card=add(list,'article'),name=loc(x.name),pic=x.img;
           if(pic?.src){
@@ -1680,6 +1680,9 @@ class OperaAtlas {
     box.querySelector('#open-gallery').href=url.href;
     box.querySelector('#open-gallery').textContent=copy[4];
     box.querySelector('#home').textContent=copy[5];
+    const archive=box.querySelector('#recovery-archive');
+    archive.href='archive.html?lang='+this.currentLang+(archiveMode?'&city='+archiveIndex:'');
+    archive.textContent=({ka:'ნინოს სრული არქივი',en:'Nino’s full archive',it:'Archivio completo di Nino'})[this.currentLang];
     box.oncancel=e=>e.preventDefault();
     if(!box.open)box.showModal();
   }
@@ -1697,6 +1700,10 @@ class OperaAtlas {
     const [back,home]={ka:['გლობუსზე დაბრუნება','მთავარი გვერდი'],en:['Back to globe','Home'],it:['Torna al globo','Home']}[this.currentLang];
     grid.innerHTML='<header><a id="back-globe">← '+back+'</a><a href="../">'+home+'</a></header>';
     grid.querySelector('#back-globe').href=url.href;
+    const archive=document.createElement('a');
+    archive.href='archive.html?lang='+this.currentLang;
+    archive.textContent=({ka:'ნინოს სრული არქივი',en:'Nino’s full archive',it:'Archivio completo di Nino'})[this.currentLang];
+    grid.querySelector('header').append(archive);
     for(const opera of OPERA_HOUSES){
       const card=document.createElement('button');
       const image=document.createElement('img');

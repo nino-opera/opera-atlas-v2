@@ -29,7 +29,8 @@ def check(browser, width, height, fallback=False):
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
-        assert p.locator('.sidebar-item').count()==35
+        assert p.locator('.sidebar-item:not([style*="display: none"])').count()==35
+        assert p.evaluate('app.markers.filter(m=>m.opera.archive!=null).length===72')
         assert p.evaluate('app.arcs.length')==29
         assert p.evaluate("app.markers.filter(m=>m.opera.zone).length===16")
         assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('/photos/world/'))")
@@ -113,8 +114,14 @@ def check(browser, width, height, fallback=False):
         assert p.locator('.show-stages').count()>=4
         p.locator('#singer-directory input').fill('სურგულაძე')
         p.locator('.show-stages').click()
+        assert p.evaluate('app.journey.ids.size===72 && app.journey.stops.length===72')
+        assert p.locator('.sidebar-item:not([style*="display: none"])').count()==72
+        assert p.locator('#tour-dates option').count()==72
+        p.locator('#journey button').last.click()
+        assert 'ბათუმი' in p.locator('#journey').inner_text()
+        # Retain the selected-performance itinerary for existing legacy links.
+        p.evaluate('app.openSelectedNino()')
         assert p.evaluate('app.journey.ids.size>=15 && app.legs.length===15')
-        assert p.locator('.sidebar-item:not([style*="display: none"])').count()>=10
         p.locator('#journey button').last.click()
         assert 'Olga' in p.locator('#journey').inner_text()
         p.locator('#tour-dates').select_option('8')
@@ -136,12 +143,18 @@ def check(browser, width, height, fallback=False):
         assert p.evaluate('!app.playing')
         p.locator('#reset-view').click()
         p.locator('#nino-world').click()
-        assert p.evaluate("['tokyo','hongkong','beijing','chicago','sandiego','newyork'].every(id=>app.journey.ids.has(id))")
-        p.locator('#tour-dates').select_option('6')
+        assert p.evaluate("['archive-5','archive-8','archive-44','archive-45','archive-46','archive-70','archive-71'].every(id=>app.journey.ids.has(id))")
+        p.locator('#tour-dates').select_option('5')
         assert 'ტოკიო' in p.locator('#journey').inner_text()
+        p.locator('#tour-dates').select_option('44')
+        assert 'ველინგტონი' in p.locator('#journey').inner_text()
+        p.locator('#tour-dates').select_option('71')
+        assert 'ბეირუთი' in p.locator('#journey').inner_text()
         p.locator('#journey button').nth(1).click()
-        assert 'Carmen' in p.locator('#nearby').inner_text()
-        p.locator('#nearby section button').first.click()
+        p.wait_for_selector('main article')
+        assert '2 / 394' in p.locator('#count').inner_text()
+        p.locator('#back').click()
+        p.wait_for_function('window.app?.journey?.stops.length===72 && app.journey.index===71')
         p.locator('#reset-view').click()
         print('Artist map, timeline, theatre directory and reset OK')
         if width==1440:
