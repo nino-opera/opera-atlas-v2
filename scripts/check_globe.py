@@ -18,13 +18,15 @@ def check(browser, width, height, fallback=False):
     if grid.count():
         print(browser.browser_type.name,width,'gallery mode',grid.count())
         assert fallback or browser.browser_type.name=='webkit'
-        assert grid.count()==14
+        assert grid.count()==30
         grid.first.click()
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
-        assert p.locator('.sidebar-item').count()==14
-        assert p.evaluate('app.arcs.length')==13
+        assert p.locator('.sidebar-item').count()==30
+        assert p.evaluate('app.arcs.length')==29
+        assert p.evaluate("app.markers.filter(m=>m.opera.zone).length===16")
+        assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('/photos/world/'))")
         if width==1440:
             p.locator("#night").click()
             assert p.locator("#night").get_attribute("aria-pressed")=="true"
@@ -74,8 +76,11 @@ def check(browser, width, height, fallback=False):
         if width==1440:
             print('Venues, photos, direct tickets',p.evaluate("""async()=>{
               const photos=app.markers.flatMap(m=>m.opera.photos);
-              for(const photo of photos){
-                const img=new Image();img.src=photo.src;await img.decode();
+              if(photos.length!==80) throw Error('Missing gallery images');
+              for(let i=0;i<photos.length;i+=4){
+                await Promise.all(photos.slice(i,i+4).map(photo=>{
+                  const img=new Image();img.src=photo.src;return img.decode();
+                }));
               }
               return [app.markers.length,photos.length,app.shows.filter(e=>e.ticket).length]
             }"""))
@@ -100,6 +105,14 @@ def check(browser, width, height, fallback=False):
         assert 'venue=' not in p.url and not p.locator('#info-panel.visible').count()
         print('Programme and globe return OK')
         print('Shared link OK')
+        p.goto(base+'?venue=venice&lang=it')
+        p.locator('#info-panel.visible').wait_for()
+        assert 'La Fenice' in p.locator('#panel-title').inner_text()
+        p.wait_for_function("document.querySelector('#panel-image').naturalWidth>0")
+        p.locator('#programme').click()
+        p.locator('#season .selected-note').wait_for()
+        p.locator('#season .back-map').click()
+        print('Venice, Italian programme and return OK')
         assert not errors,errors
     if width==390 and not grid.count() and browser.browser_type.name=='chromium':
         p.evaluate("window.loss=app.renderer.getContext().getExtension('WEBGL_lose_context'); loss.loseContext()")

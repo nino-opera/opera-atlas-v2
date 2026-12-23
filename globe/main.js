@@ -361,7 +361,7 @@ const CONFIG = {
   black: 0x0a0a0a,
 };
 
-// Opera House Data (14 venues, coordinates from Wikipedia / Wikidata, photographs from Wikimedia Commons)
+// Opera House Data (14 original venues, coordinates from Wikipedia / Wikidata, photographs from Wikimedia Commons)
 const OPERA_HOUSES = [
   {
     id: 'tbilisi',
@@ -790,6 +790,14 @@ function displayColor(hex) {
 const ids={tbilisi:'tbs',milan:'sca',vienna:'wso',paris:'onp',london:'roh',newyork:'met',madrid:'tre',turin:'reg',sydney:'oa',carnegie:'car',eno:'eno',regensburg:'rgb',liege:'orw',melbourne:'oam'};
 const zones={met:'America/New_York',car:'America/New_York',roh:'Europe/London',eno:'Europe/London',wso:'Europe/Vienna',sca:'Europe/Rome',reg:'Europe/Rome',tbs:'Asia/Tbilisi',rgb:'Europe/Berlin',onp:'Europe/Paris',tre:'Europe/Madrid',orw:'Europe/Brussels',oa:'Australia/Sydney',oam:'Australia/Melbourne'};
 const halls={"met": [{"author": "Photo: Andreas Praefcke", "license": "CC BY 3.0", "terms": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Opera_auditorium.jpg", "file": "halls/met-0.jpg"}, {"author": "Grenoble17", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:MetropolitanOperaStageview1AT.jpg", "file": "halls/met-1.jpg"}], "car": [{"author": "Wholtone", "license": "Public domain", "terms": "", "source": "https://commons.wikimedia.org/wiki/File:Carnegie-hall-isaac-stern.jpg", "file": "halls/car-0.jpg"}, {"author": "Yair Haklai", "license": "CC BY-SA 3.0", "terms": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Isaac_Stern_Auditorium-Carnegie_Hall.jpg", "file": "halls/car-1.jpg"}], "roh": [{"author": "User:FA2010", "license": "Public domain", "terms": "", "source": "https://commons.wikimedia.org/wiki/File:ROH_auditorium_001.jpg", "file": "halls/roh-0.jpg"}, {"author": "User:FA2010", "license": "Public domain", "terms": "", "source": "https://commons.wikimedia.org/wiki/File:ROH_auditorium_003.jpg", "file": "halls/roh-1.jpg"}], "eno": [{"author": "Amanda Slater", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:London_Coliseum_interior_2026-01-17.jpg", "file": "halls/eno-0.jpg"}, {"author": "Kleon3", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:London_Coliseum,_interior2015-02.jpg", "file": "halls/eno-1.jpg"}], "wso": [{"author": "Ethan Prater from San Bruno, CA, USA", "license": "CC BY 2.0", "terms": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Wien_Staatsoper_auditorium_and_standing_room_area.jpg", "file": "halls/wso-0.jpg"}, {"author": "Moahim", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:2019_-_Wiener_Staatsoper_-_Innenraum.jpg", "file": "halls/wso-1.jpg"}], "sca": [{"author": "Seth Tisue", "license": "CC BY 2.0", "terms": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Teatro_alla_Scala,_Milan,_Italy._Interior_view_from_left_side.jpg", "file": "halls/sca-0.jpg"}, {"author": "Zairon", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Milano_Teatro_alla_Scala_Innen_Zuschauersaal_1.jpg", "file": "halls/sca-1.jpg"}], "reg": [{"author": "Foto Ramella&Giannese - Fondazione Teatro Regio di Torino", "license": "CC BY-SA 3.0", "terms": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Regio_-_sala_(grandangolo).jpg", "file": "halls/reg-0.jpg"}, {"author": "Foto Ramella&Giannese - Fondazione Teatro Regio di Torino", "license": "CC BY-SA 3.0", "terms": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Regio_-_sala_2005b.jpg", "file": "halls/reg-1.jpg"}], "rgb": [{"author": "Photo: Andreas Praefcke", "license": "CC BY 3.0", "terms": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:Regensburg_Stadttheater_Zuschauerraum_2004.jpg", "file": "halls/rgb-0.jpg"}], "tre": [{"author": "Photo: Andreas Praefcke", "license": "CC BY 2.5", "terms": "https://creativecommons.org/licenses/by/2.5", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_Madrid_auditorium.jpg", "file": "halls/tre-0.jpg"}, {"author": "Photo: Andreas Praefcke", "license": "CC BY 2.5", "terms": "https://creativecommons.org/licenses/by/2.5", "source": "https://commons.wikimedia.org/wiki/File:Teatro_Real_Madrid_foyer.jpg", "file": "halls/tre-1.jpg"}], "orw": [{"author": "CrucialFriend", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Op%C3%A9ra_Royal_de_Wallonie_02.jpg", "file": "halls/orw-0.jpg"}, {"author": "CrucialFriend", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Op%C3%A9ra_Royal_de_Wallonie_01.jpg", "file": "halls/orw-1.jpg"}], "oa": [{"author": "MorePix", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Joan_Sutherland_Theatre_Interior.JPG", "file": "halls/oa-0.jpg"}], "oam": [{"author": "a.canvas.of.light", "license": "CC BY 2.0", "terms": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:State_Theatre_Melbourne_interior.jpg", "file": "halls/oam-0.jpg"}], "tbs": [{"file": "archive/tbilisi-2.jpg", "source": "https://commons.wikimedia.org/wiki/File:Tbilisi_Opera_House_-_Main_Hall_-_SideView.jpg", "author": "Hundnase", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0/"}, {"file": "archive/tbilisi-3.jpg", "source": "https://commons.wikimedia.org/wiki/File:Inside_TBilisi_Opera_house._Chandelier.jpg", "author": "Eka Samkharadze", "license": "CC BY-SA 4.0", "terms": "https://creativecommons.org/licenses/by-sa/4.0/"}]};
+const expansion=window.worldAtlas||{venues:[],events:[]};
+for(const venue of expansion.venues){
+  ids[venue.id]=venue.id;
+  zones[venue.id]=venue.zone;
+  credits[venue.id]=venue.attribution;
+  OPERA_HOUSES.push(venue);
+}
+const selectedNote=lang=>({ka:'შერჩეული ღონისძიებები',en:'Selected performances',it:'Spettacoli selezionati'})[lang];
 for(const opera of OPERA_HOUSES){
   const extra=halls[ids[opera.id]]||[];
   for(const pic of extra){
@@ -850,7 +858,7 @@ class OperaAtlas {
     this.feedError=!schedule||!manual;
     this.scheduled=schedule||this.scheduled||[];
     this.manual=manual||this.manual||[];
-    const rows=this.scheduled.map(x=>({...x}));
+    const rows=[...this.scheduled,...expansion.events].map(x=>({...x}));
     const normalize=t=>t.normalize('NFD').toLowerCase().replace(/[^a-z0-9ა-ჰ]/g,'');
     for(const x of this.manual){
       const other=rows.find(a=>a.h===x.h&&a.s===x.s&&(normalize(a.t)===normalize(x.t)||a.u===x.u));
@@ -978,6 +986,7 @@ class OperaAtlas {
     const top=list.scrollTop;
     list.replaceChildren();
     box.querySelector('output').textContent=matches.length+' / '+rows.length;
+    if(this.seasonOpera?.zone)add(list,'div',selectedNote(this.currentLang)).className='selected-note';
     if(this.feedError){
       add(list,'p',t[8]);
       const retry=add(list,'button',t[9]);
@@ -1010,6 +1019,7 @@ class OperaAtlas {
         place.className='place';
         place.onclick=()=>{box.close();this.selectMarker(marker)};
       }
+      if(x.selection&&!this.seasonOpera)add(card,'small',selectedNote(this.currentLang));
       if(x.star)add(card,'strong','★ '+w.star);
       add(card,'time',x.e&&x.e!==x.s?w.period+' · '+date(x.s)+' – '+date(x.e):date(x.s)+(x.time?' · '+x.time:''));
       add(card,'h3',x.t);
@@ -1040,6 +1050,7 @@ class OperaAtlas {
     list.replaceChildren();
     const child=(parent,tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
     child(list,'h3',rows.length?w.soon+' · '+w.local:!this.scheduled?this.programmeWords()[7]:this.programmeWords()[this.feedError?8:10]);
+    if(opera.zone)child(list,'div',selectedNote(this.currentLang)).className='selected-note';
     for(const x of show){
       const row=child(list,'article','');
       if(x.star)child(row,'strong','★ '+w.star);
@@ -1061,8 +1072,8 @@ class OperaAtlas {
     this.camera.updateMatrixWorld();
     this.earthGroup.updateMatrixWorld();
     for(const m of this.markers){
-      m.label.style.opacity='0';m.group.visible=false;m.cluster=[m];
-      const pos=new THREE.Vector3().setFromMatrixPosition(m.group.matrixWorld);
+      m.placed=false;m.group.visible=false;m.cluster=[m];
+      const pos=(m.projected??=new THREE.Vector3()).setFromMatrixPosition(m.group.matrixWorld);
       if(pos.z*this.currentZoom<CONFIG.earthRadius**2||m.group.scale.x<.1)continue;
       const v=pos.project(this.camera);
       m.px=(1+v.x)*W/2;m.py=(1-v.y)*H/2;
@@ -1073,7 +1084,7 @@ class OperaAtlas {
     const score=m=>m.isSelected?4:m.star?3:m.opera.id==='tbilisi'?2:1;
     const groups=[];
     for(const m of projected.sort((a,b)=>score(b)-score(a))){
-      const g=groups.find(g=>Math.hypot(m.px-g.px,m.py-g.py)<(W<700?29:34));
+      const g=groups.find(g=>Math.hypot(m.px-g.px,m.py-g.py)<(W<700?40:36));
       if(g)g.cluster.push(m);
       else{groups.push(m);m.group.visible=true}
     }
@@ -1086,6 +1097,7 @@ class OperaAtlas {
       const title=(guest?'★ ':'')+city+(m.cluster.length>1?' +'+(m.cluster.length-1):'');
       if(m.labelTitle!==title){
         m.label.querySelector('span').textContent=title;
+        m.label.classList.toggle('grouped',m.cluster.length>1);
         m.labelTitle=title;m.label.classList.toggle('artist',guest);
         m.half=m.label.offsetWidth/2+3;
       }
@@ -1095,9 +1107,17 @@ class OperaAtlas {
         if(x-r<layout.freeLeft+3||x+r>layout.freeRight-3||y<80||y>layout.freeBottom-24)continue;
         if(boxes.some(([l,t,b,c])=>x+r>l&&x-r<b&&y+14>t&&y-14<c))continue;
         boxes.push([x-r,y-14,x+r,y+14]);
-        Object.assign(m.label.style,{left:x+'px',top:y+'px',opacity:'1'});
+        m.placed=true;
+        m.label.style.transform='translate3d('+Math.round(x)+'px,'+Math.round(y)+'px,0) translate(-50%,-50%)';
         break;
       }
+    }
+    for(const m of this.markers){
+      if(m.placed===m.wasPlaced)continue;
+      m.wasPlaced=m.placed;
+      m.label.style.opacity=m.placed?'1':'0';
+      m.label.style.pointerEvents=m.placed?'auto':'none';
+      m.label.tabIndex=m.placed?0:-1;
     }
   }
 
@@ -1124,7 +1144,7 @@ class OperaAtlas {
     // Objects
     this.earthGroup = new THREE.Group();
     this.markers = [];
-    this.markerMeshes = [];
+
     this.leaderLines = [];
     this.arcsGroup = null;
     this.arcs = [];
@@ -1184,7 +1204,7 @@ class OperaAtlas {
     // Interaction
     this.isDragging = false;
     this.previousMouse = { x: 0, y: 0 };
-    this.raycaster = new THREE.Raycaster();
+
     this.mouse = new THREE.Vector2();
 
     // Performance
@@ -1265,9 +1285,9 @@ class OperaAtlas {
     const start = root.position.clone().normalize();
     const layer = this.arcsGroup = new THREE.Group();
     this.earthGroup.add(layer);
-    const pearl = new THREE.SphereGeometry(.7, 8, 6);
+    const pearl = new THREE.SphereGeometry(.56, 8, 6);
     const gold = new THREE.MeshBasicMaterial({color: 0xffdd88});
-    const ink = new THREE.LineBasicMaterial({color: 0xeec46c, transparent:true, opacity:.58, depthWrite:false});
+    const ink = new THREE.LineBasicMaterial({color: 0xeec46c, transparent:true, opacity:.25, depthWrite:false});
     for (const marker of this.markers) {
       if (marker === root) continue;
       const end = marker.position.clone().normalize();
@@ -1279,8 +1299,9 @@ class OperaAtlas {
           .multiplyScalar(CONFIG.earthRadius*1.014 + Math.min(34, angle*21)*Math.sin(Math.PI*t));
       });
       const dot = new THREE.Mesh(pearl,gold);
-      layer.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(points), ink), dot);
-      this.arcs.push({points,dot});
+      const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),ink.clone());
+      layer.add(line,dot);
+      this.arcs.push({points,dot,line,marker});
     }
     const toggle = document.querySelector('#routes');
     toggle.onclick = () => {
@@ -1309,7 +1330,8 @@ class OperaAtlas {
     for (const img of document.querySelectorAll('#panel-image,#large-photo')) {
       img.alt = title;
       img.style.objectPosition = p.position || 'center';
-      img.src = './' + p.src;
+      if(img.id==='large-photo'&&!this.viewer.open)continue;
+      if(img.getAttribute('src')!=='./'+p.src)img.src='./'+p.src;
     }
     document.querySelector('#count').textContent = (this.currentPhotoIndex+1)+' / '+n;
     for (const el of document.querySelectorAll('.attribution')) {
@@ -1616,9 +1638,10 @@ class OperaAtlas {
 
           // Slightly dimmer on the night side
           float sun = mix(0.35, 1.0, smoothstep(-0.45, 0.45, dot(N, uSunDirection)));
-          float alpha = rim * sun * 0.42;
+          float alpha = rim * sun * 0.44;
+          vec3 tint = mix(uColor,vec3(0.99,0.62,0.28),0.52*(1.0-smoothstep(0.0,0.26,abs(dot(N,uSunDirection)))));
 
-          gl_FragColor = vec4(uColor, alpha);
+          gl_FragColor = vec4(tint, alpha);
         }
       `,
       transparent: true,
@@ -2025,11 +2048,12 @@ class OperaAtlas {
       this.earthGroup.add(line);
 
       // City label sprite (HTML-based for crisp text)
-      const labelDiv = document.createElement('div');
+      const labelDiv = document.createElement('button');
+      labelDiv.style.cursor='pointer';
       labelDiv.className = 'marker-label';
       labelDiv.innerHTML = `<span>${opera.city[this.currentLang]}</span>`;
       labelDiv.style.cssText = `
-        position: fixed;
+        position: fixed;left:0;top:0;cursor:pointer;
         pointer-events: none;
         transform: translate(-50%, -50%);
         opacity: 0;
@@ -2072,7 +2096,7 @@ class OperaAtlas {
       };
 
       this.markers.push(markerData);
-      this.markerMeshes.push(markerGroup);
+      labelDiv.onclick=()=>this.chooseVenue(markerData);
     });
 
     this.updateSidebarList();
@@ -2190,15 +2214,18 @@ class OperaAtlas {
 
   filterSidebar(query) {
     const items = this.sidebarList.querySelectorAll('.sidebar-item');
-    const lowerQuery = query.toLowerCase();
+    const clean=v=>v.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    const terms=clean(query).split(/\s+/);
+    let count=0;
 
-    items.forEach(item => {
-      const name = item.querySelector('.sidebar-item-name').textContent.toLowerCase();
-      const city = item.querySelector('.sidebar-item-city').textContent.toLowerCase();
-      const matches = name.includes(lowerQuery) || city.includes(lowerQuery);
-      item.style.display = matches ? 'flex' : 'none';
-      item.style.opacity = matches ? '1' : '0';
+    items.forEach((item,i)=>{
+      const o=OPERA_HOUSES[i];
+      o.keywords??=clean([...Object.values(o.city),...Object.values(o.name)].join(' '));
+      const matches=terms.every(q=>o.keywords.includes(q));
+      item.style.display=matches?'flex':'none';
+      if(matches)count++;
     });
+    document.getElementById('sidebar-count').textContent=count;
   }
 
   toggleSidebar(force) {
@@ -2290,8 +2317,7 @@ class OperaAtlas {
   onMouseMove(event) {
     if (!this.isDragging) {
       this.updateHover(event);
-      this.updateMarkerLabelPositions();
-      return;
+        return;
     }
 
     const deltaX = event.clientX - this.previousMouse.x;
@@ -2370,64 +2396,45 @@ class OperaAtlas {
 
     this.updateHover(event);
     if (this.hoveredMarker) {
-      const hit=this.hoveredMarker;
-      const nearby=hit.cluster||[hit];
-      if(nearby.length>1){
-        const choices=document.querySelector('#nearby');
-        choices.replaceChildren();
-        for(const m of nearby){
-          const btn=document.createElement('button');
-          btn.textContent=m.opera.name[this.currentLang];
-          btn.onclick=()=>{choices.close();this.selectMarker(m)};
-          choices.append(btn);
-        }
-        const close=document.createElement('button');
-        close.textContent=TRANSLATIONS[this.currentLang]['panel.close'];
-        close.onclick=()=>choices.close();
-        choices.append(close);
-        choices.onkeydown=e=>e.stopPropagation();
-        choices.showModal();
-        return;
-      }
-      this.selectMarker(hit);
-    } else if (this.selectedMarker) {
-      this.closeInfoPanel();
-    }
+      this.chooseVenue(this.hoveredMarker);
+    }else if(this.selectedMarker)this.closeInfoPanel();
   }
 
-  updateHover(event) {
-    this.mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
-    this.mouse.y = -(event.clientY / window.innerHeight) * 2 + 1;
-
-    this.raycaster.setFromCamera(this.mouse, this.camera);
-
-    const surface = this.raycaster.intersectObject(this.earthMesh, false)[0];
-    const intersects = this.raycaster.intersectObjects(this.markerMeshes, true)
-      .filter(hit=>this.findMarkerGroup(hit.object)?.visible && (!surface || hit.distance<surface.distance+0.2));
-
-    if (this.hoveredMarker && (!intersects[0] || this.hoveredMarker.group !== this.findMarkerGroup(intersects[0].object))) {
-      this.setMarkerHover(this.hoveredMarker, false);
+  chooseVenue(hit){
+    const nearby=hit.cluster||[hit];
+    if(this.hoveredMarker)this.setMarkerHover(this.hoveredMarker,false);
+    if(nearby.length===1){this.selectMarker(hit);return}
+    const choices=document.querySelector('#nearby');
+    choices.setAttribute('aria-label',TRANSLATIONS[this.currentLang]['legend.opera_houses']);
+    choices.replaceChildren();
+    for(const m of nearby){
+      const btn=document.createElement('button'),img=new Image(),text=document.createElement('span'),city=document.createElement('small');
+      img.alt='';img.loading='lazy';img.src='./'+m.opera.photos[0].src;
+      text.textContent=m.opera.name[this.currentLang];
+      city.textContent=m.opera.city[this.currentLang];
+      text.append(city);btn.append(img,text);
+      btn.onclick=()=>{choices.close();this.selectMarker(m)};
+      choices.append(btn);
     }
-
-    if (intersects.length > 0) {
-      const markerGroup = this.findMarkerGroup(intersects[0].object);
-      if (markerGroup) {
-        const markerData = this.markers.find(m => m.group === markerGroup);
-        if (markerData && markerData !== this.hoveredMarker) {
-          this.setMarkerHover(markerData, true);
-        }
-      }
-    } else {
-      this.hideTooltip();
-    }
+    const close=document.createElement('button');
+    close.textContent=TRANSLATIONS[this.currentLang]['panel.close'];
+    close.onclick=()=>choices.close();
+    choices.append(close);
+    choices.onkeydown=e=>e.stopPropagation();
+    choices.showModal();
   }
 
-  findMarkerGroup(object) {
-    let parent = object.parent;
-    while (parent && !parent.userData.opera) {
-      parent = parent.parent;
+  updateHover(event){
+    // Only front-facing group leaders are drawn. Pick their projected screen centres.
+    let nearest=null,radius=innerWidth<700?23:18;
+    for(const m of this.markers){
+      if(!m.group.visible)continue;
+      const d=Math.hypot(event.clientX-m.px,event.clientY-m.py);
+      if(d<radius){radius=d;nearest=m}
     }
-    return parent;
+    if(nearest===this.hoveredMarker)return;
+    if(this.hoveredMarker)this.setMarkerHover(this.hoveredMarker,false);
+    if(nearest)this.setMarkerHover(nearest,true);
   }
 
   setMarkerHover(marker, hovered) {
@@ -2614,6 +2621,7 @@ class OperaAtlas {
     document.getElementById('panel-description').textContent = opera.description[this.currentLang];
     document.getElementById('panel-opened').textContent = opera.opened[this.currentLang];
     document.getElementById('panel-capacity').textContent = opera.capacity;
+    document.getElementById('panel-architect').parentElement.hidden=opera.architect.en==='—';
     document.getElementById('panel-architect').textContent = opera.architect[this.currentLang];
     document.getElementById('panel-style').textContent = opera.style[this.currentLang];
 
@@ -2829,7 +2837,8 @@ class OperaAtlas {
 
   animate() {
     if(this.stopped)return;
-    this.frame=requestAnimationFrame(this.animate.bind(this));
+    this.frame=requestAnimationFrame(this.nextFrame??=this.animate.bind(this));
+    if(document.hidden||this.viewer?.open||document.getElementById('season').open||document.getElementById('nearby').open)return;
 
     const delta = Math.min(this.clock.getDelta(), 0.1);
     const elapsed = this.clock.getElapsedTime();
@@ -2859,7 +2868,14 @@ class OperaAtlas {
     this.camera.position.set(0, 0, this.currentZoom);
     this.camera.lookAt(0, 0, 0);
 
-    if (this.arcsVisible) this.arcs.forEach(({dot,points},i)=>{
+    if (this.arcsVisible) this.arcs.forEach(({dot,points,line,marker},i)=>{
+      const focus=this.selectedMarker&&this.selectedMarker.opera.id!==ARC_ORIGIN_ID;
+      const active=marker===this.selectedMarker;
+      const target=active ? .98 : focus ? .06 : .25;
+      line.material.opacity+=(target-line.material.opacity)*(1-Math.exp(-6*delta));
+      dot.visible=active||(!focus&&i%3===0);
+      if(!dot.visible)return;
+      dot.scale.setScalar(active?2:1);
       const f=((elapsed*.16+i*.317)%1)*96, j=Math.floor(f);
       dot.position.lerpVectors(points[j],points[j+1],f-j);
     });
