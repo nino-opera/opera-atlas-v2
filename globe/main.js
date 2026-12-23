@@ -1337,7 +1337,24 @@ class OperaAtlas {
   setupGallery() {
     this.viewer = document.querySelector('#viewer');
     document.querySelectorAll('[data-step]').forEach(b => b.onclick = () => this.changePhoto(Number(b.dataset.step)));
-    document.querySelector('#enlarge').onclick = () => {
+    const preview=document.querySelector('#enlarge');
+    let start, swiped=false;
+    preview.onpointerdown=e=>{
+      if(!e.isPrimary || e.button!==0)return;
+      swiped=false;
+      start={x:e.clientX,y:e.clientY};
+      preview.setPointerCapture(e.pointerId);
+    };
+    preview.onpointercancel=()=>{start=null};
+    preview.onpointerup=e=>{
+      if(!e.isPrimary || !start)return;
+      const dx=e.clientX-start.x, dy=e.clientY-start.y;
+      start=null;
+      swiped=Math.hypot(dx,dy)>12;
+      if(Math.abs(dx)>42 && Math.abs(dx)>Math.abs(dy)*1.3)this.changePhoto(dx<0?1:-1);
+    };
+    preview.onclick = e => {
+      if(swiped && e.detail){swiped=false;return}
       this.viewer.showModal();
       this.changePhoto(0);
     };
@@ -1353,11 +1370,23 @@ class OperaAtlas {
     const title = opera.name[this.currentLang] + ' — ' + p.caption[this.currentLang];
     for (const img of document.querySelectorAll('#panel-image,#large-photo')) {
       img.alt = title;
-      img.style.objectPosition = p.position || 'center';
+      img.style.objectPosition = img.id==='large-photo' ? 'center' : p.position || 'center';
       if(img.id==='large-photo'&&!this.viewer.open)continue;
-      if(img.getAttribute('src')!=='./'+p.src)img.src='./'+p.src;
+      if(img.getAttribute('src')!=='./'+p.src){
+        img.onload=()=>{
+          if(img.id==='large-photo')this.zoomPhoto(this.lightbox.zoom);
+          if(!this.reducedMotion && img.animate){
+            img.animate([{opacity:.35,translate:(step*16)+'px 0'},{opacity:1,translate:'0px 0'}],
+              {duration:280,easing:'ease-out'});
+          }
+        };
+        img.src='./'+p.src;
+      }
     }
-    document.querySelector('#count').textContent = (this.currentPhotoIndex+1)+' / '+n;
+    const count=(this.currentPhotoIndex+1)+' / '+n;
+    document.querySelector('#count').textContent=count;
+    document.querySelector('#viewer-count').textContent=count;
+    this.viewer.setAttribute('aria-label',opera.name[this.currentLang]+' · '+count);
     for (const el of document.querySelectorAll('.attribution')) {
       el.textContent = p.caption[this.currentLang];
       if (!credit) continue;
@@ -1376,7 +1405,11 @@ class OperaAtlas {
     s.zoom=clamp(value,1,4);
     if (s.zoom===1) s.panX=s.panY=0;
     const img=document.querySelector('#large-photo');
-    const x=img.clientWidth*(s.zoom-1)/2, y=img.clientHeight*(s.zoom-1)/2;
+    // Clamp to the actual photo inside the letterboxed frame.
+    const fit=Math.min(img.clientWidth/(img.naturalWidth||1),img.clientHeight/(img.naturalHeight||1));
+    const x=Math.max(0,(img.naturalWidth*fit*s.zoom-img.clientWidth)/2);
+    const y=Math.max(0,(img.naturalHeight*fit*s.zoom-img.clientHeight)/2);
+    document.querySelector('#zoom-level').textContent=Math.round(s.zoom*100)+'%';
     s.panX=clamp(s.panX,-x,x);
     s.panY=clamp(s.panY,-y,y);
     img.style.transform='translate('+s.panX+'px,'+s.panY+'px) scale('+s.zoom+')';
@@ -1389,21 +1422,52 @@ class OperaAtlas {
     box.querySelector('#minus').onclick=()=>this.zoomPhoto(s.zoom-.5);
     area.ondblclick=()=>this.zoomPhoto(s.zoom>1?1:2);
     area.onwheel=e=>{e.preventDefault();this.zoomPhoto(s.zoom-Math.sign(e.deltaY)*.5)};
+    area.addEventListener("touchmove", e=>e.preventDefault(), {passive:false});
+    const points=new Map();
+    let gesture;
+    function begin(multi){
+      const [a,b]=points.values();
+      if(!a){gesture=null;return}
+      const rect=area.getBoundingClientRect();
+      gesture={x:a.x,y:a.y,px:s.panX,py:s.panY,zoom:s.zoom,multi};
+      if(b){
+        gesture.span=Math.max(1,Math.hypot(a.x-b.x,a.y-b.y));
+        gesture.cx=(a.x+b.x)/2;
+        gesture.cy=(a.y+b.y)/2;
+        gesture.fx=gesture.cx-rect.left-rect.width/2-s.panX;
+        gesture.fy=gesture.cy-rect.top-rect.height/2-s.panY;
+      }
+    }
     area.onpointerdown=e=>{
+      if(e.button!==0 || points.size>=2)return;
       area.setPointerCapture(e.pointerId);
-      s.drag={x:e.clientX,y:e.clientY,px:s.panX,py:s.panY};
+      points.set(e.pointerId,{x:e.clientX,y:e.clientY});
+      begin(points.size>1);
     };
     area.onpointermove=e=>{
-      if(!s.drag||s.zoom===1)return;
-      s.panX=s.drag.px+e.clientX-s.drag.x;
-      s.panY=s.drag.py+e.clientY-s.drag.y;
-      this.zoomPhoto(s.zoom);
+      if(!points.has(e.pointerId))return;
+      points.set(e.pointerId,{x:e.clientX,y:e.clientY});
+      const [a,b]=points.values(), g=gesture;
+      if(b){
+        const zoom=clamp(g.zoom*Math.hypot(a.x-b.x,a.y-b.y)/g.span,1,4);
+        s.panX=g.px+(a.x+b.x)/2-g.cx+g.fx*(1-zoom/g.zoom);
+        s.panY=g.py+(a.y+b.y)/2-g.cy+g.fy*(1-zoom/g.zoom);
+        this.zoomPhoto(zoom);
+      }else if(s.zoom>1){
+        s.panX=g.px+a.x-g.x;
+        s.panY=g.py+a.y-g.y;
+        this.zoomPhoto(s.zoom);
+      }
     };
-    area.onpointerup=e=>{
-      if(s.drag && s.zoom===1 && Math.abs(e.clientX-s.drag.x)>45)this.changePhoto(e.clientX<s.drag.x?1:-1);
-      s.drag=null;
+    area.onpointerup=area.onpointercancel=area.onlostpointercapture=e=>{
+      if(!points.delete(e.pointerId))return;
+      const dx=e.clientX-gesture.x, dy=e.clientY-gesture.y;
+      if(e.type==='pointerup' && !gesture.multi && s.zoom===1 &&
+         Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)*1.3)this.changePhoto(dx<0?1:-1);
+      begin(true);
     };
-    area.onpointercancel=()=>{s.drag=null};
+    box.onclose=()=>{points.clear();gesture=null;this.zoomPhoto(1)};
+    window.addEventListener('resize',()=>{if(box.open)this.zoomPhoto(s.zoom)});
     box.onkeydown=e=>{
       e.stopPropagation();
       if(e.key==='ArrowRight'||e.key==='ArrowLeft') this.changePhoto(e.key==='ArrowRight'?1:-1);

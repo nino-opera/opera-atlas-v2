@@ -97,7 +97,13 @@ def check(browser, width, height, fallback=False):
             }"""))
             assert p.evaluate("app.markers.some(m=>m.label.style.opacity==='1')")
         p.locator('#enlarge').click()
+    p.locator('#viewer[open] #plus').click()
+    assert p.locator('#zoom-level').inner_text()=='150%'
+    assert p.locator('#viewer-count').inner_text()=='1 / 4'
+    assert p.evaluate("document.querySelector('#viewer nav').scrollWidth<=document.querySelector('#viewer').clientWidth")
     p.locator('#viewer[open] [data-step="1"]').click()
+    assert p.locator('#zoom-level').inner_text()=='100%'
+    assert p.locator('#viewer-count').inner_text()=='2 / 4'
     p.wait_for_function("document.querySelector('#large-photo').src.endsWith('tbilisi_interior.jpg') && document.querySelector('#large-photo').naturalWidth>0")
     p.locator('#dismiss').click()
     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
