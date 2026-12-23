@@ -1,6 +1,6 @@
-const prefix='opera-atlas-v2-shell-', version=prefix+'44';
+const prefix='opera-atlas-v2-shell-', version=prefix+'45';
 const base=new URL(self.registration.scope);
-const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41','app.js?v=42','globe/archive.html','globe/places.js','globe/performances.json',
+const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41','app.js?v=42','globe/archive.html','globe/places.js?v=2','globe/performances.json',
  'programme.json','data.json','singers.json','halls/credits.json','manifest.webmanifest','identity/atlas-192.png','identity/atlas-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(version);

@@ -881,10 +881,10 @@ const globePlaces=OPERA_HOUSES.concat(guestStages);
 const archiveText={ka:'არქივი',en:'Archive',it:'Archivio'};
 const archiveIndex=Number(location.hash.match(/^#archive-([0-9]+)$/)?.[1]);
 const archiveMode=!!window.archivePlaces?.[archiveIndex];
-if(archiveMode){
-  stages.archive=window.archivePlaces.map(([ka,country,en,region,lat,lng],i)=>{
+if(window.archivePlaces?.length){
+  stages.archive=window.archivePlaces.map(([ka,country,en,region,lat,lng,count],i)=>{
     const id='archive-'+i;
-    globePlaces.push({id,archive:i,career:true,photos:[],coords:{lat,lng},name:archiveText,city:{ka:ka+', '+country,en:en+', '+region,it:en+', '+region}});
+    globePlaces.push({id,archive:i,career:true,photos:[],archiveCount:count,coords:{lat,lng},name:{ka,en,it:en},city:{ka:ka+', '+country,en:en+', '+region,it:en+', '+region}});
     return [id,''];
   });
 }
@@ -895,11 +895,11 @@ class OperaAtlas {
     const q=new URLSearchParams(location.search);
     if(['ka','it','en'].includes(q.get('lang')))this.setLanguage(q.get('lang'));
     const target=this.markers.find(m=>m.opera.id===q.get('venue'));
-    if(archiveMode)this.startJourney({id:'archive',name:{ka:'ნინო სურგულაძე',en:'Nino Surguladze',it:'Nino Surguladze'}},archiveIndex);
+    if(archiveMode)this.openNino(archiveIndex);
     else if(target)this.selectMarker(target);
     else if(location.hash==='#nino'||location.hash.startsWith('#nino-')){
       const i=stages['nino-surguladze'].findIndex(([id])=>'#nino-'+id===location.hash);
-      this.openNino(Math.max(0,i));
+      if(i>=0)this.openSelectedNino(i);else this.openNino();
     }
     document.addEventListener('visibilitychange',()=>{if(document.hidden)this.playTour(false)});
     document.addEventListener('pointerdown',e=>{
@@ -973,7 +973,7 @@ class OperaAtlas {
     }).sort((a,b)=>a.s.localeCompare(b.s)||(a.time||'').localeCompare(b.time||''));
     this.artistHalls=new Set(this.shows.filter(x=>x.star).map(x=>x.h));
     const j=this.journey;
-    if(j?.nino){
+    if(j?.nino&&j.singer.id!=='archive'){
       const active=j.stops[j.index];
       j.stops=j.stops.filter(s=>!s.upcoming).concat(this.ninoStops());
       j.ids=new Set(j.stops.map(s=>s.marker.opera.id));
@@ -1067,7 +1067,7 @@ class OperaAtlas {
       if(id!==o.id)return;
       const entry=document.createElement('section'),button=document.createElement('button');
       button.textContent=this.stageTitle(title)+' →';
-      button.onclick=()=>{box.close();this.openNino(i)};
+      button.onclick=()=>{box.close();this.openSelectedNino(i)};
       entry.append(button);
       if(source){
         const link=document.createElement('a');
@@ -1092,7 +1092,16 @@ class OperaAtlas {
   }
 
   openNino(index=0){
+    if(!stages.archive?.length)return this.openSelectedNino(index);
+    this.startJourney({id:'archive',name:{ka:'ნინო სურგულაძე',en:'Nino Surguladze',it:'Nino Surguladze'}},index);
+  }
+
+  openSelectedNino(index=0){
     this.startJourney({id:'nino-surguladze',name:{ka:'ნინო სურგულაძე',en:'Nino Surguladze',it:'Nino Surguladze'}},index);
+  }
+
+  archiveCountLabel(opera){
+    return opera.archiveCount+' '+({ka:'ჩანაწერი',en:'entries',it:'voci'})[this.currentLang];
   }
 
   playTour(play){
@@ -1124,9 +1133,11 @@ class OperaAtlas {
     const archive=document.querySelector('#tour-archive');
     archive.textContent=archiveText[this.currentLang];
     archive.href='archive.html?lang='+this.currentLang;
-    select.setAttribute('aria-label',labels[4]);
+    select.setAttribute('aria-label',j.singer.id==='archive'?({ka:'ქალაქის არჩევა',en:'Choose city',it:'Scegli città'})[this.currentLang]:labels[4]);
     select.replaceChildren(...j.stops.map((s,i)=>{
-      const city=s.marker.opera.city[this.currentLang].split(',')[0];
+      const o=s.marker.opera;
+      if(o.archive!=null)return new Option(o.city[this.currentLang]+' · '+this.archiveCountLabel(o),i);
+      const city=o.city[this.currentLang].split(',')[0];
       return new Option((s.upcoming?'◆ '+labels[3]+' · ':'')+city+' · '+this.stageTitle(s.title).split(' · ')[0],i);
     }));
     select.value=String(j.index);
@@ -1184,8 +1195,8 @@ class OperaAtlas {
       marker:this.markers.find(m=>m.opera.id===id),title,source,video
     })).filter(s=>s.marker);
     if(!stops.length)return;
-    const nino=singer.id==='nino-surguladze';
-    if(nino)stops.push(...this.ninoStops());
+    const nino=singer.id==='nino-surguladze'||singer.id==='archive';
+    if(singer.id==='nino-surguladze')stops.push(...this.ninoStops());
     this.journey={singer,stops,nino,ids:new Set(stops.map(s=>s.marker.opera.id)),index};
     this.sidebarSearch.value='';
     this.filterSidebar('');
@@ -1231,7 +1242,7 @@ class OperaAtlas {
     const lang=this.currentLang,w=stageWords[lang],bar=document.querySelector('#journey');
     this.tourControls();
     const {marker,title,upcoming}=j.stops[j.index];
-    const caption=j.singer.id==='archive'?archiveText[lang]:this.stageTitle(title);
+    const caption=j.singer.id==='archive'?this.archiveCountLabel(marker.opera):this.stageTitle(title);
     if(j.singer.id==='archive'&&location.hash!=='#archive-'+j.index)history.replaceState(history.state,'','#archive-'+j.index);
     bar.classList.toggle('upcoming',!!upcoming);
     const [prev,detail,next]=bar.querySelectorAll('button');
@@ -1240,7 +1251,7 @@ class OperaAtlas {
     prev.onclick=()=>{this.playTour(false);this.visitStage(j.index-1)};
     next.onclick=()=>{this.playTour(false);this.visitStage(j.index+1)};
     detail.querySelector('strong').textContent=j.singer.name[lang]+' · '+(j.index+1)+'/'+j.stops.length;
-    detail.querySelector('span').textContent=(upcoming?'◆ '+this.ninoLabels()[3]+' · ':'')+[marker.opera.city[lang].split(',')[0],caption].filter(Boolean).join(' · ')+' →';
+    detail.querySelector('span').textContent=(upcoming?'◆ '+this.ninoLabels()[3]+' · ':'')+[marker.opera.archive!=null?marker.opera.city[lang]:marker.opera.city[lang].split(',')[0],caption].filter(Boolean).join(' · ')+' →';
     detail.title=marker.opera.name[lang];
     detail.onclick=()=>this.selectMarker(marker);
     document.querySelector('#reset-view').setAttribute('aria-label',w[4]);
@@ -1269,8 +1280,10 @@ class OperaAtlas {
         list.replaceChildren();
         const clean=v=>String(v||'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
         const q=clean(find.value.trim());
-        const venues=x=>(stages[x.id]||[]).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
-        const rows=data.filter(x=>(!venue||venues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&clean([...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...(x.guide?[x.guide.opera,...Object.values(x.guide.role),...Object.values(x.guide.aria),...Object.values(x.guide.composer)]:[]),...venues(x).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ')).includes(q));
+        const selectedVenues=x=>(stages[x.id]||[]).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
+        const cityStages=x=>x.id==='nino-surguladze'&&stages.archive?.length?stages.archive:stages[x.id]||[];
+        const venues=x=>cityStages(x).map(([id])=>globePlaces.find(o=>o.id===id)).filter(Boolean);
+        const rows=data.filter(x=>(!venue||selectedVenues(x).includes(venue))&&(!filter.value||x.voice===filter.value)&&clean([...Object.values(x.name),...Object.values(x.country||{}),...(x.aliases||[]),voice(x.voice),x.voice,...(x.guide?[x.guide.opera,...Object.values(x.guide.role),...Object.values(x.guide.aria),...Object.values(x.guide.composer)]:[]),...venues(x).flatMap(o=>[...Object.values(o.city),...Object.values(o.name)])].join(' ')).includes(q));
         for(const x of rows){
           const card=add(list,'article'),name=loc(x.name),pic=x.img;
           if(pic?.src){
@@ -1297,13 +1310,13 @@ class OperaAtlas {
           if(venues(x).length){
             const map=add(nav,'button',words[0]+' · '+new Set(venues(x)).size);
             map.className='show-stages';
-            const start=i=>{box.close();this.startJourney(x,i)};
+            const start=i=>{box.close();if(x.id==='nino-surguladze')this.openNino(i);else this.startJourney(x,i)};
             map.onclick=()=>start(0);
             const details=add(card,'details');
-            add(details,'summary',words[1]);
-            stages[x.id].forEach(([id,title],i)=>{
+            add(details,'summary',x.id==='nino-surguladze'?({ka:'ყველა ქალაქი და ადგილი',en:'All cities and locations',it:'Tutte le città e località'})[lang]:words[1]);
+            cityStages(x).forEach(([id,title],i)=>{
               const o=globePlaces.find(v=>v.id===id);
-              if(o)add(details,'button',[this.stageTitle(title),loc(o.name)].filter(Boolean).join(' · ')+' →').onclick=()=>start(i);
+              if(o)add(details,'button',(o.archive!=null?[loc(o.city),this.archiveCountLabel(o)]:[this.stageTitle(title),loc(o.name)]).filter(Boolean).join(' · ')+' →').onclick=()=>start(i);
             });
           }
           link(nav,w[3],'../'+encodeURIComponent(x.id)+'.html');
@@ -2682,7 +2695,7 @@ class OperaAtlas {
   updateSidebarList() {
     const t = TRANSLATIONS[this.currentLang];
     this.sidebarList.innerHTML = globePlaces.map((opera, index) => `
-      <button class="sidebar-item" data-id="${opera.id}" style="animation-delay: ${index * 0.05}s" aria-label="${opera.name[this.currentLang]}, ${opera.city[this.currentLang]}">
+      <button class="sidebar-item" data-id="${opera.id}" style="animation-delay: ${opera.archive!=null?0:index * 0.05}s" aria-label="${opera.name[this.currentLang]}, ${opera.city[this.currentLang]}">
         <div class="sidebar-item-marker">
           <div class="sidebar-marker-dot"></div>
           <div class="sidebar-marker-ring"></div>
@@ -2712,9 +2725,7 @@ class OperaAtlas {
     this.applyLanguage();
 
     // Keep an active search filter after the list is rebuilt (e.g. on language change)
-    if (this.journey || this.sidebarSearch?.value.trim()) {
-      this.filterSidebar(this.sidebarSearch.value);
-    }
+    this.filterSidebar(this.sidebarSearch?.value||'');
   }
 
   filterSidebar(query) {
@@ -3190,7 +3201,7 @@ class OperaAtlas {
     if(marker.opera.career){
       this.isAnimating=false;
       const i=stages['nino-surguladze'].findIndex(([id])=>id===marker.opera.id);
-      if(!this.journey?.nino)this.openNino(i);
+      if(!this.journey?.nino)this.openSelectedNino(i);
       else this.visitStage(this.journey.index);
       this.careerPlace(marker);
       return;
@@ -3471,7 +3482,7 @@ class OperaAtlas {
     bill.textContent=this.billWords()[0];
     bill.onclick=()=>this.openSeason(null);
     const direct=document.querySelector('#nino-world');
-    direct.textContent=this.ninoLabels()[0];
+    direct.textContent=this.ninoLabels()[0]+(stages.archive?.length?' · '+stages.archive.length:'');
     direct.onclick=()=>this.openNino();
     const singers=document.querySelector('#open-singers');
     if(singers){singers.textContent={ka:'მომღერლები',en:'Singers',it:'Cantanti'}[this.currentLang];singers.onclick=()=>this.openSingers();}
@@ -3538,6 +3549,7 @@ class OperaAtlas {
     });
 
     this.markers.forEach((marker, i) => {
+      if(marker.opera.archive!=null){marker.enter=1;return;}
       marker.enter = 0;
       gsap.to(marker, {
         enter: 1,

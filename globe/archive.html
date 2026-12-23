@@ -9,7 +9,7 @@ a,summary,time{color:#edd09a;text-underline-offset:4px}nav,footer,header{display
 <form><input type="search" id="q"><select id="country"></select><select id="city"></select><select id="year"></select><select id="kind"></select></form>
 <header><span role="status" id="count">…</span><button id="reset">გასუფთავება</button></header>
 <details><summary></summary><div id="notes"></div></details><main></main><button hidden id="more"></button>
-<script src="places.js"></script>
+<script src="places.js?v=2"></script>
 <script>
 const $=s=>document.querySelector(s),params=new URLSearchParams(location.search),lang=['en','it'].includes(params.get('lang'))?params.get('lang'):'ka',ix=lang==='ka'?0:2;
 document.documentElement.lang=lang;
@@ -55,6 +55,7 @@ async function init(){
  put('#count',t[14]+' · '+result.length+' / '+rows.length);$('main').replaceChildren();shown=0;more();
  const u=new URLSearchParams({lang});for(const el of fields)if(el.value)u.set(el.id,el.value);
  const href='?'+u;if(location.search!==href)history.replaceState(null,'',href);
+ $('#back').href='./?lang='+lang+(city.value?'#archive-'+city.value:'#nino');
  document.querySelectorAll('nav div a').forEach(a=>{u.set('lang',a.textContent.toLowerCase());a.href='?'+u})
  }
  $('form').onsubmit=e=>e.preventDefault();q.oninput=render;
