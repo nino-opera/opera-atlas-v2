@@ -845,20 +845,35 @@ class OperaAtlas {
   }
 
   async refreshShows(){
-    const read=async path=>{
+    const read=async (path,full=false)=>{
       const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
       try{
         const r=await fetch('../'+path,{cache:'no-store',signal:ctrl.signal});
         if(!r.ok)throw Error(path);
         const data=await r.json();
-        return data.events;
+        return Array.isArray(data.events)?(full?data:data.events):null;
       }catch{return null}finally{clearTimeout(timer)}
     };
-    const [schedule,manual]=await Promise.all([read('programme.json'),read('data.json')]);
+    const [schedule,manual,world]=await Promise.all([read('programme.json'),read('data.json'),read('globe/programme-world.json',true)]);
+    if(world)this.international=world;
     this.feedError=!schedule||!manual;
     this.scheduled=schedule||this.scheduled||[];
     this.manual=manual||this.manual||[];
-    const rows=[...this.scheduled,...expansion.events].map(x=>({...x}));
+    const fresh=(this.international?.events||[]).map(x=>({...x}));
+    const rows=[...this.scheduled.map(x=>({...x})),...fresh];
+    // Keep separate performances of a production on the same day.
+    const titleKey=t=>t.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+    for(const x of expansion.events){
+      const key=titleKey(x.t);
+      const match=fresh.find(a=>{
+        if(a.h!==x.h||a.s<x.s||a.s>x.e||x.time&&a.time&&x.time!==a.time)return false;
+        const name=titleKey(a.t);
+        return name===key||!!key&&!!name&&(name.includes(key)||key.includes(name))||
+          (x.h==='barcelona'&&x.t==='Concert d’Any Nou'&&a.t==='New Year’s Concert');
+      });
+      if(match)match.c||=x.c;
+      else rows.push({...x});
+    }
     const normalize=t=>t.normalize('NFD').toLowerCase().replace(/[^a-z0-9ა-ჰ]/g,'');
     for(const x of this.manual){
       const other=rows.find(a=>a.h===x.h&&a.s===x.s&&(normalize(a.t)===normalize(x.t)||a.u===x.u));
@@ -888,6 +903,14 @@ class OperaAtlas {
         el.querySelector('.sidebar-item-info').append(badge);
       }else el.querySelector('.guest-name')?.remove();
     });
+  }
+
+  sourceNote(opera){
+    const stamp=this.international?.checked?.[ids[opera.id]];
+    if(!stamp)return selectedNote(this.currentLang);
+    const label={ka:'კალენდარი შემოწმდა',en:'Calendar checked',it:'Calendario verificato'}[this.currentLang];
+    const when=new Date(stamp+'T12:00:00Z').toLocaleDateString(this.currentLang,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+    return selectedNote(this.currentLang)+' · '+label+' '+when;
   }
 
   programmeWords(){
@@ -986,7 +1009,7 @@ class OperaAtlas {
     const top=list.scrollTop;
     list.replaceChildren();
     box.querySelector('output').textContent=matches.length+' / '+rows.length;
-    if(this.seasonOpera?.zone)add(list,'div',selectedNote(this.currentLang)).className='selected-note';
+    if(this.seasonOpera?.zone)add(list,'div',this.sourceNote(this.seasonOpera)).className='selected-note';
     if(this.feedError){
       add(list,'p',t[8]);
       const retry=add(list,'button',t[9]);
@@ -1050,7 +1073,7 @@ class OperaAtlas {
     list.replaceChildren();
     const child=(parent,tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
     child(list,'h3',rows.length?w.soon+' · '+w.local:!this.scheduled?this.programmeWords()[7]:this.programmeWords()[this.feedError?8:10]);
-    if(opera.zone)child(list,'div',selectedNote(this.currentLang)).className='selected-note';
+    if(opera.zone)child(list,'div',this.sourceNote(opera)).className='selected-note';
     for(const x of show){
       const row=child(list,'article','');
       if(x.star)child(row,'strong','★ '+w.star);

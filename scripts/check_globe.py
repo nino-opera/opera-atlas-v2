@@ -59,6 +59,8 @@ def check(browser, width, height, fallback=False):
         assert 'venue=tbilisi' in p.url
         assert p.locator('#count').inner_text()=='1 / 4'
         p.wait_for_function("app.shows.length>0")
+        assert p.evaluate("Object.keys(app.international.checked).length>=10")
+        print('World calendars',p.evaluate('app.international.events.length'))
         original=p.url
         p.locator('#programme').click()
         p.locator('#season article').first.wait_for()
