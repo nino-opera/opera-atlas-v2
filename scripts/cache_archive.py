@@ -66,13 +66,89 @@ for i,path in enumerate(paths):
 manifest.write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n')
 print('COUNT',len(items))
 
-# Report free portrait candidates for editorial review before adding photos.
-names=[a['name']['en'] for a in json.load(open('singers.json'))['singers'] if not a.get('img')]
-if names:
- for lang in ['en','de','it','fr','es','ru']:
-  response=requests.get('https://'+lang+'.wikipedia.org/w/api.php',params=dict(action='query',titles='|'.join(names),prop='pageimages|pageprops',piprop='name',pilicense='free',pilimit=50,ppprop='wikibase_item',redirects=1,format='json'),headers=headers,timeout=25)
-  print('WIKI',lang,response.status_code)
-  if not response.ok:continue
-  for page in response.json()['query']['pages'].values():
-   if 'pageimage' in page:print('CANDIDATE',json.dumps([page['title'],page.get('pageprops',{}).get('wikibase_item'),page['pageimage']],ensure_ascii=False))
-  time.sleep(1)
+# Portraits selected from article lead images. Only cache freely licensed copies.
+import html
+from PIL import ImageOps
+portraits={
+ "ailyn pérez": "Ailyn_Perez1.jpg",
+ "angela gheorghiu": "Angela_Gheorghiu_as_Floria_Tosca_at_San_Francisco_Opera,_November_2012.jpg",
+ "anna netrebko": "Anna_Netrebko_-_Romy_2013_a.jpg",
+ "asmik grigorian": "Asmik_Grigorian_by_Augustas_Didzgalvis.jpg",
+ "benjamin bernheim": "Benjamin_Bernheim_in_Paris.jpg",
+ "birgit nilsson": "Birgit-Nilsson-standing-and-singing-on-the-stage-391837722733.jpg",
+ "bryn terfel": "Bryn_Terfel_in_Stockholm_2013-22.jpg",
+ "cesare siepi": "Cesare_Siepi,_anni_1950_-_collezione_Tino_Barindelli.tif",
+ "christa ludwig": "KS_Christa_Ludwig,_geboren_am_16._März_1928_in_Berlin,_deutsche_Opern-_und_Konzertsängerin_(Mezzosopran)_wurde_zur_Ehrenpräsidentin_der_Hilde_Zadek_Stiftung_ernannt._(17122239712)_(cropped).jpg",
+ "diana damrau": "Diana_Damra,_Sopran_(17162764382)_(cropped).jpg",
+ "dietrich fischer-dieskau": "Dietrich_Fischer-Dieskau_-_Buste,_face_-_Baryton_allemand_-_btv1b10219465v.jpg",
+ "edita gruberová": "2013_Edita_Gruberová_(8728833715).jpg",
+ "elena obraztsova": "Elena_Obraztsova_cropped.jpg",
+ "elīna garanča": "Elina_Garanca_(cropped).jpg",
+ "ettore bastianini": "Ettore_Bastianini,_anni_1950_-_collezione_Tino_Barindelli.tif",
+ "fiorenza cossotto": "Fiorenza_Cossotto_Aida_April_1963.jpg",
+ "javier camarena": "RECITALES_1_(cropped).JPG",
+ "jonas kaufmann": "Jonas_Kaufmann_9_May_2008_London.jpg",
+ "jonathan tetelman": "Jonathan_Tetelman.jpg",
+ "joyce didonato": "Joyce_DiDonato_Wigmore_Hall.jpg",
+ "juan diego flórez": "Florez_Juan_Diego-4300_(16960810518)_(2)_(cropped).jpg",
+ "jussi björling": "Jussi_Björling_1953.jpg",
+ "leontyne price": "Leontyne_Price_(color)_by_Jack_Mitchell.jpg",
+ "lise davidsen": "Lise_Davidsen_promotional_video_for_Deutsche_Oper_Berlin.png",
+ "lisette oropesa": "Lisette-oropesa-park-avenue-armory.jpg",
+ "ludovic tézier": "Ludovic_Tézier,_Opéra-Bastille,_Don_Carlo,_Posa_2010.jpg",
+ "marilyn horne": "Marilyn_Horne_1972_PBS_publicity.jpg",
+ "piotr beczała": "Piotr_Beczała.png",
+ "plácido domingo": "Concierto_de_Plácido_Domingo_(cropped).jpg",
+ "renata tebaldi": "Renata_Tebaldi_1974.jpg",
+ "rené pape": "RPape-2016.jpg",
+ "roberto alagna": "ALAGNA-24x30-2004b.jpg",
+ "sondra radvanovsky": "Sondra_Radvanovsky_portrait.jpg",
+ "mario del monaco": "S.Kragujevic,_Mario_Del_Monako.JPG",
+ "leyla gencer": "Leyla_Gencer_67.jpg"
+}
+credits=root/'portraits.json'
+catalog=json.loads(credits.read_text()) if credits.exists() else {}
+byfile={portraits[a['name']['en'].lower()].replace('_',' '):a['id'] for a in json.load(open('singers.json'))['singers'] if a['name']['en'].lower() in portraits and a['id'] not in catalog}
+def clean(meta,key):
+ return ' '.join(html.unescape(re.sub('<[^>]*>',' ',meta.get(key,{}).get('value',''))).split())
+for offset in range(0,len(byfile),8):
+ batch=list(byfile)[offset:offset+8]
+ response=requests.get('https://commons.wikimedia.org/w/api.php',params=dict(action='query',titles='|'.join('File:'+name for name in batch),prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=500,format='json'),headers=headers,timeout=35)
+ print('COMMONS',response.status_code)
+ if not response.ok:continue
+ for page in response.json()['query']['pages'].values():
+  name=page['title'][5:]
+  slug=byfile.get(name)
+  if not slug or not page.get('imageinfo'):
+   print('MISSING',name);continue
+  info=page['imageinfo'][0]
+  meta=info['extmetadata']
+  lic=clean(meta,'LicenseShortName')
+  artist=clean(meta,'Artist')
+  src=info['url']
+  print('META',slug,lic,artist[:65],src)
+  if not lic.startswith(('CC BY','CC0','Public domain','PDM')) or not artist:continue
+  if not re.fullmatch('[a-z-]+',slug):continue
+  for u in [info.get('thumburl',''),src]:
+   if not u.startswith(commons):continue
+   try:
+    time.sleep(1.5)
+    res=requests.get(u,headers=headers,allow_redirects=False,timeout=24)
+    if not res.ok:
+     print('HTTP',slug,res.status_code)
+     if res.status_code==429:time.sleep(6)
+     continue
+    im=Image.open(BytesIO(res.content))
+    assert min(im.size)>90 and im.width*im.height<58000000
+    im=ImageOps.exif_transpose(im).convert('RGB')
+    im.thumbnail((600,800))
+    path=root/(slug+'.jpg')
+    im.save(path,quality=87,optimize=True)
+    items[src]=str(path)
+    catalog[slug]=dict(src=src,author=artist,lic=lic,lic_u=clean(meta,'LicenseUrl'),file=info['descriptionurl'],w=im.width,h=im.height)
+    print('STORED',slug,im.size)
+    break
+   except Exception as exc:print('PORTRAIT ERROR',slug,str(exc)[:90])
+if catalog:
+ credits.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n')
+ manifest.write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n')
