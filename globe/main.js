@@ -2608,7 +2608,14 @@ class OperaAtlas {
         <input type="text" class="sidebar-search" id="sidebar-search" placeholder="Search..." data-i18n-placeholder="sidebar.search">
       </div>
       <div class="sidebar-list" id="sidebar-list"></div>
-      <label class="glide-control"><span></span><select id="glide-mode"></select></label>
+      <div class="glide-control" role="group" aria-labelledby="glide-label">
+        <span id="glide-label"></span>
+        <div id="glide-mode">
+          <button type="button" data-glide="off"></button>
+          <button type="button" data-glide="normal"></button>
+          <button type="button" data-glide="strong"></button>
+        </div>
+      </div>
       <div class="sidebar-footer">
         <span data-i18n="legend.opera_houses">Opera Houses</span>
         <span class="sidebar-count" id="sidebar-count">9</span>
@@ -2626,11 +2633,14 @@ class OperaAtlas {
       if(['off','normal','strong'].includes(saved))this.glideMode=saved;
     }catch{}
     this.glideControl=document.querySelector('#glide-mode');
-    this.glideControl.onchange=()=>{
-      this.glide=null;
-      this.glideMode=this.glideControl.value;
-      try{localStorage.setItem('atlas.glide',this.glideMode)}catch{}
-    };
+    this.glideControl.querySelectorAll('button').forEach(button=>{
+      button.onclick=()=>{
+        this.glide=null;
+        this.glideMode=button.dataset.glide;
+        this.renderGlideMode();
+        try{localStorage.setItem('atlas.glide',this.glideMode)}catch{}
+      };
+    });
     this.sidebarSearch.addEventListener('input', (e) => this.filterSidebar(e.target.value));
     this.sidebarClose.addEventListener('click', () => this.toggleSidebar());
 
@@ -3398,17 +3408,23 @@ class OperaAtlas {
     this.highlightSidebarItem(this.selectedMarker?.opera.id);
   }
 
-  applyLanguage() {
-    if(this.glideControl){
-      const [heading,...levels]={
-        ka:['ინერცია','გამორთული','ჩვეულებრივი','ძლიერი'],
-        en:['Globe inertia','Off','Normal','Strong'],
-        it:['Inerzia','Disattivata','Normale','Forte']
-      }[this.currentLang];
-      this.glideControl.previousElementSibling.textContent=heading;
-      this.glideControl.replaceChildren(...['off','normal','strong'].map((v,i)=>new Option(levels[i],v)));
-      this.glideControl.value=this.glideMode;
+  renderGlideMode(){
+    if(!this.glideControl)return;
+    const text={
+      ka:{label:'ინერცია',off:'გამორთული',normal:'საშუალო',strong:'ძლიერი'},
+      en:{label:'Globe inertia',off:'Off',normal:'Normal',strong:'Strong'},
+      it:{label:'Inerzia',off:'Disattivata',normal:'Normale',strong:'Forte'}
+    }[this.currentLang];
+    document.getElementById('glide-label').textContent=text.label;
+    for(const button of this.glideControl.querySelectorAll('button')){
+      const mode=button.dataset.glide;
+      button.textContent=text[mode];
+      button.setAttribute('aria-pressed',String(mode===this.glideMode));
     }
+  }
+
+  applyLanguage() {
+    this.renderGlideMode();
     const t = TRANSLATIONS[this.currentLang];
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;

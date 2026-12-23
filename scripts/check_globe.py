@@ -80,11 +80,7 @@ def check(browser, width, height, fallback=False):
               const drag=app.glide.drag;
               app.onMouseDown({sourceCapabilities:{firesTouchEvents:true}});
               if(!app.glide)return false;
-              const select=document.querySelector('#glide-mode');
-              const setMode=value=>{
-                select.value=value;
-                select.dispatchEvent(new Event('change'));
-              };
+              const setMode=value=>document.querySelector('[data-glide='+value+']').click();
               setMode('strong');
               slow();
               if(!app.glide||app.glide.drag>=drag)return false;
@@ -96,6 +92,14 @@ def check(browser, width, height, fallback=False):
               return true;
             }""")
             print('Touch inertia, interruption, hold and pinch OK')
+            p.locator('#sidebar-toggle').tap()
+            for mode in ['off','strong','normal']:
+                button=p.locator('[data-glide='+mode+']')
+                button.tap()
+                assert button.get_attribute('aria-pressed')=='true'
+                assert p.evaluate('app.glideMode')==mode
+            p.locator('#sidebar-close').tap()
+            print('Touch selection of all three inertia levels OK')
         assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('singers.json'))")
         p.locator('#open-singers').click()
         p.locator('.show-stages').first.wait_for()

@@ -522,8 +522,13 @@
       transform: translateX(2px);
     }
 
-    .glide-control{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none;padding:6px 16px;color:#edd393;font-size:14px}
-    .glide-control select{min-width:0;max-width:65%;min-height:40px;border:1px solid #ac8a4566;border-radius:9px;background:#201d1c;color:#ffe1a8;font:inherit;padding:4px 8px}
+    .glide-control{flex:none;padding:8px 10px 10px;color:#edd393;font-size:14px;border-top:1px solid #edd39330}
+    #glide-label{display:block;margin:0 4px 6px}
+    #glide-mode{display:flex;gap:4px}
+    #glide-mode button{flex:auto;min-height:46px;padding:4px 3px;touch-action:manipulation;cursor:pointer;border-radius:10px;border:1px solid #ac8a4566;background:#201d1c;color:#ffe1a8;font:500 13px/1.4 'Noto Sans Georgian',sans-serif}
+    #glide-mode button[aria-pressed=true]{background:#f1cb86;color:#211608;border-color:#ffe1aa}
+    #glide-mode button:focus-visible{outline:2px solid white;outline-offset:1px}
+    @media(max-width:350px){#glide-mode button{font-size:12px}.glide-control{padding-inline:6px}}
     @media (hover:hover) and (pointer:fine) and (min-width:900px){.glide-control{display:none}}
     .sidebar-footer {
       display: flex;
@@ -1504,6 +1509,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./world.js?v=6"></script><script defer src="./main.js?v=19"></script>
+  <script defer src="./world.js?v=6"></script><script defer src="./main.js?v=20"></script>
 </body>
 </html>
