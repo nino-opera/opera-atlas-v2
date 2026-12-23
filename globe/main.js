@@ -765,6 +765,22 @@ function latLngToVector3(lat, lng, radius) {
   return new THREE.Vector3(x, y, z);
 }
 
+// Approximate apparent solar coordinates (UTC/Julian date). The subsolar point
+// uses east-positive geographic longitude, the same convention as the markers.
+function subsolarPoint(ms=Date.now()) {
+  const d=ms/86400000+2440587.5-2451545;
+  const rad=Math.PI/180,deg=1/rad;
+  const meanLongitude=(280.460+0.9856474*d)*rad;
+  const anomaly=(357.528+0.9856003*d)*rad;
+  const ecliptic=meanLongitude+(1.915*Math.sin(anomaly)+0.020*Math.sin(2*anomaly))*rad;
+  const tilt=(23.439-0.0000004*d)*rad;
+  const ra=Math.atan2(Math.cos(tilt)*Math.sin(ecliptic),Math.cos(ecliptic))*deg;
+  const lat=Math.asin(Math.sin(tilt)*Math.sin(ecliptic))*deg;
+  const sidereal=280.46061837+360.98564736629*d;
+  const lng=((ra-sidereal)%360+540)%360-180;
+  return {lat,lng};
+}
+
 function lerp(start, end, t) {
   return start + (end - start) * t;
 }
@@ -1561,6 +1577,8 @@ class OperaAtlas {
       else{groups.push(m);m.group.visible=true}
     }
     const boxes=groups.map(m=>[m.px-14,m.py-14,m.px+14,m.py+14]);
+    const lightingRect=document.querySelector('#lighting-controls').getBoundingClientRect();
+    boxes.push([lightingRect.left-4,lightingRect.top-4,lightingRect.right+4,lightingRect.bottom+4]);
     for(const m of groups){
       const guest=this.journey?.nino&&m===this.journey.stops[this.journey.index].marker?m.star:m.cluster.some(k=>k.star);
       const activeArchive=m.opera.archive!=null&&m===this.journey?.stops[this.journey.index].marker;
@@ -1631,6 +1649,8 @@ class OperaAtlas {
     this.isAnimating = false;
     this.reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.autoRotate = !this.reducedMotion;
+    this.lightingMode='day';
+    this.solarSecond=null;
     // Rotation that brings Europe / Georgia (lat 41.7, lng 44.8) to face the camera.
     this.targetRotation = { x: 0.55, y: 3.9304 };
     this.currentRotation = { x: 0.55, y: 3.9304 };
@@ -2120,6 +2140,7 @@ class OperaAtlas {
     this.shadingMaterial = new THREE.ShaderMaterial({
       uniforms: {
         uSunDirection: { value: this.sunLight.position.clone().normalize() },
+        uRealtime: { value: 0 },
       },
       vertexShader: `
         varying vec3 vWorldNormal;
@@ -2133,6 +2154,7 @@ class OperaAtlas {
       `,
       fragmentShader: `
         uniform vec3 uSunDirection;
+        uniform float uRealtime;
         varying vec3 vWorldNormal;
         varying vec3 vWorldPosition;
         void main() {
@@ -2142,7 +2164,10 @@ class OperaAtlas {
           float NdotV = max(dot(N, V), 0.0);
 
           // Soft transition between the sunlit day side and the night side
-          float day = smoothstep(-0.45, 0.55, NdotL);
+          float cinematicDay = smoothstep(-0.45, 0.55, NdotL);
+          // In live mode, keep the twilight belt near the true geometric terminator.
+          float realDay = smoothstep(-0.12, 0.08, NdotL) * mix(0.72, 1.0, max(NdotL,0.0));
+          float day = mix(cinematicDay, realDay, uRealtime);
           // Gentle limb darkening so the globe reads as a sphere
           float limb = mix(0.68, 1.0, pow(NdotV, 0.5));
           float light = mix(0.145, 1.0, day) * limb;
@@ -2233,6 +2258,18 @@ class OperaAtlas {
       toneMapped: false,
     });
 
+    // Use the same geographic sun direction as the surface in live mode.
+    // Leave the original cinematic day/night cloud styles unchanged.
+    this.cloudSun={value:this.sunLight.position.clone().normalize()};
+    this.cloudRealtime={value:this.lightingMode==='live'?1:0};
+    this.cloudsMaterial.onBeforeCompile=shader=>{
+      shader.uniforms.uCloudSun=this.cloudSun;
+      shader.uniforms.uCloudRealtime=this.cloudRealtime;
+      shader.vertexShader='varying vec3 vCloudNormal;\n'+shader.vertexShader
+        .replace('#include <begin_vertex>','#include <begin_vertex>\nvCloudNormal = normalize(mat3(modelMatrix) * normal);');
+      shader.fragmentShader='varying vec3 vCloudNormal;\nuniform vec3 uCloudSun;\nuniform float uCloudRealtime;\n'+shader.fragmentShader
+        .replace('#include <map_fragment>','#include <map_fragment>\ndiffuseColor.rgb *= mix(1.0, mix(0.10, 1.0, smoothstep(-0.12, 0.08, dot(normalize(vCloudNormal), uCloudSun))), uCloudRealtime);');
+    };
     this.cloudsMesh = new THREE.Mesh(cloudsGeometry, this.cloudsMaterial);
     this.cloudsMesh.renderOrder = 3;
     this.earthGroup.add(this.cloudsMesh);
@@ -2249,6 +2286,7 @@ class OperaAtlas {
       uniforms: {
         uNightTexture: { value: this.textures.earthNight },
         uSunDirection: { value: this.sunLight.position.clone().normalize() },
+        uRealtime: { value: this.lightingMode==='live'?1:0 },
       },
       vertexShader: `
         varying vec2 vUv;
@@ -2262,6 +2300,7 @@ class OperaAtlas {
       fragmentShader: `
         uniform sampler2D uNightTexture;
         uniform vec3 uSunDirection;
+        uniform float uRealtime;
         varying vec2 vUv;
         varying vec3 vWorldNormal;
         void main() {
@@ -2269,7 +2308,7 @@ class OperaAtlas {
           float NdotL = dot(N, uSunDirection);
 
           // Lights fade in across the terminator and are only visible at night
-          float night = 1.0 - smoothstep(-0.20, 0.18, NdotL);
+          float night = 1.0 - mix(smoothstep(-0.20, 0.18, NdotL),smoothstep(-0.14, 0.01, NdotL),uRealtime);
 
           vec3 tex = texture(uNightTexture, vUv).rgb;
           float lum = max(tex.r, max(tex.g, tex.b));
@@ -2909,7 +2948,7 @@ class OperaAtlas {
       this.filterSidebar('');
       this.sidebarList.scrollTop=0;
       this.toggleSidebar(this.isWideLayout());
-      if(this.night)document.querySelector('#night').click();
+      if(this.lightingMode!=='day')this.setLightingMode('day');
       if(!this.arcsVisible)document.querySelector('#routes').click();
       this.resetView();
       history.replaceState(history.state,'',homeURL());
@@ -2932,7 +2971,7 @@ class OperaAtlas {
         return;
       }
       if(e.state?.atlasBack!=='home')return;
-      const changed=this.journey || this.selectedMarker || this.viewMoved || this.night || !this.arcsVisible ||
+      const changed=this.journey || this.selectedMarker || this.viewMoved || this.lightingMode!=='day' || !this.arcsVisible ||
         this.sidebarOpen!==this.isWideLayout() || this.sidebarSearch.value || dialogs.some(d=>d.open);
       if(changed){
         restore();
@@ -3527,14 +3566,7 @@ class OperaAtlas {
     const singers=document.querySelector('#open-singers');
     if(singers){singers.textContent={ka:'მომღერლები',en:'Singers',it:'Cantanti'}[this.currentLang];singers.onclick=()=>this.openSingers();}
     this.renderJourney();
-    const night=document.querySelector('#night');
-    night.textContent=this.words().night;
-    night.onclick=()=>{
-      this.night=!this.night;
-      if(this.night && this.effects.cityLights)this.ensureLights();
-      night.setAttribute('aria-pressed',this.night);
-      gsap.to(this.sunLight.position,{x:this.night?370:300,y:this.night?95:150,z:this.night?-405:400,duration:this.reducedMotion?0:1.5,overwrite:true});
-    };
+    this.renderLightingControls();
     const openLabel = t['sidebar.open'] || 'Open menu';
     if (this.sidebarToggle) this.sidebarToggle.setAttribute('aria-label', openLabel);
     if (this.sidebarClose) this.sidebarClose.setAttribute('aria-label', t['sidebar.close'] || 'Close menu');
@@ -3822,11 +3854,65 @@ class OperaAtlas {
     }
   }
 
+  renderLightingControls(){
+    const labels={
+      ka:['დღე','ღამე','რეალური დრო','გლობუსის განათება'],
+      en:['Day','Night','Real time','Globe lighting'],
+      it:['Giorno','Notte','Tempo reale','Illuminazione del globo']
+    }[this.currentLang];
+    document.querySelector('#lighting-controls').setAttribute('aria-label',labels[3]);
+    for(const [i,mode] of ['day','night','live'].entries()){
+      const b=document.querySelector('[data-lighting="'+mode+'"]');
+      b.textContent=labels[i];
+      b.setAttribute('aria-pressed',String(this.lightingMode===mode));
+      b.onclick=()=>this.setLightingMode(mode);
+    }
+    document.querySelector('#solar-clock').hidden=this.lightingMode!=='live';
+  }
+
+  setLightingMode(mode){
+    if(!['day','night','live'].includes(mode)||!this.sunLight)return;
+    this.lightingMode=mode;
+    this.night=mode==='night';
+    this.renderLightingControls();
+    gsap.killTweensOf(this.sunLight.position);
+    if(mode!=='day'&&this.effects.cityLights)this.ensureLights();
+    if(mode==='live'){
+      this.solarSecond=null;
+      this.syncLiveSun();
+    }else{
+      const night=mode==='night';
+      gsap.to(this.sunLight.position,{x:night?370:300,y:night?95:150,z:night?-405:400,duration:this.reducedMotion?0:1.5,overwrite:true});
+    }
+  }
+
+  solarPosition(ms){return subsolarPoint(ms)}
+
+  syncLiveSun(ms=Date.now()){
+    if(this.lightingMode!=='live')return;
+    const second=Math.floor(ms/1000);
+    if(second!==this.solarSecond||!this.solarLocal){
+      this.solarSecond=second;
+      this.solarPoint=this.solarPosition(ms);
+      this.solarLocal=latLngToVector3(this.solarPoint.lat,this.solarPoint.lng,1);
+      const stamp=new Date(ms);
+      const clock=document.querySelector('#solar-clock');
+      clock.dateTime=stamp.toISOString();
+      clock.textContent='UTC '+stamp.toISOString().slice(11,19);
+    }
+    // Transform the Earth-fixed sun into scene coordinates on EVERY frame.
+    // Dragging or rotating the globe must not change which places are in daylight.
+    this.sunLight.position.copy(this.solarLocal).applyQuaternion(this.earthGroup.quaternion).multiplyScalar(550);
+  }
+
   updateUniforms(time) {
+    this.syncLiveSun();
+    const real=this.lightingMode==='live'?1:0;
     const sunDirection = this.sunLight ? this.sunLight.position : new THREE.Vector3(0, 0, 1);
 
     if (this.shadingMaterial) {
       this.shadingMaterial.uniforms.uSunDirection.value.copy(sunDirection).normalize();
+      this.shadingMaterial.uniforms.uRealtime.value=real;
     }
 
     if (this.atmosphereMaterial) {
@@ -3835,8 +3921,13 @@ class OperaAtlas {
 
     if (this.cityLightsMaterial) {
       this.cityLightsMaterial.uniforms.uSunDirection.value.copy(sunDirection).normalize();
+      this.cityLightsMaterial.uniforms.uRealtime.value=real;
     }
 
+    if(this.cloudSun){
+      this.cloudSun.value.copy(sunDirection).normalize();
+      this.cloudRealtime.value=real;
+    }
     const size = clamp((this.currentZoom-CONFIG.earthRadius)*2.5/innerHeight, 1, 2.45);
     this.markers.forEach(marker => {
       marker.ringMaterial.uniforms.uTime.value = time;

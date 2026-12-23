@@ -167,11 +167,26 @@ def check(browser, width, height, fallback=False):
         p.wait_for_function('window.app?.journey?.stops.length===72 && app.journey.index===71')
         p.locator('#reset-view').click()
         print('Artist map, timeline, theatre directory and reset OK')
-        if width==1440:
+        if browser.browser_type.name=='chromium':
             p.locator("#night").click()
             assert p.locator("#night").get_attribute("aria-pressed")=="true"
             p.wait_for_function("!!app.cityLightsMesh && !!app.cloudsMesh")
-            p.locator("#night").click()
+            p.locator('#real-time').click()
+            assert p.locator('#real-time').get_attribute('aria-pressed')=='true'
+            p.wait_for_function('app.shadingMaterial.uniforms.uRealtime.value===1 && app.cityLightsMaterial.uniforms.uRealtime.value===1 && app.cloudRealtime.value===1')
+            p.wait_for_function('app.sunLight.position.clone().normalize().applyQuaternion(app.earthGroup.quaternion.clone().invert()).distanceTo(app.solarLocal)<1e-6')
+            assert p.evaluate("Math.abs(app.solarPosition(Date.parse('2026-03-20T12:00:00Z')).lat)<1 && app.solarPosition(Date.parse('2026-06-21T12:00:00Z')).lat>23 && app.solarPosition(Date.parse('2026-12-21T12:00:00Z')).lat<-23")
+            assert p.locator('#solar-clock').is_visible()
+            p.locator('#nino-world').click()
+            assert p.locator('#real-time').is_visible()
+            p.locator('#tour-country').select_option('New Zealand')
+            p.wait_for_function('app.journey.index===44 && app.journey.stops[44].marker.placed')
+            p.wait_for_function('app.sunLight.position.clone().normalize().applyQuaternion(app.earthGroup.quaternion.clone().invert()).distanceTo(app.solarLocal)<1e-6')
+            p.locator('#reset-view').click()
+            p.locator('#day').click()
+            assert p.locator('#day').get_attribute('aria-pressed')=='true'
+            assert p.locator('#solar-clock').is_hidden()
+            print('Day, night and geographic real-time terminator OK',width)
         p.locator('#world-bill').click()
         p.locator('#season .place').first.wait_for()
         p.wait_for_function("app.frame===null",timeout=8000)

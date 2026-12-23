@@ -1173,8 +1173,8 @@
 .header{background:linear-gradient(180deg,rgba(5,6,10,.86),transparent);padding-bottom:1.5rem}
 .logo{font-size:clamp(20px,2vw,31px);letter-spacing:.14em;text-shadow:0 1px 5px #000,0 2px 14px #000}
 .logo span{color:#efca7a}
-#night,#share,#routes,#programme{color:#efd08c;border-radius:9px;background:#111217ed;font:500 14px/1.4 'DM Sans','Noto Sans Georgian',sans-serif;border:1px solid #a8864877;cursor:pointer;pointer-events:auto;padding:10px 12px}
-#night[aria-pressed=true],#routes[aria-pressed=true]{background:#efcf8c;color:#18130d}
+#share,#routes,#programme{color:#efd08c;border-radius:9px;background:#111217ed;font:500 14px/1.4 'DM Sans','Noto Sans Georgian',sans-serif;border:1px solid #a8864877;cursor:pointer;pointer-events:auto;padding:10px 12px}
+#routes[aria-pressed=true]{background:#efcf8c;color:#18130d}
 .cta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 #season{margin:auto;width:min(630px,96vw);max-width:96vw;border:1px solid #92784e88;border-radius:20px;background:#131316;color:#fff8ed;padding:0;box-shadow:0 24px 90px #0009}
 #season::backdrop{background:#05060bb5;backdrop-filter:blur(6px)}
@@ -1220,7 +1220,7 @@
  .header{padding-left:62px;padding-right:10px;gap:4px}
  .logo{font-size:clamp(14px,4.1vw,18px);letter-spacing:.09em}
  .language-selector{gap:2px}.lang-btn{min-width:35px;padding:9px 6px;font-size:12px}
- #night,#routes{padding:10px;font-size:13px}
+ #routes{padding:10px;font-size:13px}
  .legend{max-width:calc(100vw - 32px)}
  .footer-info{display:none}
  #ui-overlay:has(#info-panel.visible) .legend{visibility:hidden}
@@ -1251,6 +1251,16 @@
 .marker-label:focus-visible{outline:2px solid white}
 #season .selected-note,#shows .selected-note{color:#d3c2a6;font-size:14px;padding:8px 0}
 
+/* Three independent lighting modes stay accessible during artist tours. */
+#lighting-controls{position:absolute;top:calc(100% - 12px);left:50%;transform:translateX(-50%);display:grid;justify-items:center;gap:4px;pointer-events:auto;white-space:nowrap;z-index:121}
+#lighting-options{display:flex;gap:3px;padding:4px;background:#111217ed;border:1px solid #e8c17b60;border-radius:14px;box-shadow:0 5px 20px #0007}
+#lighting-options button{border:1px solid transparent;border-radius:10px;background:transparent;color:#ddc7a2;padding:8px 14px;min-height:40px;font:500 14px/1.3 'DM Sans','Noto Sans Georgian',sans-serif;cursor:pointer}
+#lighting-options button[aria-pressed=true]{background:#efcf8c;color:#1b1511;border-color:#f6dfad;font-weight:700}
+#lighting-options button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#solar-clock{font:500 12px/1.4 'DM Sans',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.05em;color:#f5dca5;background:#111217dd;border:1px solid #e8c17b40;padding:3px 9px;border-radius:7px}
+#solar-clock[hidden]{display:none}
+@media (min-width:780px) and (min-aspect-ratio:11/10){#ui-overlay.sidebar-open:not(.sidebar-overlay) #lighting-controls{left:calc((100% + var(--sidebar-w))/2)}}
+@media(max-width:520px){#lighting-options button{font-size:12px;min-height:36px;padding:6px 11px}}
 /* Globe controls */
 #ui-overlay .legend{
   flex-flow:row nowrap;align-items:center;gap:5px;bottom:max(14px,env(safe-area-inset-bottom));
@@ -1337,7 +1347,7 @@
 #performance-note strong{display:block;color:#ffe3aa}
 #performance-note a{display:inline-block;color:#f3d79b;margin:6px 14px 0 0;font-size:14px}
 @media(max-width:760px){
- #ui-overlay .legend #nino-world{left:auto;right:0;font-size:clamp(11px,3vw,14px);padding:5px}
+ #ui-overlay .legend #nino-world{left:auto;right:0;font-size:clamp(11px,3vw,14px);padding:5px;max-width:calc(100% - 115px);white-space:normal;text-align:center}
  #ui-overlay .legend:not(.touring){min-width:min(350px,calc(100vw - 12px));justify-content:space-between}
 }
 
@@ -1400,6 +1410,10 @@
         <button class="lang-btn active" type="button" data-lang="ka" aria-pressed="true">KA</button>
         <button class="lang-btn" type="button" data-lang="it" aria-pressed="false">IT</button>
       </div>
+      <div id="lighting-controls" role="group" aria-label="გლობუსის განათება">
+        <div id="lighting-options"><button id="day" data-lighting="day" aria-pressed="true">დღე</button><button id="night" data-lighting="night" aria-pressed="false">ღამე</button><button id="real-time" data-lighting="live" aria-pressed="false">რეალური დრო</button></div>
+        <time id="solar-clock" hidden></time>
+      </div>
     </header>
 
     <!-- Legend -->
@@ -1409,7 +1423,7 @@
       <div id="journey"><button>‹</button><button aria-live="polite"><strong></strong><span></span></button><button>›</button></div>
       <button id="open-singers" aria-haspopup="dialog" aria-controls="singer-directory">მომღერლები</button>
       <button id="world-bill" aria-haspopup="dialog" aria-controls="season">აფიშა</button>
-      <button id="night" aria-pressed="false">ღამის ხედი</button><button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
+      <button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
       <button id="reset-view" aria-label="საწყის ხედზე დაბრუნება"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.4 10a9 9 0 1 1 .7 6"/><circle cx="12" cy="12" r="2"/></svg></button>
       <div class="legend-item">
         <div class="legend-marker" aria-hidden="true"></div>
@@ -1512,6 +1526,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./world.js?v=6"></script><script defer src="./places.js?v=2"></script><script defer src="./main.js?v=26"></script>
+  <script defer src="./world.js?v=6"></script><script defer src="./places.js?v=2"></script><script defer src="./main.js?v=27"></script>
 </body>
 </html>
