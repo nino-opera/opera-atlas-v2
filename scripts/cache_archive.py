@@ -104,7 +104,6 @@ portraits={
  "roberto alagna": "ALAGNA-24x30-2004b.jpg",
  "sondra radvanovsky": "Sondra_Radvanovsky_portrait.jpg",
  "mario del monaco": "S.Kragujevic,_Mario_Del_Monako.JPG",
- "leyla gencer": "Leyla_Gencer_67.jpg"
 }
 credits=root/'portraits.json'
 catalog=json.loads(credits.read_text()) if credits.exists() else {}
@@ -125,7 +124,7 @@ for offset in range(0,len(byfile),8):
   meta=info['extmetadata']
   lic=clean(meta,'LicenseShortName')
   artist=clean(meta,'Artist')
-  if not artist and lic=='Public domain':artist='Unknown · Bibliothèque nationale de France'
+  if slug=="dietrich-fischer-dieskau" and not artist and lic=='Public domain':artist='Unknown · Bibliothèque nationale de France'
   src=info['url']
   print('META',slug,lic,artist[:65],src)
   if not lic.startswith(('CC BY','CC0','Public domain','PDM')) or not artist:continue
@@ -153,6 +152,3 @@ for offset in range(0,len(byfile),8):
 if catalog:
  credits.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n')
  manifest.write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n')
-for query in ['"Quinn Kelsey"','"Leyla Gencer"']:
- res=requests.get('https://commons.wikimedia.org/w/api.php',params=dict(action='query',list='search',srsearch=query,srnamespace=6,srlimit=40,format='json'),headers=headers,timeout=30)
- if res.ok:print('RESULT',query,[v['title'] for v in res.json()['query']['search']])
