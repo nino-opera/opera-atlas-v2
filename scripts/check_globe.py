@@ -42,6 +42,26 @@ def check(browser, width, height, fallback=False):
           return r.left>=0 && r.right<=innerWidth+1 && radius<innerWidth/2 && radius+innerHeight/2<r.top
         }""")
         print('Globe framing and reset OK',width)
+        assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('singers.json'))")
+        p.locator('#open-singers').click()
+        p.locator('.show-stages').first.wait_for()
+        assert p.locator('.show-stages').count()==20
+        p.locator('#singer-directory input').fill('La Scala')
+        assert p.locator('.show-stages').count()>=4
+        p.locator('#singer-directory input').fill('სურგულაძე')
+        p.locator('.show-stages').click()
+        assert p.evaluate('app.journey.ids.size===5 && app.legs.length===5')
+        assert p.locator('.sidebar-item:not([style*="display: none"])').count()==5
+        p.locator('#journey button').last.click()
+        assert 'Nabucco' in p.locator('#journey').inner_text()
+        p.locator('#journey button').nth(1).click()
+        p.locator('#venue-artists').click()
+        assert p.locator('.show-stages').count()==1
+        p.locator('.dismiss-singers').click()
+        p.locator('.panel-close').click()
+        p.locator('#reset-view').click()
+        assert p.evaluate('!app.journey && !app.legs.length && app.arcs.every(a=>a.line.visible)')
+        print('Artist map, timeline, theatre directory and reset OK')
         if width==1440:
             p.locator("#night").click()
             assert p.locator("#night").get_attribute("aria-pressed")=="true"

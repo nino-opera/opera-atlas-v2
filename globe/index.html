@@ -1306,6 +1306,20 @@
   border-radius:16px;box-shadow:0 5px 20px #0007;text-align:center;
   font:500 14px/1.55 'Noto Sans Georgian',sans-serif;pointer-events:none
 }
+#open-singers,#journey button{background:#241c20;color:#ffe0aa;border:1px solid #ad884d88;font:500 14px/1.4 'Noto Sans Georgian',sans-serif}
+#journey,#ui-overlay .legend.touring>button:not(#reset-view),#ui-overlay #journey button[hidden],#venue-artists[hidden]{display:none}
+.legend.touring #journey{display:flex;gap:4px;min-width:0}
+#ui-overlay #journey button{min-width:40px;font-size:24px;padding:6px}
+#ui-overlay #journey button:nth-child(2){flex-direction:column;font-size:13px;max-width:min(355px,calc(100vw - 168px));overflow-wrap:anywhere}
+#journey span{color:#fff}
+@media(max-width:760px){
+ #ui-overlay .legend #open-singers{position:absolute;bottom:calc(100% + 6px);left:0}
+}
+#singer-directory summary{cursor:pointer;color:#e4c795;padding:10px 0}
+#singer-directory details button{width:100%;text-align:left;margin-bottom:4px}
+#singer-directory button.show-stages{background:#e5bd78;color:#170e09;font-weight:600}
+#singer-directory h2{font-size:clamp(16px,4vw,24px)}
+#singer-directory button{cursor:pointer}
 #singer-directory{margin:auto;width:min(760px,96vw);max-width:96vw;padding:0;border:1px solid #92784e88;border-radius:20px;background:#131316;color:#fff8ed}
 #singer-directory::backdrop{background:#05060bb5;backdrop-filter:blur(6px)}
 #singer-directory section{display:flex;flex-direction:column;height:min(85dvh,800px);font:16px/1.5 'Noto Sans Georgian',sans-serif}
@@ -1315,7 +1329,8 @@
 #singer-directory input,#singer-directory select,#singer-directory button,#singer-directory a{font:inherit;color:#f1d199;background:#211d1c;border:1px solid #91794c88;border-radius:8px;padding:9px;min-height:44px;min-width:0}
 #singer-directory .singer-list{overflow:auto;flex:1;padding:0 16px 16px;overscroll-behavior:contain}
 #singer-directory article{display:flow-root;border-bottom:1px solid #ffffff26;padding:16px 0}
-#singer-directory img{float:left;width:88px;height:112px;object-fit:cover;border-radius:8px;margin:0 12px 8px 0}
+#singer-directory .monogram{display:grid;place-items:center;background:#38242c;color:#efcd87;font-size:26px}
+#singer-directory img,#singer-directory .monogram{float:left;width:88px;height:112px;object-fit:cover;border-radius:8px;margin:0 12px 8px 0}
 #singer-directory small{color:#eec989}
 #singer-directory p{margin:8px 0;color:#ddd}
 #singer-directory nav{display:flex;flex-wrap:wrap;gap:6px;clear:both}
@@ -1360,6 +1375,7 @@
 
     <!-- Legend -->
     <div class="legend" aria-label="რუკის ლეგენდა">
+      <div id="journey"><button>‹</button><button aria-live="polite"><strong></strong><span></span></button><button>›</button></div>
       <button id="open-singers" aria-haspopup="dialog" aria-controls="singer-directory">მომღერლები</button>
       <button id="world-bill" aria-haspopup="dialog" aria-controls="season">აფიშა</button>
       <button id="night" aria-pressed="false">ღამის ხედი</button><button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
@@ -1393,7 +1409,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
           <span></span>
         </div>
-        <div class="cta"><button id="programme" aria-haspopup="dialog" aria-controls="season"></button><button id="share"></button></div>
+        <div class="cta"><button id="programme" aria-haspopup="dialog" aria-controls="season"></button><button class="photo-btn" id="venue-artists" hidden aria-haspopup="dialog"></button><button id="share"></button></div>
         <section id="shows"></section>
         <div class="panel-divider"></div>
         <p class="panel-description" id="panel-description"></p>
@@ -1439,7 +1455,7 @@
 
   <div id="exit-hint" role="status" aria-live="polite" hidden></div>
   <dialog id="singer-directory" aria-labelledby="singer-title">
-    <section><header><h2 id="singer-title"></h2><button class="dismiss-season" autofocus>×</button></header>
+    <section><header><h2 id="singer-title"></h2><button class="dismiss-singers" autofocus>×</button></header>
     <div class="filters"><input type="search"><select></select></div>
     <div class="singer-list" tabindex="0"></div></section>
   </dialog>
@@ -1464,6 +1480,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./world.js?v=6"></script><script defer src="./main.js?v=14"></script>
+  <script defer src="./world.js?v=6"></script><script defer src="./main.js?v=15"></script>
 </body>
 </html>
