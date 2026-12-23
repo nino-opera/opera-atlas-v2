@@ -42,6 +42,37 @@ def check(browser, width, height, fallback=False):
           return r.left>=0 && r.right<=innerWidth+1 && radius<innerWidth/2 && radius+innerHeight/2<r.top
         }""")
         print('Globe framing and reset OK',width)
+        if width==390:
+            assert p.evaluate("""async()=>{
+              const point=x=>({clientX:x,clientY:300});
+              const gesture=(timeStamp,...xs)=>({target:app.renderer.domElement,timeStamp,
+                touches:xs.map(point),type:'touchend',preventDefault(){}});
+              const swipe=()=>{
+                app.onTouchStart(gesture(0,100));
+                app.onTouchMove(gesture(20,135));
+                app.onTouchMove(gesture(40,170));
+              };
+              swipe();
+              app.onTouchEnd(gesture(55));
+              const y=app.targetRotation.y;
+              if(!app.glide)return false;
+              await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+              if(app.targetRotation.y<=y)return false;
+              app.onTouchStart(gesture(100,170));
+              if(app.glide||app.targetRotation.y!==app.currentRotation.y)return false;
+              app.onTouchEnd(gesture(110));
+              swipe();
+              app.onTouchEnd(gesture(240));
+              if(app.glide)return false;
+              swipe();
+              app.onTouchStart(gesture(50,170,240));
+              app.onTouchMove(gesture(65,150,250));
+              app.onTouchEnd(gesture(80));
+              if(app.glide)return false;
+              app.resetView();
+              return true;
+            }""")
+            print('Touch inertia, interruption, hold and pinch OK')
         assert p.evaluate("performance.getEntriesByType('resource').every(e=>!e.name.includes('singers.json'))")
         p.locator('#open-singers').click()
         p.locator('.show-stages').first.wait_for()

@@ -2762,6 +2762,8 @@ class OperaAtlas {
   }
 
   stopFlight() {
+    this.touchSample=null;
+    this.glide=null;
     gsap.killTweensOf(this.targetRotation);
     gsap.killTweensOf(this,'targetZoom');
     this.isAnimating = false;
@@ -2927,6 +2929,10 @@ class OperaAtlas {
 
   onTouchStart(event) {
     this.stopFlight();
+    // Catch the globe at the displayed angle, including during a coast.
+    Object.assign(this.targetRotation,this.currentRotation);
+    this.autoRotate=false;
+    if(event.touches.length>1)this.isDragging=false;
     if (event.touches.length === 2) {
       this.isDragging=false;
       this.gestureDistance=Infinity;
@@ -2937,6 +2943,7 @@ class OperaAtlas {
     if (event.touches.length === 1 && !event.target.closest('.sidebar, .marker-label, .info-panel')) {
       this.gestureDistance = 0;
       this.isDragging = true;
+      this.touchSample={time:event.timeStamp,x:0,y:0};
       this.previousMouse.x = event.touches[0].clientX;
       this.previousMouse.y = event.touches[0].clientY;
       this.autoRotate = false;
@@ -2965,16 +2972,34 @@ class OperaAtlas {
     this.targetRotation.x += deltaY * 0.004;
     this.targetRotation.x = clamp(this.targetRotation.x, -Math.PI / 2 + 0.1, Math.PI / 2 - 0.1);
 
+    // Average the last few samples in radians per second, independent of touch rate.
+    const v=this.touchSample;
+    if(v && (deltaX||deltaY)){
+      const dt=Math.max(8,event.timeStamp-v.time);
+      const weight=1-Math.exp(-dt/42);
+      v.x=lerp(v.x,deltaY*4/dt,weight);
+      v.y=lerp(v.y,deltaX*4/dt,weight);
+      v.time=event.timeStamp;
+    }
     this.previousMouse.x = event.touches[0].clientX;
     this.previousMouse.y = event.touches[0].clientY;
   }
 
-  onTouchEnd() {
+  onTouchEnd(event) {
+    const v=this.touchSample;
+    this.touchSample=null;
+    if(v && this.isDragging && !this.reducedMotion && event?.type==='touchend' &&
+       !event.touches.length && this.gestureDistance>6 && event.timeStamp-v.time<85){
+      const speed=Math.hypot(v.x,v.y);
+      const scale=Math.min(1,2.6/speed);
+      if(speed>.14)this.glide={x:v.x*scale,y:v.y*scale};
+    }
     this.isDragging = false;
     this.pinch = 0;
   }
 
   onWheel(event) {
+    this.glide=null;
     this.playTour(false);
     event.preventDefault();
     gsap.killTweensOf(this,'targetZoom');
@@ -3468,7 +3493,10 @@ class OperaAtlas {
 
   animate() {
     this.frame=null;
-    if(this.stopped || document.hidden || this.occludingDialogs.some(dialog=>dialog.open))return;
+    if(this.stopped || document.hidden || this.occludingDialogs.some(dialog=>dialog.open)){
+      this.glide=null;
+      return;
+    }
     this.frame=requestAnimationFrame(this.nextFrame??=this.animate.bind(this));
 
     const delta = Math.min(this.clock.getDelta(), 0.1);
@@ -3479,8 +3507,19 @@ class OperaAtlas {
       this.targetRotation.y += CONFIG.rotationSpeed * delta * 60;
     }
 
-    this.currentRotation.x = lerp(this.currentRotation.x, this.targetRotation.x, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));
-    this.currentRotation.y = lerp(this.currentRotation.y, this.targetRotation.y, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));
+    const v=this.glide;
+    if(v){
+      // Exact integral of exponential drag. Cap the extra travel at ~34 degrees.
+      const decay=Math.exp(-4.4*delta),step=(1-decay)/4.4;
+      this.targetRotation.y+=v.y*step;
+      this.targetRotation.x=clamp(this.targetRotation.x+v.x*step,-Math.PI/2+.1,Math.PI/2-.1);
+      v.x*=decay;
+      v.y*=decay;
+      if(Math.hypot(v.x,v.y)<.018)this.glide=null;
+    }
+    const follow=this.reducedMotion?1:1-Math.exp(-(this.touchSample||v?22:6)*delta);
+    this.currentRotation.x=lerp(this.currentRotation.x,this.targetRotation.x,follow);
+    this.currentRotation.y=lerp(this.currentRotation.y,this.targetRotation.y,follow);
     this.currentZoom = lerp(this.currentZoom, this.targetZoom, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));
 
     this.earthGroup.rotation.x = this.currentRotation.x;
