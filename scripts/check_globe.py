@@ -12,6 +12,7 @@ def check(browser, width, height, fallback=False):
     errors=[]
     p.on('pageerror',lambda e:errors.append(str(e)))
     p.on('console',lambda m:print(m.text[:160]) if m.type=='error' else None)
+    if width==390:p.goto('data:text/html,<title>Previous</title>')
     p.goto(base+('?lite=1' if fallback else ''))
     p.wait_for_selector('#catalogue button, #ui-overlay.visible .sidebar-item',state='attached',timeout=45000)
     grid=p.locator('#catalogue button')
@@ -131,6 +132,19 @@ def check(browser, width, height, fallback=False):
         p.locator('#season .back-map').click()
         print('Venice, Italian programme and return OK')
         assert not errors,errors
+    if width==390 and not grid.count():
+        length=p.evaluate('history.length')
+        p.go_back(wait_until='commit')
+        p.wait_for_function("!app.selectedMarker && history.state?.atlasBack==='globe' && !app.viewMoved")
+        assert 'venue=' not in p.url and p.locator('#exit-hint').is_hidden()
+        p.locator('#sidebar-toggle').click()
+        p.go_back(wait_until='commit')
+        p.wait_for_function("!app.sidebarOpen && history.state?.atlasBack==='globe'")
+        p.go_back(wait_until='commit')
+        p.locator('#exit-hint').wait_for(timeout=5000)
+        p.wait_for_function("history.state?.atlasBack==='globe' && document.querySelector('#exit-hint').hidden")
+        assert p.evaluate('history.length')==length
+        print("Back to globe and exit timeout OK")
     if width==390 and not grid.count() and browser.browser_type.name=='chromium':
         p.evaluate("window.loss=app.renderer.getContext().getExtension('WEBGL_lose_context'); loss.loseContext()")
         p.locator('#recovery[open]').wait_for()
@@ -140,6 +154,13 @@ def check(browser, width, height, fallback=False):
         p.wait_for_function("!app.stopped && !document.querySelector('#recovery').open")
         p.locator('#sidebar-toggle').wait_for(state="attached")
         print("WebGL recovery OK")
+        p.go_back(wait_until='commit')
+        p.locator('#exit-hint').wait_for(timeout=5000)
+        p.go_back(wait_until='commit')
+        print('Returned to',p.url)
+        p.wait_for_url(lambda url:url.startswith('data:text/html,'),timeout=5000)
+        assert p.title()=='Previous'
+        print('Double Back exits to previous page OK')
         p.goto(base+'?lite=1&lang=ka')
         p.locator('#back-globe').click()
         p.locator('#ui-overlay.visible .sidebar-item').first.wait_for(state='attached')

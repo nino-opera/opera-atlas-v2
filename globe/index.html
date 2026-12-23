@@ -1279,6 +1279,14 @@
   #viewer[open] figure{animation:gallery-in .3s ease-out}
   @keyframes gallery-in{from{opacity:.3;transform:scale(.965)}to{opacity:1;transform:scale(1)}}
 }
+
+#exit-hint{
+  position:fixed;z-index:500;bottom:calc(88px + env(safe-area-inset-bottom));
+  left:50%;transform:translateX(-50%);width:max-content;max-width:92vw;
+  padding:12px 18px;background:#161411f5;color:#ffe1a6;border:1px solid #af9055;
+  border-radius:16px;box-shadow:0 5px 20px #0007;text-align:center;
+  font:500 14px/1.55 'Noto Sans Georgian',sans-serif;pointer-events:none
+}
 </style>
 </head>
 <body>
@@ -1394,6 +1402,7 @@
   <!-- Canvas Container -->
   <div id="canvas-container"></div>
 
+  <div id="exit-hint" role="status" aria-live="polite" hidden></div>
   <dialog id="season" aria-labelledby="season-name">
     <section>
       <header><small></small><h2 id="season-name"></h2><button class="dismiss-season" autofocus>×</button></header>
@@ -1415,6 +1424,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./world.js?v=6"></script><script defer src="./main.js?v=9"></script>
+  <script defer src="./three.js"></script><script defer src="./gsap.min.js"></script><script defer src="./world.js?v=6"></script><script defer src="./main.js?v=10"></script>
 </body>
 </html>

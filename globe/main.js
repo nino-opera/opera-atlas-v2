@@ -1065,7 +1065,7 @@ class OperaAtlas {
     document.querySelector('#share').textContent=w.share;
     const query=new URL(location.href);
     query.searchParams.set('venue',opera.id);query.searchParams.set('lang',this.currentLang);
-    history.replaceState(null,'',query);
+    history.replaceState(history.state,'',query);
     const rows=(this.shows||[]).filter(x=>x.h===ids[opera.id]);
     const show=rows.slice(0,3),star=rows.find(x=>x.star);
     if(star&&!show.includes(star))show.push(star);
@@ -2396,7 +2396,102 @@ class OperaAtlas {
     this.isAnimating = false;
   }
 
+  setupMobileBack() {
+    if(this.mobileBack || !matchMedia('(pointer: coarse), (max-width: 700px)').matches)return;
+    this.mobileBack=true;
+    const toast=document.querySelector('#exit-hint');
+    const homeURL=()=>{
+      const url=new URL(location.href);
+      url.searchParams.delete('venue');
+      if(url.searchParams.has('lang') || this.currentLang!=='ka')url.searchParams.set('lang',this.currentLang);
+      return url;
+    };
+    // One extra same-document entry. Reuse it across reloads and language changes.
+    let returning=false;
+    const arm=()=>{
+      if(returning || history.state?.atlasBack!=='home')return;
+      returning=true;
+      history.forward();
+    };
+    if(!history.state?.atlasBack){
+      const entry=location.href;
+      history.replaceState({...history.state,atlasBack:'home'},'',homeURL());
+      history.pushState({...history.state,atlasBack:'globe'},'',entry);
+    }else if(history.state.atlasBack==='home'){
+      history.pushState({...history.state,atlasBack:'globe'},'',location.href);
+    }
+
+    let timer;
+    const clearHint=()=>{
+      clearTimeout(timer);
+      toast.hidden=true;
+    };
+    const resume=()=>{
+      if(toast.hidden)return;
+      clearHint();
+      arm();
+    };
+    for(const event of ['pointerdown','keydown','wheel']) {
+      window.addEventListener(event,resume,{capture:true,passive:true});
+    }
+    const dialogs=['viewer','season','nearby'].map(id=>document.getElementById(id));
+    const restore=()=>{
+      clearHint();
+      for(const dialog of dialogs)if(dialog.open)dialog.close();
+      this.sidebarSearch.value='';
+      this.filterSidebar('');
+      this.sidebarList.scrollTop=0;
+      this.toggleSidebar(this.isWideLayout());
+      if(this.night)document.querySelector('#night').click();
+      if(!this.arcsVisible)document.querySelector('#routes').click();
+      this.resetView();
+      history.replaceState(history.state,'',homeURL());
+    };
+    // Android can deliver Back as a native dialog cancel before popstate.
+    for(const dialog of dialogs)dialog.addEventListener('cancel',()=>{
+      if(!this.keyboardEscape)restore();
+    });
+    window.addEventListener('keydown',e=>{
+      if(e.key==='Escape'){
+        this.keyboardEscape=true;
+        setTimeout(()=>{this.keyboardEscape=false},0);
+      }
+    },true);
+    window.addEventListener('popstate',e=>{
+      clearHint();
+      if(e.state?.atlasBack==='globe'){
+        returning=false;
+        if(!this.selectedMarker)history.replaceState(history.state,'',homeURL());
+        return;
+      }
+      if(e.state?.atlasBack!=='home')return;
+      const changed=this.selectedMarker || this.viewMoved || this.night || !this.arcsVisible ||
+        this.sidebarOpen!==this.isWideLayout() || this.sidebarSearch.value || dialogs.some(d=>d.open);
+      if(changed){
+        restore();
+        arm();
+        return;
+      }
+      history.replaceState(history.state,'',homeURL());
+      toast.textContent={
+        ka:'გასასვლელად კიდევ ერთხელ დააჭირეთ „უკან“',
+        en:'Press Back again to exit',
+        it:'Premi di nuovo Indietro per uscire'
+      }[this.currentLang];
+      toast.hidden=false;
+      // Leave Back entirely to the browser during the confirmation window.
+      timer=setTimeout(resume,2000);
+    });
+    window.addEventListener('pagehide',clearHint);
+    window.addEventListener('pageshow',e=>{
+      if(e.persisted && history.state?.atlasBack==='home'){
+        history.pushState({...history.state,atlasBack:'globe'},'',location.href);
+      }
+    });
+  }
+
   resetView() {
+    this.viewMoved=false;
     clearTimeout(this.panelTimer);
     if (this.selectedMarker) this.closeInfoPanel();
     this.stopFlight();
@@ -2441,6 +2536,7 @@ class OperaAtlas {
     const deltaX = event.clientX - this.previousMouse.x;
     const deltaY = event.clientY - this.previousMouse.y;
 
+    if(deltaX || deltaY)this.viewMoved=true;
     this.targetRotation.y += deltaX * 0.004;
     this.targetRotation.x += deltaY * 0.004;
     this.targetRotation.x = clamp(this.targetRotation.x, -Math.PI / 2 + 0.1, Math.PI / 2 - 0.1);
@@ -2475,6 +2571,7 @@ class OperaAtlas {
       event.preventDefault();
       const [a,b]=event.touches;
       const next=Math.max(1,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY));
+      this.viewMoved=true;
       this.targetZoom=clamp(this.targetZoom*this.pinch/next,CONFIG.minDistance,CONFIG.maxDistance);
       this.pinch=next;
       return;
@@ -2485,6 +2582,7 @@ class OperaAtlas {
     const deltaX = event.touches[0].clientX - this.previousMouse.x;
     const deltaY = event.touches[0].clientY - this.previousMouse.y;
 
+    if(deltaX || deltaY)this.viewMoved=true;
     this.targetRotation.y += deltaX * 0.004;
     this.targetRotation.x += deltaY * 0.004;
     this.targetRotation.x = clamp(this.targetRotation.x, -Math.PI / 2 + 0.1, Math.PI / 2 - 0.1);
@@ -2500,6 +2598,7 @@ class OperaAtlas {
   onWheel(event) {
     event.preventDefault();
     gsap.killTweensOf(this,'targetZoom');
+    this.viewMoved=true;
     this.targetZoom += event.deltaY * 0.08;
     this.targetZoom = clamp(this.targetZoom, CONFIG.minDistance, CONFIG.maxDistance);
   }
@@ -2616,6 +2715,7 @@ class OperaAtlas {
       this.deselectMarker(this.selectedMarker);
     }
 
+    this.viewMoved=true;
     this.selectedMarker = marker;
     marker.isSelected = true;
     marker.ringMaterial.uniforms.uIsSelected.value = 1;
@@ -2778,7 +2878,7 @@ class OperaAtlas {
     this.stopFlight();
 
     const url=new URL(location.href);
-    url.searchParams.delete('venue');history.replaceState(null,'',url);
+    url.searchParams.delete('venue');history.replaceState(history.state,'',url);
     this.infoPanel.classList.remove('visible');
 
     const restoreSidebar = this._sidebarAutoClosed;
@@ -2827,7 +2927,7 @@ class OperaAtlas {
 
   setLanguage(lang) {
     this.currentLang = lang;
-    const chosen=new URL(location.href);chosen.searchParams.set('lang',lang);history.replaceState(null,'',chosen);
+    const chosen=new URL(location.href);chosen.searchParams.set('lang',lang);history.replaceState(history.state,'',chosen);
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -2910,6 +3010,7 @@ class OperaAtlas {
 
   startEntranceAnimation() {
     this.uiOverlay.classList.add('visible');
+    this.setupMobileBack();
     this.setupAtlas();
     if(this.selectedMarker)return;
 
