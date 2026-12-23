@@ -2239,7 +2239,13 @@
         "en": "Verdi · Rigoletto — Rigoletto.",
         "it": "Verdi · Rigoletto — Rigoletto."
       },
-      "img": null,
+      "img": {
+        "src": "https://www.lyricopera.org/globalassets/artist-headshots/quinn_kelsey_600x600.jpg",
+        "file": "https://www.lyricopera.org/shows/upcoming/2025-26/cavalleria-rusticana-pagliacci/",
+        "author": "Lyric Opera of Chicago · Artist portrait",
+        "pos": "50% 28%",
+        "remoteOnly": true
+      },
       "guide": {
         "number": 20,
         "gender": "male",
@@ -2537,7 +2543,13 @@
         "en": "Donizetti · Anna Bolena — Anna Bolena.",
         "it": "Donizetti · Anna Bolena — Anna Bolena."
       },
-      "img": null,
+      "img": {
+        "src": "https://cdn.akmistanbul.gov.tr/music-platform/leyla-gencer-fotograf.jpg",
+        "file": "https://akmistanbul.gov.tr/music-platform",
+        "author": "AKM İstanbul · Archive portrait",
+        "pos": "50% 20%",
+        "remoteOnly": true
+      },
       "guide": {
         "number": 27,
         "gender": "female",

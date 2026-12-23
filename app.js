@@ -474,7 +474,7 @@ function artistCard(x){
   return '<article class="tile artist-card">'+zoomPic((x.img||{}).src,L(x.name))+
     '<div class="artist-info"><small>'+E([x.guide?L(x.guide.voice):voiceName(x.voice),L(x.country)].filter(Boolean).join(' · '))+'</small>'+
     '<h3><a href="'+pathFor('singer/'+E(x.id))+'">'+E(L(x.name))+' <span aria-hidden="true">↗</span></a></h3>'+
-    '<p>'+E(L(x.blurb))+'</p><div class="artist-credit">'+(x.portraitPage?link(x.portraitPage,L({ka:'ფოტოები',en:'Photos',it:'Foto'})):link((x.img||{}).file,(x.img||{}).author||T(14)))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'</div></div></article>';
+    '<p>'+E(L(x.blurb))+'</p><div class="artist-credit">'+(x.img?.remoteOnly?link(x.img.file,x.img.author):x.portraitPage?link(x.portraitPage,L({ka:'ფოტოები',en:'Photos',it:'Foto'})):link((x.img||{}).file,(x.img||{}).author||T(14)))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'</div></div></article>';
 }
 function artistNav(x){
   const fields={};
@@ -753,7 +753,7 @@ function exploreVoice(x){
   if(!peers.length)return '';
   return '<h2>'+E(L({ka:'სხვა მომღერლები',en:'More singers',it:'Altri cantanti'}))+' · '+E(voiceName(x.voice))+'</h2>'+grid(peers.map(artistCard));
 }
-function singerPage(x){return section(L(x.name),artistNav(x)+'<div class="artist-detail">'+zoomPic((x.img||{}).src,L(x.name))+'<div><p class="eyebrow">'+E([L(x.country),x.guide?L(x.guide.voice):voiceName(x.voice)].filter(Boolean).join(' · '))+'</p><h2>'+E(L(x.name))+'</h2><p>'+E([x.born,x.died].filter(Boolean).join(' – '))+'</p><p class="bio">'+E(L(x.blurb))+'</p>'+artistExtra(x)+listeningGuide(x)+(x.portraitPage?link(x.portraitPage,L({ka:'ფოტოები',en:'Photos',it:'Foto'})):link((x.img||{}).file,(x.img||{}).author||T(14)))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'<p>'+link('https://www.youtube.com/results?search_query='+encodeURIComponent(L(x.name)+' opera'),T(18))+'</p>'+(x.id==='nino-surguladze'?'<a class="cta" href="nino-surguladze.html">'+E(T(15))+'</a>':'')+'</div></div>'+exploreVoice(x))}
+function singerPage(x){return section(L(x.name),artistNav(x)+'<div class="artist-detail">'+zoomPic((x.img||{}).src,L(x.name))+'<div><p class="eyebrow">'+E([L(x.country),x.guide?L(x.guide.voice):voiceName(x.voice)].filter(Boolean).join(' · '))+'</p><h2>'+E(L(x.name))+'</h2><p>'+E([x.born,x.died].filter(Boolean).join(' – '))+'</p><p class="bio">'+E(L(x.blurb))+'</p>'+artistExtra(x)+listeningGuide(x)+(x.img?.remoteOnly?link(x.img.file,x.img.author):x.portraitPage?link(x.portraitPage,L({ka:'ფოტოები',en:'Photos',it:'Foto'})):link((x.img||{}).file,(x.img||{}).author||T(14)))+' '+link((x.img||{}).lic_u,(x.img||{}).lic||'')+'<p>'+link('https://www.youtube.com/results?search_query='+encodeURIComponent(L(x.name)+' opera'),T(18))+'</p>'+(x.id==='nino-surguladze'?'<a class="cta" href="nino-surguladze.html">'+E(T(15))+'</a>':'')+'</div></div>'+exploreVoice(x))}
 
 const interiorLabel=()=>({ka:'თეატრის ინტერიერი',en:'Theatre interiors',it:'Interni del teatro'}[lang]);
 const tbilisiPhotos=[

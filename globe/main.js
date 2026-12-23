@@ -1291,7 +1291,7 @@ class OperaAtlas {
             img.alt=name;img.loading='lazy';img.decoding='async';
             img.style.objectPosition=pic.pos||'50% 20%';
             const remote=pic.src.startsWith('https://')?(pic.sm||pic.src):'https://raw.githubusercontent.com/nino-opera/opera-atlas/main/'+pic.src;
-            const external=['george-gagnidze','montserrat-caballe','tsisana-tatishvili','lado-ataneli','david-gamrekeli'].includes(x.id);
+            const external=pic.remoteOnly===true||['george-gagnidze','montserrat-caballe','tsisana-tatishvili','lado-ataneli','david-gamrekeli'].includes(x.id);
             img.onerror=()=>{
               if(img.src!==remote){img.src=remote;return}
               const badge=document.createElement('span');
