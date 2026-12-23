@@ -47,7 +47,7 @@ save(n['img'],'nino-surguladze')
 for i,x in enumerate(n['gallery']):save(x['src'],'nino-'+str(i+1))
 for i,x in enumerate(n['rev']['cards']):save(x['img'],'review-'+str(i+1))
 for a in json.load(open('singers.json'))['singers']:
- im=a['img']
+ im=a.get('img') or {}
  if im.get('lic','').startswith(('CC BY','Public domain')):save(im['src'],a['id'])
 paths=re.findall(r"\{path:'([^']+)',author:",Path('app.js').read_text())
 missing=[path.split('/')[-1] for path in paths if commons+path not in items]
@@ -65,3 +65,14 @@ for i,path in enumerate(paths):
  save(commons+path,'tbilisi-'+str(i+1),previews.get(path.split('/')[-1]))
 manifest.write_text(json.dumps(items,ensure_ascii=False,indent=2)+'\n')
 print('COUNT',len(items))
+
+# Report free portrait candidates for editorial review before adding photos.
+names=[a['name']['en'] for a in json.load(open('singers.json'))['singers'] if not a.get('img')]
+if names:
+ for lang in ['en','de','it','fr','es','ru']:
+  response=requests.get('https://'+lang+'.wikipedia.org/w/api.php',params=dict(action='query',titles='|'.join(names),prop='pageimages|pageprops',piprop='name',pilicense='free',pilimit=50,ppprop='wikibase_item',redirects=1,format='json'),headers=headers,timeout=25)
+  print('WIKI',lang,response.status_code)
+  if not response.ok:continue
+  for page in response.json()['query']['pages'].values():
+   if 'pageimage' in page:print('CANDIDATE',json.dumps([page['title'],page.get('pageprops',{}).get('wikibase_item'),page['pageimage']],ensure_ascii=False))
+  time.sleep(1)
