@@ -68,7 +68,15 @@
       ],
       "bio": "https://www.robertoabbado.com/biografia/?lang=en",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://www.wiener-staatsoper.at/files/Kuenstler/1_SaengerInnen/Abbado-Roberto_c_Miro-Zagnoli.jpg?fit=cover&height=900&quality=100&width=720",
+        "source": "https://www.wiener-staatsoper.at/ensemble/detail/roberto-abbado/",
+        "author": "Miro Zagnoli / Wiener Staatsoper",
+        "license": "Linked source",
+        "terms": "https://www.wiener-staatsoper.at/ensemble/detail/roberto-abbado/",
+        "local": false
+      }
     },
     {
       "id": "daniel-harding",
@@ -180,7 +188,15 @@
         "დვორჟაკის „რეკვიემი“ — ბერლინის ფილარმონია.",
         "Dvořák’s Requiem — Berliner Philharmonie.",
         "Requiem di Dvořák — Berliner Philharmonie."
-      ]
+      ],
+      "photo": {
+        "src": "https://www.aso.org/assets/img/4j5a2210_orig-1c41ddf8f9.jpg",
+        "source": "https://www.aso.org/artists/detail/nicola-luisotti",
+        "author": "Atlanta Symphony Orchestra",
+        "license": "Linked source",
+        "terms": "https://www.aso.org/artists/detail/nicola-luisotti",
+        "local": false
+      }
     },
     {
       "id": "daniel-oren",
@@ -242,7 +258,15 @@
       ],
       "bio": "https://www.arena.it/en/artists/paolo-arrivabeni/",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://www.operamrhein.de/en/content-images/image720/959b3fcbd84f21e0a9fef868fef55936/3518/arrivabeni_paolo_foto_nn.jpg",
+        "source": "https://www.operamrhein.de/en/people/paolo-arrivabeni/",
+        "author": "Deutsche Oper am Rhein",
+        "license": "Linked source",
+        "terms": "https://www.operamrhein.de/en/people/paolo-arrivabeni/",
+        "local": false
+      }
     },
     {
       "id": "fabio-biondi",
@@ -281,7 +305,15 @@
       ],
       "bio": "https://primafila-artists.com/conductors/bisanti",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://cdn.prod.website-files.com/651c09a9dcd45036def1bfec/6661694763b0af6add31e573_22Giampaolo-Bisanti%C2%A9-Laila-Pozzo-11.jpg",
+        "source": "https://www.primafila-artists.com/conductors/bisanti",
+        "author": "Laila Pozzo / Prima Fila Artists",
+        "license": "Linked source",
+        "terms": "https://www.primafila-artists.com/conductors/bisanti",
+        "local": false
+      }
     },
     {
       "id": "daniele-callegari",
@@ -297,7 +329,15 @@
       ],
       "bio": "https://www.danielecallegari.com/",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://www.metopera.org/contentassets/05f73a2369f64b98a15a0ac0391835d8/callegari-daniele.jpg",
+        "source": "https://www.metopera.org/discover/artists/conductor/daniele-callegari/",
+        "author": "Metropolitan Opera",
+        "license": "Linked source",
+        "terms": "https://www.metopera.org/discover/artists/conductor/daniele-callegari/",
+        "local": false
+      }
     },
     {
       "id": "patrick-fournillier",
@@ -313,7 +353,15 @@
       ],
       "bio": "https://www.operadeparis.fr/en/artists/patrick-fournillier",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://res.cloudinary.com/opera-national-de-paris/image/upload/c_crop%2Ch_874%2Cw_751%2Cx_0%2Cy_0/h_550/f_auto/v1/user_photos/ithvzcwoh3ce2nki0ngr?_a=E",
+        "source": "https://www.operadeparis.fr/en/artists/patrick-fournillier",
+        "author": "Opéra national de Paris",
+        "license": "Linked source",
+        "terms": "https://www.operadeparis.fr/en/artists/patrick-fournillier",
+        "local": false
+      }
     },
     {
       "id": "gianluigi-gelmetti",
@@ -329,7 +377,17 @@
       ],
       "bio": "https://sofiaphilharmonic.com/en/artists/gianluigi-gelmetti",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "archive/creative-gianluigi-gelmetti.png",
+        "source": "https://commons.wikimedia.org/wiki/File:Gianluigi_Gelmetti_(2008).jpg",
+        "author": "Presidenza della Repubblica Italiana",
+        "license": "Attribution only",
+        "terms": "https://commons.wikimedia.org/wiki/File:Gianluigi_Gelmetti_(2008).jpg",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/78/Gianluigi_Gelmetti_%282008%29.jpg",
+        "changes": "web-sized copy"
+      }
     },
     {
       "id": "renato-palumbo",
@@ -345,7 +403,15 @@
       ],
       "bio": "https://opera.org.au/artist/renato-palumbo",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://www.opera-online.com/media/images/avatar/personnality/20/avatar.jpg",
+        "source": "https://www.opera-online.com/en/items/personnalities/renato-palumbo-1963",
+        "author": "Opera Online",
+        "license": "Linked source",
+        "terms": "https://www.opera-online.com/en/items/personnalities/renato-palumbo-1963",
+        "local": false
+      }
     },
     {
       "id": "daniele-rustioni",
@@ -361,7 +427,15 @@
       ],
       "bio": "https://www.operadeparis.fr/en/artists/daniele-rustioni",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://images.spac.org/uploads/2026/06/daniele-rustioni-headshot-davide-cerati.jpg?fit=1000%2C800",
+        "source": "https://spac.org/events/philadelphia-orchestra-pictures-from-an-exhibition/",
+        "author": "Davide Cerati / Saratoga Performing Arts Center",
+        "license": "Linked source",
+        "terms": "https://spac.org/events/philadelphia-orchestra-pictures-from-an-exhibition/",
+        "local": false
+      }
     },
     {
       "id": "arturo-toscanini",
@@ -540,11 +614,14 @@
       "nino": false,
       "work": null,
       "photo": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Marin_aslop.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Marin_aslop.jpg",
+        "src": "archive/creative-marin-alsop.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Marin_Alsop_2009.jpg",
         "author": "Huckfinne",
         "license": "Public domain",
-        "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Marin_Alsop_2009.jpg",
+        "changes": "web-sized copy"
       }
     },
     {
@@ -561,7 +638,15 @@
       ],
       "bio": "https://matchavariani.com/main/bioeng.html",
       "nino": false,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://cdn.imedi.ge/new/imedinews/G/2505/02/00/59/19/GwZo5vwafEa930rgy0335g/imedi-poto-2025-05-06t092247-877.jpg",
+        "source": "https://imedinews.ge/ge/sazogadoeba/384450/vakhtang-machavariani-gardaitsvala",
+        "author": "Imedinews",
+        "license": "Linked source",
+        "terms": "https://imedinews.ge/ge/sazogadoeba/384450/vakhtang-machavariani-gardaitsvala",
+        "local": false
+      }
     },
     {
       "id": "francesco-pasqualetti",
@@ -582,7 +667,15 @@
         "Carmen, Auckland and Wellington, 2017.",
         "Carmen, Auckland e Wellington, 2017."
       ],
-      "proof": "https://www.theatreview.org.nz/production/carmen-2/"
+      "proof": "https://www.theatreview.org.nz/production/carmen-2/",
+      "photo": {
+        "src": "https://images.squarespace-cdn.com/content/v1/52439586e4b0a6b4ebab2184/1578924337333-86Z4QM43LD96YVK0QUI5/DSC_2804bn.jpg",
+        "source": "https://www.francescopasqualetti.com/biography",
+        "author": "Francesco Pasqualetti — official site",
+        "license": "Linked source",
+        "terms": "https://www.francescopasqualetti.com/biography",
+        "local": false
+      }
     },
     {
       "id": "oliver-von-dohnanyi",
@@ -603,7 +696,15 @@
         "Carmen, Christchurch, 2017.",
         "Carmen, Christchurch, 2017."
       ],
-      "proof": "https://www.theatreview.org.nz/production/carmen-2/"
+      "proof": "https://www.theatreview.org.nz/production/carmen-2/",
+      "photo": {
+        "src": "https://www.operasofia.bg/uploads/people/689.jpg?_=1652620179",
+        "source": "https://www.operasofia.bg/en/staff/olivar-fon-donani",
+        "author": "Sofia Opera and Ballet",
+        "license": "Linked source",
+        "terms": "https://www.operasofia.bg/en/staff/olivar-fon-donani",
+        "local": false
+      }
     },
     {
       "id": "gianluca-marciano",
@@ -624,7 +725,15 @@
         "Verdi’s Requiem, Beirut (2013); Norma, Beit Mery (2015).",
         "Requiem di Verdi, Beirut (2013); Norma, Beit Mery (2015)."
       ],
-      "proof": "https://concertonet.com/scripts/review.php?ID_review=10488"
+      "proof": "https://concertonet.com/scripts/review.php?ID_review=10488",
+      "photo": {
+        "src": "https://keynoteartistmanagement.com/media/2616/credits_-mafalda-bompastordsc7972.jpg",
+        "source": "https://keynoteartistmanagement.com/artists/gianluca-marcian%C3%B2/",
+        "author": "Mafalda Bompastor / Keynote Artist Management",
+        "license": "Linked source",
+        "terms": "https://keynoteartistmanagement.com/artists/gianluca-marcian%C3%B2/",
+        "local": false
+      }
     },
     {
       "id": "andrew-davis",
@@ -645,7 +754,17 @@
         "Eugene Onegin, Lyric Opera of Chicago, 2008.",
         "Evgenij Onegin, Lyric Opera di Chicago, 2008."
       ],
-      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=4565"
+      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=4565",
+      "photo": {
+        "src": "archive/creative-andrew-davis.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sir_Andrew_Davis_conducts_the_MSO_and_MSO_Chorus.jpg",
+        "author": "Melbourne Symphony Orchestra",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sir_Andrew_Davis_conducts_the_MSO_and_MSO_Chorus.jpg",
+        "changes": "web-sized copy"
+      }
     },
     {
       "id": "vladimir-jurowski",
@@ -695,7 +814,17 @@
         "Aida, Opera Hong Kong, 2025.",
         "Aida, Opera Hong Kong, 2025."
       ],
-      "proof": "https://operahongkong.org/aida/"
+      "proof": "https://operahongkong.org/aida/",
+      "photo": {
+        "src": "archive/creative-ramon-tebar.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Maestro_Ramon_Tebar,_FGO_Music_Director_(8415378998).jpg",
+        "author": "Florida Grand Opera / Koke Photography",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/2.0/",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Maestro_Ramon_Tebar%2C_FGO_Music_Director_%288415378998%29.jpg",
+        "changes": "web-sized copy"
+      }
     },
     {
       "id": "gustavo-gimeno",
@@ -716,7 +845,15 @@
         "The Fiery Angel, Teatro Real, Madrid, 2022.",
         "L’angelo di fuoco, Teatro Real, Madrid, 2022."
       ],
-      "proof": "https://www.teatroreal.es/es/espectaculo/angel-fuego"
+      "proof": "https://www.teatroreal.es/es/espectaculo/angel-fuego",
+      "photo": {
+        "src": "https://www.osm.ca/wp-content/uploads/2024/04/gustvo-gimeno-carre-1024x1024.jpg",
+        "source": "https://www.osm.ca/en/biography/gustavo-gimeno/",
+        "author": "Orchestre symphonique de Montréal",
+        "license": "Linked source",
+        "terms": "https://www.osm.ca/en/biography/gustavo-gimeno/",
+        "local": false
+      }
     }
   ],
   "directors": [
