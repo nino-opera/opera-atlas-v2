@@ -86,3 +86,5 @@ https://nino-opera.github.io/opera-atlas-v2/honours.html
 https://nino-opera.github.io/opera-atlas-v2/nino-films.html
 https://nino-opera.github.io/opera-atlas-v2/nino-interviews.html
 https://nino-opera.github.io/opera-atlas-v2/nino-reviews.html
+
+https://nino-opera.github.io/opera-atlas-v2/nino-articles.html

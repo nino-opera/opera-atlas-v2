@@ -444,7 +444,8 @@ function ninoMediaLinks(){
   const items=[
     ['films',{ka:'ფილმები',en:'Filmography',it:'Filmografia'},{ka:'კინო და ტელევიზია',en:'Film and television',it:'Cinema e televisione'}],
     ['interviews',{ka:'ინტერვიუები',en:'Interviews',it:'Interviste'},{ka:'ვიდეო, აუდიო და ტექსტი',en:'Video, audio and print',it:'Video, audio e stampa'}],
-    ['reviews',{ka:'რეცენზიები',en:'Reviews',it:'Recensioni'},{ka:'კრიტიკა და პრესის არქივი',en:'Criticism and press archive',it:'Critica e archivio stampa'}]
+    ['reviews',{ka:'რეცენზიები',en:'Reviews',it:'Recensioni'},{ka:'კრიტიკა და პრესის არქივი',en:'Criticism and press archive',it:'Critica e archivio stampa'}],
+    ['articles',{ka:'სტატიები',en:'Articles',it:'Articoli'},{ka:'პრესა, „ნატვრის ხე“, თანამშრომლობა',en:'Press, Desire Tree and collaborations',it:'Stampa, beneficenza e collaborazioni'}]
   ];
   return '<section class="section nino-media-launchers"><h2>'+E(L({ka:'კინო და მედია',en:'Film & media',it:'Cinema e media'}))+'</h2><div class="nino-media-grid">'+items.map(([key,title,desc])=>'<a class="tile nino-media-card" href="nino-'+key+'.html?lang='+lang+'"><strong>'+E(L(title))+'</strong><span>'+E(L(desc))+'</span></a>').join('')+'</div></section>';
 }

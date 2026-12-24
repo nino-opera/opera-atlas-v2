@@ -5,12 +5,12 @@ const labels={ka:{search:'ძიება',count:n=>n+' ჩანაწერი
 try{localStorage.setItem('opera-language',lang)}catch{}
 document.documentElement.lang=lang;
 const translate=()=>all('[data-ka]').forEach(el=>{const v=el.dataset[lang];if(v!=null){if(el.hasAttribute('data-alt'))el.alt=v;else el.textContent=v;}});
-translate();document.title='Nino Surguladze — '+q('h1').textContent+' | Opera Atlas';
+translate();if(lang!=='ka')all('[data-original]').forEach(d=>d.open=true);document.title='Nino Surguladze — '+q('h1').textContent+' | Opera Atlas';
 all('[data-page]').forEach(a=>a.href=a.dataset.page+'?lang='+lang);all('[data-lang]').forEach(a=>a.dataset.lang===lang?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 const format=q('#category'),search=q('#search'),language=q('#language');search.placeholder=labels.search;search.setAttribute('aria-label',labels.search);q('.tools').hidden=false;
 const fold=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function filter(){const terms=fold(search.value).trim().split(/\s+/).filter(Boolean);let count=0;
-all('.media-entry').forEach(card=>{const source=fold(card.textContent+' '+[...card.querySelectorAll('[data-ka]')].map(el=>[el.dataset.ka,el.dataset.en,el.dataset.it].join(' ')).join(' '));const ok=(format.value==='all'||card.dataset.kind===format.value)&&(!language?.value||(card.dataset.language||'').split('/').includes(language.value))&&terms.every(t=>source.includes(t));card.hidden=!ok;if(ok)count++});
+all('.media-entry').forEach(card=>{const source=fold(card.textContent+' '+[...card.querySelectorAll('[data-ka]')].map(el=>[el.dataset.ka,el.dataset.en,el.dataset.it].join(' ')).join(' '));const ok=(format.value==='all'||card.dataset.kind===format.value||(format.value==='press'&&card.dataset.kind==='archive-review'))&&(!language?.value||(card.dataset.language||'').split('/').includes(language.value))&&terms.every(t=>source.includes(t));card.hidden=!ok;if(ok)count++});
 all('[data-review-group]').forEach(group=>group.hidden=!group.querySelector('.media-entry:not([hidden])'));q('#count').textContent=labels.count(count);q('#empty').hidden=count!==0;
 }
 search.addEventListener('input',filter);format.addEventListener('change',filter);if(language)language.addEventListener('change',filter);filter();
