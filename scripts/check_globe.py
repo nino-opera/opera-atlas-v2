@@ -74,6 +74,29 @@ def check(browser, width, height, fallback=False):
           return r.left>=0 && r.right<=innerWidth+1 && radius<innerWidth/2 && radius+innerHeight/2<r.top
         }""")
         print('Globe framing and reset OK',width)
+        if width>=900:
+            for w,h in [(1920,930),(1440,900),(1024,768),(820,700)]:
+                p.set_viewport_size({'width':w,'height':h})
+                p.locator('#day').click()
+                p.evaluate("app.resetView()")
+                assert p.evaluate("""()=>{
+                    const logo=document.querySelector('.header .logo').getBoundingClientRect();
+                    const controls=document.querySelector('#lighting-options').getBoundingClientRect();
+                    const lang=document.querySelector('.header .language-selector').getBoundingClientRect();
+                    const radius=120*innerHeight/(2*Math.tan(Math.PI/8)*Math.sqrt(app.targetZoom**2-120**2));
+                    return controls.top>=0 && controls.bottom<=innerHeight/2-radius-4 &&
+                           logo.right<=controls.left && controls.right<=lang.left && lang.right<=innerWidth;
+                }"""),f'Lighting overlaps globe or header at {w}×{h}'
+                p.locator('#real-time').click()
+                assert p.evaluate("""()=>{
+                    const clock=document.querySelector('#solar-clock').getBoundingClientRect();
+                    const radius=120*innerHeight/(2*Math.tan(Math.PI/8)*Math.sqrt(app.targetZoom**2-120**2));
+                    return clock.height>0 && clock.bottom<=innerHeight/2-radius-2;
+                }"""),f'Clock overlaps globe at {w}×{h}'
+                print('Desktop lighting and UTC clock clear of globe and header',w,h)
+            p.set_viewport_size({'width':width,'height':height})
+            p.locator('#day').click()
+            p.locator('#reset-view').click()
         if width==390:
             assert p.evaluate("""async()=>{
               const point=x=>({clientX:x,clientY:300});
