@@ -896,7 +896,15 @@
       ],
       "bio": "https://www.operasofia.bg/en/staff/ugo-de-ana",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://operasofia.bg/uploads/people/323.jpg?_=1591274238",
+        "source": "https://www.operasofia.bg/en/staff/ugo-de-ana",
+        "author": "Sofia Opera and Ballet",
+        "license": "Linked source",
+        "terms": "https://www.operasofia.bg/en/staff/ugo-de-ana",
+        "local": false
+      }
     },
     {
       "id": "francesco-micheli",
@@ -912,7 +920,15 @@
       ],
       "bio": "https://francescomicheli.com/biography/",
       "nino": true,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://static.labiennale.org/files/teatro/2023/600x600/micheli-250.jpg",
+        "source": "https://www.labiennale.org/en/theatre/2023/biennale-college-teatro-2023-workshops",
+        "author": "La Biennale di Venezia",
+        "license": "Linked source",
+        "terms": "https://www.labiennale.org/en/theatre/2023/biennale-college-teatro-2023-workshops",
+        "local": false
+      }
     },
     {
       "id": "pier-luigi-pizzi",
@@ -1043,7 +1059,17 @@
       ],
       "bio": "https://www.operadeparis.fr/en/artists/peter-sellars",
       "nino": false,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "archive/creative-peter-sellars.png",
+        "source": "https://commons.wikimedia.org/wiki/File:PeterSellarsOjai.jpg",
+        "author": "Antandrus",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/PeterSellarsOjai.jpg",
+        "changes": "web-sized copy"
+      }
     },
     {
       "id": "laurent-pelly",
@@ -1059,7 +1085,15 @@
       ],
       "bio": "https://www.operadeparis.fr/en/artists/laurent-pelly",
       "nino": false,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://api.opera-lyon.com/assets/q80-w960-c447x576/99cd4908/laurent_pelly_web.jpg",
+        "source": "https://www.opera-lyon.com/fr/artistes/laurent-pelly",
+        "author": "Opéra national de Lyon",
+        "license": "Linked source",
+        "terms": "https://www.opera-lyon.com/fr/artistes/laurent-pelly",
+        "local": false
+      }
     },
     {
       "id": "katie-mitchell",
@@ -1144,7 +1178,15 @@
       ],
       "bio": "https://www.operadeparis.fr/en/artists/david-mcvicar",
       "nino": false,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://www.liceubarcelona.cat/sites/default/files/styles/wide/public/media/artist/david_mcvicar.jpg?itok=L01SWKOM",
+        "source": "https://www.liceubarcelona.cat/es/david-mcvicar",
+        "author": "Gran Teatre del Liceu",
+        "license": "Linked source",
+        "terms": "https://www.liceubarcelona.cat/es/david-mcvicar",
+        "local": false
+      }
     },
     {
       "id": "julie-taymor",
@@ -1183,7 +1225,15 @@
       ],
       "bio": "https://www.tbilisiinternational.com/en/mrchevelta-sabcho-2/davit-sayvarelidze",
       "nino": false,
-      "work": null
+      "work": null,
+      "photo": {
+        "src": "https://verbierfestival.com/app/uploads/2022/05/David-Sakvarelidze.png",
+        "source": "https://verbierfestival.com/en/musician/sakvarelidze-david/",
+        "author": "Verbier Festival",
+        "license": "Linked source",
+        "terms": "https://verbierfestival.com/en/musician/sakvarelidze-david/",
+        "local": false
+      }
     },
     {
       "id": "lindy-hume",
@@ -1204,7 +1254,15 @@
         "Carmen, New Zealand — Auckland, Wellington and Christchurch (2017).",
         "Carmen, Nuova Zelanda — Auckland, Wellington e Christchurch (2017)."
       ],
-      "proof": "https://www.theatreview.org.nz/production/carmen-2/"
+      "proof": "https://www.theatreview.org.nz/production/carmen-2/",
+      "photo": {
+        "src": "https://opera.org.au/app/uploads/2022/12/Lindy-Hume-408x408-1.jpg",
+        "source": "https://opera.org.au/artist/lindy-hume/",
+        "author": "Opera Australia",
+        "license": "Linked source",
+        "terms": "https://opera.org.au/artist/lindy-hume/",
+        "local": false
+      }
     },
     {
       "id": "otto-schenk",
@@ -1254,7 +1312,15 @@
         "Eugene Onegin, Lyric Opera of Chicago, 2008.",
         "Evgenij Onegin, Lyric Opera di Chicago, 2008."
       ],
-      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=4565"
+      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=4565",
+      "photo": {
+        "src": "https://res.cloudinary.com/opera-national-de-paris/image/upload/c_crop,h_984,w_1200,x_0,y_0/w_870/f_auto/f_auto/v1/user_photos/afwkc8guob9weilsjptc?_a=E",
+        "source": "https://www.operadeparis.fr/en/magazine/350-years/petit-rat/robert-carsen",
+        "author": "Opéra national de Paris",
+        "license": "Linked source",
+        "terms": "https://www.operadeparis.fr/en/magazine/350-years/petit-rat/robert-carsen",
+        "local": false
+      }
     },
     {
       "id": "luca-ronconi",
@@ -1275,7 +1341,17 @@
         "Moïse et Pharaon, La Scala, 2003.",
         "Moïse et Pharaon, La Scala, 2003."
       ],
-      "proof": "https://www.forumopera.com/v1/concerts/moise_milan_03.htm"
+      "proof": "https://www.forumopera.com/v1/concerts/moise_milan_03.htm",
+      "photo": {
+        "src": "archive/creative-luca-ronconi.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Luca_Ronconi.jpg",
+        "author": "Unknown photographer / La fiera del cinema (1959)",
+        "license": "Public domain",
+        "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Luca_Ronconi.jpg",
+        "changes": "web-sized copy"
+      }
     },
     {
       "id": "yannis-kokkos",
@@ -1296,7 +1372,15 @@
         "Iphigénie en Aulide, La Scala, 2002.",
         "Iphigénie en Aulide, La Scala, 2002."
       ],
-      "proof": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      "proof": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+      "photo": {
+        "src": "https://www.nntt.jac.go.jp/english/images/Yannis%20Kokkos%20phot.2018%204.jpg",
+        "source": "https://www.nntt.jac.go.jp/english/productions/opera/nntos-iolanta-2019.html",
+        "author": "New National Theatre, Tokyo",
+        "license": "Linked source",
+        "terms": "https://www.nntt.jac.go.jp/english/productions/opera/nntos-iolanta-2019.html",
+        "local": false
+      }
     }
   ],
   "collaborationSources": [
