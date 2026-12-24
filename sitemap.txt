@@ -79,3 +79,4 @@ https://nino-opera.github.io/opera-atlas-v2/dietrich-fischer-dieskau.html
 https://nino-opera.github.io/opera-atlas-v2/cesare-siepi.html
 https://nino-opera.github.io/opera-atlas-v2/conductors.html
 https://nino-opera.github.io/opera-atlas-v2/directors.html
+https://nino-opera.github.io/opera-atlas-v2/productions.html

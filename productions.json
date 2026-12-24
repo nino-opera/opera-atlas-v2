@@ -1,0 +1,3032 @@
+[
+  {
+    "id": "liege-lohengrin-2027",
+    "year": 2027,
+    "period": "29.01–06.02.2027",
+    "place": 56,
+    "location": [
+      "ლიეჟი, ბელგია",
+      "Liège, Belgium",
+      "Liegi, Belgio"
+    ],
+    "venue": "Opéra Royal de Wallonie-Liège",
+    "title": "Lohengrin",
+    "composer": [
+      "რიხარდ ვაგნერი",
+      "Richard Wagner",
+      "Richard Wagner"
+    ],
+    "role": [
+      "ორტრუდი",
+      "Ortrud",
+      "Ortrud"
+    ],
+    "conductor": {
+      "id": "giampaolo-bisanti",
+      "name": [
+        "ჯამპაოლო ბიზანტი",
+        "Giampaolo Bisanti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Jean-Claude Berutti",
+        "Jean-Claude Berutti"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Opéra Royal de Wallonie-Liège · official announcement",
+        "url": "https://www.operaliege.be/evenement/opera-lohengrin-2027/?opened="
+      }
+    ],
+    "cast": [
+      {
+        "role": "Lohengrin",
+        "name": "Ian Koziara"
+      },
+      {
+        "role": "Elsa",
+        "name": "Olga Maslova"
+      },
+      {
+        "role": "Telramund",
+        "name": "Ólafur Sigurdarson"
+      },
+      {
+        "role": "King Heinrich",
+        "name": "Evgeny Stavinsky"
+      }
+    ],
+    "note": [
+      "დაგეგმილი გამოსვლები: 29 და 31 იანვარი, 2, 4 და 6 თებერვალი.",
+      "Scheduled performances: 29 and 31 January, 2, 4 and 6 February.",
+      "Recite in programma: 29 e 31 gennaio, 2, 4 e 6 febbraio."
+    ],
+    "status": "upcoming",
+    "rowKeys": [],
+    "archiveDates": []
+  },
+  {
+    "id": "hong-kong-aida-2025",
+    "year": 2025,
+    "period": "10–11.10.2025",
+    "place": 8,
+    "location": [
+      "ჰონგ-კონგი, ჩინეთი",
+      "Hong Kong, China",
+      "Hong Kong, Cina"
+    ],
+    "venue": "Hong Kong Cultural Centre, Grand Theatre",
+    "title": "Aida",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "ამნერისი",
+      "Amneris",
+      "Amneris"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Ramón Tebar",
+        "Ramón Tebar"
+      ]
+    },
+    "director": {
+      "id": "hugo-de-ana",
+      "name": [
+        "უგო დე ანა",
+        "Hugo de Ana"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Opera Hong Kong · official cast by date",
+        "url": "https://operahongkong.org/aida/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Aida",
+        "name": "Iwona Sobotka"
+      },
+      {
+        "role": "Radamès",
+        "name": "Marco Berti"
+      },
+      {
+        "role": "Amonasro",
+        "name": "Burak Bilgili"
+      },
+      {
+        "role": "Ramfis",
+        "name": "Paul Gay"
+      },
+      {
+        "role": "Il Re",
+        "name": "Abramo Rosalen"
+      },
+      {
+        "role": "Messenger",
+        "name": "Henry Ngan"
+      },
+      {
+        "role": "High Priestess",
+        "name": "Christy Li"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "10.10.2025",
+        "პროგრამა",
+        8,
+        "Hong Kong Cultural Centre, Grand Theatre",
+        "ვერდი · Aida"
+      ],
+      [
+        "11.10.2025",
+        "პროგრამა",
+        8,
+        "Hong Kong Cultural Centre, Grand Theatre",
+        "ვერდი · Aida"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "10.10.2025",
+        "10.10.2025",
+        "10.10.2025"
+      ],
+      [
+        "11.10.2025",
+        "11.10.2025",
+        "11.10.2025"
+      ]
+    ]
+  },
+  {
+    "id": "liege-rusalka-2024",
+    "year": 2024,
+    "period": "01–02.2024",
+    "place": 56,
+    "location": [
+      "ლიეჟი, ბელგია",
+      "Liège, Belgium",
+      "Liegi, Belgio"
+    ],
+    "venue": "Opéra Royal de Wallonie",
+    "title": "Rusalka",
+    "composer": [
+      "ანტონინ დვორჟაკი",
+      "Antonín Dvořák",
+      "Antonín Dvořák"
+    ],
+    "role": [
+      "ეჟიბაბა",
+      "Ježibaba",
+      "Ježibaba"
+    ],
+    "conductor": {
+      "id": "giampaolo-bisanti",
+      "name": [
+        "ჯამპაოლო ბიზანტი",
+        "Giampaolo Bisanti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Rodula Gaitanou",
+        "Rodula Gaitanou"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Opéra Royal de Wallonie-Liège · official programme",
+        "url": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ],
+    "cast": [],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2024",
+        "25 იან. – 4 თებ.",
+        56,
+        "Opéra Royal de Wallonie",
+        "დვორჟაკი · Rusalka"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2024 · 25 იან. – 4 თებ.",
+        "2024 · archive period",
+        "2024 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "madrid-fiery-angel-2022",
+    "year": 2022,
+    "period": "22.03–05.04.2022",
+    "place": 34,
+    "location": [
+      "მადრიდი, ესპანეთი",
+      "Madrid, Spain",
+      "Madrid, Spagna"
+    ],
+    "venue": "Teatro Real",
+    "title": "The Fiery Angel · El ángel de fuego",
+    "composer": [
+      "სერგეი პროკოფიევი",
+      "Sergei Prokofiev",
+      "Sergej Prokof’ev"
+    ],
+    "role": [
+      "სასტუმროს დიასახლისი",
+      "Innkeeper",
+      "Ostessa"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Gustavo Gimeno",
+        "Gustavo Gimeno"
+      ]
+    },
+    "director": {
+      "id": "calixto-bieito",
+      "name": [
+        "კალისტო ბიეიტო",
+        "Calixto Bieito"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Teatro Real · official cast by date",
+        "url": "https://www.teatroreal.es/es/espectaculo/angel-fuego"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Renata",
+        "name": "Ausrine Stundyte / Elena Popovskaya"
+      },
+      {
+        "role": "Ruprecht",
+        "name": "Leigh Melrose / Dimitris Tiliakos"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "22.03.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "23.03.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "25.03.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "26.03.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "28.03.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "31.03.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "01.04.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "03.04.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "04.04.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ],
+      [
+        "05.04.2022",
+        "პროგრამა",
+        34,
+        "Teatro Real",
+        "პროკოფიევი · The Fiery Angel"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "22.03.2022",
+        "22.03.2022",
+        "22.03.2022"
+      ],
+      [
+        "23.03.2022",
+        "23.03.2022",
+        "23.03.2022"
+      ],
+      [
+        "25.03.2022",
+        "25.03.2022",
+        "25.03.2022"
+      ],
+      [
+        "26.03.2022",
+        "26.03.2022",
+        "26.03.2022"
+      ],
+      [
+        "28.03.2022",
+        "28.03.2022",
+        "28.03.2022"
+      ],
+      [
+        "31.03.2022",
+        "31.03.2022",
+        "31.03.2022"
+      ],
+      [
+        "01.04.2022",
+        "01.04.2022",
+        "01.04.2022"
+      ],
+      [
+        "03.04.2022",
+        "03.04.2022",
+        "03.04.2022"
+      ],
+      [
+        "04.04.2022",
+        "04.04.2022",
+        "04.04.2022"
+      ],
+      [
+        "05.04.2022",
+        "05.04.2022",
+        "05.04.2022"
+      ]
+    ]
+  },
+  {
+    "id": "barcelona-rigoletto-2021",
+    "year": 2021,
+    "period": "30.11–19.12.2021",
+    "place": 30,
+    "location": [
+      "ბარსელონა, ესპანეთი",
+      "Barcelona, Spain",
+      "Barcellona, Spagna"
+    ],
+    "venue": "Gran Teatre del Liceu",
+    "title": "Rigoletto",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მადალენა",
+      "Maddalena",
+      "Maddalena"
+    ],
+    "conductor": {
+      "id": "daniele-callegari",
+      "name": [
+        "დანიელე კალეგარი",
+        "Daniele Callegari"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Monique Wagemakers",
+        "Monique Wagemakers"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Gran Teatre del Liceu · recording and cast",
+        "url": "https://www.liceubarcelona.cat/es/noticias/rigoletto-abre-la-nueva-temporada-de-streamings-de-opera-vision"
+      },
+      {
+        "name": "Opera Actual · review",
+        "url": "https://www.operaactual.com/critica/saimir-pirgu-sobresale-en-el-segundo-rigoletto-liceista/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Rigoletto",
+        "name": "Markus Brück"
+      },
+      {
+        "role": "Duca",
+        "name": "Saimir Pirgu"
+      },
+      {
+        "role": "Gilda",
+        "name": "Aigul Khismatullina"
+      },
+      {
+        "role": "Sparafucile",
+        "name": "Liang Li"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "30.11.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "02.12.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "04.12.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "09.12.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "13.12.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "17.12.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "19.12.2021",
+        "ჩანაწერი",
+        30,
+        "Gran Teatre del Liceu",
+        "ვერდი · Rigoletto"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "30.11.2021",
+        "30.11.2021",
+        "30.11.2021"
+      ],
+      [
+        "02.12.2021",
+        "02.12.2021",
+        "02.12.2021"
+      ],
+      [
+        "04.12.2021",
+        "04.12.2021",
+        "04.12.2021"
+      ],
+      [
+        "09.12.2021",
+        "09.12.2021",
+        "09.12.2021"
+      ],
+      [
+        "13.12.2021",
+        "13.12.2021",
+        "13.12.2021"
+      ],
+      [
+        "17.12.2021",
+        "17.12.2021",
+        "17.12.2021"
+      ],
+      [
+        "19.12.2021",
+        "19.12.2021",
+        "19.12.2021"
+      ]
+    ]
+  },
+  {
+    "id": "liege-forza-2021",
+    "year": 2021,
+    "period": "09.2021",
+    "place": 56,
+    "location": [
+      "ლიეჟი, ბელგია",
+      "Liège, Belgium",
+      "Liegi, Belgio"
+    ],
+    "venue": "Opéra Royal de Wallonie",
+    "title": "La forza del destino",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "პრეციოზილა",
+      "Preziosilla",
+      "Preziosilla"
+    ],
+    "conductor": {
+      "id": "renato-palumbo",
+      "name": [
+        "რენატო პალუმბო",
+        "Renato Palumbo"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Gianni Santucci",
+        "Gianni Santucci"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Mezzo TV · recording catalogue",
+        "url": "https://www.mezzo.tv/en/Opera/Verdi-La-Forza-del-destino-Op%C3%A9ra-Royal-de-Wallonie-Li%C3%A8ge-8416"
+      },
+      {
+        "name": "ARTCENA · performance dates and cancellation",
+        "url": "https://www.artcena.fr/agendas/spectacles/forza-del-destino-2021"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Don Alvaro",
+        "name": "Marcelo Álvarez"
+      },
+      {
+        "role": "Donna Leonora",
+        "name": "Maria José Siri"
+      },
+      {
+        "role": "Don Carlo",
+        "name": "Simone Piazzola"
+      },
+      {
+        "role": "Padre Guardiano",
+        "name": "Michele Pertusi"
+      }
+    ],
+    "note": [
+      "25 სექტემბრის წარმოდგენა წყაროში გაუქმებულადაა მითითებული.",
+      "The 25 September performance is listed as cancelled.",
+      "La recita del 25 settembre risulta annullata."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2021",
+        "სექტემბერი – ოქტ.",
+        56,
+        "Opéra Royal de Wallonie",
+        "ვერდი · La forza del destino"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2021 · სექტემბერი – ოქტ.",
+        "2021 · archive period",
+        "2021 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "monaco-requiem-2020",
+    "year": 2020,
+    "period": "02.02.2020",
+    "place": 9,
+    "location": [
+      "მონტე-კარლო, მონაკო",
+      "Monte Carlo, Monaco",
+      "Monte Carlo, Monaco"
+    ],
+    "venue": "Auditorium Rainier III · 18:00",
+    "title": "Messa da Requiem",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მეცო-სოპრანოს სოლო",
+      "Mezzo-soprano soloist",
+      "Mezzosoprano solista"
+    ],
+    "conductor": {
+      "id": "gianluigi-gelmetti",
+      "name": [
+        "ჯანლუიჯი ჯელმეტი",
+        "Gianluigi Gelmetti"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Orchestre Philharmonique de Monte-Carlo · official programme",
+        "url": "https://opmc.mc/concert/la-vie-eternelle/"
+      },
+      {
+        "name": "Résonances Lyriques · review",
+        "url": "https://resonances-lyriques.org/requiem-de-verdi-auditorium-rainier-iii-de-monte-carlo/"
+      }
+    ],
+    "cast": [],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "02.02.2020",
+        "პროგრამა",
+        9,
+        "Auditorium Rainier III · 18:00",
+        "ვერდი · რექვიემი (Messa da Requiem)"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "02.02.2020",
+        "02.02.2020",
+        "02.02.2020"
+      ]
+    ]
+  },
+  {
+    "id": "bologna-trovatore-2019",
+    "year": 2019,
+    "period": "01.2019",
+    "place": 12,
+    "location": [
+      "ბოლონია, იტალია",
+      "Bologna, Italy",
+      "Bologna, Italia"
+    ],
+    "venue": "Teatro Comunale",
+    "title": "Il trovatore",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "აზუჩენა",
+      "Azucena",
+      "Azucena"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Pinchas Steinberg",
+        "Pinchas Steinberg"
+      ]
+    },
+    "director": {
+      "id": "robert-wilson",
+      "name": [
+        "რობერტ უილსონი",
+        "Robert Wilson"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Riccardo Massi · cast and production",
+        "url": "https://www.riccardomassi.com/1167/house-debut-at-the-teatro-comunale-bologna-in-il-trovatore/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Manrico",
+        "name": "Riccardo Massi"
+      },
+      {
+        "role": "Leonora",
+        "name": "Guanqun Yu"
+      },
+      {
+        "role": "Conte di Luna",
+        "name": "Dario Solari"
+      },
+      {
+        "role": "Ferrando",
+        "name": "Marco Spotti"
+      }
+    ],
+    "note": [
+      "წყარო ადასტურებს იანვრის დადგმასა და დასახელებულ შემადგენლობას; არქივში პერიოდი უფრო ფართოდაა მოცემული.",
+      "Source confirms the January production and cast; archive gives a broader date range.",
+      "La fonte conferma la produzione e il cast di gennaio; l’archivio riporta un intervallo più ampio."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2019",
+        "22–29 იანვარი",
+        12,
+        "Teatro Comunale",
+        "ვერდი · Il trovatore"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2019 · 22–29 იანვარი",
+        "2019 · archive period",
+        "2019 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "parma-trouvere-2018",
+    "year": 2018,
+    "period": "29.09–20.10.2018",
+    "place": 22,
+    "location": [
+      "პარმა, იტალია",
+      "Parma, Italy",
+      "Parma, Italia"
+    ],
+    "venue": "Teatro Farnese · Festival Verdi",
+    "title": "Le Trouvère",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "აზუჩენა",
+      "Azucena",
+      "Azucena"
+    ],
+    "conductor": {
+      "id": "roberto-abbado",
+      "name": [
+        "რობერტო აბადო",
+        "Roberto Abbado"
+      ]
+    },
+    "director": {
+      "id": "robert-wilson",
+      "name": [
+        "რობერტ უილსონი",
+        "Robert Wilson"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Reggio Parma Festival · complete programme",
+        "url": "https://reggioparmafestival.it/evento/le-trouvere/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Manrique",
+        "name": "Giuseppe Gipali"
+      },
+      {
+        "role": "Comte de Luna",
+        "name": "Franco Vassallo"
+      },
+      {
+        "role": "Léonore",
+        "name": "Roberta Mantegna"
+      },
+      {
+        "role": "Fernand",
+        "name": "Marco Spotti"
+      },
+      {
+        "role": "Inès",
+        "name": "Tonia Langella"
+      }
+    ],
+    "note": [
+      "„ტრუბადურის“ ფრანგული ვერსია. თანარეჟისორი — Nicola Panzer.",
+      "French version of Il trovatore; co-directed by Nicola Panzer.",
+      "Versione francese del Trovatore; co-regia di Nicola Panzer."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "29.09.2018",
+        "პროგრამა",
+        22,
+        "Teatro Farnese · Festival Verdi",
+        "ვერდი · Le Trouvère"
+      ],
+      [
+        "04.10.2018",
+        "პროგრამა",
+        22,
+        "Teatro Farnese · Festival Verdi",
+        "ვერდი · Le Trouvère"
+      ],
+      [
+        "07.10.2018",
+        "პროგრამა",
+        22,
+        "Teatro Farnese · Festival Verdi",
+        "ვერდი · Le Trouvère"
+      ],
+      [
+        "12.10.2018",
+        "პროგრამა",
+        22,
+        "Teatro Farnese · Festival Verdi",
+        "ვერდი · Le Trouvère"
+      ],
+      [
+        "14.10.2018",
+        "პროგრამა",
+        22,
+        "Teatro Farnese · Festival Verdi",
+        "ვერდი · Le Trouvère"
+      ],
+      [
+        "20.10.2018",
+        "პროგრამა",
+        22,
+        "Teatro Farnese · Festival Verdi",
+        "ვერდი · Le Trouvère"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "29.09.2018",
+        "29.09.2018",
+        "29.09.2018"
+      ],
+      [
+        "04.10.2018",
+        "04.10.2018",
+        "04.10.2018"
+      ],
+      [
+        "07.10.2018",
+        "07.10.2018",
+        "07.10.2018"
+      ],
+      [
+        "12.10.2018",
+        "12.10.2018",
+        "12.10.2018"
+      ],
+      [
+        "14.10.2018",
+        "14.10.2018",
+        "14.10.2018"
+      ],
+      [
+        "20.10.2018",
+        "20.10.2018",
+        "20.10.2018"
+      ]
+    ]
+  },
+  {
+    "id": "florence-alceste-2018",
+    "year": 2018,
+    "period": "21–30.03.2018",
+    "place": 29,
+    "location": [
+      "ფლორენცია, იტალია",
+      "Florence, Italy",
+      "Firenze, Italia"
+    ],
+    "venue": "Maggio Musicale Fiorentino",
+    "title": "Alceste",
+    "composer": [
+      "ქრისტოფ ვილიბალდ გლუკი",
+      "Christoph Willibald Gluck",
+      "Christoph Willibald Gluck"
+    ],
+    "role": [
+      "ალკესტე",
+      "Alceste",
+      "Alceste"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Federico Maria Sardelli",
+        "Federico Maria Sardelli"
+      ]
+    },
+    "director": {
+      "id": "pier-luigi-pizzi",
+      "name": [
+        "პიერ ლუიჯი პიცი",
+        "Pier Luigi Pizzi"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Connessi all’Opera · programme",
+        "url": "https://www.connessiallopera.it/news/2018/lalceste-firmato-da-pizzi-va-in-scena-al-teatro-del-maggio/"
+      },
+      {
+        "name": "Ape Musicale",
+        "url": "https://www.apemusicale.it/joomla/it/news/42-news2018/5880-firenze-alceste-di-gluck-al-maggio-dal-21-marzo"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Admeto",
+        "name": "Leonardo Cortellazzi"
+      },
+      {
+        "role": "Ismene",
+        "name": "Roberta Mameli"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2018",
+        "21–30 მარტი",
+        29,
+        "Maggio Musicale Fiorentino",
+        "გლუკი · Alceste"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2018 · 21–30 მარტი",
+        "2018 · archive period",
+        "2018 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "tbilisi-requiem-2018",
+    "year": 2018,
+    "period": "10.11.2018",
+    "place": 0,
+    "location": [
+      "თბილისი, საქართველო",
+      "Tbilisi, Georgia",
+      "Tbilisi, Georgia"
+    ],
+    "venue": "ოპერისა და ბალეტის თეატრი",
+    "title": "Messa da Requiem",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მეცო-სოპრანოს სოლო",
+      "Mezzo-soprano soloist",
+      "Mezzosoprano solista"
+    ],
+    "conductor": {
+      "id": "daniel-oren",
+      "name": [
+        "დანიელ ორენი",
+        "Daniel Oren"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Georgia Today · programme",
+        "url": "https://gtarchive.georgiatoday.ge/news/13120/Legendary-Conductor-Daniel-Oren-to-Lead-2-Productions-at-Tbilisi-Opera-%26-Ballet-Theater"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Soprano",
+        "name": "Iano Alibegashvili"
+      },
+      {
+        "role": "Tenor",
+        "name": "Otar Jorjikia"
+      },
+      {
+        "role": "Bass",
+        "name": "George Andguladze"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "10.11.2018",
+        "პროგრამა",
+        0,
+        "ოპერისა და ბალეტის თეატრი",
+        "ვერდი · Messa da Requiem"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "10.11.2018",
+        "10.11.2018",
+        "10.11.2018"
+      ]
+    ]
+  },
+  {
+    "id": "bari-aida-2017",
+    "year": 2017,
+    "period": "13–20.09.2017",
+    "place": 10,
+    "location": [
+      "ბარი, იტალია",
+      "Bari, Italy",
+      "Bari, Italia"
+    ],
+    "venue": "Teatro Petruzzelli",
+    "title": "Aida",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "ამნერისი",
+      "Amneris",
+      "Amneris"
+    ],
+    "conductor": {
+      "id": "giampaolo-bisanti",
+      "name": [
+        "ჯამპაოლო ბიზანტი",
+        "Giampaolo Bisanti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Joseph Franconi Lee",
+        "Joseph Franconi Lee"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Teatro Petruzzelli · official cast by date",
+        "url": "https://www.fondazionepetruzzelli.it/en/aida-2/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Aida",
+        "name": "Maria Teresa Leva"
+      },
+      {
+        "role": "Radamès",
+        "name": "Aquiles Machado"
+      },
+      {
+        "role": "Amonasro",
+        "name": "Elia Fabbian"
+      },
+      {
+        "role": "Ramfis",
+        "name": "Simon Lim"
+      },
+      {
+        "role": "Il Re",
+        "name": "George Andguladze"
+      },
+      {
+        "role": "High Priestess",
+        "name": "Marta Calcaterra"
+      },
+      {
+        "role": "Messenger",
+        "name": "Leon De La Guardia"
+      }
+    ],
+    "note": [
+      "დადგმის თავდაპირველი კონცეფცია — Alberto Fassini.",
+      "Original staging concept by Alberto Fassini.",
+      "Spettacolo ideato da Alberto Fassini."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "13.09.2017",
+        "პროგრამა",
+        10,
+        "Teatro Petruzzelli",
+        "ვერდი · Aida"
+      ],
+      [
+        "15.09.2017",
+        "პროგრამა",
+        10,
+        "Teatro Petruzzelli",
+        "ვერდი · Aida"
+      ],
+      [
+        "17.09.2017",
+        "პროგრამა",
+        10,
+        "Teatro Petruzzelli",
+        "ვერდი · Aida"
+      ],
+      [
+        "20.09.2017",
+        "პროგრამა",
+        10,
+        "Teatro Petruzzelli",
+        "ვერდი · Aida"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "13.09.2017",
+        "13.09.2017",
+        "13.09.2017"
+      ],
+      [
+        "15.09.2017",
+        "15.09.2017",
+        "15.09.2017"
+      ],
+      [
+        "17.09.2017",
+        "17.09.2017",
+        "17.09.2017"
+      ],
+      [
+        "20.09.2017",
+        "20.09.2017",
+        "20.09.2017"
+      ]
+    ]
+  },
+  {
+    "id": "verona-nabucco-2017",
+    "year": 2017,
+    "period": "06–08.2017",
+    "place": 14,
+    "location": [
+      "ვერონა, იტალია",
+      "Verona, Italy",
+      "Verona, Italia"
+    ],
+    "venue": "Arena di Verona",
+    "title": "Nabucco",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "ფენენა",
+      "Fenena",
+      "Fenena"
+    ],
+    "conductor": {
+      "id": "daniel-oren",
+      "name": [
+        "დანიელ ორენი",
+        "Daniel Oren"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Arnaud Bernard",
+        "Arnaud Bernard"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Naxos · recording catalogue (08.2017)",
+        "url": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      },
+      {
+        "name": "Arena di Verona · 2017 report",
+        "url": "https://www.arena.it/storage/docs/20201127_Bilancio-2017_Parte1.pdf#page=40"
+      }
+    ],
+    "cast": [],
+    "note": [
+      "2017 წლის აგვისტოს ჩანაწერი ადასტურებს თანამშრომლობას; სეზონის ყველა საღამო ცალ-ცალკე არ დასტურდება.",
+      "The August 2017 recording documents the collaboration; not every evening of the season is individually verified.",
+      "La registrazione di agosto 2017 documenta la collaborazione; non tutte le recite sono verificate singolarmente."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2017",
+        "23 ივნ. – 26 აგვ.",
+        14,
+        "Arena di Verona",
+        "ვერდი · Nabucco"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2017 · 23 ივნ. – 26 აგვ.",
+        "2017 · archive period",
+        "2017 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "bergen-capuleti-2016",
+    "year": 2016,
+    "period": "05–11.11.2016",
+    "place": 62,
+    "location": [
+      "ბერგენი, ნორვეგია",
+      "Bergen, Norway",
+      "Bergen, Norvegia"
+    ],
+    "venue": "Grieghallen",
+    "title": "I Capuleti e i Montecchi",
+    "composer": [
+      "ვინჩენცო ბელინი",
+      "Vincenzo Bellini",
+      "Vincenzo Bellini"
+    ],
+    "role": [
+      "რომეო",
+      "Romeo",
+      "Romeo"
+    ],
+    "conductor": {
+      "id": "fabio-biondi",
+      "name": [
+        "ფაბიო ბიონდი",
+        "Fabio Biondi"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Nicola Raab",
+        "Nicola Raab"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Bergen National Opera · official programme",
+        "url": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Giulietta",
+        "name": "Kristina Mkhitaryan"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "05.11.2016",
+        "პროგრამა",
+        62,
+        "Grieghallen",
+        "ბელინი · I Capuleti e i Montecchi"
+      ],
+      [
+        "07.11.2016",
+        "პროგრამა",
+        62,
+        "Grieghallen",
+        "ბელინი · I Capuleti e i Montecchi"
+      ],
+      [
+        "09.11.2016",
+        "პროგრამა",
+        62,
+        "Grieghallen",
+        "ბელინი · I Capuleti e i Montecchi"
+      ],
+      [
+        "11.11.2016",
+        "პროგრამა",
+        62,
+        "Grieghallen",
+        "ბელინი · I Capuleti e i Montecchi"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "05.11.2016",
+        "05.11.2016",
+        "05.11.2016"
+      ],
+      [
+        "07.11.2016",
+        "07.11.2016",
+        "07.11.2016"
+      ],
+      [
+        "09.11.2016",
+        "09.11.2016",
+        "09.11.2016"
+      ],
+      [
+        "11.11.2016",
+        "11.11.2016",
+        "11.11.2016"
+      ]
+    ]
+  },
+  {
+    "id": "bogota-rigoletto-2015",
+    "year": 2015,
+    "period": "26–30.05.2015",
+    "place": 43,
+    "location": [
+      "ბოგოტა, კოლუმბია",
+      "Bogotá, Colombia",
+      "Bogotá, Colombia"
+    ],
+    "venue": "Teatro Mayor Julio Mario Santo Domingo",
+    "title": "Rigoletto",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მადალენა",
+      "Maddalena",
+      "Maddalena"
+    ],
+    "conductor": {
+      "id": "patrick-fournillier",
+      "name": [
+        "პატრიკ ფურნილიე",
+        "Patrick Fournillier"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Bogotá city · programme",
+        "url": "https://bogota.gov.co/que-hacer/cultura/la-filarmonica-de-bogota-tocara-en-rigoletto"
+      },
+      {
+        "name": "Bachtrack · review",
+        "url": "https://bachtrack.com/critica-rigoletto-tretyakova-sgura-burato-filarmonica-bogota-june-2015"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Rigoletto",
+        "name": "Claudio Sgura"
+      },
+      {
+        "role": "Duca",
+        "name": "Massimiliano Pisapia"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "26.05.2015",
+        "ჩანაწერი",
+        43,
+        "Teatro Mayor Julio Mario Santo Domingo",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "28.05.2015",
+        "ჩანაწერი",
+        43,
+        "Teatro Mayor Julio Mario Santo Domingo",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "30.05.2015",
+        "ჩანაწერი",
+        43,
+        "Teatro Mayor Julio Mario Santo Domingo",
+        "ვერდი · Rigoletto"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "26.05.2015",
+        "26.05.2015",
+        "26.05.2015"
+      ],
+      [
+        "28.05.2015",
+        "28.05.2015",
+        "28.05.2015"
+      ],
+      [
+        "30.05.2015",
+        "30.05.2015",
+        "30.05.2015"
+      ]
+    ]
+  },
+  {
+    "id": "budapest-luisa-2015",
+    "year": 2015,
+    "period": "26.04.2015",
+    "place": 65,
+    "location": [
+      "ბუდაპეშტი, უნგრეთი",
+      "Budapest, Hungary",
+      "Budapest, Ungheria"
+    ],
+    "venue": "Erkel Színház · საგაზაფხულო ფესტივალი",
+    "title": "Luisa Miller",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "ფედერიკა",
+      "Federica",
+      "Federica"
+    ],
+    "conductor": {
+      "id": "daniele-rustioni",
+      "name": [
+        "დანიელე რუსტიონი",
+        "Daniele Rustioni"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Bachtrack · performance review",
+        "url": "https://bachtrack.com/review-luisa-miller-ganci-mosuc-rustioni-san-carlo-budapest-april-2015"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Luisa",
+        "name": "Elena Moșuc"
+      },
+      {
+        "role": "Count Walter",
+        "name": "Dario Russo"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "26.04.2015",
+        "პროგრამა",
+        65,
+        "Erkel Színház · საგაზაფხულო ფესტივალი",
+        "ვერდი · Luisa Miller"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "26.04.2015",
+        "26.04.2015",
+        "26.04.2015"
+      ]
+    ]
+  },
+  {
+    "id": "verona-romeo-2015",
+    "year": 2015,
+    "period": "08.08–03.09.2015",
+    "place": 14,
+    "location": [
+      "ვერონა, იტალია",
+      "Verona, Italy",
+      "Verona, Italia"
+    ],
+    "venue": "Arena di Verona",
+    "title": "Roméo et Juliette",
+    "composer": [
+      "შარლ გუნო",
+      "Charles Gounod",
+      "Charles Gounod"
+    ],
+    "role": [
+      "სტეფანო",
+      "Stéphano",
+      "Stéphano"
+    ],
+    "conductor": {
+      "id": "daniel-oren",
+      "name": [
+        "დანიელ ორენი",
+        "Daniel Oren"
+      ]
+    },
+    "director": {
+      "id": "francesco-micheli",
+      "name": [
+        "ფრანჩესკო მიქელი",
+        "Francesco Micheli"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Arena di Verona · 2015 institutional report",
+        "url": "https://www.arena.it/storage/docs/20201124_BILANCIO%202015.pdf#page=54"
+      },
+      {
+        "name": "Giornale della Danza · cast",
+        "url": "https://giornaledelladanza.com/romeo-et-juliette-chiude-il-festival-areniano/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Juliette",
+        "name": "Irina Lungu"
+      },
+      {
+        "role": "Roméo",
+        "name": "Giorgio Berrugi"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "08.08.2015",
+        "პროგრამა",
+        14,
+        "Arena di Verona",
+        "გუნო · Roméo et Juliette"
+      ],
+      [
+        "21.08.2015",
+        "პროგრამა",
+        14,
+        "Arena di Verona",
+        "გუნო · Roméo et Juliette"
+      ],
+      [
+        "03.09.2015",
+        "პროგრამა",
+        14,
+        "Arena di Verona",
+        "გუნო · Roméo et Juliette"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "08.08.2015",
+        "08.08.2015",
+        "08.08.2015"
+      ],
+      [
+        "21.08.2015",
+        "21.08.2015",
+        "21.08.2015"
+      ],
+      [
+        "03.09.2015",
+        "03.09.2015",
+        "03.09.2015"
+      ]
+    ]
+  },
+  {
+    "id": "naples-luisa-2015",
+    "year": 2015,
+    "period": "05–09.05.2015",
+    "place": 20,
+    "location": [
+      "ნეაპოლი, იტალია",
+      "Naples, Italy",
+      "Napoli, Italia"
+    ],
+    "venue": "Teatro di San Carlo",
+    "title": "Luisa Miller",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "ფედერიკა",
+      "Federica",
+      "Federica"
+    ],
+    "conductor": {
+      "id": "daniele-rustioni",
+      "name": [
+        "დანიელე რუსტიონი",
+        "Daniele Rustioni"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Andrea De Rosa",
+        "Andrea De Rosa"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Teatro San Carlo · official programme",
+        "url": "https://shop.teatrosancarlo.it/it/edizioni/28-libretto-di-sala-luisa-miller.html"
+      }
+    ],
+    "cast": [],
+    "note": [
+      "პროგრამაში მოცემულია მონაცვლე შემადგენლობაც; არქივის თარიღები შენარჩუნებულია.",
+      "The programme includes alternate casts; archival dates are preserved.",
+      "Il programma indica anche cast alternati; le date d’archivio sono conservate."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "05.05.2015",
+        "პროგრამა",
+        20,
+        "Teatro di San Carlo",
+        "ვერდი · Luisa Miller"
+      ],
+      [
+        "07.05.2015",
+        "პროგრამა",
+        20,
+        "Teatro di San Carlo",
+        "ვერდი · Luisa Miller"
+      ],
+      [
+        "09.05.2015",
+        "პროგრამა",
+        20,
+        "Teatro di San Carlo",
+        "ვერდი · Luisa Miller"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "05.05.2015",
+        "05.05.2015",
+        "05.05.2015"
+      ],
+      [
+        "07.05.2015",
+        "07.05.2015",
+        "07.05.2015"
+      ],
+      [
+        "09.05.2015",
+        "09.05.2015",
+        "09.05.2015"
+      ]
+    ]
+  },
+  {
+    "id": "verona-romeo-2013",
+    "year": 2013,
+    "period": "31.08–07.09.2013",
+    "place": 14,
+    "location": [
+      "ვერონა, იტალია",
+      "Verona, Italy",
+      "Verona, Italia"
+    ],
+    "venue": "Arena di Verona",
+    "title": "Roméo et Juliette",
+    "composer": [
+      "შარლ გუნო",
+      "Charles Gounod",
+      "Charles Gounod"
+    ],
+    "role": [
+      "სტეფანო",
+      "Stéphano",
+      "Stéphano"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Marko Letonja",
+        "Marko Letonja"
+      ]
+    },
+    "director": {
+      "id": "francesco-micheli",
+      "name": [
+        "ფრანჩესკო მიქელი",
+        "Francesco Micheli"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Arena di Verona · institutional report",
+        "url": "https://documenti.camera.it/_dati/leg17/lavori/documentiparlamentari/indiceetesti/015/269t02_RS/00000031.pdf#page=13"
+      },
+      {
+        "name": "Dismappa · cast",
+        "url": "https://www.dismappa.it/romeo-et-juliette-allarena-di-verona/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Juliette",
+        "name": "Marina Rebeka"
+      },
+      {
+        "role": "Roméo",
+        "name": "Francesco Demuro"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2013",
+        "31 აგვ. – 7 სექ.",
+        14,
+        "Arena di Verona",
+        "გუნო · Roméo et Juliette"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2013 · 31 აგვ. – 7 სექ.",
+        "2013 · archive period",
+        "2013 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "turin-onegin-2013",
+    "year": 2013,
+    "period": "17–26.05.2013",
+    "place": 28,
+    "location": [
+      "ტურინი, იტალია",
+      "Turin, Italy",
+      "Torino, Italia"
+    ],
+    "venue": "Teatro Regio",
+    "title": "Eugene Onegin",
+    "composer": [
+      "პიოტრ ჩაიკოვსკი",
+      "Pyotr Tchaikovsky",
+      "Pëtr Čajkovskij"
+    ],
+    "role": [
+      "ოლგა",
+      "Olga",
+      "Olga"
+    ],
+    "conductor": {
+      "id": "gianandrea-noseda",
+      "name": [
+        "ჯანანდრეა ნოზედა",
+        "Gianandrea Noseda"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Kasper Holten",
+        "Kasper Holten"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Teatro Regio Torino · official retrospective",
+        "url": "https://www.teatroregio.torino.it/en/news/operaonthesofa-evgenij-onegin-prima-della-prima"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Tatyana",
+        "name": "Svetla Vassileva"
+      },
+      {
+        "role": "Onegin",
+        "name": "Vasilij Ladjuk"
+      },
+      {
+        "role": "Lensky",
+        "name": "Maksim Aksënov"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2013",
+        "17–26 მაისი",
+        28,
+        "Teatro Regio",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2013 · 17–26 მაისი",
+        "2013 · archive period",
+        "2013 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "genoa-rigoletto-2013",
+    "year": 2013,
+    "period": "13–24.11.2013",
+    "place": 13,
+    "location": [
+      "გენუა, იტალია",
+      "Genoa, Italy",
+      "Genova, Italia"
+    ],
+    "venue": "Teatro Carlo Felice",
+    "title": "Rigoletto",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მადალენა",
+      "Maddalena",
+      "Maddalena"
+    ],
+    "conductor": {
+      "id": "fabio-luisi",
+      "name": [
+        "ფაბიო ლუიზი",
+        "Fabio Luisi"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Rolando Panerai",
+        "Rolando Panerai"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Operabase · production",
+        "url": "https://www.operabase.com/productions/rigoletto-68402/en"
+      },
+      {
+        "name": "Nino Surguladze · career biography",
+        "url": "https://www.imdb.com/name/nm0839620/bio/"
+      }
+    ],
+    "cast": [],
+    "note": [
+      "წყაროები ადასტურებს დადგმას; თითოეული საღამოს შემადგენლობა ცალკე არ გადამოწმებულა.",
+      "The production is documented; individual evening casts are not separately verified.",
+      "Produzione documentata; i singoli cast delle recite non sono verificati separatamente."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2013",
+        "13–24 ნოემბერი",
+        13,
+        "Teatro Carlo Felice",
+        "ვერდი · Rigoletto"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2013 · 13–24 ნოემბერი",
+        "2013 · archive period",
+        "2013 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "new-york-rigoletto-2010",
+    "year": 2010,
+    "period": "29.09–14.10.2010",
+    "place": 40,
+    "location": [
+      "ნიუ-იორკი, აშშ",
+      "New York, USA",
+      "New York, Stati Uniti"
+    ],
+    "venue": "Metropolitan Opera",
+    "title": "Rigoletto",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მადალენა",
+      "Maddalena",
+      "Maddalena"
+    ],
+    "conductor": {
+      "id": "paolo-arrivabeni",
+      "name": [
+        "პაოლო არივაბენი",
+        "Paolo Arrivabeni"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Otto Schenk",
+        "Otto Schenk"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Metropolitan Opera Archives",
+        "url": "https://archives.metopera.org/MetOperaSearch/search.jsp?q=%22Otto+Schenk%22"
+      },
+      {
+        "name": "ConcertoNet · 29.09.2010",
+        "url": "https://www.concertonet.com/scripts/review.php?ID_review=6866"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Rigoletto (29.09)",
+        "name": "Lado Ataneli"
+      },
+      {
+        "role": "Gilda (29.09)",
+        "name": "Christine Schäfer"
+      },
+      {
+        "role": "Duca di Mantova (29.09)",
+        "name": "Francesco Meli"
+      },
+      {
+        "role": "Sparafucile (29.09)",
+        "name": "Andrea Silvestrelli"
+      }
+    ],
+    "note": [
+      "ნინოს მეტროპოლიტენ ოპერის დებიუტი.",
+      "Nino’s Metropolitan Opera debut.",
+      "Debutto di Nino al Metropolitan Opera."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "29.09.2010",
+        "ჩანაწერი",
+        40,
+        "Metropolitan Opera",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "02.10.2010",
+        "ჩანაწერი",
+        40,
+        "Metropolitan Opera",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "05.10.2010",
+        "ჩანაწერი",
+        40,
+        "Metropolitan Opera",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "08.10.2010",
+        "ჩანაწერი",
+        40,
+        "Metropolitan Opera",
+        "ვერდი · Rigoletto"
+      ],
+      [
+        "14.10.2010",
+        "ჩანაწერი",
+        40,
+        "Metropolitan Opera",
+        "ვერდი · Rigoletto"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "29.09.2010",
+        "29.09.2010",
+        "29.09.2010"
+      ],
+      [
+        "02.10.2010",
+        "02.10.2010",
+        "02.10.2010"
+      ],
+      [
+        "05.10.2010",
+        "05.10.2010",
+        "05.10.2010"
+      ],
+      [
+        "08.10.2010",
+        "08.10.2010",
+        "08.10.2010"
+      ],
+      [
+        "14.10.2010",
+        "14.10.2010",
+        "14.10.2010"
+      ]
+    ]
+  },
+  {
+    "id": "mantua-rigoletto-2010",
+    "year": 2010,
+    "period": "05.09.2010",
+    "place": 16,
+    "location": [
+      "მანტუა, იტალია",
+      "Mantua, Italy",
+      "Mantova, Italia"
+    ],
+    "venue": "RAI · პირდაპირი სატელევიზიო შესრულება",
+    "title": "Rigoletto a Mantova",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მადალენა",
+      "Maddalena",
+      "Maddalena"
+    ],
+    "conductor": {
+      "id": "zubin-mehta",
+      "name": [
+        "ზუბინ მეტა",
+        "Zubin Mehta"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "RAI broadcast programme · Digital News",
+        "url": "https://www.digital-news.it/news/televisione/23289/rigoletto-a-mantova-in-diretta-mondovisione-oggi-e-domani-su-rai-1"
+      },
+      {
+        "name": "Hvorostovsky tribute · artist biography",
+        "url": "https://en.asafound.org/data/documents/04-22-Hvorostovsky-Tribute-The-Program.pdf#page=9"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Rigoletto",
+        "name": "Plácido Domingo"
+      },
+      {
+        "role": "Duca di Mantova",
+        "name": "Vittorio Grigolo"
+      },
+      {
+        "role": "Gilda",
+        "name": "Julia Novikova"
+      },
+      {
+        "role": "Sparafucile",
+        "name": "Ruggero Raimondi"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "05.09.2010",
+        "პროგრამა",
+        16,
+        "RAI · პირდაპირი სატელევიზიო შესრულება",
+        "ვერდი · Rigoletto a Mantova"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "05.09.2010",
+        "05.09.2010",
+        "05.09.2010"
+      ]
+    ]
+  },
+  {
+    "id": "rome-moise-2010",
+    "year": 2010,
+    "period": "02–12.12.2010",
+    "place": 25,
+    "location": [
+      "რომი, იტალია",
+      "Rome, Italy",
+      "Roma, Italia"
+    ],
+    "venue": "Teatro dell’Opera di Roma",
+    "title": "Moïse et Pharaon",
+    "composer": [
+      "ჯოაკინო როსინი",
+      "Gioachino Rossini",
+      "Gioachino Rossini"
+    ],
+    "role": [
+      "სინაიდე",
+      "Sinaïde",
+      "Sinaide"
+    ],
+    "conductor": {
+      "id": "riccardo-muti",
+      "name": [
+        "რიკარდო მუტი",
+        "Riccardo Muti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Pier Alli",
+        "Pier Alli"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Teatro dell’Opera di Roma · historical archive",
+        "url": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      }
+    ],
+    "cast": [],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "02.12.2010",
+        "პროგრამა",
+        25,
+        "Teatro dell’Opera di Roma",
+        "როსინი · Moïse et Pharaon"
+      ],
+      [
+        "12.12.2010",
+        "პროგრამა",
+        25,
+        "Teatro dell’Opera di Roma",
+        "როსინი · Moïse et Pharaon"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "02.12.2010",
+        "02.12.2010",
+        "02.12.2010"
+      ],
+      [
+        "12.12.2010",
+        "12.12.2010",
+        "12.12.2010"
+      ]
+    ]
+  },
+  {
+    "id": "salzburg-moise-2009",
+    "year": 2009,
+    "period": "08.08.2009",
+    "place": 55,
+    "location": [
+      "ზალცბურგი, ავსტრია",
+      "Salzburg, Austria",
+      "Salisburgo, Austria"
+    ],
+    "venue": "Salzburger Festspiele",
+    "title": "Moïse et Pharaon",
+    "composer": [
+      "ჯოაკინო როსინი",
+      "Gioachino Rossini",
+      "Gioachino Rossini"
+    ],
+    "role": [
+      "სინაიდე",
+      "Sinaïde",
+      "Sinaide"
+    ],
+    "conductor": {
+      "id": "riccardo-muti",
+      "name": [
+        "რიკარდო მუტი",
+        "Riccardo Muti"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Online Musik Magazin · review",
+        "url": "https://www.omm.de/veranstaltungen/festspiele2009/SALZBURG-2009mose.html"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Moïse",
+        "name": "Ildar Abdrazakov"
+      },
+      {
+        "role": "Aménophis",
+        "name": "Eric Cutler"
+      },
+      {
+        "role": "Pharaon",
+        "name": "Nicola Alaimo"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "08.08.2009",
+        "ჩანაწერი",
+        55,
+        "Salzburger Festspiele",
+        "როსინი · Moïse et Pharaon"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "08.08.2009",
+        "08.08.2009",
+        "08.08.2009"
+      ]
+    ]
+  },
+  {
+    "id": "parma-faust-2007",
+    "year": 2007,
+    "period": "25.01–01.02.2007",
+    "place": 22,
+    "location": [
+      "პარმა, იტალია",
+      "Parma, Italy",
+      "Parma, Italia"
+    ],
+    "venue": "Teatro Regio",
+    "title": "La damnation de Faust",
+    "composer": [
+      "ჰექტორ ბერლიოზი",
+      "Hector Berlioz",
+      "Hector Berlioz"
+    ],
+    "role": [
+      "მარგარიტა",
+      "Marguerite",
+      "Marguerite"
+    ],
+    "conductor": {
+      "id": "michel-plasson",
+      "name": [
+        "მიშელ პლასონი",
+        "Michel Plasson"
+      ]
+    },
+    "director": {
+      "id": "hugo-de-ana",
+      "name": [
+        "უგო დე ანა",
+        "Hugo de Ana"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Teatro Regio di Parma · official archive",
+        "url": "https://old.teatroregioparma.it/spettacolo/la-damnation-de-faust/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Faust",
+        "name": "Giuseppe Sabbatini / Stephen Mark Brown"
+      },
+      {
+        "role": "Méphistophélès",
+        "name": "Michele Pertusi"
+      },
+      {
+        "role": "Brander",
+        "name": "Paolo Battaglia"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2007",
+        "25 იან. – 1 თებ.",
+        22,
+        "Teatro Regio",
+        "ბერლიოზი · La Damnation de Faust"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2007 · 25 იან. – 1 თებ.",
+        "2007 · archive period",
+        "2007 · periodo d’archivio"
+      ]
+    ]
+  },
+  {
+    "id": "berlin-requiem-2007",
+    "year": 2007,
+    "period": "06–08.12.2007",
+    "place": 47,
+    "location": [
+      "ბერლინი, გერმანია",
+      "Berlin, Germany",
+      "Berlino, Germania"
+    ],
+    "venue": "Berliner Philharmonie",
+    "title": "Requiem",
+    "composer": [
+      "ანტონინ დვორჟაკი",
+      "Antonín Dvořák",
+      "Antonín Dvořák"
+    ],
+    "role": [
+      "მეცო-სოპრანოს სოლო",
+      "Mezzo-soprano soloist",
+      "Mezzosoprano solista"
+    ],
+    "conductor": {
+      "id": "nicola-luisotti",
+      "name": [
+        "ნიკოლა ლუიზოტი",
+        "Nicola Luisotti"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Keynote Artist Management · biography",
+        "url": "https://keynoteartistmanagement.com/media/2746/surguladze-nino-biography-en-2025-26.pdf#page=1"
+      },
+      {
+        "name": "Concert Annals · historical dates",
+        "url": "https://concertannals.blogspot.com/2010/02/berlin-philharmonic-orchestra-2007-2008.html"
+      }
+    ],
+    "cast": [],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "06.12.2007",
+        "ჩანაწერი",
+        47,
+        "Berliner Philharmonie",
+        "დვორჟაკი · Requiem"
+      ],
+      [
+        "07.12.2007",
+        "ჩანაწერი",
+        47,
+        "Berliner Philharmonie",
+        "დვორჟაკი · Requiem"
+      ],
+      [
+        "08.12.2007",
+        "ჩანაწერი",
+        47,
+        "Berliner Philharmonie",
+        "დვორჟაკი · Requiem"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "06.12.2007",
+        "06.12.2007",
+        "06.12.2007"
+      ],
+      [
+        "07.12.2007",
+        "07.12.2007",
+        "07.12.2007"
+      ],
+      [
+        "08.12.2007",
+        "08.12.2007",
+        "08.12.2007"
+      ]
+    ]
+  },
+  {
+    "id": "london-onegin-2006",
+    "year": 2006,
+    "period": "16.03–08.04.2006",
+    "place": 39,
+    "location": [
+      "ლონდონი, გაერთიანებული სამეფო",
+      "London, UK",
+      "Londra, UK"
+    ],
+    "venue": "Royal Opera House, Covent Garden",
+    "title": "Eugene Onegin",
+    "composer": [
+      "პიოტრ ჩაიკოვსკი",
+      "Pyotr Tchaikovsky",
+      "Pëtr Čajkovskij"
+    ],
+    "role": [
+      "ოლგა",
+      "Olga",
+      "Olga"
+    ],
+    "conductor": {
+      "id": "philippe-jordan",
+      "name": [
+        "ფილიპ ჟორდანი",
+        "Philippe Jordan"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Steven Pimlott",
+        "Steven Pimlott"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Royal Opera House Collections · 16.03.2006",
+        "url": "https://www.rohcollections.org.uk/performance.aspx?page=0&performance=3929&row=0"
+      },
+      {
+        "name": "Ôlyrix · production",
+        "url": "https://www.olyrix.com/productions/411/eugene-oneguine-par-steven-pimlott/representations"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Onegin",
+        "name": "Dmitri Hvorostovsky"
+      },
+      {
+        "role": "Tatyana",
+        "name": "Amanda Roocroft"
+      },
+      {
+        "role": "Lensky (16.03)",
+        "name": "Rolando Villazón"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "16.03.2006",
+        "ნაწილობრივი სია",
+        39,
+        "Royal Opera House, Covent Garden",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "22.03.2006",
+        "ნაწილობრივი სია",
+        39,
+        "Royal Opera House, Covent Garden",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "03.04.2006",
+        "ნაწილობრივი სია",
+        39,
+        "Royal Opera House, Covent Garden",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "05.04.2006",
+        "ნაწილობრივი სია",
+        39,
+        "Royal Opera House, Covent Garden",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "08.04.2006",
+        "ნაწილობრივი სია",
+        39,
+        "Royal Opera House, Covent Garden",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "16.03.2006",
+        "16.03.2006",
+        "16.03.2006"
+      ],
+      [
+        "22.03.2006",
+        "22.03.2006",
+        "22.03.2006"
+      ],
+      [
+        "03.04.2006",
+        "03.04.2006",
+        "03.04.2006"
+      ],
+      [
+        "05.04.2006",
+        "05.04.2006",
+        "05.04.2006"
+      ],
+      [
+        "08.04.2006",
+        "08.04.2006",
+        "08.04.2006"
+      ]
+    ]
+  },
+  {
+    "id": "milan-onegin-2006",
+    "year": 2006,
+    "period": "10–27.01.2006",
+    "place": 18,
+    "location": [
+      "მილანი, იტალია",
+      "Milan, Italy",
+      "Milano, Italia"
+    ],
+    "venue": "Teatro alla Scala",
+    "title": "Eugene Onegin",
+    "composer": [
+      "პიოტრ ჩაიკოვსკი",
+      "Pyotr Tchaikovsky",
+      "Pëtr Čajkovskij"
+    ],
+    "role": [
+      "ოლგა",
+      "Olga",
+      "Olga"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Vladimir Jurowski",
+        "Vladimir Jurowski"
+      ]
+    },
+    "director": {
+      "id": "graham-vick",
+      "name": [
+        "გრემ ვიკი",
+        "Graham Vick"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Ôlyrix · cast and dates",
+        "url": "https://www.olyrix.com/productions/736/eugene-oneguine-par-graham-vick/representations"
+      },
+      {
+        "name": "Opera Annals · La Scala",
+        "url": "https://operaannals.blogspot.com/2013/03/teatro-alla-scala-milan-2008-2012.html"
+      }
+    ],
+    "cast": [],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "10.01.2006",
+        "ჩანაწერი",
+        18,
+        "Teatro alla Scala",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "12.01.2006",
+        "ჩანაწერი",
+        18,
+        "Teatro alla Scala",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "17.01.2006",
+        "ჩანაწერი",
+        18,
+        "Teatro alla Scala",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "19.01.2006",
+        "ჩანაწერი",
+        18,
+        "Teatro alla Scala",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "27.01.2006",
+        "ჩანაწერი",
+        18,
+        "Teatro alla Scala",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "10.01.2006",
+        "10.01.2006",
+        "10.01.2006"
+      ],
+      [
+        "12.01.2006",
+        "12.01.2006",
+        "12.01.2006"
+      ],
+      [
+        "17.01.2006",
+        "17.01.2006",
+        "17.01.2006"
+      ],
+      [
+        "19.01.2006",
+        "19.01.2006",
+        "19.01.2006"
+      ],
+      [
+        "27.01.2006",
+        "27.01.2006",
+        "27.01.2006"
+      ]
+    ]
+  },
+  {
+    "id": "milan-idomeneo-2005",
+    "year": 2005,
+    "period": "12.2005",
+    "place": 18,
+    "location": [
+      "მილანი, იტალია",
+      "Milan, Italy",
+      "Milano, Italia"
+    ],
+    "venue": "Teatro alla Scala",
+    "title": "Idomeneo",
+    "composer": [
+      "ვოლფგანგ ამადეუს მოცარტი",
+      "Wolfgang Amadeus Mozart",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "role": [
+      "იდამანტე",
+      "Idamante",
+      "Idamante"
+    ],
+    "conductor": {
+      "id": "daniel-harding",
+      "name": [
+        "დანიელ ჰარდინგი",
+        "Daniel Harding"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Luc Bondy",
+        "Luc Bondy"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Concerto d’autunno · programme",
+        "url": "https://www.concertodautunno.it/ed-051205.htm"
+      }
+    ],
+    "cast": [],
+    "note": [
+      "პროგრამაში მითითებულია მონაცვლე შემადგენლობა; ნინოს კონკრეტული საღამოს თარიღი ჯერ უცნობია.",
+      "Listed in the alternate cast; Nino’s individual performance dates have not been established.",
+      "Indicata nel cast alternativo; le date delle recite di Nino non sono ancora accertate."
+    ],
+    "status": "programme",
+    "rowKeys": [
+      [
+        "უთარიღო",
+        "ბიოგრაფია",
+        18,
+        "Teatro alla Scala",
+        "მოცარტი · Idomeneo"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "უთარიღო",
+        "Undated",
+        "Senza data"
+      ]
+    ]
+  },
+  {
+    "id": "milan-moise-2003",
+    "year": 2003,
+    "period": "07–21.12.2003",
+    "place": 18,
+    "location": [
+      "მილანი, იტალია",
+      "Milan, Italy",
+      "Milano, Italia"
+    ],
+    "venue": "Teatro alla Scala · Arcimboldi",
+    "title": "Moïse et Pharaon",
+    "composer": [
+      "ჯოაკინო როსინი",
+      "Gioachino Rossini",
+      "Gioachino Rossini"
+    ],
+    "role": [
+      "მარი",
+      "Marie",
+      "Marie"
+    ],
+    "conductor": {
+      "id": "riccardo-muti",
+      "name": [
+        "რიკარდო მუტი",
+        "Riccardo Muti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Luca Ronconi",
+        "Luca Ronconi"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Riccardo Muti · La Scala archive",
+        "url": "https://www.riccardomuti.com/en/2017/01/17/riccardo-muti-at-la-scala-1970-to-2005-operas-and-concerts/"
+      },
+      {
+        "name": "Forumopera · 13.12.2003",
+        "url": "https://www.forumopera.com/v1/concerts/moise_milan_03.htm"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Sinaïde",
+        "name": "Sonia Ganassi"
+      }
+    ],
+    "note": [
+      "ლა სკალას სეზონის გახსნა.",
+      "La Scala season opening.",
+      "Inaugurazione della stagione della Scala."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "07.12.2003",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "როსინი · Moïse et Pharaon"
+      ],
+      [
+        "10.12.2003",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "როსინი · Moïse et Pharaon"
+      ],
+      [
+        "13.12.2003",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "როსინი · Moïse et Pharaon"
+      ],
+      [
+        "16.12.2003",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "როსინი · Moïse et Pharaon"
+      ],
+      [
+        "21.12.2003",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "როსინი · Moïse et Pharaon"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "07.12.2003",
+        "07.12.2003",
+        "07.12.2003"
+      ],
+      [
+        "10.12.2003",
+        "10.12.2003",
+        "10.12.2003"
+      ],
+      [
+        "13.12.2003",
+        "13.12.2003",
+        "13.12.2003"
+      ],
+      [
+        "16.12.2003",
+        "16.12.2003",
+        "16.12.2003"
+      ],
+      [
+        "21.12.2003",
+        "21.12.2003",
+        "21.12.2003"
+      ]
+    ]
+  },
+  {
+    "id": "milan-iphigenie-2002",
+    "year": 2002,
+    "period": "07–21.12.2002",
+    "place": 18,
+    "location": [
+      "მილანი, იტალია",
+      "Milan, Italy",
+      "Milano, Italia"
+    ],
+    "venue": "Teatro alla Scala · Arcimboldi",
+    "title": "Iphigénie en Aulide",
+    "composer": [
+      "ქრისტოფ ვილიბალდ გლუკი",
+      "Christoph Willibald Gluck",
+      "Christoph Willibald Gluck"
+    ],
+    "role": [
+      "ლესბოსელი მხევალი",
+      "A Lesbian slave",
+      "Schiava di Lesbo"
+    ],
+    "conductor": {
+      "id": "riccardo-muti",
+      "name": [
+        "რიკარდო მუტი",
+        "Riccardo Muti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Yannis Kokkos",
+        "Yannis Kokkos"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Riccardo Muti · La Scala archive",
+        "url": "https://www.riccardomuti.com/en/2017/01/17/riccardo-muti-at-la-scala-1970-to-2005-operas-and-concerts/"
+      },
+      {
+        "name": "Ôlyrix",
+        "url": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ],
+    "cast": [],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "07.12.2002",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "გლუკი · Iphigénie en Aulide"
+      ],
+      [
+        "10.12.2002",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "გლუკი · Iphigénie en Aulide"
+      ],
+      [
+        "13.12.2002",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "გლუკი · Iphigénie en Aulide"
+      ],
+      [
+        "15.12.2002",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "გლუკი · Iphigénie en Aulide"
+      ],
+      [
+        "18.12.2002",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "გლუკი · Iphigénie en Aulide"
+      ],
+      [
+        "21.12.2002",
+        "პროგრამა",
+        18,
+        "Teatro alla Scala · Arcimboldi",
+        "გლუკი · Iphigénie en Aulide"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "07.12.2002",
+        "07.12.2002",
+        "07.12.2002"
+      ],
+      [
+        "10.12.2002",
+        "10.12.2002",
+        "10.12.2002"
+      ],
+      [
+        "13.12.2002",
+        "13.12.2002",
+        "13.12.2002"
+      ],
+      [
+        "15.12.2002",
+        "15.12.2002",
+        "15.12.2002"
+      ],
+      [
+        "18.12.2002",
+        "18.12.2002",
+        "18.12.2002"
+      ],
+      [
+        "21.12.2002",
+        "21.12.2002",
+        "21.12.2002"
+      ]
+    ]
+  }
+]

@@ -22,7 +22,7 @@ def check(browser, width, height, fallback=False):
         print(browser.browser_type.name,width,'gallery mode',grid.count())
         assert fallback or browser.browser_type.name=='webkit'
         assert grid.count()==30
-        assert p.locator('#catalogue [data-creative]').count()==2
+        assert p.locator('#catalogue [data-creative]').count()==3
         if fallback:
             assert p.evaluate(r"""performance.getEntriesByType('resource').every(e=>
                 !/\/(three[.]js|gsap[.]min[.]js|textures\/)/.test(e.name))""")
@@ -31,7 +31,7 @@ def check(browser, width, height, fallback=False):
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
-        assert p.locator('#creative-nav [data-creative]').count()==2
+        assert p.locator('#creative-nav [data-creative]').count()==3
         assert p.locator('.sidebar-item:not([style*="display: none"])').count()==35
         assert p.evaluate('app.markers.filter(m=>m.opera.archive!=null).length===72')
         assert p.evaluate('app.arcs.length')==29
@@ -372,6 +372,33 @@ def check_creative(browser,width,height):
         assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
         assert not errors,errors
         print(kind,width,total,collabs,'catalogue filters, navigation and languages OK')
+    p.goto(root+'productions.html?lang=ka')
+    p.wait_for_selector('.production-card')
+    assert p.locator('.production-card').count()==32
+    assert p.locator('#archive-total').inner_text()=='88'
+    assert p.locator('#people-total').inner_text()=='24'
+    p.locator('#artist').select_option('roberto-abbado')
+    assert p.locator('.production-card').count()==1
+    assert p.locator('#parma-trouvere-2018').is_visible()
+    p.locator('[data-lang=en]').click()
+    assert p.locator('h1').inner_text()=='Productions & artistic collaborators'
+    assert p.locator('#artist').input_value()=='roberto-abbado'
+    p.locator('#parma-trouvere-2018 a[href*="archive.html"]').click()
+    p.wait_for_selector('main article')
+    assert '6 / 394' in p.locator('#count').inner_text()
+    assert p.locator('main article').count()==6
+    assert 'Roberto Abbado' in p.locator('main article').first.inner_text()
+    assert 'Robert Wilson' in p.locator('main article').first.inner_text()
+    p.locator('main article a[href*="productions.html"]').first.click()
+    p.wait_for_selector('#parma-trouvere-2018')
+    assert p.url.endswith('#parma-trouvere-2018')
+    p.locator('#status').select_option('upcoming')
+    assert p.locator('.production-card').count()==1
+    assert p.locator('#liege-lohengrin-2027').is_visible()
+    p.locator('#reset').click()
+    assert p.locator('.production-card').count()==32
+    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+    assert not errors,errors
     p.close()
 
 with sync_playwright() as pw:

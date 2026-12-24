@@ -1,0 +1,23 @@
+.production-filters{display:grid;grid-template-columns:minmax(200px,2fr) minmax(160px,1.25fr) minmax(100px,.75fr) minmax(125px,1fr) auto;gap:10px;margin:24px 0 12px}
+.production-filters input,.production-filters select,.production-filters button{min-width:0;border:1px solid var(--line);border-radius:9px;padding:11px 12px;background:#211a22;color:var(--cream)}
+.production-filters button{color:var(--gold);font-weight:600}
+.production-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,365px),1fr));gap:20px;align-items:start}
+.production-card{border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#281d28,#19151c);padding:20px;display:grid;gap:10px;min-width:0;scroll-margin-top:100px}
+.production-card:target{border-color:var(--gold);box-shadow:0 0 0 3px #e8c98d23}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.project-date{font-size:13px;color:var(--gold);font-variant-numeric:tabular-nums}
+.project-status{font-size:11px;border:1px solid #9e885c75;padding:3px 7px;border-radius:6px;color:#edcf99}
+.project-status.upcoming{color:#addec9;border-color:#5ca78a80}.project-status.programme{color:#ede0bb}
+.production-card h2{margin:0;font:500 clamp(23px,2.3vw,29px)/1.15 Georgia,"Noto Serif Georgian",serif;overflow-wrap:anywhere}
+.project-composer{font-size:14px;color:var(--m);margin:0}
+.project-place{font-size:14px;color:#ddd0be;line-height:1.4}
+.role-block{padding:12px;border-radius:10px;background:#dbad6d0a;border:1px solid #d8ac6940}
+.role-block small{display:block;color:var(--m);font-size:11px}.role-block strong{font-size:18px;color:#f7dfaa;line-height:1.35}
+.credit-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.credit-pair div{min-width:0}.credit-pair small{display:block;color:var(--m);font-size:11px}.credit-pair a,.credit-pair span{font-size:15px;font-weight:500;overflow-wrap:anywhere}
+.project-note{font-size:13px;color:var(--m);margin:0}
+.project-links{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;align-items:center}
+.project-links a{border:1px solid var(--line);padding:7px 10px;border-radius:7px}
+.production-card details{font-size:13px}.production-card summary{cursor:pointer;color:var(--gold);padding:4px 0}.production-card details dl{margin:8px 0;display:grid;grid-template-columns:minmax(90px,1fr) 1.7fr;gap:6px;overflow-wrap:anywhere}.production-card dt{color:var(--m)}.production-card dd{margin:0}.source-list{display:grid;gap:4px}.date-list{font-size:12px;color:#d2c3b1;display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}.date-list span{border:1px solid var(--line);border-radius:5px;padding:3px 6px}
+@media(max-width:900px){.production-filters{grid-template-columns:1fr 1fr}.production-filters input{grid-column:1/-1}}
+@media(max-width:460px){.production-filters{grid-template-columns:1fr 1fr}.production-filters select#artist{grid-column:1/-1}.production-filters button{grid-column:1/-1}.production-card{padding:16px}.credit-pair{gap:8px}.production-grid{grid-template-columns:1fr}}

@@ -4,9 +4,9 @@
 *{box-sizing:border-box}body{color-scheme:dark;background:radial-gradient(ellipse 90% 480px at 75% 0,#401c2a,transparent),#100f13;color:#f7eee4;font:16px/1.65 system-ui,sans-serif;margin:auto;max-width:1130px;padding:24px 4% 64px}
 a,summary,time{color:#edd09a;text-underline-offset:4px}nav,footer,header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{border-bottom:1px solid #ffffff24;padding-bottom:18px}nav a:first-child{font:20px Georgia;letter-spacing:4px;text-decoration:none}h1,h2{font-family:Georgia,"Noto Serif Georgian",serif;line-height:1.35}h1{font-size:clamp(28px,4vw,55px);margin:12px 0}h2{font-size:21px;margin:6px 0}p{margin:5px 0}small,summary{font-size:15px}small{color:#cdbfb6}section{padding:30px 0}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:8px}input,select,button,footer a{min-width:0;font:inherit;color:inherit;background:#211c20;border:1px solid #a78a5b80;padding:10px;border-radius:9px}button,summary,select{cursor:pointer}button:hover,footer a:hover{background:#533040}footer a{text-decoration:none;color:#ffdaa1}header{margin:24px 0 12px}article,details{padding:18px;background:#1a181d;border:1px solid #ffffff17;margin:12px 0;border-radius:14px;overflow-wrap:anywhere}article{border-left:3px solid #b58d59}article.ann{border-color:#e98495}article.ann time{color:#ffa2b2}footer{margin-top:14px}small a{display:inline-block;padding:6px 4px}#more{width:100%}@media(max-width:620px){form{grid-template-columns:1fr 1fr}input{grid-column:span 2}article{padding:14px}h2{font-size:19px}}
 </style>
-<nav><a href="./">OPERA ATLAS</a><a id="back" href="./#nino">3D</a><div><a href="?lang=ka">KA</a> · <a href="?lang=en">EN</a> · <a href="?lang=it">IT</a></div></nav>
+<nav><a href="./">OPERA ATLAS</a><a id="back" href="./#nino">3D</a><a id="productionsLink" href="../productions.html?lang=ka">დადგმები</a><div><a href="?lang=ka">KA</a> · <a href="?lang=en">EN</a> · <a href="?lang=it">IT</a></div></nav>
 <section><a id="bio" href="../nino-surguladze.html">ნინო სურგულაძე</a><h1>გამოსვლების არქივი</h1><small id="stats"></small></section>
-<form><input type="search" id="q"><select id="country"></select><select id="city"></select><select id="year"></select><select id="kind"></select></form>
+<form><input type="search" id="q"><select id="country"></select><select id="city"></select><select id="year"></select><select id="kind"></select><select id="production"></select></form>
 <header><span role="status" id="count">…</span><button id="reset">გასუფთავება</button></header>
 <details><summary></summary><div id="notes"></div></details><main></main><button hidden id="more"></button>
 <script src="places.js?v=2"></script>
@@ -19,9 +19,11 @@ en:['Performance archive','23 countries · 72 locations · 394 entries in Georgi
 it:['Archivio delle esibizioni','23 paesi · 72 località · 394 voci in georgiano','Globo','Città, ruolo, opera…','Tutti i paesi','Tutte le località','Tutti gli anni','Tutti i tipi','Data','Data esatta','Periodo / altro','Annuncio','Cancella','Note e date controverse','Voci','Vedi sul globo','Mostra altro','p.','Archivio non disponibile','Nino Surguladze']
 }[lang];
 const put=(s,v)=>$(s).textContent=v;
-put('h1',t[0]);put('#stats',t[1]);put('#back','← '+t[2]);$('#back').href='./?lang='+lang+'#nino';put('#bio',t[19]);put('#reset',t[12]);put('summary',t[13]+' · 14');put('#more',t[16]);$('#q').placeholder=t[3];document.title=t[19]+' · '+t[0]+' | Opera Atlas';
-const fields=[...$('form').elements], [q,country,city,year,kind]=fields;
-fields.forEach((el,i)=>el.setAttribute('aria-label',t[i+3]));
+put('h1',t[0]);put('#stats',t[1]);put('#back','← '+t[2]);$('#back').href='./?lang='+lang+'#nino';put('#bio',t[19]);$('#bio').href='../nino-surguladze.html?lang='+lang;put('#reset',t[12]);put('summary',t[13]+' · 14');put('#more',t[16]);$('#q').placeholder=t[3];document.title=t[19]+' · '+t[0]+' | Opera Atlas';
+const pText={ka:['ყველა დადგმა','დადგმის დეტალები','დირიჟორი','რეჟისორი','დადგმები'],en:['All productions','Production details','Conductor','Stage director','Productions'],it:['Tutte le produzioni','Dettagli della produzione','Direttore','Regista','Produzioni']}[lang];
+put('#productionsLink',pText[4]);$('#productionsLink').href='../productions.html?lang='+lang;
+const fields=[...$('form').elements], [q,country,city,year,kind,production]=fields;
+fields.forEach((el,i)=>el.setAttribute('aria-label',i===5?pText[0]:t[i+3]));
 function add(el,tag,str=''){const child=document.createElement(tag);child.textContent=str;el.append(child);return child}
 function refs(el,urls,page){
  const small=add(el,'small','PDF · '+t[17]+' '+page+'  ');
@@ -30,8 +32,13 @@ function refs(el,urls,page){
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’\-]/g,'').trim();
 async function init(){
  const {rows,notes}=await (await fetch('performances.json')).json(),places=window.archivePlaces;
+ const projects=await fetch('../productions.json').then(r=>r.ok?r.json():[]).catch(()=>[]),byKey=new Map();
+ for(const p of projects)for(const k of p.rowKeys)byKey.set(JSON.stringify(k),p);
+ const partnerName=p=>p?.name[lang==='ka'?0:1]||'';
+ production.disabled=!projects.length;
  for(const [title,body,urls,p] of notes){const a=add($('#notes'),'article');add(a,'b',title);add(a,'p',body);refs(a,urls,p)}
- const data=rows.map(r=>({r,years:r[0].match(/\d{4}/g)||[],type:r[1]==='ანონსი'?11:r[0].length===10?9:10,key:fold([...places[r[2]].slice(0,4),...r.slice(0,6)].join(' '))}));
+ const data=rows.map(r=>{const project=byKey.get(JSON.stringify(r.slice(0,5)));return {r,project,years:r[0].match(/\d{4}/g)||[],type:r[1]==='ანონსი'?11:r[0].length===10?9:10,key:fold([...places[r[2]].slice(0,4),...r.slice(0,6),...(project?.conductor?.name||[]),...(project?.director?.name||[]),project?.title||''].join(' '))}});
+ production.replaceChildren(new Option(pText[0],''),...projects.filter(p=>p.rowKeys.length).map(p=>new Option(p.title+' · '+p.year+' · '+p.location[lang==='ka'?0:1],p.id)));
  function options(el,i,items){el.replaceChildren(new Option(t[i],''),...items.map(([n,v])=>new Option(n,v)))}
  options(country,4,[...new Set(places.map(p=>p[ix+1]))].map(n=>[n,n]));
  function cities(){options(city,5,places.map((p,i)=>[p[ix],i]).filter(([,i])=>!country.value||places[i][ix+1]===country.value))}
@@ -40,22 +47,25 @@ async function init(){
  if(country.value){cities();city.value=params.get('city')||''}
  let result,shown;
  function more(){
- for(const {r:[date,status,i,hall,work,role,urls,p],type} of result.slice(shown,shown+24)){
+ for(const {r:[date,status,i,hall,work,role,urls,p],type,project} of result.slice(shown,shown+24)){
  const a=add($('main'),'article'),place=places[i],head=add(a,'div');
  if(type===11)a.className='ann';
  const stamp=add(head,'time',date+' · '+status+(type===11&&ix?' · '+t[11]:''));
  stamp.title=t[8];add(a,'h2',work);add(a,'p',role);add(a,'b',place[ix]+', '+place[ix+1]);add(a,'p',hall);
+ if(project){const credits=add(a,'p');for(const [k,label,path] of [['conductor',pText[2],'conductors.html'],['director',pText[3],'directors.html']]){const who=project[k];if(!who)continue;const group=add(credits,'span');group.style.display='block';group.append(label+': ');if(who.id)add(group,'a',partnerName(who)).href='../'+path+'?lang='+lang+'&filter=nino#'+who.id;else group.append(partnerName(who));}}
  const f=add(a,'footer');refs(f,urls,p);add(f,'a',t[15]+' ↗').href='./?lang='+lang+'#archive-'+i;
+ if(project)add(f,'a',pText[1]+' ↗').href='../productions.html?lang='+lang+'#'+project.id;
  }
  shown+=24;$('#more').hidden=shown>=result.length
  }
  function render(){
  const words=fold(q.value).split(/\s+/);
- result=data.filter(d=>(!country.value||places[d.r[2]][ix+1]===country.value)&&(!city.value||d.r[2]===+city.value)&&(!year.value||d.years.includes(year.value))&&(!kind.value||d.type===+kind.value)&&words.every(w=>d.key.includes(w)));
+ result=data.filter(d=>(!country.value||places[d.r[2]][ix+1]===country.value)&&(!city.value||d.r[2]===+city.value)&&(!year.value||d.years.includes(year.value))&&(!kind.value||d.type===+kind.value)&&(!production.value||d.project?.id===production.value)&&words.every(w=>d.key.includes(w)));
  put('#count',t[14]+' · '+result.length+' / '+rows.length);$('main').replaceChildren();shown=0;more();
  const u=new URLSearchParams({lang});for(const el of fields)if(el.value)u.set(el.id,el.value);
  const href='?'+u;if(location.search!==href)history.replaceState(null,'',href);
  $('#back').href='./?lang='+lang+(city.value?'#archive-'+city.value:'#nino');
+ $('#productionsLink').href='../productions.html?lang='+lang+(production.value?'#'+production.value:'');
  document.querySelectorAll('nav div a').forEach(a=>{u.set('lang',a.textContent.toLowerCase());a.href='?'+u})
  }
  $('form').onsubmit=e=>e.preventDefault();q.oninput=render;
