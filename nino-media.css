@@ -11,3 +11,5 @@
 html:not([lang=ka]) .archive-ka[data-non-ka]{display:block}
 .archive-group .archive-entry{grid-template-columns:1fr}
 @media(max-width:600px){.section-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.archive-video{display:block;width:100%;max-width:680px;aspect-ratio:16/9;object-fit:contain;border-radius:12px;background:#09090a;margin:14px 0;border:1px solid var(--line)}
