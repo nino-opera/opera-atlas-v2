@@ -425,6 +425,39 @@ def check_creative(browser,width,height):
     assert not errors,errors
     p.close()
 
+
+def check_photos(browser,width,height):
+    p=browser.new_page(viewport={'width':width,'height':height},has_touch=width<500)
+    errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+    p.goto(urljoin(base,'../photo-chronology.html?lang=ka'))
+    p.wait_for_selector('.year-group')
+    assert p.locator('.year-group').count()==30
+    assert p.locator('.photo-button').count()==25
+    assert p.locator('.source').count()==41
+    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+    p.locator('#search').fill('ახალი ზელანდია')
+    assert p.locator('.year-group').count()==3
+    p.locator('#reset').click()
+    p.locator('#year').select_option('2026')
+    assert p.locator('.year-group').count()==1
+    assert p.locator('.photo-button').count()==9
+    p.locator('.photo-button').first.click()
+    assert p.locator('#viewer').is_visible()
+    p.locator('#viewer-next').click()
+    assert p.locator('#viewer-count').inner_text()=='2 / 9'
+    p.locator('#viewer-close').click()
+    p.locator('#year').select_option('unknown')
+    assert p.locator('.photo-button').count()==15
+    p.locator('#kind').select_option('portrait')
+    assert p.locator('.source').count()==0
+    p.locator('[data-lang=en]').click()
+    assert p.locator('h1').inner_text()=='Nino’s photo chronology'
+    p.locator('[data-lang=it]').click()
+    assert p.locator('h1').inner_text()=='Cronologia fotografica di Nino'
+    assert not errors,errors
+    print('Photo chronology',browser.browser_type.name,width,'search, date, type, viewer and translations OK')
+    p.close()
+
 with sync_playwright() as pw:
     with pw.chromium.launch(args=['--enable-unsafe-swiftshader','--use-angle=swiftshader']) as b:
         if not os.environ.get("ATLAS_URL"):
@@ -437,11 +470,14 @@ with sync_playwright() as pw:
             p.locator('#back-globe').wait_for()
             p.close()
             print("Missing texture recovery options OK")
+        check_photos(b,1440,900)
+        check_photos(b,390,844)
         check(b,1440,900)
         check(b,390,844)
         check_creative(b,1440,900)
         check_creative(b,390,844)
     with pw.webkit.launch() as b:
+        check_photos(b,390,844)
         check(b,390,844)
         check(b,320,568,True)
 

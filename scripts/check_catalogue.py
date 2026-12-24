@@ -38,3 +38,19 @@ for row in events:
   dest=urlparse(row['ticket'])
   assert dest.scheme=='https' and dest.hostname in {'tkt.ge','www.tkt.ge','biletebi.ge','www.biletebi.ge','tickets.teatroreal.es','teatroregiotorino.vivaticket.it','opera.org.au'}
 print('Listings',len(events),'with ticket links',sum(bool(x.get('ticket')) for x in events))
+
+photos=json.loads(re.search(r'id="archive-data" type="application/json">(.*?)</script>',Path('photo-chronology.html').read_text(),re.S)[1])
+assert len(photos)==30 and len({g['id'] for g in photos})==30
+assert sum('img' in i for g in photos for i in g['items'])==25
+assert sum('img' not in i for g in photos for i in g['items'])==41
+assert any(g['year'] is None and g['id']=='undated-portraits' for g in photos)
+productions={p['id'] for p in load('productions.json')}
+for g in photos:
+ assert not g.get('production') or g['production'] in productions
+ assert len(g['title'])==3 and all(g['title'])
+ for item in g['items']:
+  assert len(item['label'])==3 and all(item['label'])
+  if 'img' in item:assert Path(item['img']).is_file(),item['img']
+  if 'url' in item:assert urlparse(item['url']).scheme=='https'
+  if 'license' in item:assert 'url' in item and item['credit']
+print('Photo chronology',len(photos),'groups, 25 images and 41 source links')
