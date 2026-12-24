@@ -1757,7 +1757,7 @@ class OperaAtlas {
     archive.href='archive.html?lang='+this.currentLang;
     archive.textContent=({ka:'ნინოს სრული არქივი',en:'Nino’s full archive',it:'Archivio completo di Nino'})[this.currentLang];
     grid.querySelector('header').append(archive);
-    for(const kind of ['conductors','directors','productions']){
+    for(const kind of ['conductors','directors','productions','partners']){
       const link=document.createElement('a');link.dataset.creative=kind;grid.querySelector('header').append(link);
     }
     for(const opera of OPERA_HOUSES){
@@ -3861,10 +3861,10 @@ class OperaAtlas {
   }
 
   renderCreativeLinks(){
-    const labels={ka:['დირიჟორები','რეჟისორები','დადგმები'],en:['Conductors','Stage directors','Productions'],it:['Direttori d’orchestra','Registi','Produzioni']}[this.currentLang];
+    const labels={ka:['დირიჟორები','რეჟისორები','დადგმები','პარტნიორები'],en:['Conductors','Stage directors','Productions','Stage partners'],it:['Direttori d’orchestra','Registi','Produzioni','Partner di scena']}[this.currentLang];
     for(const a of document.querySelectorAll('[data-creative]')){
       const kind=a.dataset.creative;
-      a.textContent=labels[kind==='conductors'?0:kind==='directors'?1:2];
+      a.textContent=labels[kind==='conductors'?0:kind==='directors'?1:kind==='productions'?2:3];
       a.href='../'+kind+'.html?lang='+this.currentLang;
     }
   }

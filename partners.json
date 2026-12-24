@@ -1,0 +1,2494 @@
+[
+  {
+    "id": "abramo-rosalen",
+    "name": [
+      "აბრამო როზალენი",
+      "Abramo Rosalen",
+      "Abramo Rosalen"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "Il Re",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "aigul-khismatullina",
+    "name": [
+      "აიგულ ხისმატულინა",
+      "Aigul Khismatullina",
+      "Aigul Khismatullina"
+    ],
+    "projects": [
+      {
+        "id": "barcelona-rigoletto-2021",
+        "role": "Gilda",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "alessandra-ruffini",
+    "name": [
+      "ალესანდრა რუფინი",
+      "Alessandra Ruffini",
+      "Alessandra Ruffini"
+    ],
+    "projects": [
+      {
+        "id": "milan-iphigenie-2002",
+        "role": "La Première Grecque",
+        "evidence": "cast",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ]
+  },
+  {
+    "id": "alexander-marev",
+    "name": [
+      "ალექსანდრ მარევი",
+      "Alexander Marev",
+      "Alexander Marev"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Hunter",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "alexander-robin-baker",
+    "name": [
+      "ალექსანდერ რობინ ბეიკერი",
+      "Alexander Robin Baker",
+      "Alexander Robin Baker"
+    ],
+    "projects": [
+      {
+        "id": "bergen-capuleti-2016",
+        "role": "Lorenzo",
+        "evidence": "cast",
+        "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
+      }
+    ]
+  },
+  {
+    "id": "amanda-roocroft",
+    "name": [
+      "ამანდა რუკროფტი",
+      "Amanda Roocroft",
+      "Amanda Roocroft"
+    ],
+    "projects": [
+      {
+        "id": "london-onegin-2006",
+        "role": "Tatyana",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "amelia-berry",
+    "name": [
+      "ამელია ბერი",
+      "Amelia Berry",
+      "Amelia Berry"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Frasquita",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Frasquita",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Frasquita",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "andrea-silvestrelli",
+    "name": [
+      "ანდრეა სილვესტრელი",
+      "Andrea Silvestrelli",
+      "Andrea Silvestrelli"
+    ],
+    "projects": [
+      {
+        "id": "new-york-rigoletto-2010",
+        "role": "Sparafucile (29.09)",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "anton-rositskiy",
+    "name": [
+      "ანტონ როსიცკი",
+      "Anton Rositskiy",
+      "Anton Rositskiy"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Prince",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "antonello-ceron",
+    "name": [
+      "ანტონელო ჩერონი",
+      "Antonello Ceron",
+      "Antonello Ceron"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Aufide",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ]
+  },
+  {
+    "id": "aquiles-machado",
+    "name": [
+      "აკილეს მაჩადო",
+      "Aquiles Machado",
+      "Aquiles Machado"
+    ],
+    "projects": [
+      {
+        "id": "bari-aida-2017",
+        "role": "Radamès",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "arturo-chacon-cruz",
+    "name": [
+      "არტურო ჩაკონ-კრუსი",
+      "Arturo Chacón-Cruz",
+      "Arturo Chacón-Cruz"
+    ],
+    "projects": [
+      {
+        "id": "beit-mery-norma-2015",
+        "role": "Pollione",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "ausrine-stundyte",
+    "name": [
+      "აუშრინე სტუნდიტე",
+      "Ausrine Stundyte",
+      "Ausrine Stundyte"
+    ],
+    "projects": [
+      {
+        "id": "madrid-fiery-angel-2022",
+        "role": "Renata",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "barbara-di-castri",
+    "name": [
+      "ბარბარა დი კასტრი",
+      "Barbara Di Castri",
+      "Barbara Di Castri"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Marie",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      }
+    ]
+  },
+  {
+    "id": "barbara-frittoli",
+    "name": [
+      "ბარბარა ფრიტოლი",
+      "Barbara Frittoli",
+      "Barbara Frittoli"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Anaï",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ]
+  },
+  {
+    "id": "burak-bilgili",
+    "name": [
+      "ბურაკ ბილგილი",
+      "Burak Bilgili",
+      "Burak Bilgili"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "Amonasro",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "carmen-giannattasio",
+    "name": [
+      "კარმენ ჯანატაზიო",
+      "Carmen Giannattasio",
+      "Carmen Giannattasio"
+    ],
+    "projects": [
+      {
+        "id": "beit-mery-norma-2015",
+        "role": "Norma",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "catherine-wyn-rogers",
+    "name": [
+      "კეტრინ უინ-როჯერსი",
+      "Catherine Wyn-Rogers",
+      "Catherine Wyn-Rogers"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Filipyevna",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "christina-nassif",
+    "name": [
+      "კრისტინა ნასიფი",
+      "Christina Nassif",
+      "Christina Nassif"
+    ],
+    "projects": [
+      {
+        "id": "beirut-requiem-2013",
+        "role": "Soprano",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "christine-schafer",
+    "name": [
+      "კრისტინე შეფერი",
+      "Christine Schäfer",
+      "Christine Schäfer"
+    ],
+    "projects": [
+      {
+        "id": "new-york-rigoletto-2010",
+        "role": "Gilda (29.09)",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "christopher-tiesi",
+    "name": [
+      "კრისტოფერ ტიესი",
+      "Christopher Tiesi",
+      "Christopher Tiesi"
+    ],
+    "projects": [
+      {
+        "id": "bergen-capuleti-2016",
+        "role": "Tebaldo",
+        "evidence": "cast",
+        "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
+      }
+    ]
+  },
+  {
+    "id": "christy-li",
+    "name": [
+      "კრისტი ლი",
+      "Christy Li",
+      "Christy Li"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "High Priestess",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "claudio-sgura",
+    "name": [
+      "კლაუდიო სგურა",
+      "Claudio Sgura",
+      "Claudio Sgura"
+    ],
+    "projects": [
+      {
+        "id": "bogota-rigoletto-2015",
+        "role": "Rigoletto",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "corinne-winters",
+    "name": [
+      "კორინ უინტერსი",
+      "Corinne Winters",
+      "Corinne Winters"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Rusalka",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "daniel-billings",
+    "name": [
+      "დენიელ ბილინგსი",
+      "Daniel Billings",
+      "Daniel Billings"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Captain",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "dario-russo",
+    "name": [
+      "დარიო რუსო",
+      "Dario Russo",
+      "Dario Russo"
+    ],
+    "projects": [
+      {
+        "id": "budapest-luisa-2015",
+        "role": "Count Walter",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "dario-schmunck",
+    "name": [
+      "დარიო შმუნკი",
+      "Dario Schmunck",
+      "Dario Schmunck"
+    ],
+    "projects": [
+      {
+        "id": "beirut-requiem-2013",
+        "role": "Tenor",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "dario-solari",
+    "name": [
+      "დარიო სოლარი",
+      "Dario Solari",
+      "Dario Solari"
+    ],
+    "projects": [
+      {
+        "id": "bologna-trovatore-2019",
+        "role": "Conte di Luna",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "darren-stokes",
+    "name": [
+      "დარენ სტოუკსი",
+      "Darren Stokes",
+      "Darren Stokes"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Zaretsky",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "david-gvinianidze",
+    "name": [
+      "დავით ღვინიანიძე",
+      "David Gvinianidze",
+      "David Gvinianidze"
+    ],
+    "projects": [
+      {
+        "id": "carnegie-tribute-2018",
+        "role": "Adagio duet",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "deyan-vatchkov",
+    "name": [
+      "დეიან ვაჩკოვი",
+      "Deyan Vatchkov",
+      "Deyan Vatchkov"
+    ],
+    "projects": [
+      {
+        "id": "milan-iphigenie-2002",
+        "role": "Secondo Generale Greco",
+        "evidence": "cast",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ]
+  },
+  {
+    "id": "dimitris-tiliakos",
+    "name": [
+      "დიმიტრის ტილიაკოსი",
+      "Dimitris Tiliakos",
+      "Dimitris Tiliakos"
+    ],
+    "projects": [
+      {
+        "id": "madrid-fiery-angel-2022",
+        "role": "Ruprecht",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "dina-kuznetsova",
+    "name": [
+      "დინა კუზნეცოვა",
+      "Dina Kuznetsova",
+      "Dina Kuznetsova"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Tatyana",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "dmitri-hvorostovsky",
+    "name": [
+      "დიმიტრი ხვოროსტოვსკი",
+      "Dmitri Hvorostovsky",
+      "Dmitri Hvorostovsky"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Onegin",
+        "evidence": "alternate"
+      },
+      {
+        "id": "london-onegin-2006",
+        "role": "Onegin",
+        "evidence": "cast"
+      }
+    ],
+    "catalogue": "dmitri-hvorostovsky.html",
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hvorostovsky_(cropped).jpeg/500px-Hvorostovsky_(cropped).jpeg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hvorostovsky_(cropped).jpeg",
+      "author": "Kremlin.ru",
+      "lic": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Hvorostovsky_(cropped).jpeg"
+    }
+  },
+  {
+    "id": "elena-borin",
+    "name": [
+      "ელენა ბორინი",
+      "Elena Borin",
+      "Elena Borin"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "Anna",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ]
+  },
+  {
+    "id": "elena-mosuc",
+    "name": [
+      "ელენა მოშუკი",
+      "Elena Moșuc",
+      "Elena Moșuc"
+    ],
+    "projects": [
+      {
+        "id": "budapest-luisa-2015",
+        "role": "Luisa",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "elena-popovskaya",
+    "name": [
+      "ელენა პოპოვსკაია",
+      "Elena Popovskaya",
+      "Elena Popovskaya"
+    ],
+    "projects": [
+      {
+        "id": "madrid-fiery-angel-2022",
+        "role": "Renata",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "elia-fabbian",
+    "name": [
+      "ელია ფაბიანი",
+      "Elia Fabbian",
+      "Elia Fabbian"
+    ],
+    "projects": [
+      {
+        "id": "bari-aida-2017",
+        "role": "Amonasro",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "emma-pearson",
+    "name": [
+      "ემა პირსონი",
+      "Emma Pearson",
+      "Emma Pearson"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Micaëla",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Micaëla",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Micaëla",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "eric-cutler",
+    "name": [
+      "ერიკ კატლერი",
+      "Eric Cutler",
+      "Eric Cutler"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Aménophis",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      },
+      {
+        "id": "salzburg-moise-2009",
+        "role": "Aménophis",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "erika-grimaldi",
+    "name": [
+      "ერიკა გრიმალდი",
+      "Erika Grimaldi",
+      "Erika Grimaldi"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Anaï",
+        "evidence": "cast",
+        "date": "12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      }
+    ]
+  },
+  {
+    "id": "erwin-schrott",
+    "name": [
+      "ერვინ შროტი",
+      "Erwin Schrott",
+      "Erwin Schrott"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Pharaon",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Erwin_Schrott_(DFDB).JPG/500px-Erwin_Schrott_(DFDB).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Erwin_Schrott_(DFDB).JPG",
+      "author": "Dein Freund der Baum",
+      "lic": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Erwin_Schrott_(DFDB).JPG"
+    }
+  },
+  {
+    "id": "evgeny-stavinsky",
+    "name": [
+      "ევგენი სტავინსკი",
+      "Evgeny Stavinsky",
+      "Evgeny Stavinsky"
+    ],
+    "projects": [
+      {
+        "id": "liege-lohengrin-2027",
+        "role": "King Heinrich",
+        "evidence": "upcoming"
+      },
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Vodník",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "francesco-demuro",
+    "name": [
+      "ფრანჩესკო დემურო",
+      "Francesco Demuro",
+      "Francesco Demuro"
+    ],
+    "projects": [
+      {
+        "id": "verona-romeo-2013",
+        "role": "Roméo",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "francesco-meli",
+    "name": [
+      "ფრანჩესკო მელი",
+      "Francesco Meli",
+      "Francesco Meli"
+    ],
+    "projects": [
+      {
+        "id": "new-york-rigoletto-2010",
+        "role": "Duca di Mantova (29.09)",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "franco-vassallo",
+    "name": [
+      "ფრანკო ვასალო",
+      "Franco Vassallo",
+      "Franco Vassallo"
+    ],
+    "projects": [
+      {
+        "id": "parma-trouvere-2018",
+        "role": "Comte de Luna",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "frank-lopardo",
+    "name": [
+      "ფრენკ ლოპარდო",
+      "Frank Lopardo",
+      "Frank Lopardo"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Lensky",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "genia-kuhmeier",
+    "name": [
+      "გენია კიუმაიერი",
+      "Genia Kühmeier",
+      "Genia Kühmeier"
+    ],
+    "projects": [
+      {
+        "id": "milan-iphigenie-2002",
+        "role": "Artemide",
+        "evidence": "cast",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ]
+  },
+  {
+    "id": "george-andguladze",
+    "name": [
+      "გიორგი ანდღულაძე",
+      "George Andguladze",
+      "George Andguladze"
+    ],
+    "projects": [
+      {
+        "id": "tbilisi-requiem-2018",
+        "role": "Bass",
+        "evidence": "cast"
+      },
+      {
+        "id": "bari-aida-2017",
+        "role": "Il Re",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "george-gagnidze",
+    "name": [
+      "გია გაგნიძე",
+      "George Gagnidze",
+      "George Gagnidze"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "Nabucco",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ],
+    "catalogue": "george-gagnidze.html",
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/George_Gagnidze.jpg/500px-George_Gagnidze.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/George_Gagnidze.jpg",
+      "author": "Jorrjio",
+      "lic": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:George_Gagnidze.jpg"
+    }
+  },
+  {
+    "id": "giorgio-berrugi",
+    "name": [
+      "ჯორჯო ბერუჯი",
+      "Giorgio Berrugi",
+      "Giorgio Berrugi"
+    ],
+    "projects": [
+      {
+        "id": "verona-romeo-2015",
+        "role": "Roméo",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "giorgio-giuseppini",
+    "name": [
+      "ჯორჯო ჯუზეპინი",
+      "Giorgio Giuseppini",
+      "Giorgio Giuseppini"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Osiride",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ]
+  },
+  {
+    "id": "giovanni-battista-parodi",
+    "name": [
+      "ჯოვანი ბატისტა პაროდი",
+      "Giovanni Battista Parodi",
+      "Giovanni Battista Parodi"
+    ],
+    "projects": [
+      {
+        "id": "milan-iphigenie-2002",
+        "role": "Patrocle",
+        "evidence": "cast",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ]
+  },
+  {
+    "id": "giovanni-formisano",
+    "name": [
+      "ჯოვანი ფორმიზანო",
+      "Giovanni Formisano",
+      "Giovanni Formisano"
+    ],
+    "projects": [
+      {
+        "id": "carnegie-tribute-2018",
+        "role": "Rigoletto quartet · Duke",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "giuseppe-filianoti",
+    "name": [
+      "ჯუზეპე ფილიანოტი",
+      "Giuseppe Filianoti",
+      "Giuseppe Filianoti"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Aménophis",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ]
+  },
+  {
+    "id": "giuseppe-gipali",
+    "name": [
+      "ჯუზეპე ჯიპალი",
+      "Giuseppe Gipali",
+      "Giuseppe Gipali"
+    ],
+    "projects": [
+      {
+        "id": "parma-trouvere-2018",
+        "role": "Manrique",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "giuseppe-sabbatini",
+    "name": [
+      "ჯუზეპე საბატინი",
+      "Giuseppe Sabbatini",
+      "Giuseppe Sabbatini"
+    ],
+    "projects": [
+      {
+        "id": "parma-faust-2007",
+        "role": "Faust",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "gocha-datusani",
+    "name": [
+      "გოჩა დათუსანი",
+      "Gocha Datusani",
+      "Gocha Datusani"
+    ],
+    "projects": [
+      {
+        "id": "beit-mery-norma-2015",
+        "role": "Oroveso",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "guanqun-yu",
+    "name": [
+      "გუანციუნ იუ",
+      "Guanqun Yu",
+      "Guanqun Yu"
+    ],
+    "projects": [
+      {
+        "id": "bologna-trovatore-2019",
+        "role": "Leonora",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "henry-ngan",
+    "name": [
+      "ჰენრი ნგანი",
+      "Henry Ngan",
+      "Henry Ngan"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "Messenger",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "hongni-wu",
+    "name": [
+      "ჰონგნი უ",
+      "Hongni Wu",
+      "Hongni Wu"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Kitchen boy",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "ian-koziara",
+    "name": [
+      "იან კოზიარა",
+      "Ian Koziara",
+      "Ian Koziara"
+    ],
+    "projects": [
+      {
+        "id": "liege-lohengrin-2027",
+        "role": "Lohengrin",
+        "evidence": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "iano-alibegashvili",
+    "name": [
+      "იანო ალიბეგაშვილი",
+      "Iano Alibegashvili",
+      "Iano Alibegashvili"
+    ],
+    "projects": [
+      {
+        "id": "tbilisi-requiem-2018",
+        "role": "Soprano",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "igor-gnidii",
+    "name": [
+      "იგორ გნიდი",
+      "Igor Gnidii",
+      "Igor Gnidii"
+    ],
+    "projects": [
+      {
+        "id": "bergen-capuleti-2016",
+        "role": "Capellio",
+        "evidence": "cast",
+        "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
+      }
+    ]
+  },
+  {
+    "id": "ildar-abdrazakov",
+    "name": [
+      "ილდარ აბდრაზაკოვი",
+      "Ildar Abdrazakov",
+      "Ildar Abdrazakov"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Moïse",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      },
+      {
+        "id": "salzburg-moise-2009",
+        "role": "Moïse",
+        "evidence": "cast"
+      },
+      {
+        "id": "milan-moise-2003",
+        "role": "Moïse",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Ildar_Abdrazakov.jpg/500px-Ildar_Abdrazakov.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ildar_Abdrazakov.jpg",
+      "author": "Gil Zetbase",
+      "lic": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Ildar_Abdrazakov.jpg"
+    }
+  },
+  {
+    "id": "irina-lungu",
+    "name": [
+      "ირინა ლუნგუ",
+      "Irina Lungu",
+      "Irina Lungu"
+    ],
+    "projects": [
+      {
+        "id": "verona-romeo-2015",
+        "role": "Juliette",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "iwona-sobotka",
+    "name": [
+      "ივონა სობოტკა",
+      "Iwona Sobotka",
+      "Iwona Sobotka"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "Aida",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "james-benjamin-rodgers",
+    "name": [
+      "ჯეიმს ბენჯამინ როჯერსი",
+      "James Benjamin Rodgers",
+      "James Benjamin Rodgers"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Le Remendado",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Le Remendado",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Le Remendado",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "james-clayton",
+    "name": [
+      "ჯეიმს კლეიტონი",
+      "James Clayton",
+      "James Clayton"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Escamillo",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Escamillo",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Escamillo",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "james-harrison",
+    "name": [
+      "ჯეიმს ჰარისონი",
+      "James Harrison",
+      "James Harrison"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Moralès / Le Dancaïre",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Moralès / Le Dancaïre",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Moralès / Le Dancaïre",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "jana-kurucova",
+    "name": [
+      "იანა კურუცოვა",
+      "Jana Kurucová",
+      "Jana Kurucová"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Foreign Princess",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "jeff-mattsey",
+    "name": [
+      "ჯეფ მეტსი",
+      "Jeff Mattsey",
+      "Jeff Mattsey"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Dancaïre",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "jiri-rajnis",
+    "name": [
+      "ირჟი რაინიში",
+      "Jiří Rajniš",
+      "Jiří Rajniš"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Forester",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "joseph-hu",
+    "name": [
+      "ჯოზეფ ჰუ",
+      "Joseph Hu",
+      "Joseph Hu"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Remendado",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "joyce-el-khoury",
+    "name": [
+      "ჯოის ელ-ხური",
+      "Joyce El-Khoury",
+      "Joyce El-Khoury"
+    ],
+    "projects": [
+      {
+        "id": "beirut-requiem-2013",
+        "role": "Soprano",
+        "evidence": "alternate"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/NLN_Joyce_El-Khoury.jpg/500px-NLN_Joyce_El-Khoury.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/NLN_Joyce_El-Khoury.jpg",
+      "author": "Thomas Good / NLN",
+      "lic": "CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:NLN_Joyce_El-Khoury.jpg"
+    }
+  },
+  {
+    "id": "juan-francisco-gatell",
+    "name": [
+      "ხუან ფრანსისკო გატელი",
+      "Juan Francisco Gatell",
+      "Juan Francisco Gatell"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Éliézer",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      }
+    ]
+  },
+  {
+    "id": "julia-novikova",
+    "name": [
+      "იულია ნოვიკოვა",
+      "Julia Novikova",
+      "Julia Novikova"
+    ],
+    "projects": [
+      {
+        "id": "mantua-rigoletto-2010",
+        "role": "Gilda",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "katerina-hebelkova",
+    "name": [
+      "კატერჟინა ჰებელკოვა",
+      "Kateřina Hebelková",
+      "Kateřina Hebelková"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Second Nymph",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "keith-jameson",
+    "name": [
+      "კიტ ჯეიმსონი",
+      "Keith Jameson",
+      "Keith Jameson"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Triquet",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "kevin-langan",
+    "name": [
+      "კევინ ლანგანი",
+      "Kevin Langan",
+      "Kevin Langan"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Zuniga",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "kristen-darragh",
+    "name": [
+      "კრისტენ დარა",
+      "Kristen Darragh",
+      "Kristen Darragh"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Mercédès",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Mercédès",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Mercédès",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "kristina-mkhitaryan",
+    "name": [
+      "კრისტინა მხითარიანი",
+      "Kristina Mkhitaryan",
+      "Kristina Mkhitaryan"
+    ],
+    "projects": [
+      {
+        "id": "bergen-capuleti-2016",
+        "role": "Giulietta",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "lado-ataneli",
+    "name": [
+      "ლადო ათანელი",
+      "Lado Ataneli",
+      "Lado Ataneli"
+    ],
+    "projects": [
+      {
+        "id": "new-york-rigoletto-2010",
+        "role": "Rigoletto (29.09)",
+        "evidence": "cast"
+      }
+    ],
+    "catalogue": "lado-ataneli.html"
+  },
+  {
+    "id": "leigh-melrose",
+    "name": [
+      "ლი მელროუზი",
+      "Leigh Melrose",
+      "Leigh Melrose"
+    ],
+    "projects": [
+      {
+        "id": "madrid-fiery-angel-2022",
+        "role": "Ruprecht",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "leon-de-la-guardia",
+    "name": [
+      "ლეონ დე ლა გვარდია",
+      "Leon De La Guardia",
+      "Leon De La Guardia"
+    ],
+    "projects": [
+      {
+        "id": "bari-aida-2017",
+        "role": "Messenger",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "leonardo-cortellazzi",
+    "name": [
+      "ლეონარდო კორტელაცი",
+      "Leonardo Cortellazzi",
+      "Leonardo Cortellazzi"
+    ],
+    "projects": [
+      {
+        "id": "florence-alceste-2018",
+        "role": "Admeto",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "liang-li",
+    "name": [
+      "ლიან ლი",
+      "Liang Li",
+      "Liang Li"
+    ],
+    "projects": [
+      {
+        "id": "barcelona-rigoletto-2021",
+        "role": "Sparafucile",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "lucie-kankova",
+    "name": [
+      "ლუციე კანკოვა",
+      "Lucie Kaňková",
+      "Lucie Kaňková"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "First Nymph",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "maksim-aksenov",
+    "name": [
+      "მაქსიმ აქსიონოვი",
+      "Maksim Aksënov",
+      "Maksim Aksënov"
+    ],
+    "projects": [
+      {
+        "id": "turin-onegin-2013",
+        "role": "Lensky",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "marcelo-alvarez",
+    "name": [
+      "მარსელო ალვარესი",
+      "Marcelo Álvarez",
+      "Marcelo Álvarez"
+    ],
+    "projects": [
+      {
+        "id": "liege-forza-2021",
+        "role": "Don Alvaro",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "marco-berti",
+    "name": [
+      "მარკო ბერტი",
+      "Marco Berti",
+      "Marco Berti"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "Radamès",
+        "evidence": "cast"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Marco_Berti_(7171691687)_(cropped).jpg/500px-Marco_Berti_(7171691687)_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marco_Berti_(7171691687)_(cropped).jpg",
+      "author": "Yossi Zwecker / israeltourism",
+      "lic": "CC BY 2.0",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Marco_Berti_(7171691687)_(cropped).jpg"
+    }
+  },
+  {
+    "id": "marco-spotti",
+    "name": [
+      "მარკო სპოტი",
+      "Marco Spotti",
+      "Marco Spotti"
+    ],
+    "projects": [
+      {
+        "id": "bologna-trovatore-2019",
+        "role": "Ferrando",
+        "evidence": "cast"
+      },
+      {
+        "id": "parma-trouvere-2018",
+        "role": "Fernand",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "maria-jose-siri",
+    "name": [
+      "მარია ხოსე სირი",
+      "Maria José Siri",
+      "Maria José Siri"
+    ],
+    "projects": [
+      {
+        "id": "liege-forza-2021",
+        "role": "Donna Leonora",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "maria-teresa-leva",
+    "name": [
+      "მარია ტერეზა ლევა",
+      "Maria Teresa Leva",
+      "Maria Teresa Leva"
+    ],
+    "projects": [
+      {
+        "id": "bari-aida-2017",
+        "role": "Aida",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "marie-plette",
+    "name": [
+      "მარი პლეტი",
+      "Marie Plette",
+      "Marie Plette"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Mme Larina",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "marina-rebeka",
+    "name": [
+      "მარინა რებეკა",
+      "Marina Rebeka",
+      "Marina Rebeka"
+    ],
+    "projects": [
+      {
+        "id": "verona-romeo-2013",
+        "role": "Juliette",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "mariusz-kwiecien",
+    "name": [
+      "მარიუშ კვიეჩენი",
+      "Mariusz Kwiecień",
+      "Mariusz Kwiecień"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Onegin",
+        "evidence": "alternate"
+      }
+    ]
+  },
+  {
+    "id": "markus-bruck",
+    "name": [
+      "მარკუს ბრუკი",
+      "Markus Brück",
+      "Markus Brück"
+    ],
+    "projects": [
+      {
+        "id": "barcelona-rigoletto-2021",
+        "role": "Rigoletto",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "marta-calcaterra",
+    "name": [
+      "მარტა კალკატერა",
+      "Marta Calcaterra",
+      "Marta Calcaterra"
+    ],
+    "projects": [
+      {
+        "id": "bari-aida-2017",
+        "role": "High Priestess",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "massimiliano-pisapia",
+    "name": [
+      "მასიმილიანო პიზაპია",
+      "Massimiliano Pisapia",
+      "Massimiliano Pisapia"
+    ],
+    "projects": [
+      {
+        "id": "bogota-rigoletto-2015",
+        "role": "Duca",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "maurizio-muraro",
+    "name": [
+      "მაურიციო მურარო",
+      "Maurizio Muraro",
+      "Maurizio Muraro"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Voix mystérieuse",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ]
+  },
+  {
+    "id": "michele-bianchini",
+    "name": [
+      "მიკელე ბიანკინი",
+      "Michele Bianchini",
+      "Michele Bianchini"
+    ],
+    "projects": [
+      {
+        "id": "beirut-requiem-2013",
+        "role": "Bass",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "michele-pertusi",
+    "name": [
+      "მიკელე პერტუზი",
+      "Michele Pertusi",
+      "Michele Pertusi"
+    ],
+    "projects": [
+      {
+        "id": "liege-forza-2021",
+        "role": "Padre Guardiano",
+        "evidence": "cast"
+      },
+      {
+        "id": "monaco-requiem-2020",
+        "role": "Bass",
+        "evidence": "cast",
+        "date": "02.02.2020",
+        "source": "https://opmc.mc/concert/la-vie-eternelle/"
+      },
+      {
+        "id": "parma-faust-2007",
+        "role": "Méphistophélès",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "monica-tarone",
+    "name": [
+      "მონიკა ტარონე",
+      "Monica Tarone",
+      "Monica Tarone"
+    ],
+    "projects": [
+      {
+        "id": "milan-iphigenie-2002",
+        "role": "Un’Altra Greca",
+        "evidence": "cast",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ]
+  },
+  {
+    "id": "nicola-alaimo",
+    "name": [
+      "ნიკოლა ალაიმო",
+      "Nicola Alaimo",
+      "Nicola Alaimo"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Pharaon",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      },
+      {
+        "id": "salzburg-moise-2009",
+        "role": "Pharaon",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "nicolo-ceriani",
+    "name": [
+      "ნიკოლო ჩერიანი",
+      "Nicolò Ceriani",
+      "Nicolò Ceriani"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "High Priest",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ]
+  },
+  {
+    "id": "oleksandr-kyreiev",
+    "name": [
+      "ოლექსანდრ კირეევი",
+      "Oleksandr Kyreiev",
+      "Oleksandr Kyreiev"
+    ],
+    "projects": [
+      {
+        "id": "carnegie-tribute-2018",
+        "role": "Rigoletto quartet · Rigoletto",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "olga-lisovskaya",
+    "name": [
+      "ოლგა ლისოვსკაია",
+      "Olga Lisovskaya",
+      "Olga Lisovskaya"
+    ],
+    "projects": [
+      {
+        "id": "carnegie-tribute-2018",
+        "role": "Rigoletto quartet · Gilda",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "olga-maslova",
+    "name": [
+      "ოლგა მასლოვა",
+      "Olga Maslova",
+      "Olga Maslova"
+    ],
+    "projects": [
+      {
+        "id": "liege-lohengrin-2027",
+        "role": "Elsa",
+        "evidence": "upcoming"
+      }
+    ]
+  },
+  {
+    "id": "otar-jorjikia",
+    "name": [
+      "ოთარ ჯორჯიკია",
+      "Otar Jorjikia",
+      "Otar Jorjikia"
+    ],
+    "projects": [
+      {
+        "id": "tbilisi-requiem-2018",
+        "role": "Tenor",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "paolo-antognetti",
+    "name": [
+      "პაოლო ანტონეტი",
+      "Paolo Antognetti",
+      "Paolo Antognetti"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "Abdallo",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ]
+  },
+  {
+    "id": "paolo-battaglia",
+    "name": [
+      "პაოლო ბატალია",
+      "Paolo Battaglia",
+      "Paolo Battaglia"
+    ],
+    "projects": [
+      {
+        "id": "parma-faust-2007",
+        "role": "Brander",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "paul-gay",
+    "name": [
+      "პოლ გეი",
+      "Paul Gay",
+      "Paul Gay"
+    ],
+    "projects": [
+      {
+        "id": "hong-kong-aida-2025",
+        "role": "Ramfis",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "placido-domingo",
+    "name": [
+      "პლასიდო დომინგო",
+      "Plácido Domingo",
+      "Plácido Domingo"
+    ],
+    "projects": [
+      {
+        "id": "mantua-rigoletto-2010",
+        "role": "Rigoletto",
+        "evidence": "cast"
+      }
+    ],
+    "catalogue": "placido-domingo.html",
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg/500px-Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg",
+      "author": "Fotografías – archimadrid.es",
+      "lic": "CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg"
+    }
+  },
+  {
+    "id": "priti-gandhi",
+    "name": [
+      "პრიტი განდი",
+      "Priti Gandhi",
+      "Priti Gandhi"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Mercédès",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "rachel-copeland",
+    "name": [
+      "რეიჩელ კოუპლენდი",
+      "Rachel Copeland",
+      "Rachel Copeland"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Frasquita",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "rafal-siwek",
+    "name": [
+      "რაფალ სივეკი",
+      "Rafał Siwek",
+      "Rafał Siwek"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "Zaccaria",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Rafa%C5%82_Siwek.jpg/500px-Rafa%C5%82_Siwek.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rafa%C5%82_Siwek.jpg",
+      "author": "Rafał Kubała",
+      "lic": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Rafa%C5%82_Siwek.jpg"
+    }
+  },
+  {
+    "id": "raul-melo",
+    "name": [
+      "რაულ მელო",
+      "Raúl Melo",
+      "Raúl Melo"
+    ],
+    "projects": [
+      {
+        "id": "carnegie-tribute-2018",
+        "role": "Carmen duet",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "riccardo-massi",
+    "name": [
+      "რიკარდო მასი",
+      "Riccardo Massi",
+      "Riccardo Massi"
+    ],
+    "projects": [
+      {
+        "id": "monaco-requiem-2020",
+        "role": "Tenor",
+        "evidence": "cast",
+        "date": "02.02.2020",
+        "source": "https://opmc.mc/concert/la-vie-eternelle/"
+      },
+      {
+        "id": "bologna-trovatore-2019",
+        "role": "Manrico",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "riccardo-zanellato",
+    "name": [
+      "რიკარდო ძანელატო",
+      "Riccardo Zanellato",
+      "Riccardo Zanellato"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Osiride",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      }
+    ]
+  },
+  {
+    "id": "richard-leech",
+    "name": [
+      "რიჩარდ ლიჩი",
+      "Richard Leech",
+      "Richard Leech"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Don José",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "roberta-mameli",
+    "name": [
+      "რობერტა მამელი",
+      "Roberta Mameli",
+      "Roberta Mameli"
+    ],
+    "projects": [
+      {
+        "id": "florence-alceste-2018",
+        "role": "Ismene",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "roberta-mantegna",
+    "name": [
+      "რობერტა მანტენია",
+      "Roberta Mantegna",
+      "Roberta Mantegna"
+    ],
+    "projects": [
+      {
+        "id": "parma-trouvere-2018",
+        "role": "Léonore",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "rolando-villazon",
+    "name": [
+      "როლანდო ვილიასონი",
+      "Rolando Villazón",
+      "Rolando Villazón"
+    ],
+    "projects": [
+      {
+        "id": "london-onegin-2006",
+        "role": "Lensky (16.03)",
+        "evidence": "cast"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Rolando_Villaz%C3%B3n_2014_(cropped).JPG/500px-Rolando_Villaz%C3%B3n_2014_(cropped).JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rolando_Villaz%C3%B3n_2014_(cropped).JPG",
+      "author": "BernardoStecchino",
+      "lic": "CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:Rolando_Villaz%C3%B3n_2014_(cropped).JPG"
+    }
+  },
+  {
+    "id": "rubens-pelizzari",
+    "name": [
+      "რუბენს პელიცარი",
+      "Rubens Pelizzari",
+      "Rubens Pelizzari"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "Ismaele",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ]
+  },
+  {
+    "id": "ruggero-raimondi",
+    "name": [
+      "რუჯერო რაიმონდი",
+      "Ruggero Raimondi",
+      "Ruggero Raimondi"
+    ],
+    "projects": [
+      {
+        "id": "mantua-rigoletto-2010",
+        "role": "Sparafucile",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "saimir-pirgu",
+    "name": [
+      "საიმირ პირგუ",
+      "Saimir Pirgu",
+      "Saimir Pirgu"
+    ],
+    "projects": [
+      {
+        "id": "barcelona-rigoletto-2021",
+        "role": "Duca",
+        "evidence": "cast"
+      }
+    ],
+    "photo": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg/500px-15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg",
+      "author": "Lohengrin222",
+      "lic": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "file": "https://commons.wikimedia.org/wiki/File:15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg"
+    }
+  },
+  {
+    "id": "saverio-fiore",
+    "name": [
+      "სავერიო ფიორე",
+      "Saverio Fiore",
+      "Saverio Fiore"
+    ],
+    "projects": [
+      {
+        "id": "rome-moise-2010",
+        "role": "Aufide",
+        "evidence": "cast",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
+      }
+    ]
+  },
+  {
+    "id": "scott-sikon",
+    "name": [
+      "სკოტ საიკონი",
+      "Scott Sikon",
+      "Scott Sikon"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Moralès",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "silvia-dalla-benetta",
+    "name": [
+      "სილვია დალა ბენეტა",
+      "Silvia Dalla Benetta",
+      "Silvia Dalla Benetta"
+    ],
+    "projects": [
+      {
+        "id": "monaco-requiem-2020",
+        "role": "Soprano",
+        "evidence": "cast",
+        "date": "02.02.2020",
+        "source": "https://opmc.mc/concert/la-vie-eternelle/"
+      }
+    ]
+  },
+  {
+    "id": "simon-lim",
+    "name": [
+      "საიმონ ლიმი",
+      "Simon Lim",
+      "Simon Lim"
+    ],
+    "projects": [
+      {
+        "id": "bari-aida-2017",
+        "role": "Ramfis",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "simone-piazzola",
+    "name": [
+      "სიმონე პიაცოლა",
+      "Simone Piazzola",
+      "Simone Piazzola"
+    ],
+    "projects": [
+      {
+        "id": "liege-forza-2021",
+        "role": "Don Carlo",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "sofia-janelidze",
+    "name": [
+      "სოფია ჯანელიძე",
+      "Sofia Janelidze",
+      "Sofia Janelidze"
+    ],
+    "projects": [
+      {
+        "id": "liege-rusalka-2024",
+        "role": "Third Nymph",
+        "evidence": "cast",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/"
+      }
+    ]
+  },
+  {
+    "id": "sonia-ganassi",
+    "name": [
+      "სონია განასი",
+      "Sonia Ganassi",
+      "Sonia Ganassi"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Sinaïde",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "stephen-mark-brown",
+    "name": [
+      "სტივენ მარკ ბრაუნი",
+      "Stephen Mark Brown",
+      "Stephen Mark Brown"
+    ],
+    "projects": [
+      {
+        "id": "parma-faust-2007",
+        "role": "Faust",
+        "evidence": "alternate"
+      },
+      {
+        "id": "milan-iphigenie-2002",
+        "role": "Achille",
+        "evidence": "cast",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
+      }
+    ]
+  },
+  {
+    "id": "susanna-branchini",
+    "name": [
+      "სუზანა ბრანკინი",
+      "Susanna Branchini",
+      "Susanna Branchini"
+    ],
+    "projects": [
+      {
+        "id": "verona-nabucco-2017",
+        "role": "Abigaille",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
+      }
+    ]
+  },
+  {
+    "id": "svetla-vassileva",
+    "name": [
+      "სვეტლა ვასილევა",
+      "Svetla Vassileva",
+      "Svetla Vassileva"
+    ],
+    "projects": [
+      {
+        "id": "turin-onegin-2013",
+        "role": "Tatyana",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "talise-trevigne",
+    "name": [
+      "ტალის ტრევინი",
+      "Talise Trevigne",
+      "Talise Trevigne"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Micaëla",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "tom-randle",
+    "name": [
+      "ტომ რენდლი",
+      "Tom Randle",
+      "Tom Randle"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Don José",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Don José",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Don José",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "tomislav-muzek",
+    "name": [
+      "ტომისლავ მუჟეკი",
+      "Tomislav Mužek",
+      "Tomislav Mužek"
+    ],
+    "projects": [
+      {
+        "id": "milan-moise-2003",
+        "role": "Éliézer",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
+      }
+    ]
+  },
+  {
+    "id": "tonia-langella",
+    "name": [
+      "ტონია ლანჯელა",
+      "Tonia Langella",
+      "Tonia Langella"
+    ],
+    "projects": [
+      {
+        "id": "parma-trouvere-2018",
+        "role": "Inès",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "vasilij-ladjuk",
+    "name": [
+      "ვასილი ლადიუკი",
+      "Vasilij Ladjuk",
+      "Vasilij Ladjuk"
+    ],
+    "projects": [
+      {
+        "id": "turin-onegin-2013",
+        "role": "Onegin",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "vitalij-kowaljow",
+    "name": [
+      "ვიტალი კოვალიოვი",
+      "Vitalij Kowaljow",
+      "Vitalij Kowaljow"
+    ],
+    "projects": [
+      {
+        "id": "chicago-onegin-2008",
+        "role": "Gremin",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "vittorio-grigolo",
+    "name": [
+      "ვიტორიო გრიგოლო",
+      "Vittorio Grigolo",
+      "Vittorio Grigolo"
+    ],
+    "projects": [
+      {
+        "id": "mantua-rigoletto-2010",
+        "role": "Duca di Mantova",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "wade-kernot",
+    "name": [
+      "უეიდ კერნოტი",
+      "Wade Kernot",
+      "Wade Kernot"
+    ],
+    "projects": [
+      {
+        "id": "auckland-carmen-2017",
+        "role": "Zuniga",
+        "evidence": "cast"
+      },
+      {
+        "id": "christchurch-carmen-2017",
+        "role": "Zuniga",
+        "evidence": "cast"
+      },
+      {
+        "id": "wellington-carmen-2017",
+        "role": "Zuniga",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "wayne-tigges",
+    "name": [
+      "უეინ ტიგესი",
+      "Wayne Tigges",
+      "Wayne Tigges"
+    ],
+    "projects": [
+      {
+        "id": "san-diego-carmen-2011",
+        "role": "Escamillo",
+        "evidence": "cast"
+      }
+    ]
+  },
+  {
+    "id": "olafur-sigurdarson",
+    "name": [
+      "ოულაფურ სიგურდარსონი",
+      "Ólafur Sigurdarson",
+      "Ólafur Sigurdarson"
+    ],
+    "projects": [
+      {
+        "id": "liege-lohengrin-2027",
+        "role": "Telramund",
+        "evidence": "upcoming"
+      }
+    ]
+  }
+]

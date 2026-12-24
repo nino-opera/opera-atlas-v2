@@ -44,19 +44,27 @@
     "cast": [
       {
         "role": "Lohengrin",
-        "name": "Ian Koziara"
+        "name": "Ian Koziara",
+        "id": "ian-koziara",
+        "nameKA": "იან კოზიარა"
       },
       {
         "role": "Elsa",
-        "name": "Olga Maslova"
+        "name": "Olga Maslova",
+        "id": "olga-maslova",
+        "nameKA": "ოლგა მასლოვა"
       },
       {
         "role": "Telramund",
-        "name": "Ólafur Sigurdarson"
+        "name": "Ólafur Sigurdarson",
+        "id": "olafur-sigurdarson",
+        "nameKA": "ოულაფურ სიგურდარსონი"
       },
       {
         "role": "King Heinrich",
-        "name": "Evgeny Stavinsky"
+        "name": "Evgeny Stavinsky",
+        "id": "evgeny-stavinsky",
+        "nameKA": "ევგენი სტავინსკი"
       }
     ],
     "note": [
@@ -66,7 +74,8 @@
     ],
     "status": "upcoming",
     "rowKeys": [],
-    "archiveDates": []
+    "archiveDates": [],
+    "media": []
   },
   {
     "id": "hong-kong-aida-2025",
@@ -113,31 +122,45 @@
     "cast": [
       {
         "role": "Aida",
-        "name": "Iwona Sobotka"
+        "name": "Iwona Sobotka",
+        "id": "iwona-sobotka",
+        "nameKA": "ივონა სობოტკა"
       },
       {
         "role": "Radamès",
-        "name": "Marco Berti"
+        "name": "Marco Berti",
+        "id": "marco-berti",
+        "nameKA": "მარკო ბერტი"
       },
       {
         "role": "Amonasro",
-        "name": "Burak Bilgili"
+        "name": "Burak Bilgili",
+        "id": "burak-bilgili",
+        "nameKA": "ბურაკ ბილგილი"
       },
       {
         "role": "Ramfis",
-        "name": "Paul Gay"
+        "name": "Paul Gay",
+        "id": "paul-gay",
+        "nameKA": "პოლ გეი"
       },
       {
         "role": "Il Re",
-        "name": "Abramo Rosalen"
+        "name": "Abramo Rosalen",
+        "id": "abramo-rosalen",
+        "nameKA": "აბრამო როზალენი"
       },
       {
         "role": "Messenger",
-        "name": "Henry Ngan"
+        "name": "Henry Ngan",
+        "id": "henry-ngan",
+        "nameKA": "ჰენრი ნგანი"
       },
       {
         "role": "High Priestess",
-        "name": "Christy Li"
+        "name": "Christy Li",
+        "id": "christy-li",
+        "nameKA": "კრისტი ლი"
       }
     ],
     "note": null,
@@ -169,6 +192,28 @@
         "11.10.2025",
         "11.10.2025"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ოპერის ოფიციალური პრესრელიზი · PDF",
+          "Opera’s official press release · PDF",
+          "Comunicato stampa ufficiale · PDF"
+        ],
+        "url": "https://www.operahongkong.org/wp-content/uploads/2025/09/A%C3%AFda-Press-Release_ENG.pdf",
+        "credit": "Opera Hong Kong"
+      },
+      {
+        "kind": "programme",
+        "label": [
+          "ღონისძიების ოფიციალური გვერდი",
+          "Official event page",
+          "Pagina ufficiale dell’evento"
+        ],
+        "url": "https://operahongkong.org/aida/",
+        "credit": "Opera Hong Kong"
+      }
     ]
   },
   {
@@ -213,7 +258,78 @@
         "url": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
     ],
-    "cast": [],
+    "cast": [
+      {
+        "role": "Rusalka",
+        "name": "Corinne Winters",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "corinne-winters",
+        "nameKA": "კორინ უინტერსი"
+      },
+      {
+        "role": "Prince",
+        "name": "Anton Rositskiy",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "anton-rositskiy",
+        "nameKA": "ანტონ როსიცკი"
+      },
+      {
+        "role": "Foreign Princess",
+        "name": "Jana Kurucová",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "jana-kurucova",
+        "nameKA": "იანა კურუცოვა"
+      },
+      {
+        "role": "Vodník",
+        "name": "Evgeny Stavinsky",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "evgeny-stavinsky",
+        "nameKA": "ევგენი სტავინსკი"
+      },
+      {
+        "role": "Forester",
+        "name": "Jiří Rajniš",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "jiri-rajnis",
+        "nameKA": "ირჟი რაინიში"
+      },
+      {
+        "role": "Kitchen boy",
+        "name": "Hongni Wu",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "hongni-wu",
+        "nameKA": "ჰონგნი უ"
+      },
+      {
+        "role": "First Nymph",
+        "name": "Lucie Kaňková",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "lucie-kankova",
+        "nameKA": "ლუციე კანკოვა"
+      },
+      {
+        "role": "Second Nymph",
+        "name": "Kateřina Hebelková",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "katerina-hebelkova",
+        "nameKA": "კატერჟინა ჰებელკოვა"
+      },
+      {
+        "role": "Third Nymph",
+        "name": "Sofia Janelidze",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "sofia-janelidze",
+        "nameKA": "სოფია ჯანელიძე"
+      },
+      {
+        "role": "Hunter",
+        "name": "Alexander Marev",
+        "source": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "id": "alexander-marev",
+        "nameKA": "ალექსანდრ მარევი"
+      }
+    ],
     "note": null,
     "status": "documented",
     "rowKeys": [
@@ -231,6 +347,28 @@
         "2024 · archive period",
         "2024 · periodo d’archivio"
       ]
+    ],
+    "media": [
+      {
+        "kind": "photos",
+        "label": [
+          "სცენური ფოტოები და რეცენზია",
+          "Stage photographs and review",
+          "Fotografie di scena e recensione"
+        ],
+        "url": "https://www.olyrix.com/articles/production/7344/rusalka-dvorak-opera-royal-wallonie-liege-27-janvier-2024-article-critique-compte-rendu-entree-repertoire-bisanti-gaitanou-chisholm-santucci-corder-straker-winters-rositskiy-kurucova-stavinsky-surguladze-rajnis-wu-kankova-hebelkova-janelidze-marev",
+        "credit": "© ORW-Liège"
+      },
+      {
+        "kind": "programme",
+        "label": [
+          "თეატრის ოფიციალური პროგრამა",
+          "Official theatre programme",
+          "Programma ufficiale del teatro"
+        ],
+        "url": "https://www.operaliege.be/en/events/rusalka-2024/",
+        "credit": "Opéra Royal de Wallonie-Liège"
+      }
     ]
   },
   {
@@ -278,11 +416,31 @@
     "cast": [
       {
         "role": "Renata",
-        "name": "Ausrine Stundyte / Elena Popovskaya"
+        "name": "Ausrine Stundyte",
+        "evidence": "alternate",
+        "id": "ausrine-stundyte",
+        "nameKA": "აუშრინე სტუნდიტე"
+      },
+      {
+        "role": "Renata",
+        "name": "Elena Popovskaya",
+        "evidence": "alternate",
+        "id": "elena-popovskaya",
+        "nameKA": "ელენა პოპოვსკაია"
       },
       {
         "role": "Ruprecht",
-        "name": "Leigh Melrose / Dimitris Tiliakos"
+        "name": "Leigh Melrose",
+        "evidence": "alternate",
+        "id": "leigh-melrose",
+        "nameKA": "ლი მელროუზი"
+      },
+      {
+        "role": "Ruprecht",
+        "name": "Dimitris Tiliakos",
+        "evidence": "alternate",
+        "id": "dimitris-tiliakos",
+        "nameKA": "დიმიტრის ტილიაკოსი"
       }
     ],
     "note": null,
@@ -410,6 +568,18 @@
         "05.04.2022",
         "05.04.2022"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ორიგინალი პროგრამა · PDF",
+          "Original programme · PDF",
+          "Programma di sala originale · PDF"
+        ],
+        "url": "https://www.teatroreal.es/sites/default/files/2022-03/ProgramaAngelFuego.pdf",
+        "credit": "Teatro Real · Temporada 2021–2022"
+      }
     ]
   },
   {
@@ -461,19 +631,27 @@
     "cast": [
       {
         "role": "Rigoletto",
-        "name": "Markus Brück"
+        "name": "Markus Brück",
+        "id": "markus-bruck",
+        "nameKA": "მარკუს ბრუკი"
       },
       {
         "role": "Duca",
-        "name": "Saimir Pirgu"
+        "name": "Saimir Pirgu",
+        "id": "saimir-pirgu",
+        "nameKA": "საიმირ პირგუ"
       },
       {
         "role": "Gilda",
-        "name": "Aigul Khismatullina"
+        "name": "Aigul Khismatullina",
+        "id": "aigul-khismatullina",
+        "nameKA": "აიგულ ხისმატულინა"
       },
       {
         "role": "Sparafucile",
-        "name": "Liang Li"
+        "name": "Liang Li",
+        "id": "liang-li",
+        "nameKA": "ლიან ლი"
       }
     ],
     "note": null,
@@ -565,6 +743,18 @@
         "19.12.2021",
         "19.12.2021"
       ]
+    ],
+    "media": [
+      {
+        "kind": "photos",
+        "label": [
+          "ნინოსა და მარკუს ბრუკის სცენური ფოტო",
+          "Stage photograph of Nino and Markus Brück",
+          "Foto di scena di Nino e Markus Brück"
+        ],
+        "url": "https://www.operaactual.com/critica/saimir-pirgu-sobresale-en-el-segundo-rigoletto-liceista/",
+        "credit": "© Gran Teatre del Liceu / David Ruano"
+      }
     ]
   },
   {
@@ -616,19 +806,27 @@
     "cast": [
       {
         "role": "Don Alvaro",
-        "name": "Marcelo Álvarez"
+        "name": "Marcelo Álvarez",
+        "id": "marcelo-alvarez",
+        "nameKA": "მარსელო ალვარესი"
       },
       {
         "role": "Donna Leonora",
-        "name": "Maria José Siri"
+        "name": "Maria José Siri",
+        "id": "maria-jose-siri",
+        "nameKA": "მარია ხოსე სირი"
       },
       {
         "role": "Don Carlo",
-        "name": "Simone Piazzola"
+        "name": "Simone Piazzola",
+        "id": "simone-piazzola",
+        "nameKA": "სიმონე პიაცოლა"
       },
       {
         "role": "Padre Guardiano",
-        "name": "Michele Pertusi"
+        "name": "Michele Pertusi",
+        "id": "michele-pertusi",
+        "nameKA": "მიკელე პერტუზი"
       }
     ],
     "note": [
@@ -652,7 +850,8 @@
         "2021 · archive period",
         "2021 · periodo d’archivio"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "monaco-requiem-2020",
@@ -694,7 +893,32 @@
         "url": "https://resonances-lyriques.org/requiem-de-verdi-auditorium-rainier-iii-de-monte-carlo/"
       }
     ],
-    "cast": [],
+    "cast": [
+      {
+        "role": "Soprano",
+        "name": "Silvia Dalla Benetta",
+        "date": "02.02.2020",
+        "source": "https://opmc.mc/concert/la-vie-eternelle/",
+        "id": "silvia-dalla-benetta",
+        "nameKA": "სილვია დალა ბენეტა"
+      },
+      {
+        "role": "Tenor",
+        "name": "Riccardo Massi",
+        "date": "02.02.2020",
+        "source": "https://opmc.mc/concert/la-vie-eternelle/",
+        "id": "riccardo-massi",
+        "nameKA": "რიკარდო მასი"
+      },
+      {
+        "role": "Bass",
+        "name": "Michele Pertusi",
+        "date": "02.02.2020",
+        "source": "https://opmc.mc/concert/la-vie-eternelle/",
+        "id": "michele-pertusi",
+        "nameKA": "მიკელე პერტუზი"
+      }
+    ],
     "note": null,
     "status": "documented",
     "rowKeys": [
@@ -712,6 +936,28 @@
         "02.02.2020",
         "02.02.2020"
       ]
+    ],
+    "media": [
+      {
+        "kind": "photos",
+        "label": [
+          "კონცერტის სოლისტების ოფიციალური გვერდი",
+          "Official soloists’ photographs",
+          "Fotografie ufficiali dei solisti"
+        ],
+        "url": "https://opmc.mc/concert/la-vie-eternelle/",
+        "credit": "Orchestre Philharmonique de Monte-Carlo"
+      },
+      {
+        "kind": "photos",
+        "label": [
+          "კონცერტის ჯგუფური ფოტო და რეცენზია",
+          "Concert group photograph and review",
+          "Foto di gruppo e recensione"
+        ],
+        "url": "https://resonances-lyriques.org/requiem-de-verdi-auditorium-rainier-iii-de-monte-carlo/",
+        "credit": "© Mathilde Debarre / OPMC"
+      }
     ]
   },
   {
@@ -759,19 +1005,27 @@
     "cast": [
       {
         "role": "Manrico",
-        "name": "Riccardo Massi"
+        "name": "Riccardo Massi",
+        "id": "riccardo-massi",
+        "nameKA": "რიკარდო მასი"
       },
       {
         "role": "Leonora",
-        "name": "Guanqun Yu"
+        "name": "Guanqun Yu",
+        "id": "guanqun-yu",
+        "nameKA": "გუანციუნ იუ"
       },
       {
         "role": "Conte di Luna",
-        "name": "Dario Solari"
+        "name": "Dario Solari",
+        "id": "dario-solari",
+        "nameKA": "დარიო სოლარი"
       },
       {
         "role": "Ferrando",
-        "name": "Marco Spotti"
+        "name": "Marco Spotti",
+        "id": "marco-spotti",
+        "nameKA": "მარკო სპოტი"
       }
     ],
     "note": [
@@ -795,6 +1049,18 @@
         "2019 · archive period",
         "2019 · periodo d’archivio"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "დადგმის ოფიციალური აღწერა (პარმის ფოტოებით)",
+          "Director’s production archive (Parma photos)",
+          "Archivio della regia (foto di Parma)"
+        ],
+        "url": "https://robertwilson.com/the-troubadour",
+        "credit": "Robert Wilson · © Lucie Jansch (Parma, 2018)"
+      }
     ]
   },
   {
@@ -842,23 +1108,33 @@
     "cast": [
       {
         "role": "Manrique",
-        "name": "Giuseppe Gipali"
+        "name": "Giuseppe Gipali",
+        "id": "giuseppe-gipali",
+        "nameKA": "ჯუზეპე ჯიპალი"
       },
       {
         "role": "Comte de Luna",
-        "name": "Franco Vassallo"
+        "name": "Franco Vassallo",
+        "id": "franco-vassallo",
+        "nameKA": "ფრანკო ვასალო"
       },
       {
         "role": "Léonore",
-        "name": "Roberta Mantegna"
+        "name": "Roberta Mantegna",
+        "id": "roberta-mantegna",
+        "nameKA": "რობერტა მანტენია"
       },
       {
         "role": "Fernand",
-        "name": "Marco Spotti"
+        "name": "Marco Spotti",
+        "id": "marco-spotti",
+        "nameKA": "მარკო სპოტი"
       },
       {
         "role": "Inès",
-        "name": "Tonia Langella"
+        "name": "Tonia Langella",
+        "id": "tonia-langella",
+        "nameKA": "ტონია ლანჯელა"
       }
     ],
     "note": [
@@ -942,6 +1218,139 @@
         "20.10.2018",
         "20.10.2018"
       ]
+    ],
+    "media": [
+      {
+        "kind": "photos",
+        "label": [
+          "რობერტ უილსონის ოფიციალური ფოტოგალერეა",
+          "Robert Wilson’s official photo gallery",
+          "Galleria ufficiale di Robert Wilson"
+        ],
+        "url": "https://robertwilson.com/the-troubadour",
+        "credit": "© Lucie Jansch"
+      },
+      {
+        "kind": "photos",
+        "label": [
+          "კულისების ფოტოგალერეა",
+          "Behind-the-scenes photographs",
+          "Fotografie dietro le quinte"
+        ],
+        "url": "https://www.chiesi.com/it/media-hub/news/dietro-le-quinte-de-le-trouvere.html",
+        "credit": "Chiesi · © Lucie Jansch"
+      },
+      {
+        "kind": "programme",
+        "label": [
+          "თეატრის ისტორიული პროგრამა",
+          "Historical theatre programme",
+          "Programma storico del teatro"
+        ],
+        "url": "https://old.teatroregioparma.it/en/spettacolo/le-trouvere-2/",
+        "credit": "Teatro Regio di Parma"
+      }
+    ]
+  },
+  {
+    "id": "carnegie-tribute-2018",
+    "year": 2018,
+    "period": "22.04.2018",
+    "place": 40,
+    "location": [
+      "ნიუ-იორკი, აშშ",
+      "New York, USA",
+      "New York, Stati Uniti"
+    ],
+    "venue": "Carnegie Hall · Zankel Hall",
+    "title": "Dmitri Hvorostovsky Tribute",
+    "composer": [
+      "სხვადასხვა კომპოზიტორი",
+      "Various composers",
+      "Compositori vari"
+    ],
+    "role": [
+      "საკონცერტო სოლისტი",
+      "Concert soloist",
+      "Solista in concerto"
+    ],
+    "conductor": null,
+    "director": null,
+    "sources": [
+      {
+        "name": "Talents of the World · tribute programme PDF",
+        "url": "https://en.asafound.org/data/documents/04-22-Hvorostovsky-Tribute-The-Program.pdf"
+      },
+      {
+        "name": "Voce di Meche · concert review",
+        "url": "https://www.vocedimeche.reviews/2018/04/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Carmen duet",
+        "name": "Raúl Melo",
+        "id": "raul-melo",
+        "nameKA": "რაულ მელო"
+      },
+      {
+        "role": "Adagio duet",
+        "name": "David Gvinianidze",
+        "id": "david-gvinianidze",
+        "nameKA": "დავით ღვინიანიძე"
+      },
+      {
+        "role": "Rigoletto quartet · Duke",
+        "name": "Giovanni Formisano",
+        "id": "giovanni-formisano",
+        "nameKA": "ჯოვანი ფორმიზანო"
+      },
+      {
+        "role": "Rigoletto quartet · Gilda",
+        "name": "Olga Lisovskaya",
+        "id": "olga-lisovskaya",
+        "nameKA": "ოლგა ლისოვსკაია"
+      },
+      {
+        "role": "Rigoletto quartet · Rigoletto",
+        "name": "Oleksandr Kyreiev",
+        "id": "oleksandr-kyreiev",
+        "nameKA": "ოლექსანდრ კირეევი"
+      }
+    ],
+    "note": [
+      "დუეტები და კვარტეტი დადასტურებულია კონცერტის რეცენზიაში.",
+      "The duets and quartet are documented in the concert review.",
+      "Duetti e quartetto documentati nella recensione del concerto."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "22.04.2018",
+        "ჩანაწერი",
+        40,
+        "Carnegie Hall · Zankel Hall",
+        "დმიტრი ხვოროსტოვსკის ხსოვნის საღამო"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "22.04.2018",
+        "22.04.2018",
+        "22.04.2018"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "კარნეგი ჰოლის კონცერტის ორიგინალი პროგრამა · PDF",
+          "Original Carnegie Hall concert programme · PDF",
+          "Programma originale del concerto alla Carnegie Hall · PDF"
+        ],
+        "url": "https://en.asafound.org/data/documents/04-22-Hvorostovsky-Tribute-The-Program.pdf",
+        "credit": "Talents of the World / ASA Foundation"
+      }
     ]
   },
   {
@@ -993,11 +1402,15 @@
     "cast": [
       {
         "role": "Admeto",
-        "name": "Leonardo Cortellazzi"
+        "name": "Leonardo Cortellazzi",
+        "id": "leonardo-cortellazzi",
+        "nameKA": "ლეონარდო კორტელაცი"
       },
       {
         "role": "Ismene",
-        "name": "Roberta Mameli"
+        "name": "Roberta Mameli",
+        "id": "roberta-mameli",
+        "nameKA": "რობერტა მამელი"
       }
     ],
     "note": null,
@@ -1017,7 +1430,8 @@
         "2018 · archive period",
         "2018 · periodo d’archivio"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "tbilisi-requiem-2018",
@@ -1058,15 +1472,21 @@
     "cast": [
       {
         "role": "Soprano",
-        "name": "Iano Alibegashvili"
+        "name": "Iano Alibegashvili",
+        "id": "iano-alibegashvili",
+        "nameKA": "იანო ალიბეგაშვილი"
       },
       {
         "role": "Tenor",
-        "name": "Otar Jorjikia"
+        "name": "Otar Jorjikia",
+        "id": "otar-jorjikia",
+        "nameKA": "ოთარ ჯორჯიკია"
       },
       {
         "role": "Bass",
-        "name": "George Andguladze"
+        "name": "George Andguladze",
+        "id": "george-andguladze",
+        "nameKA": "გიორგი ანდღულაძე"
       }
     ],
     "note": null,
@@ -1086,6 +1506,275 @@
         "10.11.2018",
         "10.11.2018"
       ]
+    ],
+    "media": []
+  },
+  {
+    "id": "auckland-carmen-2017",
+    "year": 2017,
+    "period": "22.06–01.07.2017",
+    "place": 46,
+    "location": [
+      "ოკლენდი, ახალი ზელანდია",
+      "Auckland, New Zealand",
+      "Auckland, Nuova Zelanda"
+    ],
+    "venue": "ASB Theatre, Aotea Centre",
+    "title": "Carmen",
+    "composer": [
+      "ჟორჟ ბიზე",
+      "Georges Bizet",
+      "Georges Bizet"
+    ],
+    "role": [
+      "კარმენი",
+      "Carmen",
+      "Carmen"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Francesco Pasqualetti",
+        "Francesco Pasqualetti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Lindy Hume",
+        "Lindy Hume"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Theatreview · New Zealand Opera tour and cast",
+        "url": "https://www.theatreview.org.nz/production/carmen-2/"
+      },
+      {
+        "name": "Heart of the City · archived event",
+        "url": "https://heartofthecity.co.nz/auckland-events/nz-opera-presents-carmen"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Don José",
+        "name": "Tom Randle",
+        "id": "tom-randle",
+        "nameKA": "ტომ რენდლი"
+      },
+      {
+        "role": "Escamillo",
+        "name": "James Clayton",
+        "id": "james-clayton",
+        "nameKA": "ჯეიმს კლეიტონი"
+      },
+      {
+        "role": "Micaëla",
+        "name": "Emma Pearson",
+        "id": "emma-pearson",
+        "nameKA": "ემა პირსონი"
+      },
+      {
+        "role": "Zuniga",
+        "name": "Wade Kernot",
+        "id": "wade-kernot",
+        "nameKA": "უეიდ კერნოტი"
+      },
+      {
+        "role": "Moralès / Le Dancaïre",
+        "name": "James Harrison",
+        "id": "james-harrison",
+        "nameKA": "ჯეიმს ჰარისონი"
+      },
+      {
+        "role": "Frasquita",
+        "name": "Amelia Berry",
+        "id": "amelia-berry",
+        "nameKA": "ამელია ბერი"
+      },
+      {
+        "role": "Mercédès",
+        "name": "Kristen Darragh",
+        "id": "kristen-darragh",
+        "nameKA": "კრისტენ დარა"
+      },
+      {
+        "role": "Le Remendado",
+        "name": "James Benjamin Rodgers",
+        "id": "james-benjamin-rodgers",
+        "nameKA": "ჯეიმს ბენჯამინ როჯერსი"
+      }
+    ],
+    "note": [
+      "ახალი ზელანდიის ოპერის ერთი დადგმის სამქალაქიანი ტურნე.",
+      "One New Zealand Opera production toured to three cities.",
+      "Un’unica produzione della New Zealand Opera in tournée in tre città."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2017",
+        "22 ივნ. – 1 ივლ.",
+        46,
+        "ASB Theatre, Aotea Centre",
+        "ბიზე · Carmen"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2017 · 22 ივნ. – 1 ივლ.",
+        "2017 · archive period",
+        "2017 · periodo d’archivio"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ტურნეს პროგრამა და თარიღები",
+          "Tour programme and dates",
+          "Programma e date della tournée"
+        ],
+        "url": "https://www.theatreview.org.nz/production/carmen-2/",
+        "credit": "Theatreview / New Zealand Opera"
+      },
+      {
+        "kind": "photos",
+        "label": [
+          "ტურნეს დოკუმენტური ფოტო · PDF",
+          "Tour production photograph · PDF",
+          "Fotografia della tournée · PDF"
+        ],
+        "url": "https://dmmfoundation.org.nz/wp-content/uploads/2017/12/Rhapsody_Summer_2017_web.pdf#page=2",
+        "credit": "Dame Malvina Major Foundation · Rhapsody, summer 2017"
+      }
+    ]
+  },
+  {
+    "id": "christchurch-carmen-2017",
+    "year": 2017,
+    "period": "13–22.07.2017",
+    "place": 45,
+    "location": [
+      "კრაისტჩერჩი, ახალი ზელანდია",
+      "Christchurch, New Zealand",
+      "Christchurch, Nuova Zelanda"
+    ],
+    "venue": "Isaac Theatre Royal",
+    "title": "Carmen",
+    "composer": [
+      "ჟორჟ ბიზე",
+      "Georges Bizet",
+      "Georges Bizet"
+    ],
+    "role": [
+      "კარმენი",
+      "Carmen",
+      "Carmen"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Oliver von Dohnányi",
+        "Oliver von Dohnányi"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Lindy Hume",
+        "Lindy Hume"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Theatreview · New Zealand Opera tour and cast",
+        "url": "https://www.theatreview.org.nz/production/carmen-2/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Don José",
+        "name": "Tom Randle",
+        "id": "tom-randle",
+        "nameKA": "ტომ რენდლი"
+      },
+      {
+        "role": "Escamillo",
+        "name": "James Clayton",
+        "id": "james-clayton",
+        "nameKA": "ჯეიმს კლეიტონი"
+      },
+      {
+        "role": "Micaëla",
+        "name": "Emma Pearson",
+        "id": "emma-pearson",
+        "nameKA": "ემა პირსონი"
+      },
+      {
+        "role": "Zuniga",
+        "name": "Wade Kernot",
+        "id": "wade-kernot",
+        "nameKA": "უეიდ კერნოტი"
+      },
+      {
+        "role": "Moralès / Le Dancaïre",
+        "name": "James Harrison",
+        "id": "james-harrison",
+        "nameKA": "ჯეიმს ჰარისონი"
+      },
+      {
+        "role": "Frasquita",
+        "name": "Amelia Berry",
+        "id": "amelia-berry",
+        "nameKA": "ამელია ბერი"
+      },
+      {
+        "role": "Mercédès",
+        "name": "Kristen Darragh",
+        "id": "kristen-darragh",
+        "nameKA": "კრისტენ დარა"
+      },
+      {
+        "role": "Le Remendado",
+        "name": "James Benjamin Rodgers",
+        "id": "james-benjamin-rodgers",
+        "nameKA": "ჯეიმს ბენჯამინ როჯერსი"
+      }
+    ],
+    "note": [
+      "ახალი ზელანდიის ოპერის ერთი დადგმის სამქალაქიანი ტურნე.",
+      "One New Zealand Opera production toured to three cities.",
+      "Un’unica produzione della New Zealand Opera in tournée in tre città."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2017",
+        "13–22 ივლისი",
+        45,
+        "Isaac Theatre Royal",
+        "ბიზე · Carmen"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2017 · 13–22 ივლისი",
+        "2017 · archive period",
+        "2017 · periodo d’archivio"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ტურნეს პროგრამა და თარიღები",
+          "Tour programme and dates",
+          "Programma e date della tournée"
+        ],
+        "url": "https://www.theatreview.org.nz/production/carmen-2/",
+        "credit": "Theatreview / New Zealand Opera"
+      }
     ]
   },
   {
@@ -1133,31 +1822,45 @@
     "cast": [
       {
         "role": "Aida",
-        "name": "Maria Teresa Leva"
+        "name": "Maria Teresa Leva",
+        "id": "maria-teresa-leva",
+        "nameKA": "მარია ტერეზა ლევა"
       },
       {
         "role": "Radamès",
-        "name": "Aquiles Machado"
+        "name": "Aquiles Machado",
+        "id": "aquiles-machado",
+        "nameKA": "აკილეს მაჩადო"
       },
       {
         "role": "Amonasro",
-        "name": "Elia Fabbian"
+        "name": "Elia Fabbian",
+        "id": "elia-fabbian",
+        "nameKA": "ელია ფაბიანი"
       },
       {
         "role": "Ramfis",
-        "name": "Simon Lim"
+        "name": "Simon Lim",
+        "id": "simon-lim",
+        "nameKA": "საიმონ ლიმი"
       },
       {
         "role": "Il Re",
-        "name": "George Andguladze"
+        "name": "George Andguladze",
+        "id": "george-andguladze",
+        "nameKA": "გიორგი ანდღულაძე"
       },
       {
         "role": "High Priestess",
-        "name": "Marta Calcaterra"
+        "name": "Marta Calcaterra",
+        "id": "marta-calcaterra",
+        "nameKA": "მარტა კალკატერა"
       },
       {
         "role": "Messenger",
-        "name": "Leon De La Guardia"
+        "name": "Leon De La Guardia",
+        "id": "leon-de-la-guardia",
+        "nameKA": "ლეონ დე ლა გვარდია"
       }
     ],
     "note": [
@@ -1217,7 +1920,8 @@
         "20.09.2017",
         "20.09.2017"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "verona-nabucco-2017",
@@ -1265,7 +1969,71 @@
         "url": "https://www.arena.it/storage/docs/20201127_Bilancio-2017_Parte1.pdf#page=40"
       }
     ],
-    "cast": [],
+    "cast": [
+      {
+        "role": "Nabucco",
+        "name": "George Gagnidze",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "george-gagnidze",
+        "nameKA": "გია გაგნიძე"
+      },
+      {
+        "role": "Ismaele",
+        "name": "Rubens Pelizzari",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "rubens-pelizzari",
+        "nameKA": "რუბენს პელიცარი"
+      },
+      {
+        "role": "Zaccaria",
+        "name": "Rafał Siwek",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "rafal-siwek",
+        "nameKA": "რაფალ სივეკი"
+      },
+      {
+        "role": "Abigaille",
+        "name": "Susanna Branchini",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "susanna-branchini",
+        "nameKA": "სუზანა ბრანკინი"
+      },
+      {
+        "role": "High Priest",
+        "name": "Nicolò Ceriani",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "nicolo-ceriani",
+        "nameKA": "ნიკოლო ჩერიანი"
+      },
+      {
+        "role": "Abdallo",
+        "name": "Paolo Antognetti",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "paolo-antognetti",
+        "nameKA": "პაოლო ანტონეტი"
+      },
+      {
+        "role": "Anna",
+        "name": "Elena Borin",
+        "evidence": "recorded",
+        "date": "08.2017",
+        "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "id": "elena-borin",
+        "nameKA": "ელენა ბორინი"
+      }
+    ],
     "note": [
       "2017 წლის აგვისტოს ჩანაწერი ადასტურებს თანამშრომლობას; სეზონის ყველა საღამო ცალ-ცალკე არ დასტურდება.",
       "The August 2017 recording documents the collaboration; not every evening of the season is individually verified.",
@@ -1287,6 +2055,145 @@
         "2017 · archive period",
         "2017 · periodo d’archivio"
       ]
+    ],
+    "media": [
+      {
+        "kind": "cover",
+        "label": [
+          "ჩანაწერის ორიგინალი გამოცემის ყდა",
+          "Original recording edition cover",
+          "Copertina dell’edizione originale"
+        ],
+        "url": "https://www.naxos.com/CatalogueDetail/?id=BAC148",
+        "credit": "Bel Air Classiques / Naxos"
+      }
+    ]
+  },
+  {
+    "id": "wellington-carmen-2017",
+    "year": 2017,
+    "period": "01–10.06.2017",
+    "place": 44,
+    "location": [
+      "ველინგტონი, ახალი ზელანდია",
+      "Wellington, New Zealand",
+      "Wellington, Nuova Zelanda"
+    ],
+    "venue": "St James Theatre",
+    "title": "Carmen",
+    "composer": [
+      "ჟორჟ ბიზე",
+      "Georges Bizet",
+      "Georges Bizet"
+    ],
+    "role": [
+      "კარმენი",
+      "Carmen",
+      "Carmen"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Francesco Pasqualetti",
+        "Francesco Pasqualetti"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Lindy Hume",
+        "Lindy Hume"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Theatreview · New Zealand Opera tour and cast",
+        "url": "https://www.theatreview.org.nz/production/carmen-2/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Don José",
+        "name": "Tom Randle",
+        "id": "tom-randle",
+        "nameKA": "ტომ რენდლი"
+      },
+      {
+        "role": "Escamillo",
+        "name": "James Clayton",
+        "id": "james-clayton",
+        "nameKA": "ჯეიმს კლეიტონი"
+      },
+      {
+        "role": "Micaëla",
+        "name": "Emma Pearson",
+        "id": "emma-pearson",
+        "nameKA": "ემა პირსონი"
+      },
+      {
+        "role": "Zuniga",
+        "name": "Wade Kernot",
+        "id": "wade-kernot",
+        "nameKA": "უეიდ კერნოტი"
+      },
+      {
+        "role": "Moralès / Le Dancaïre",
+        "name": "James Harrison",
+        "id": "james-harrison",
+        "nameKA": "ჯეიმს ჰარისონი"
+      },
+      {
+        "role": "Frasquita",
+        "name": "Amelia Berry",
+        "id": "amelia-berry",
+        "nameKA": "ამელია ბერი"
+      },
+      {
+        "role": "Mercédès",
+        "name": "Kristen Darragh",
+        "id": "kristen-darragh",
+        "nameKA": "კრისტენ დარა"
+      },
+      {
+        "role": "Le Remendado",
+        "name": "James Benjamin Rodgers",
+        "id": "james-benjamin-rodgers",
+        "nameKA": "ჯეიმს ბენჯამინ როჯერსი"
+      }
+    ],
+    "note": [
+      "ახალი ზელანდიის ოპერის ერთი დადგმის სამქალაქიანი ტურნე.",
+      "One New Zealand Opera production toured to three cities.",
+      "Un’unica produzione della New Zealand Opera in tournée in tre città."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "2017",
+        "1–10 ივნისი",
+        44,
+        "St James Theatre",
+        "ბიზე · Carmen"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "2017 · 1–10 ივნისი",
+        "2017 · archive period",
+        "2017 · periodo d’archivio"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ტურნეს პროგრამა და თარიღები",
+          "Tour programme and dates",
+          "Programma e date della tournée"
+        ],
+        "url": "https://www.theatreview.org.nz/production/carmen-2/",
+        "credit": "Theatreview / New Zealand Opera"
+      }
     ]
   },
   {
@@ -1334,7 +2241,30 @@
     "cast": [
       {
         "role": "Giulietta",
-        "name": "Kristina Mkhitaryan"
+        "name": "Kristina Mkhitaryan",
+        "id": "kristina-mkhitaryan",
+        "nameKA": "კრისტინა მხითარიანი"
+      },
+      {
+        "role": "Tebaldo",
+        "name": "Christopher Tiesi",
+        "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie",
+        "id": "christopher-tiesi",
+        "nameKA": "კრისტოფერ ტიესი"
+      },
+      {
+        "role": "Capellio",
+        "name": "Igor Gnidii",
+        "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie",
+        "id": "igor-gnidii",
+        "nameKA": "იგორ გნიდი"
+      },
+      {
+        "role": "Lorenzo",
+        "name": "Alexander Robin Baker",
+        "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie",
+        "id": "alexander-robin-baker",
+        "nameKA": "ალექსანდერ რობინ ბეიკერი"
       }
     ],
     "note": null,
@@ -1390,6 +2320,18 @@
         "11.11.2016",
         "11.11.2016"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "თეატრის ოფიციალური პროგრამა",
+          "Official theatre programme",
+          "Programma ufficiale del teatro"
+        ],
+        "url": "https://bno.no/eng/performances/2016/romeo-og-julie",
+        "credit": "Bergen National Opera"
+      }
     ]
   },
   {
@@ -1435,11 +2377,15 @@
     "cast": [
       {
         "role": "Rigoletto",
-        "name": "Claudio Sgura"
+        "name": "Claudio Sgura",
+        "id": "claudio-sgura",
+        "nameKA": "კლაუდიო სგურა"
       },
       {
         "role": "Duca",
-        "name": "Massimiliano Pisapia"
+        "name": "Massimiliano Pisapia",
+        "id": "massimiliano-pisapia",
+        "nameKA": "მასიმილიანო პიზაპია"
       }
     ],
     "note": null,
@@ -1483,7 +2429,8 @@
         "30.05.2015",
         "30.05.2015"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "budapest-luisa-2015",
@@ -1524,11 +2471,15 @@
     "cast": [
       {
         "role": "Luisa",
-        "name": "Elena Moșuc"
+        "name": "Elena Moșuc",
+        "id": "elena-mosuc",
+        "nameKA": "ელენა მოშუკი"
       },
       {
         "role": "Count Walter",
-        "name": "Dario Russo"
+        "name": "Dario Russo",
+        "id": "dario-russo",
+        "nameKA": "დარიო რუსო"
       }
     ],
     "note": null,
@@ -1548,6 +2499,102 @@
         "26.04.2015",
         "26.04.2015"
       ]
+    ],
+    "media": []
+  },
+  {
+    "id": "beit-mery-norma-2015",
+    "year": 2015,
+    "period": "26.02.2015",
+    "place": 70,
+    "location": [
+      "ბეით-მერი, ლიბანი",
+      "Beit Mery, Lebanon",
+      "Beit Mery, Libano"
+    ],
+    "venue": "Al Bustan Festival",
+    "title": "Norma",
+    "composer": [
+      "ვინჩენცო ბელინი",
+      "Vincenzo Bellini",
+      "Vincenzo Bellini"
+    ],
+    "role": [
+      "ადალჯიზა",
+      "Adalgisa",
+      "Adalgisa"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Gianluca Marcianò",
+        "Gianluca Marcianò"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Al Bustan Festival · programme",
+        "url": "https://ihjoz.com/events/731"
+      },
+      {
+        "name": "ConcertoNet · review",
+        "url": "https://concertonet.com/scripts/review.php?ID_review=10488"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Norma",
+        "name": "Carmen Giannattasio",
+        "id": "carmen-giannattasio",
+        "nameKA": "კარმენ ჯანატაზიო"
+      },
+      {
+        "role": "Pollione",
+        "name": "Arturo Chacón-Cruz",
+        "id": "arturo-chacon-cruz",
+        "nameKA": "არტურო ჩაკონ-კრუსი"
+      },
+      {
+        "role": "Oroveso",
+        "name": "Gocha Datusani",
+        "id": "gocha-datusani",
+        "nameKA": "გოჩა დათუსანი"
+      }
+    ],
+    "note": [
+      "საკონცერტო შესრულება.",
+      "Concert performance.",
+      "Esecuzione in concerto."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "26.02.2015",
+        "პროგრამა",
+        70,
+        "Al Bustan Festival",
+        "ბელინი · Norma"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "26.02.2015",
+        "26.02.2015",
+        "26.02.2015"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "poster",
+        "label": [
+          "ფესტივალის აფიშა და პროგრამა",
+          "Festival poster and programme",
+          "Locandina e programma del festival"
+        ],
+        "url": "https://ihjoz.com/events/731",
+        "credit": "Al Bustan International Festival"
+      }
     ]
   },
   {
@@ -1599,11 +2646,15 @@
     "cast": [
       {
         "role": "Juliette",
-        "name": "Irina Lungu"
+        "name": "Irina Lungu",
+        "id": "irina-lungu",
+        "nameKA": "ირინა ლუნგუ"
       },
       {
         "role": "Roméo",
-        "name": "Giorgio Berrugi"
+        "name": "Giorgio Berrugi",
+        "id": "giorgio-berrugi",
+        "nameKA": "ჯორჯო ბერუჯი"
       }
     ],
     "note": null,
@@ -1647,7 +2698,8 @@
         "03.09.2015",
         "03.09.2015"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "naples-luisa-2015",
@@ -1737,6 +2789,18 @@
         "09.05.2015",
         "09.05.2015"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "საოპერო პროგრამის გამოცემა",
+          "Printed theatre programme edition",
+          "Libretto di sala"
+        ],
+        "url": "https://shop.teatrosancarlo.it/it/edizioni/28-libretto-di-sala-luisa-miller.html",
+        "credit": "Teatro di San Carlo"
+      }
     ]
   },
   {
@@ -1788,11 +2852,15 @@
     "cast": [
       {
         "role": "Juliette",
-        "name": "Marina Rebeka"
+        "name": "Marina Rebeka",
+        "id": "marina-rebeka",
+        "nameKA": "მარინა რებეკა"
       },
       {
         "role": "Roméo",
-        "name": "Francesco Demuro"
+        "name": "Francesco Demuro",
+        "id": "francesco-demuro",
+        "nameKA": "ფრანჩესკო დემურო"
       }
     ],
     "note": null,
@@ -1812,6 +2880,122 @@
         "2013 · archive period",
         "2013 · periodo d’archivio"
       ]
+    ],
+    "media": []
+  },
+  {
+    "id": "beirut-requiem-2013",
+    "year": 2013,
+    "period": "23–25.03.2013",
+    "place": 71,
+    "location": [
+      "ბეირუთი, ლიბანი",
+      "Beirut, Lebanon",
+      "Beirut, Libano"
+    ],
+    "venue": "Église Saint-Joseph, Monot",
+    "title": "Messa da Requiem",
+    "composer": [
+      "ჯუზეპე ვერდი",
+      "Giuseppe Verdi",
+      "Giuseppe Verdi"
+    ],
+    "role": [
+      "მეცო-სოპრანოს სოლო",
+      "Mezzo-soprano soloist",
+      "Mezzosoprano solista"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Gianluca Marcianò",
+        "Gianluca Marcianò"
+      ]
+    },
+    "director": null,
+    "sources": [
+      {
+        "name": "Antonine University Choir · performance archive",
+        "url": "https://www.ua.edu.lb/en/ua-choir/performances"
+      },
+      {
+        "name": "Al Bustan Festival · repertoire PDF",
+        "url": "https://albustanfestival.com/wp-cms/wp-content/uploads/2012/09/Al-Bustan-Festival-Repertoire-2017.pdf#page=92"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Soprano",
+        "name": "Christina Nassif",
+        "evidence": "alternate",
+        "id": "christina-nassif",
+        "nameKA": "კრისტინა ნასიფი"
+      },
+      {
+        "role": "Soprano",
+        "name": "Joyce El-Khoury",
+        "evidence": "alternate",
+        "id": "joyce-el-khoury",
+        "nameKA": "ჯოის ელ-ხური"
+      },
+      {
+        "role": "Tenor",
+        "name": "Dario Schmunck",
+        "id": "dario-schmunck",
+        "nameKA": "დარიო შმუნკი"
+      },
+      {
+        "role": "Bass",
+        "name": "Michele Bianchini",
+        "id": "michele-bianchini",
+        "nameKA": "მიკელე ბიანკინი"
+      }
+    ],
+    "note": [
+      "ორი კონცერტი განსხვავებული სოპრანოებით.",
+      "Two concerts with different soprano soloists.",
+      "Due concerti con soprani solisti diversi."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "23.03.2013",
+        "პროგრამა",
+        71,
+        "Église Saint-Joseph, Monot",
+        "ვერდი · Messa da Requiem"
+      ],
+      [
+        "25.03.2013",
+        "პროგრამა",
+        71,
+        "Église Saint-Joseph, Monot",
+        "ვერდი · Messa da Requiem"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "23.03.2013",
+        "23.03.2013",
+        "23.03.2013"
+      ],
+      [
+        "25.03.2013",
+        "25.03.2013",
+        "25.03.2013"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ფესტივალის ისტორიული რეპერტუარი · PDF",
+          "Historical festival repertoire · PDF",
+          "Repertorio storico del festival · PDF"
+        ],
+        "url": "https://albustanfestival.com/wp-cms/wp-content/uploads/2012/09/Al-Bustan-Festival-Repertoire-2017.pdf#page=92",
+        "credit": "Al Bustan Festival"
+      }
     ]
   },
   {
@@ -1859,15 +3043,21 @@
     "cast": [
       {
         "role": "Tatyana",
-        "name": "Svetla Vassileva"
+        "name": "Svetla Vassileva",
+        "id": "svetla-vassileva",
+        "nameKA": "სვეტლა ვასილევა"
       },
       {
         "role": "Onegin",
-        "name": "Vasilij Ladjuk"
+        "name": "Vasilij Ladjuk",
+        "id": "vasilij-ladjuk",
+        "nameKA": "ვასილი ლადიუკი"
       },
       {
         "role": "Lensky",
-        "name": "Maksim Aksënov"
+        "name": "Maksim Aksënov",
+        "id": "maksim-aksenov",
+        "nameKA": "მაქსიმ აქსიონოვი"
       }
     ],
     "note": null,
@@ -1887,7 +3077,8 @@
         "2013 · archive period",
         "2013 · periodo d’archivio"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "genoa-rigoletto-2013",
@@ -1957,6 +3148,172 @@
         "2013 · archive period",
         "2013 · periodo d’archivio"
       ]
+    ],
+    "media": []
+  },
+  {
+    "id": "san-diego-carmen-2011",
+    "year": 2011,
+    "period": "14–22.05.2011",
+    "place": 41,
+    "location": [
+      "სან-დიეგო, აშშ",
+      "San Diego, USA",
+      "San Diego, Stati Uniti"
+    ],
+    "venue": "Civic Theatre · San Diego Opera",
+    "title": "Carmen",
+    "composer": [
+      "ჟორჟ ბიზე",
+      "Georges Bizet",
+      "Georges Bizet"
+    ],
+    "role": [
+      "კარმენი",
+      "Carmen",
+      "Carmen"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Edoardo Müller",
+        "Edoardo Müller"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Sonja Frisell",
+        "Sonja Frisell"
+      ]
+    },
+    "sources": [
+      {
+        "name": "San Diego Opera · performance history",
+        "url": "https://www.sdopera.org/about/performance-history/2010-11-season/"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Don José",
+        "name": "Richard Leech",
+        "id": "richard-leech",
+        "nameKA": "რიჩარდ ლიჩი"
+      },
+      {
+        "role": "Micaëla",
+        "name": "Talise Trevigne",
+        "id": "talise-trevigne",
+        "nameKA": "ტალის ტრევინი"
+      },
+      {
+        "role": "Escamillo",
+        "name": "Wayne Tigges",
+        "id": "wayne-tigges",
+        "nameKA": "უეინ ტიგესი"
+      },
+      {
+        "role": "Zuniga",
+        "name": "Kevin Langan",
+        "id": "kevin-langan",
+        "nameKA": "კევინ ლანგანი"
+      },
+      {
+        "role": "Moralès",
+        "name": "Scott Sikon",
+        "id": "scott-sikon",
+        "nameKA": "სკოტ საიკონი"
+      },
+      {
+        "role": "Frasquita",
+        "name": "Rachel Copeland",
+        "id": "rachel-copeland",
+        "nameKA": "რეიჩელ კოუპლენდი"
+      },
+      {
+        "role": "Mercédès",
+        "name": "Priti Gandhi",
+        "id": "priti-gandhi",
+        "nameKA": "პრიტი განდი"
+      },
+      {
+        "role": "Dancaïre",
+        "name": "Jeff Mattsey",
+        "id": "jeff-mattsey",
+        "nameKA": "ჯეფ მეტსი"
+      },
+      {
+        "role": "Remendado",
+        "name": "Joseph Hu",
+        "id": "joseph-hu",
+        "nameKA": "ჯოზეფ ჰუ"
+      }
+    ],
+    "note": null,
+    "status": "documented",
+    "rowKeys": [
+      [
+        "14.05.2011",
+        "პროგრამა",
+        41,
+        "Civic Theatre · San Diego Opera",
+        "ბიზე · Carmen"
+      ],
+      [
+        "17.05.2011",
+        "პროგრამა",
+        41,
+        "Civic Theatre · San Diego Opera",
+        "ბიზე · Carmen"
+      ],
+      [
+        "20.05.2011",
+        "პროგრამა",
+        41,
+        "Civic Theatre · San Diego Opera",
+        "ბიზე · Carmen"
+      ],
+      [
+        "22.05.2011",
+        "პროგრამა",
+        41,
+        "Civic Theatre · San Diego Opera",
+        "ბიზე · Carmen"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "14.05.2011",
+        "14.05.2011",
+        "14.05.2011"
+      ],
+      [
+        "17.05.2011",
+        "17.05.2011",
+        "17.05.2011"
+      ],
+      [
+        "20.05.2011",
+        "20.05.2011",
+        "20.05.2011"
+      ],
+      [
+        "22.05.2011",
+        "22.05.2011",
+        "22.05.2011"
+      ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "თეატრის სეზონის ოფიციალური არქივი",
+          "Official season archive",
+          "Archivio ufficiale della stagione"
+        ],
+        "url": "https://www.sdopera.org/about/performance-history/2010-11-season/",
+        "credit": "San Diego Opera"
+      }
     ]
   },
   {
@@ -2008,19 +3365,27 @@
     "cast": [
       {
         "role": "Rigoletto (29.09)",
-        "name": "Lado Ataneli"
+        "name": "Lado Ataneli",
+        "id": "lado-ataneli",
+        "nameKA": "ლადო ათანელი"
       },
       {
         "role": "Gilda (29.09)",
-        "name": "Christine Schäfer"
+        "name": "Christine Schäfer",
+        "id": "christine-schafer",
+        "nameKA": "კრისტინე შეფერი"
       },
       {
         "role": "Duca di Mantova (29.09)",
-        "name": "Francesco Meli"
+        "name": "Francesco Meli",
+        "id": "francesco-meli",
+        "nameKA": "ფრანჩესკო მელი"
       },
       {
         "role": "Sparafucile (29.09)",
-        "name": "Andrea Silvestrelli"
+        "name": "Andrea Silvestrelli",
+        "id": "andrea-silvestrelli",
+        "nameKA": "ანდრეა სილვესტრელი"
       }
     ],
     "note": [
@@ -2092,7 +3457,8 @@
         "14.10.2010",
         "14.10.2010"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "mantua-rigoletto-2010",
@@ -2137,19 +3503,27 @@
     "cast": [
       {
         "role": "Rigoletto",
-        "name": "Plácido Domingo"
+        "name": "Plácido Domingo",
+        "id": "placido-domingo",
+        "nameKA": "პლასიდო დომინგო"
       },
       {
         "role": "Duca di Mantova",
-        "name": "Vittorio Grigolo"
+        "name": "Vittorio Grigolo",
+        "id": "vittorio-grigolo",
+        "nameKA": "ვიტორიო გრიგოლო"
       },
       {
         "role": "Gilda",
-        "name": "Julia Novikova"
+        "name": "Julia Novikova",
+        "id": "julia-novikova",
+        "nameKA": "იულია ნოვიკოვა"
       },
       {
         "role": "Sparafucile",
-        "name": "Ruggero Raimondi"
+        "name": "Ruggero Raimondi",
+        "id": "ruggero-raimondi",
+        "nameKA": "რუჯერო რაიმონდი"
       }
     ],
     "note": null,
@@ -2169,6 +3543,18 @@
         "05.09.2010",
         "05.09.2010"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "ფილმის წარმოების ოფიციალური ჩანაწერი",
+          "Film production archive",
+          "Archivio della produzione cinematografica"
+        ],
+        "url": "https://www.filmcomlombardia.it/produzioni/dettaglio_produzione_ajax.php?id=254",
+        "credit": "Lombardia Film Commission"
+      }
     ]
   },
   {
@@ -2213,7 +3599,72 @@
         "url": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
       }
     ],
-    "cast": [],
+    "cast": [
+      {
+        "role": "Éliézer",
+        "name": "Juan Francisco Gatell",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "juan-francisco-gatell",
+        "nameKA": "ხუან ფრანსისკო გატელი"
+      },
+      {
+        "role": "Osiride",
+        "name": "Riccardo Zanellato",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "riccardo-zanellato",
+        "nameKA": "რიკარდო ძანელატო"
+      },
+      {
+        "role": "Marie",
+        "name": "Barbara Di Castri",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "barbara-di-castri",
+        "nameKA": "ბარბარა დი კასტრი"
+      },
+      {
+        "role": "Moïse",
+        "name": "Ildar Abdrazakov",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "ildar-abdrazakov",
+        "nameKA": "ილდარ აბდრაზაკოვი"
+      },
+      {
+        "role": "Pharaon",
+        "name": "Nicola Alaimo",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "nicola-alaimo",
+        "nameKA": "ნიკოლა ალაიმო"
+      },
+      {
+        "role": "Aménophis",
+        "name": "Eric Cutler",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "eric-cutler",
+        "nameKA": "ერიკ კატლერი"
+      },
+      {
+        "role": "Aufide",
+        "name": "Saverio Fiore",
+        "date": "02, 12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "saverio-fiore",
+        "nameKA": "სავერიო ფიორე"
+      },
+      {
+        "role": "Anaï",
+        "name": "Erika Grimaldi",
+        "date": "12.12.2010",
+        "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "id": "erika-grimaldi",
+        "nameKA": "ერიკა გრიმალდი"
+      }
+    ],
     "note": null,
     "status": "documented",
     "rowKeys": [
@@ -2243,6 +3694,18 @@
         "12.12.2010",
         "12.12.2010"
       ]
+    ],
+    "media": [
+      {
+        "kind": "programme",
+        "label": [
+          "თეატრის ისტორიული არქივი",
+          "Historical theatre archive",
+          "Archivio storico del teatro"
+        ],
+        "url": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/",
+        "credit": "Teatro dell’Opera di Roma"
+      }
     ]
   },
   {
@@ -2284,15 +3747,21 @@
     "cast": [
       {
         "role": "Moïse",
-        "name": "Ildar Abdrazakov"
+        "name": "Ildar Abdrazakov",
+        "id": "ildar-abdrazakov",
+        "nameKA": "ილდარ აბდრაზაკოვი"
       },
       {
         "role": "Aménophis",
-        "name": "Eric Cutler"
+        "name": "Eric Cutler",
+        "id": "eric-cutler",
+        "nameKA": "ერიკ კატლერი"
       },
       {
         "role": "Pharaon",
-        "name": "Nicola Alaimo"
+        "name": "Nicola Alaimo",
+        "id": "nicola-alaimo",
+        "nameKA": "ნიკოლა ალაიმო"
       }
     ],
     "note": null,
@@ -2312,7 +3781,246 @@
         "08.08.2009",
         "08.08.2009"
       ]
-    ]
+    ],
+    "media": []
+  },
+  {
+    "id": "chicago-onegin-2008",
+    "year": 2008,
+    "period": "01–30.03.2008",
+    "place": 42,
+    "location": [
+      "ჩიკაგო, აშშ",
+      "Chicago, USA",
+      "Chicago, Stati Uniti"
+    ],
+    "venue": "Lyric Opera of Chicago",
+    "title": "Eugene Onegin",
+    "composer": [
+      "პიოტრ ჩაიკოვსკი",
+      "Pyotr Tchaikovsky",
+      "Pëtr Čajkovskij"
+    ],
+    "role": [
+      "ოლგა",
+      "Olga",
+      "Olga"
+    ],
+    "conductor": {
+      "id": null,
+      "name": [
+        "Andrew Davis",
+        "Andrew Davis"
+      ]
+    },
+    "director": {
+      "id": null,
+      "name": [
+        "Robert Carsen",
+        "Robert Carsen"
+      ]
+    },
+    "sources": [
+      {
+        "name": "ConcertoNet · performance review and cast",
+        "url": "https://www.concertonet.com/scripts/review.php?ID_review=4565"
+      }
+    ],
+    "cast": [
+      {
+        "role": "Onegin",
+        "name": "Mariusz Kwiecień",
+        "evidence": "alternate",
+        "id": "mariusz-kwiecien",
+        "nameKA": "მარიუშ კვიეჩენი"
+      },
+      {
+        "role": "Onegin",
+        "name": "Dmitri Hvorostovsky",
+        "evidence": "alternate",
+        "id": "dmitri-hvorostovsky",
+        "nameKA": "დიმიტრი ხვოროსტოვსკი"
+      },
+      {
+        "role": "Tatyana",
+        "name": "Dina Kuznetsova",
+        "id": "dina-kuznetsova",
+        "nameKA": "დინა კუზნეცოვა"
+      },
+      {
+        "role": "Lensky",
+        "name": "Frank Lopardo",
+        "id": "frank-lopardo",
+        "nameKA": "ფრენკ ლოპარდო"
+      },
+      {
+        "role": "Mme Larina",
+        "name": "Marie Plette",
+        "id": "marie-plette",
+        "nameKA": "მარი პლეტი"
+      },
+      {
+        "role": "Filipyevna",
+        "name": "Catherine Wyn-Rogers",
+        "id": "catherine-wyn-rogers",
+        "nameKA": "კეტრინ უინ-როჯერსი"
+      },
+      {
+        "role": "Gremin",
+        "name": "Vitalij Kowaljow",
+        "id": "vitalij-kowaljow",
+        "nameKA": "ვიტალი კოვალიოვი"
+      },
+      {
+        "role": "Triquet",
+        "name": "Keith Jameson",
+        "id": "keith-jameson",
+        "nameKA": "კიტ ჯეიმსონი"
+      },
+      {
+        "role": "Captain",
+        "name": "Daniel Billings",
+        "id": "daniel-billings",
+        "nameKA": "დენიელ ბილინგსი"
+      },
+      {
+        "role": "Zaretsky",
+        "name": "Darren Stokes",
+        "id": "darren-stokes",
+        "nameKA": "დარენ სტოუკსი"
+      }
+    ],
+    "note": [
+      "ონეგინის პარტიაში ორი მონაცვლე შემსრულებელი.",
+      "Two alternating singers in the title role.",
+      "Due interpreti alternati nel ruolo del titolo."
+    ],
+    "status": "documented",
+    "rowKeys": [
+      [
+        "01.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "05.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "08.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "11.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "14.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "17.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "21.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "24.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "27.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ],
+      [
+        "30.03.2008",
+        "ჩანაწერი",
+        42,
+        "Lyric Opera of Chicago",
+        "ჩაიკოვსკი · Eugene Onegin"
+      ]
+    ],
+    "archiveDates": [
+      [
+        "01.03.2008",
+        "01.03.2008",
+        "01.03.2008"
+      ],
+      [
+        "05.03.2008",
+        "05.03.2008",
+        "05.03.2008"
+      ],
+      [
+        "08.03.2008",
+        "08.03.2008",
+        "08.03.2008"
+      ],
+      [
+        "11.03.2008",
+        "11.03.2008",
+        "11.03.2008"
+      ],
+      [
+        "14.03.2008",
+        "14.03.2008",
+        "14.03.2008"
+      ],
+      [
+        "17.03.2008",
+        "17.03.2008",
+        "17.03.2008"
+      ],
+      [
+        "21.03.2008",
+        "21.03.2008",
+        "21.03.2008"
+      ],
+      [
+        "24.03.2008",
+        "24.03.2008",
+        "24.03.2008"
+      ],
+      [
+        "27.03.2008",
+        "27.03.2008",
+        "27.03.2008"
+      ],
+      [
+        "30.03.2008",
+        "30.03.2008",
+        "30.03.2008"
+      ]
+    ],
+    "media": []
   },
   {
     "id": "parma-faust-2007",
@@ -2359,15 +4067,29 @@
     "cast": [
       {
         "role": "Faust",
-        "name": "Giuseppe Sabbatini / Stephen Mark Brown"
+        "name": "Giuseppe Sabbatini",
+        "evidence": "alternate",
+        "id": "giuseppe-sabbatini",
+        "nameKA": "ჯუზეპე საბატინი"
+      },
+      {
+        "role": "Faust",
+        "name": "Stephen Mark Brown",
+        "evidence": "alternate",
+        "id": "stephen-mark-brown",
+        "nameKA": "სტივენ მარკ ბრაუნი"
       },
       {
         "role": "Méphistophélès",
-        "name": "Michele Pertusi"
+        "name": "Michele Pertusi",
+        "id": "michele-pertusi",
+        "nameKA": "მიკელე პერტუზი"
       },
       {
         "role": "Brander",
-        "name": "Paolo Battaglia"
+        "name": "Paolo Battaglia",
+        "id": "paolo-battaglia",
+        "nameKA": "პაოლო ბატალია"
       }
     ],
     "note": null,
@@ -2387,6 +4109,18 @@
         "2007 · archive period",
         "2007 · periodo d’archivio"
       ]
+    ],
+    "media": [
+      {
+        "kind": "photos",
+        "label": [
+          "თეატრის ისტორიული ფოტოები და პროგრამა",
+          "Theatre archive photographs and programme",
+          "Fotografie e programma d’archivio"
+        ],
+        "url": "https://old.teatroregioparma.it/en/spettacolo/la-damnation-de-faust-2/",
+        "credit": "Teatro Regio di Parma"
+      }
     ]
   },
   {
@@ -2471,7 +4205,8 @@
         "08.12.2007",
         "08.12.2007"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "london-onegin-2006",
@@ -2522,15 +4257,21 @@
     "cast": [
       {
         "role": "Onegin",
-        "name": "Dmitri Hvorostovsky"
+        "name": "Dmitri Hvorostovsky",
+        "id": "dmitri-hvorostovsky",
+        "nameKA": "დიმიტრი ხვოროსტოვსკი"
       },
       {
         "role": "Tatyana",
-        "name": "Amanda Roocroft"
+        "name": "Amanda Roocroft",
+        "id": "amanda-roocroft",
+        "nameKA": "ამანდა რუკროფტი"
       },
       {
         "role": "Lensky (16.03)",
-        "name": "Rolando Villazón"
+        "name": "Rolando Villazón",
+        "id": "rolando-villazon",
+        "nameKA": "როლანდო ვილიასონი"
       }
     ],
     "note": null,
@@ -2598,7 +4339,8 @@
         "08.04.2006",
         "08.04.2006"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "milan-onegin-2006",
@@ -2712,7 +4454,8 @@
         "27.01.2006",
         "27.01.2006"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "milan-idomeneo-2005",
@@ -2778,7 +4521,8 @@
         "Undated",
         "Senza data"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "milan-moise-2003",
@@ -2824,12 +4568,82 @@
       {
         "name": "Forumopera · 13.12.2003",
         "url": "https://www.forumopera.com/v1/concerts/moise_milan_03.htm"
+      },
+      {
+        "name": "Opera discography · 2003 cast",
+        "url": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
     ],
     "cast": [
       {
         "role": "Sinaïde",
-        "name": "Sonia Ganassi"
+        "name": "Sonia Ganassi",
+        "id": "sonia-ganassi",
+        "nameKA": "სონია განასი"
+      },
+      {
+        "role": "Moïse",
+        "name": "Ildar Abdrazakov",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "ildar-abdrazakov",
+        "nameKA": "ილდარ აბდრაზაკოვი"
+      },
+      {
+        "role": "Pharaon",
+        "name": "Erwin Schrott",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "erwin-schrott",
+        "nameKA": "ერვინ შროტი"
+      },
+      {
+        "role": "Aménophis",
+        "name": "Giuseppe Filianoti",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "giuseppe-filianoti",
+        "nameKA": "ჯუზეპე ფილიანოტი"
+      },
+      {
+        "role": "Anaï",
+        "name": "Barbara Frittoli",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "barbara-frittoli",
+        "nameKA": "ბარბარა ფრიტოლი"
+      },
+      {
+        "role": "Éliézer",
+        "name": "Tomislav Mužek",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "tomislav-muzek",
+        "nameKA": "ტომისლავ მუჟეკი"
+      },
+      {
+        "role": "Osiride",
+        "name": "Giorgio Giuseppini",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "giorgio-giuseppini",
+        "nameKA": "ჯორჯო ჯუზეპინი"
+      },
+      {
+        "role": "Aufide",
+        "name": "Antonello Ceron",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "antonello-ceron",
+        "nameKA": "ანტონელო ჩერონი"
+      },
+      {
+        "role": "Voix mystérieuse",
+        "name": "Maurizio Muraro",
+        "evidence": "recorded",
+        "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM",
+        "id": "maurizio-muraro",
+        "nameKA": "მაურიციო მურარო"
       }
     ],
     "note": [
@@ -2901,7 +4715,8 @@
         "21.12.2003",
         "21.12.2003"
       ]
-    ]
+    ],
+    "media": []
   },
   {
     "id": "milan-iphigenie-2002",
@@ -2949,7 +4764,50 @@
         "url": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
     ],
-    "cast": [],
+    "cast": [
+      {
+        "role": "Artemide",
+        "name": "Genia Kühmeier",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+        "id": "genia-kuhmeier",
+        "nameKA": "გენია კიუმაიერი"
+      },
+      {
+        "role": "Achille",
+        "name": "Stephen Mark Brown",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+        "id": "stephen-mark-brown",
+        "nameKA": "სტივენ მარკ ბრაუნი"
+      },
+      {
+        "role": "Patrocle",
+        "name": "Giovanni Battista Parodi",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+        "id": "giovanni-battista-parodi",
+        "nameKA": "ჯოვანი ბატისტა პაროდი"
+      },
+      {
+        "role": "Secondo Generale Greco",
+        "name": "Deyan Vatchkov",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+        "id": "deyan-vatchkov",
+        "nameKA": "დეიან ვაჩკოვი"
+      },
+      {
+        "role": "La Première Grecque",
+        "name": "Alessandra Ruffini",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+        "id": "alessandra-ruffini",
+        "nameKA": "ალესანდრა რუფინი"
+      },
+      {
+        "role": "Un’Altra Greca",
+        "name": "Monica Tarone",
+        "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations",
+        "id": "monica-tarone",
+        "nameKA": "მონიკა ტარონე"
+      }
+    ],
     "note": null,
     "status": "documented",
     "rowKeys": [
@@ -3027,6 +4885,7 @@
         "21.12.2002",
         "21.12.2002"
       ]
-    ]
+    ],
+    "media": []
   }
 ]

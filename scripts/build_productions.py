@@ -10,7 +10,7 @@ places=json.loads((root/'globe/places.js').read_text().split('=',1)[1].rstrip(';
 people=json.loads((root/'creative-people.json').read_text())
 ids={p['id']:p for k in ('conductors','directors') for p in people[k]}
 projects=[]
-it_countries={'Georgia':'Georgia','Italy':'Italia','Spain':'Spagna','United Kingdom':'Regno Unito','USA':'Stati Uniti','Belgium':'Belgio','Germany':'Germania','Austria':'Austria','Hungary':'Ungheria','Colombia':'Colombia','Norway':'Norvegia','Monaco':'Monaco','China':'Cina'}
+it_countries={'Georgia':'Georgia','Italy':'Italia','Spain':'Spagna','United Kingdom':'Regno Unito','USA':'Stati Uniti','Belgium':'Belgio','Germany':'Germania','Austria':'Austria','Hungary':'Ungheria','Colombia':'Colombia','Norway':'Norvegia','Monaco':'Monaco','China':'Cina','New Zealand':'Nuova Zelanda','Lebanon':'Libano'}
 it_cities={'Milan':'Milano','Florence':'Firenze','Genoa':'Genova','Naples':'Napoli','Rome':'Roma','Turin':'Torino','London':'Londra','Berlin':'Berlino','Salzburg':'Salisburgo','Liège':'Liegi','Barcelona':'Barcellona','Mantua':'Mantova','New York':'New York'}
 
 def tri(ka,en,it): return [ka,en,it]
@@ -62,6 +62,23 @@ add('madrid-fiery-angel-2022',2022,'22.03–05.04.2022',range(265,275),'The Fier
 add('liege-rusalka-2024',2024,'01–02.2024',368,'Rusalka',dvorak,tri('ეჟიბაბა','Ježibaba','Ježibaba'),'giampaolo-bisanti','Rodula Gaitanou',[src('Opéra Royal de Wallonie-Liège · official programme','https://www.operaliege.be/en/events/rusalka-2024/')])
 add('hong-kong-aida-2025',2025,'10–11.10.2025',range(35,37),'Aida',verdi,amneris,'Ramón Tebar','hugo-de-ana',[src('Opera Hong Kong · official cast by date','https://operahongkong.org/aida/')],[('Aida','Iwona Sobotka'),('Radamès','Marco Berti'),('Amonasro','Burak Bilgili'),('Ramfis','Paul Gay'),('Il Re','Abramo Rosalen'),('Messenger','Henry Ngan'),('High Priestess','Christy Li')])
 add('liege-lohengrin-2027',2027,'29.01–06.02.2027',[],'Lohengrin',tri('რიხარდ ვაგნერი','Richard Wagner','Richard Wagner'),tri('ორტრუდი','Ortrud','Ortrud'),'giampaolo-bisanti','Jean-Claude Berutti',[src('Opéra Royal de Wallonie-Liège · official announcement','https://www.operaliege.be/evenement/opera-lohengrin-2027/?opened=')],[('Lohengrin','Ian Koziara'),('Elsa','Olga Maslova'),('Telramund','Ólafur Sigurdarson'),('King Heinrich','Evgeny Stavinsky')],tri('დაგეგმილი გამოსვლები: 29 და 31 იანვარი, 2, 4 და 6 თებერვალი.','Scheduled performances: 29 and 31 January, 2, 4 and 6 February.','Recite in programma: 29 e 31 gennaio, 2, 4 e 6 febbraio.'),status='upcoming',venue='Opéra Royal de Wallonie-Liège',place=56)
+# Additional international engagements: each city of the New Zealand tour is one
+# linked archive engagement, not a claim of three distinct stagings.
+bizet=tri('ჟორჟ ბიზე','Georges Bizet','Georges Bizet')
+carmen=tri('კარმენი','Carmen','Carmen')
+nz_cast=[('Don José','Tom Randle'),('Escamillo','James Clayton'),('Micaëla','Emma Pearson'),('Zuniga','Wade Kernot'),('Moralès / Le Dancaïre','James Harrison'),('Frasquita','Amelia Berry'),('Mercédès','Kristen Darragh'),('Le Remendado','James Benjamin Rodgers')]
+nz=src('Theatreview · New Zealand Opera tour and cast','https://www.theatreview.org.nz/production/carmen-2/')
+tour=tri('ახალი ზელანდიის ოპერის ერთი დადგმის სამქალაქიანი ტურნე.','One New Zealand Opera production toured to three cities.','Un’unica produzione della New Zealand Opera in tournée in tre città.')
+add('wellington-carmen-2017',2017,'01–10.06.2017',327,'Carmen',bizet,carmen,'Francesco Pasqualetti','Lindy Hume',[nz],nz_cast,tour)
+add('auckland-carmen-2017',2017,'22.06–01.07.2017',329,'Carmen',bizet,carmen,'Francesco Pasqualetti','Lindy Hume',[nz,src('Heart of the City · archived event','https://heartofthecity.co.nz/auckland-events/nz-opera-presents-carmen')],nz_cast,tour)
+add('christchurch-carmen-2017',2017,'13–22.07.2017',328,'Carmen',bizet,carmen,'Oliver von Dohnányi','Lindy Hume',[nz],nz_cast,tour)
+add('beit-mery-norma-2015',2015,'26.02.2015',391,'Norma',tri('ვინჩენცო ბელინი','Vincenzo Bellini','Vincenzo Bellini'),tri('ადალჯიზა','Adalgisa','Adalgisa'),'Gianluca Marcianò',None,[src('Al Bustan Festival · programme','https://ihjoz.com/events/731'),src('ConcertoNet · review','https://concertonet.com/scripts/review.php?ID_review=10488')],[('Norma','Carmen Giannattasio'),('Pollione','Arturo Chacón-Cruz'),('Oroveso','Gocha Datusani')],tri('საკონცერტო შესრულება.','Concert performance.','Esecuzione in concerto.'))
+add('beirut-requiem-2013',2013,'23–25.03.2013',range(392,394),'Messa da Requiem',verdi,mezzo,'Gianluca Marcianò',None,[src('Antonine University Choir · performance archive','https://www.ua.edu.lb/en/ua-choir/performances'),src('Al Bustan Festival · repertoire PDF','https://albustanfestival.com/wp-cms/wp-content/uploads/2012/09/Al-Bustan-Festival-Repertoire-2017.pdf#page=92')],[('Soprano','Christina Nassif / Joyce El-Khoury'),('Tenor','Dario Schmunck'),('Bass','Michele Bianchini')],tri('ორი კონცერტი განსხვავებული სოპრანოებით.','Two concerts with different soprano soloists.','Due concerti con soprani solisti diversi.'))
+add('san-diego-carmen-2011',2011,'14–22.05.2011',range(310,314),'Carmen',bizet,carmen,'Edoardo Müller','Sonja Frisell',[src('San Diego Opera · performance history','https://www.sdopera.org/about/performance-history/2010-11-season/')],[('Don José','Richard Leech'),('Micaëla','Talise Trevigne'),('Escamillo','Wayne Tigges'),('Zuniga','Kevin Langan'),('Moralès','Scott Sikon'),('Frasquita','Rachel Copeland'),('Mercédès','Priti Gandhi'),('Dancaïre','Jeff Mattsey'),('Remendado','Joseph Hu')])
+add('chicago-onegin-2008',2008,'01–30.03.2008',range(314,324),'Eugene Onegin',tchaik,olga,'Andrew Davis','Robert Carsen',[src('ConcertoNet · performance review and cast','https://www.concertonet.com/scripts/review.php?ID_review=4565')],[('Onegin','Mariusz Kwiecień / Dmitri Hvorostovsky'),('Tatyana','Dina Kuznetsova'),('Lensky','Frank Lopardo'),('Mme Larina','Marie Plette'),('Filipyevna','Catherine Wyn-Rogers'),('Gremin','Vitalij Kowaljow'),('Triquet','Keith Jameson'),('Captain','Daniel Billings'),('Zaretsky','Darren Stokes')],tri('ონეგინის პარტიაში ორი მონაცვლე შემსრულებელი.','Two alternating singers in the title role.','Due interpreti alternati nel ruolo del titolo.'))
+add('carnegie-tribute-2018',2018,'22.04.2018',309,'Dmitri Hvorostovsky Tribute',tri('სხვადასხვა კომპოზიტორი','Various composers','Compositori vari'),tri('საკონცერტო სოლისტი','Concert soloist','Solista in concerto'),None,None,[src('Talents of the World · tribute programme PDF','https://en.asafound.org/data/documents/04-22-Hvorostovsky-Tribute-The-Program.pdf'),src('Voce di Meche · concert review','https://www.vocedimeche.reviews/2018/04/')],[('Carmen duet','Raúl Melo'),('Adagio duet','David Gvinianidze'),('Rigoletto quartet · Duke','Giovanni Formisano'),('Rigoletto quartet · Gilda','Olga Lisovskaya'),('Rigoletto quartet · Rigoletto','Oleksandr Kyreiev')],tri('დუეტები და კვარტეტი დადასტურებულია კონცერტის რეცენზიაში.','The duets and quartet are documented in the concert review.','Duetti e quartetto documentati nella recensione del concerto.'))
+from production_materials import apply
+apply(projects)
 # Stable row keys, unique IDs, valid catalogue IDs, and dates from the original archive.
 assert len({x['id'] for x in projects})==len(projects)
 assert len({json.dumps(k,ensure_ascii=False) for p in projects for k in p['rowKeys']})==sum(len(p['rowKeys']) for p in projects)
@@ -70,3 +87,7 @@ projects.sort(key=lambda p:(p['year'],p['period']),reverse=True)
 (root/'productions.json').write_text(json.dumps(projects,ensure_ascii=False,indent=2)+'\n')
 linked={k['id'] for p in projects for k in (p['conductor'],p['director']) if k and k['id']}
 print('projects',len(projects),'linked records',sum(len(p['rowKeys']) for p in projects),'catalogue collaborators',len(linked),'missing',sorted({i for i,p in ids.items() if p['nino']}-linked))
+
+# Regenerate the linked singer directory and its indexable entry page together.
+import build_partners
+import render_partners

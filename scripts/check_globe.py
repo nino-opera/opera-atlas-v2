@@ -22,7 +22,7 @@ def check(browser, width, height, fallback=False):
         print(browser.browser_type.name,width,'gallery mode',grid.count())
         assert fallback or browser.browser_type.name=='webkit'
         assert grid.count()==30
-        assert p.locator('#catalogue [data-creative]').count()==3
+        assert p.locator('#catalogue [data-creative]').count()==4
         if fallback:
             assert p.evaluate(r"""performance.getEntriesByType('resource').every(e=>
                 !/\/(three[.]js|gsap[.]min[.]js|textures\/)/.test(e.name))""")
@@ -31,7 +31,7 @@ def check(browser, width, height, fallback=False):
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
-        assert p.locator('#creative-nav [data-creative]').count()==3
+        assert p.locator('#creative-nav [data-creative]').count()==4
         assert p.locator('.sidebar-item:not([style*="display: none"])').count()==35
         assert p.evaluate('app.markers.filter(m=>m.opera.archive!=null).length===72')
         assert p.evaluate('app.arcs.length')==29
@@ -374,8 +374,8 @@ def check_creative(browser,width,height):
         print(kind,width,total,collabs,'catalogue filters, navigation and languages OK')
     p.goto(root+'productions.html?lang=ka')
     p.wait_for_selector('.production-card')
-    assert p.locator('.production-card').count()==32
-    assert p.locator('#archive-total').inner_text()=='88'
+    assert p.locator('.production-card').count()==40
+    assert p.locator('#archive-total').inner_text()=='109'
     assert p.locator('#people-total').inner_text()=='24'
     p.locator('#artist').select_option('roberto-abbado')
     assert p.locator('.production-card').count()==1
@@ -396,7 +396,31 @@ def check_creative(browser,width,height):
     assert p.locator('.production-card').count()==1
     assert p.locator('#liege-lohengrin-2027').is_visible()
     p.locator('#reset').click()
-    assert p.locator('.production-card').count()==32
+    assert p.locator('.production-card').count()==40
+    p.locator('#media-toggle').click()
+    assert p.locator('.production-card').count()==20
+    assert p.locator('#madrid-fiery-angel-2022 .media-block a').first.is_visible()
+    p.locator('#reset').click()
+    p.goto(root+'partners.html?lang=ka')
+    p.wait_for_selector('.partner-card')
+    assert p.locator('.partner-card').count()==147
+    assert p.locator('#past-total').inner_text()=='144'
+    p.locator('#search').fill('გია გაგნიძე')
+    assert p.locator('.partner-card').count()==1
+    p.locator('[data-lang=en]').click()
+    assert p.locator('#george-gagnidze h2').inner_text()=='George Gagnidze'
+    p.locator('#george-gagnidze a[href*="productions.html"]').first.click()
+    p.wait_for_selector('#verona-nabucco-2017')
+    p.locator('#verona-nabucco-2017 details').first.locator('summary').click()
+    p.locator('#verona-nabucco-2017 a[href*="partners.html"][href$="#george-gagnidze"]').click()
+    p.wait_for_selector('#george-gagnidze')
+    p.locator('#period').select_option('future')
+    assert p.locator('.partner-card').count()==4
+    p.locator('[data-lang=it]').click()
+    assert p.locator('h1').inner_text()=='Partner di scena e di concerto'
+    p.locator('#reset').click()
+    assert p.locator('.partner-card').count()==147
+
     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
     assert not errors,errors
     p.close()
