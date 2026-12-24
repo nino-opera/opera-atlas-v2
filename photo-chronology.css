@@ -8,3 +8,5 @@ dialog{max-width:100vw;width:100vw;height:100dvh;max-height:100dvh;margin:0;bord
 @media(max-width:360px){.hero{grid-template-columns:1fr}.hero-image{justify-self:start;max-width:180px}.hero-image img{height:220px}.hero-image figcaption{text-align:left}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 [hidden]{display:none!important}
+
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr);gap:16px}.hero h1{font-size:clamp(27px,8vw,36px);overflow-wrap:anywhere}.hero-image{justify-self:start;max-width:170px}.hero-image img{height:215px}.hero-image figcaption{text-align:left}.year-group h2,.group-meta,.group-note{overflow-wrap:anywhere}}
