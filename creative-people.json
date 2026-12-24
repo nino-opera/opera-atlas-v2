@@ -331,11 +331,11 @@
       "nino": true,
       "work": null,
       "photo": {
-        "src": "https://www.metopera.org/contentassets/05f73a2369f64b98a15a0ac0391835d8/callegari-daniele.jpg",
-        "source": "https://www.metopera.org/discover/artists/conductor/daniele-callegari/",
-        "author": "Metropolitan Opera",
+        "src": "https://www.opera-online.com/media/images/avatar/personnality/30/xl_avatar.jpg",
+        "source": "https://www.opera-online.com/en/items/personnalities/daniele-callegari",
+        "author": "Opera Online",
         "license": "Linked source",
-        "terms": "https://www.metopera.org/discover/artists/conductor/daniele-callegari/",
+        "terms": "https://www.opera-online.com/en/items/personnalities/daniele-callegari",
         "local": false
       }
     },
@@ -847,12 +847,14 @@
       ],
       "proof": "https://www.teatroreal.es/es/espectaculo/angel-fuego",
       "photo": {
-        "src": "https://www.osm.ca/wp-content/uploads/2024/04/gustvo-gimeno-carre-1024x1024.jpg",
-        "source": "https://www.osm.ca/en/biography/gustavo-gimeno/",
-        "author": "Orchestre symphonique de Montréal",
-        "license": "Linked source",
-        "terms": "https://www.osm.ca/en/biography/gustavo-gimeno/",
-        "local": false
+        "src": "archive/creative-gustavo-gimeno.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Orquesta_Luxemburgo_10_(36424124520).jpg",
+        "author": "Iñigo Ibáñez / Quincena Musical",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/2.0/",
+        "local": true,
+        "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orquesta_Luxemburgo_10_%2836424124520%29.jpg",
+        "changes": "web-sized copy"
       }
     }
   ],
