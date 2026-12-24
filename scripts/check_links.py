@@ -20,6 +20,7 @@ def add(url,category):
  if not parsed.scheme and not parsed.netloc:
   path=(root/unquote(parsed.path)).resolve()
   if path==root or not parsed.path:return
+  if path.is_relative_to(root) and path.is_dir():path=path/'index.html'
   local.add(path)
   if not path.is_relative_to(root) or not path.is_file():problems.append(('missing',url))
  elif parsed.scheme=='https':outgoing[url].add(category)
