@@ -19,6 +19,22 @@ let d,s;
 const E=x=>String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const L=x=>typeof x==='string'?x:(x&&(x[lang]||x.en))||'';
 const T=i=>labels[lang][i];
+function syncProfileGlobeReturn(route){
+  const header=document.querySelector('header');
+  if(!header)return;
+  let anchor=document.getElementById('profile-globe-return');
+  if(route!=='nino'){if(anchor)anchor.hidden=true;return;}
+  if(!anchor){
+    anchor=document.createElement('a');
+    anchor.id='profile-globe-return';
+    anchor.className='profile-globe-return';
+    header.appendChild(anchor);
+  }
+  anchor.href='globe/?lang='+lang;
+  anchor.textContent='← '+L({ka:'გლობუსზე დაბრუნება',en:'Back to globe',it:'Torna al globo'});
+  anchor.hidden=false;
+}
+
 const creativeLabel=kind=>L(kind==='honours'?{ka:'ჯილდოები და აღიარება',en:'Honours & recognition',it:'Premi e riconoscimenti'}:kind==='photo-chronology'?{ka:'ფოტოქრონოლოგია',en:'Photo chronology',it:'Cronologia fotografica'}:kind==='partners'?{ka:'სცენური პარტნიორები',en:'Stage partners',it:'Partner di scena'}:kind==='productions'?{ka:'დადგმები',en:'Productions',it:'Produzioni'}:kind==='conductors'?{ka:'დირიჟორები',en:'Conductors',it:'Direttori d’orchestra'}:{ka:'რეჟისორები',en:'Stage directors',it:'Registi'});
 const creativeLink=(kind,filter=false,cls='')=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+kind+'.html?lang='+lang+(filter?'&amp;filter=nino':'')+'">'+E(creativeLabel(kind))+'</a>';
 const url=x=>{try{let u=new URL(x);return u.protocol==='https:'?E(u.href):''}catch{return ''}};
@@ -923,7 +939,7 @@ window.addEventListener('popstate',()=>{if(d&&s&&!location.hash){render();window
 function render(){
   rememberFilters();
   currentRoute=routeNow();
-if(document.querySelector("dialog.photo-dialog[open]"))document.querySelector("dialog.photo-dialog[open]").close();setMenu(false);const root=document.querySelector('#main');if(root){root.style.animation='none';void root.offsetWidth;root.style.animation=''}if(activeMap){activeMap.remove();activeMap=null}document.documentElement.lang=lang;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-label',({ka:'ქართული',en:'English',it:'Italiano'})[b.dataset.lang]));let route=currentRoute;const venueKey=route.startsWith('house/')?route.slice(6):'',artist=route.startsWith('singer/')?s.singers.find(x=>x.id===route.slice(7)):null;if(!routes.includes(route))route=artist?'singers':d.houses[venueKey]?'houses':'home';document.querySelector('#nav').innerHTML=routes.map((r,i)=>'<a class="'+(r===route?'active':'')+'" href="'+pathFor(r)+'">'+E(r==='map'?mapLabel():r==='calendar'?calendarLabel():r==='videos'?videoLabel():T(i))+'</a>').join('')+creativeLink('conductors')+creativeLink('directors')+creativeLink('productions')+creativeLink('partners');if(nav.querySelector('.active'))nav.querySelector('.active').setAttribute('aria-current','page');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));let main=document.querySelector('#main');if(artist)main.innerHTML=singerPage(artist);else if(venueKey&&d.houses[venueKey])main.innerHTML=venuePage(venueKey);else if(route==='home')main.innerHTML=home();else if(route==='nino'){main.innerHTML=nino()}else if(route==='map'){main.innerHTML=worldMap();requestMap()}else if(route==='calendar'){main.innerHTML=calendarPage();bindCalendar()}else if(route==='videos'){main.innerHTML=videoPage();restoreFilters(route);bindVideos()}else if(['houses','events','singers'].includes(route)){main.innerHTML=catalog(route);restoreFilters(route);if(route==='events')bindProgram();
+if(document.querySelector("dialog.photo-dialog[open]"))document.querySelector("dialog.photo-dialog[open]").close();setMenu(false);const root=document.querySelector('#main');if(root){root.style.animation='none';void root.offsetWidth;root.style.animation=''}if(activeMap){activeMap.remove();activeMap=null}document.documentElement.lang=lang;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-label',({ka:'ქართული',en:'English',it:'Italiano'})[b.dataset.lang]));let route=currentRoute;const venueKey=route.startsWith('house/')?route.slice(6):'',artist=route.startsWith('singer/')?s.singers.find(x=>x.id===route.slice(7)):null;if(!routes.includes(route))route=artist?'singers':d.houses[venueKey]?'houses':'home';syncProfileGlobeReturn(route);document.querySelector('#nav').innerHTML=routes.map((r,i)=>'<a class="'+(r===route?'active':'')+'" href="'+pathFor(r)+'">'+E(r==='map'?mapLabel():r==='calendar'?calendarLabel():r==='videos'?videoLabel():T(i))+'</a>').join('')+creativeLink('conductors')+creativeLink('directors')+creativeLink('productions')+creativeLink('partners');if(nav.querySelector('.active'))nav.querySelector('.active').setAttribute('aria-current','page');document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));let main=document.querySelector('#main');if(artist)main.innerHTML=singerPage(artist);else if(venueKey&&d.houses[venueKey])main.innerHTML=venuePage(venueKey);else if(route==='home')main.innerHTML=home();else if(route==='nino'){main.innerHTML=nino()}else if(route==='map'){main.innerHTML=worldMap();requestMap()}else if(route==='calendar'){main.innerHTML=calendarPage();bindCalendar()}else if(route==='videos'){main.innerHTML=videoPage();restoreFilters(route);bindVideos()}else if(['houses','events','singers'].includes(route)){main.innerHTML=catalog(route);restoreFilters(route);if(route==='events')bindProgram();
 else{
   const clear=document.createElement('button');
   clear.textContent=programText()[1];
