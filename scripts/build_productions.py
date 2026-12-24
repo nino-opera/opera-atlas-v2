@@ -9,6 +9,7 @@ rows=json.loads((root/'globe/performances.json').read_text())['rows']
 places=json.loads((root/'globe/places.js').read_text().split('=',1)[1].rstrip(';\n'))
 people=json.loads((root/'creative-people.json').read_text())
 ids={p['id']:p for k in ('conductors','directors') for p in people[k]}
+names={p['name'][1]:p for p in ids.values()}
 projects=[]
 it_countries={'Georgia':'Georgia','Italy':'Italia','Spain':'Spagna','United Kingdom':'Regno Unito','USA':'Stati Uniti','Belgium':'Belgio','Germany':'Germania','Austria':'Austria','Hungary':'Ungheria','Colombia':'Colombia','Norway':'Norvegia','Monaco':'Monaco','China':'Cina','New Zealand':'Nuova Zelanda','Lebanon':'Libano'}
 it_cities={'Milan':'Milano','Florence':'Firenze','Genoa':'Genova','Naples':'Napoli','Rome':'Roma','Turin':'Torino','London':'Londra','Berlin':'Berlino','Salzburg':'Salisburgo','Liège':'Liegi','Barcelona':'Barcellona','Mantua':'Mantova','New York':'New York'}
@@ -25,7 +26,8 @@ def add(id, year, period, idx, title, composer, role, conductor, director, sourc
     venue=venue or rr[0][3]
     def person(v):
         if not v:return None
-        return {'id':v,'name':ids[v]['name']} if v in ids else {'id':None,'name':[v,v]}
+        p=ids.get(v) or names.get(v)
+        return {'id':p['id'],'name':p['name']} if p else {'id':None,'name':[v,v]}
     projects.append(dict(id=id,year=year,period=period,place=place,location=tri(places[place][0]+', '+places[place][1],places[place][2]+', '+places[place][3],it_cities.get(places[place][2],places[place][2])+', '+it_countries.get(places[place][3],places[place][3])),venue=venue,title=title,composer=composer,role=role,conductor=person(conductor),director=person(director),sources=sources,cast=[{'role':a,'name':b} for a,b in cast],note=note,status=status,rowKeys=[r[:5] for r in rr],archiveDates=[tri(r[0],r[0],r[0]) if len(r[0])==10 else tri('უთარიღო','Undated','Senza data') if r[0]=='უთარიღო' else tri(r[0]+' · '+r[1],r[0]+' · archive period',r[0]+' · periodo d’archivio') for r in rr]))
 verdi=tri('ჯუზეპე ვერდი','Giuseppe Verdi','Giuseppe Verdi'); rossini=tri('ჯოაკინო როსინი','Gioachino Rossini','Gioachino Rossini'); gluck=tri('ქრისტოფ ვილიბალდ გლუკი','Christoph Willibald Gluck','Christoph Willibald Gluck'); tchaik=tri('პიოტრ ჩაიკოვსკი','Pyotr Tchaikovsky','Pëtr Čajkovskij'); gounod=tri('შარლ გუნო','Charles Gounod','Charles Gounod'); dvorak=tri('ანტონინ დვორჟაკი','Antonín Dvořák','Antonín Dvořák')
 mezzo=tri('მეცო-სოპრანოს სოლო','Mezzo-soprano soloist','Mezzosoprano solista'); olga=tri('ოლგა','Olga','Olga'); madd=tri('მადალენა','Maddalena','Maddalena'); amneris=tri('ამნერისი','Amneris','Amneris'); azu=tri('აზუჩენა','Azucena','Azucena'); sine=tri('სინაიდე','Sinaïde','Sinaide'); fenena=tri('ფენენა','Fenena','Fenena'); federica=tri('ფედერიკა','Federica','Federica'); steph=tri('სტეფანო','Stéphano','Stéphano')

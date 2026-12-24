@@ -54,3 +54,21 @@ for g in photos:
   if 'url' in item:assert urlparse(item['url']).scheme=='https'
   if 'license' in item:assert 'url' in item and item['credit']
 print('Photo chronology',len(photos),'groups, 25 images and 41 source links')
+
+# All catalogue references resolve to stable artist profiles.
+creative=load('creative-people.json')
+linked={p['id'] for kind in ('conductors','directors') for p in creative[kind]}
+assert len(creative['conductors'])==34 and len(creative['directors'])==21
+assert len(linked)==55
+projects=load('productions.json')
+assert len(projects)==40
+assert all(person['id'] in linked for p in projects for person in [p['director'],p['conductor']] if person and person['id'])
+assert len({person['id'] for p in projects for person in [p['director'],p['conductor']] if person and person['id']})==36
+for kind in ('conductors','directors'):
+ page=Path(kind+'.html').read_text()
+ for person in creative[kind]:
+  assert 'id="'+person['id']+'"' in page
+  if person.get('photo',{}).get('local'):assert Path(person['photo']['src']).is_file()
+awards=Path('honours.html').read_text()
+assert awards.count('<article class="award"')==7 and 'honours.html' in Path('nino-surguladze.html').read_text()
+print('Honours chronology and expanded creative links OK')

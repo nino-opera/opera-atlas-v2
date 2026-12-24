@@ -349,7 +349,7 @@ def check_creative(browser,width,height):
     # External image delivery is not a condition for the layout/filter test.
     p.route('https://upload.wikimedia.org/**',lambda route:route.abort())
     root=urljoin(base,'../')
-    for kind,total,collabs,photos in [('conductors',27,18,17),('directors',16,6,10)]:
+    for kind,total,collabs,photos in [('conductors',34,25,18),('directors',21,11,11)]:
         p.goto(root+kind+'.html?lang=ka')
         assert p.locator('.card:not([hidden])').count()==total
         assert p.locator('.collaboration').count()==collabs
@@ -376,7 +376,11 @@ def check_creative(browser,width,height):
     p.wait_for_selector('.production-card')
     assert p.locator('.production-card').count()==40
     assert p.locator('#archive-total').inner_text()=='109'
-    assert p.locator('#people-total').inner_text()=='24'
+    assert p.locator('#people-total').inner_text()=='36'
+    p.locator('#artist').select_option('lindy-hume')
+    assert p.locator('.production-card').count()==3
+    p.locator('#artist').select_option('gianluca-marciano')
+    assert p.locator('.production-card').count()==2
     p.locator('#artist').select_option('roberto-abbado')
     assert p.locator('.production-card').count()==1
     assert p.locator('#parma-trouvere-2018').is_visible()
@@ -456,6 +460,19 @@ def check_photos(browser,width,height):
     assert p.locator('h1').inner_text()=='Cronologia fotografica di Nino'
     assert not errors,errors
     print('Photo chronology',browser.browser_type.name,width,'search, date, type, viewer and translations OK')
+    p.goto(urljoin(base,'../honours.html?lang=ka'))
+    assert p.locator('.award:not([hidden])').count()==7
+    for category,count in [('state',2),('opera',3),('culture',1),('film',1),('all',7)]:
+        p.locator('[data-filter='+category+']').click()
+        assert p.locator('.award:not([hidden])').count()==count
+    assert p.locator('.hero img').evaluate('img=>img.complete&&img.naturalWidth>0')
+    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+    p.locator('[data-lang=en]').click()
+    assert p.locator('h1').inner_text()=='Honours & recognition'
+    p.locator('[data-lang=it]').click()
+    assert p.locator('h1').inner_text()=='Premi e riconoscimenti'
+    assert not errors,errors
+    print('Honours',browser.browser_type.name,width,'filters, translations and responsive layout OK')
     p.close()
 
 with sync_playwright() as pw:

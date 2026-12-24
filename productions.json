@@ -100,9 +100,9 @@
       "Amneris"
     ],
     "conductor": {
-      "id": null,
+      "id": "ramon-tebar",
       "name": [
-        "Ramón Tebar",
+        "რამონ ტებარი",
         "Ramón Tebar"
       ]
     },
@@ -394,9 +394,9 @@
       "Ostessa"
     ],
     "conductor": {
-      "id": null,
+      "id": "gustavo-gimeno",
       "name": [
-        "Gustavo Gimeno",
+        "გუსტავო ხიმენო",
         "Gustavo Gimeno"
       ]
     },
@@ -1532,16 +1532,16 @@
       "Carmen"
     ],
     "conductor": {
-      "id": null,
+      "id": "francesco-pasqualetti",
       "name": [
-        "Francesco Pasqualetti",
+        "ფრანჩესკო პასკუალეტი",
         "Francesco Pasqualetti"
       ]
     },
     "director": {
-      "id": null,
+      "id": "lindy-hume",
       "name": [
-        "Lindy Hume",
+        "ლინდი ჰიუმი",
         "Lindy Hume"
       ]
     },
@@ -1673,16 +1673,16 @@
       "Carmen"
     ],
     "conductor": {
-      "id": null,
+      "id": "oliver-von-dohnanyi",
       "name": [
-        "Oliver von Dohnányi",
+        "ოლივერ ფონ დონანი",
         "Oliver von Dohnányi"
       ]
     },
     "director": {
-      "id": null,
+      "id": "lindy-hume",
       "name": [
-        "Lindy Hume",
+        "ლინდი ჰიუმი",
         "Lindy Hume"
       ]
     },
@@ -2092,16 +2092,16 @@
       "Carmen"
     ],
     "conductor": {
-      "id": null,
+      "id": "francesco-pasqualetti",
       "name": [
-        "Francesco Pasqualetti",
+        "ფრანჩესკო პასკუალეტი",
         "Francesco Pasqualetti"
       ]
     },
     "director": {
-      "id": null,
+      "id": "lindy-hume",
       "name": [
-        "Lindy Hume",
+        "ლინდი ჰიუმი",
         "Lindy Hume"
       ]
     },
@@ -2525,9 +2525,9 @@
       "Adalgisa"
     ],
     "conductor": {
-      "id": null,
+      "id": "gianluca-marciano",
       "name": [
-        "Gianluca Marcianò",
+        "ჯანლუკა მარჩიანო",
         "Gianluca Marcianò"
       ]
     },
@@ -2906,9 +2906,9 @@
       "Mezzosoprano solista"
     ],
     "conductor": {
-      "id": null,
+      "id": "gianluca-marciano",
       "name": [
-        "Gianluca Marcianò",
+        "ჯანლუკა მარჩიანო",
         "Gianluca Marcianò"
       ]
     },
@@ -3346,9 +3346,9 @@
       ]
     },
     "director": {
-      "id": null,
+      "id": "otto-schenk",
       "name": [
-        "Otto Schenk",
+        "ოტო შენკი",
         "Otto Schenk"
       ]
     },
@@ -3807,16 +3807,16 @@
       "Olga"
     ],
     "conductor": {
-      "id": null,
+      "id": "andrew-davis",
       "name": [
-        "Andrew Davis",
+        "ენდრიუ დეივისი",
         "Andrew Davis"
       ]
     },
     "director": {
-      "id": null,
+      "id": "robert-carsen",
       "name": [
-        "Robert Carsen",
+        "რობერტ კარსენი",
         "Robert Carsen"
       ]
     },
@@ -4365,9 +4365,9 @@
       "Olga"
     ],
     "conductor": {
-      "id": null,
+      "id": "vladimir-jurowski",
       "name": [
-        "Vladimir Jurowski",
+        "ვლადიმირ იუროვსკი",
         "Vladimir Jurowski"
       ]
     },
@@ -4554,9 +4554,9 @@
       ]
     },
     "director": {
-      "id": null,
+      "id": "luca-ronconi",
       "name": [
-        "Luca Ronconi",
+        "ლუკა რონკონი",
         "Luca Ronconi"
       ]
     },
@@ -4748,9 +4748,9 @@
       ]
     },
     "director": {
-      "id": null,
+      "id": "yannis-kokkos",
       "name": [
-        "Yannis Kokkos",
+        "იანის კოკოსი",
         "Yannis Kokkos"
       ]
     },

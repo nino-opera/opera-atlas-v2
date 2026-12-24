@@ -562,6 +562,161 @@
       "bio": "https://matchavariani.com/main/bioeng.html",
       "nino": false,
       "work": null
+    },
+    {
+      "id": "francesco-pasqualetti",
+      "name": [
+        "ფრანჩესკო პასკუალეტი",
+        "Francesco Pasqualetti"
+      ],
+      "country": "IT",
+      "description": [
+        "იტალიელი დირიჟორი პიზიდან; მუშაობდა ვენეციის ლა ფენიჩეში, ფლორენციის Maggio Musicale-ში და ახალი ზელანდიის ოპერაში.",
+        "Italian conductor from Pisa, whose credits include La Fenice in Venice, Maggio Musicale Fiorentino and New Zealand Opera.",
+        "Direttore italiano di Pisa, attivo tra l’altro alla Fenice, al Maggio Musicale Fiorentino e alla New Zealand Opera."
+      ],
+      "bio": "https://www.francescopasqualetti.com/biography",
+      "nino": true,
+      "work": [
+        "„კარმენი“, ოკლენდი და ველინგტონი — 2017.",
+        "Carmen, Auckland and Wellington, 2017.",
+        "Carmen, Auckland e Wellington, 2017."
+      ],
+      "proof": "https://www.theatreview.org.nz/production/carmen-2/"
+    },
+    {
+      "id": "oliver-von-dohnanyi",
+      "name": [
+        "ოლივერ ფონ დონანი",
+        "Oliver von Dohnányi"
+      ],
+      "country": "SK",
+      "description": [
+        "სლოვაკი დირიჟორი; ხელმძღვანელობდა სლოვაკეთის ეროვნული თეატრის ოპერასა და ოსტრავის საოპერო დასს.",
+        "Slovak conductor who led the Slovak National Theatre Opera and the opera company in Ostrava.",
+        "Direttore slovacco, già alla guida dell’Opera del Teatro Nazionale Slovacco e dell’Opera di Ostrava."
+      ],
+      "bio": "https://www.stateopera.com.au/about/cast-and-creatives/oliver-von-dohnanyi",
+      "nino": true,
+      "work": [
+        "„კარმენი“, კრაისტჩერჩი — 2017.",
+        "Carmen, Christchurch, 2017.",
+        "Carmen, Christchurch, 2017."
+      ],
+      "proof": "https://www.theatreview.org.nz/production/carmen-2/"
+    },
+    {
+      "id": "gianluca-marciano",
+      "name": [
+        "ჯანლუკა მარჩიანო",
+        "Gianluca Marcianò"
+      ],
+      "country": "IT",
+      "description": [
+        "იტალიელი საოპერო და სიმფონიური დირიჟორი; ლიბანის Al Bustan-ის ფესტივალის სამხატვრო ხელმძღვანელი.",
+        "Italian opera and symphonic conductor; artistic director of Lebanon’s Al Bustan Festival.",
+        "Direttore italiano d’opera e sinfonico; direttore artistico del Festival Al Bustan in Libano."
+      ],
+      "bio": "https://gianlucamarciano.info/biography/",
+      "nino": true,
+      "work": [
+        "ვერდის „რეკვიემი“, ბეირუთი (2013); „ნორმა“, ბეით-მერი (2015).",
+        "Verdi’s Requiem, Beirut (2013); Norma, Beit Mery (2015).",
+        "Requiem di Verdi, Beirut (2013); Norma, Beit Mery (2015)."
+      ],
+      "proof": "https://concertonet.com/scripts/review.php?ID_review=10488"
+    },
+    {
+      "id": "andrew-davis",
+      "name": [
+        "ენდრიუ დეივისი",
+        "Andrew Davis"
+      ],
+      "country": "GB",
+      "description": [
+        "ბრიტანელი დირიჟორი (1944–2024); ჩიკაგოს ლირიკული ოპერის მუსიკალური ხელმძღვანელი 2000–2021 წლებში.",
+        "British conductor (1944–2024), music director of Lyric Opera of Chicago from 2000 to 2021.",
+        "Direttore britannico (1944–2024), direttore musicale della Lyric Opera di Chicago dal 2000 al 2021."
+      ],
+      "bio": "https://www.lyricopera.org/about/company/leadership/sir-andrew-davis/",
+      "nino": true,
+      "work": [
+        "„ევგენი ონეგინი“, ჩიკაგოს ლირიკული ოპერა — 2008.",
+        "Eugene Onegin, Lyric Opera of Chicago, 2008.",
+        "Evgenij Onegin, Lyric Opera di Chicago, 2008."
+      ],
+      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=4565"
+    },
+    {
+      "id": "vladimir-jurowski",
+      "name": [
+        "ვლადიმირ იუროვსკი",
+        "Vladimir Jurowski"
+      ],
+      "country": "RU",
+      "description": [
+        "ბერლინის რადიოს სიმფონიური ორკესტრისა და ბავარიის სახელმწიფო ოპერის მუსიკალური ხელმძღვანელი; ლონდონის ფილარმონიის ყოფილი მთავარი დირიჟორი.",
+        "Music director of the Bavarian State Opera and artistic director of the Berlin Radio Symphony Orchestra; former principal conductor of the London Philharmonic.",
+        "Direttore musicale della Bayerische Staatsoper e direttore artistico della RSB di Berlino; già direttore principale della London Philharmonic."
+      ],
+      "bio": "https://www.staatsoper.de/en/biographies/jurowski-vladimir",
+      "nino": true,
+      "work": [
+        "„ევგენი ონეგინი“, ლა სკალა — 2006.",
+        "Eugene Onegin, La Scala, 2006.",
+        "Evgenij Onegin, La Scala, 2006."
+      ],
+      "proof": "https://operaannals.blogspot.com/2013/03/teatro-alla-scala-milan-2008-2012.html",
+      "photo": {
+        "src": "archive/creative-vladimir-jurowski.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Jurowski_2.jpg",
+        "author": "Alexander Nikiforov",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "local": true
+      }
+    },
+    {
+      "id": "ramon-tebar",
+      "name": [
+        "რამონ ტებარი",
+        "Ramón Tebar"
+      ],
+      "country": "ES",
+      "description": [
+        "ესპანელი დირიჟორი; ხელმძღვანელობდა ვალენსიის ორკესტრსა და ფლორიდის დიდ ოპერას.",
+        "Spanish conductor, former music and artistic director of the Valencia Orchestra and Florida Grand Opera.",
+        "Direttore spagnolo, già direttore musicale e artistico dell’Orquesta de Valencia e della Florida Grand Opera."
+      ],
+      "bio": "https://www.ramon-tebar.com/about.html",
+      "nino": true,
+      "work": [
+        "„აიდა“, ჰონგ-კონგის ოპერა — 2025.",
+        "Aida, Opera Hong Kong, 2025.",
+        "Aida, Opera Hong Kong, 2025."
+      ],
+      "proof": "https://operahongkong.org/aida/"
+    },
+    {
+      "id": "gustavo-gimeno",
+      "name": [
+        "გუსტავო ხიმენო",
+        "Gustavo Gimeno"
+      ],
+      "country": "ES",
+      "description": [
+        "ესპანელი დირიჟორი; ტორონტოს სიმფონიური ორკესტრისა და მადრიდის Teatro Real-ის მუსიკალური ხელმძღვანელი.",
+        "Spanish conductor and music director of the Toronto Symphony Orchestra and Madrid’s Teatro Real.",
+        "Direttore spagnolo e direttore musicale della Toronto Symphony Orchestra e del Teatro Real di Madrid."
+      ],
+      "bio": "https://gustavogimeno.com/biography/",
+      "nino": true,
+      "work": [
+        "„ცეცხლოვანი ანგელოზი“, მადრიდის Teatro Real — 2022.",
+        "The Fiery Angel, Teatro Real, Madrid, 2022.",
+        "L’angelo di fuoco, Teatro Real, Madrid, 2022."
+      ],
+      "proof": "https://www.teatroreal.es/es/espectaculo/angel-fuego"
     }
   ],
   "directors": [
@@ -890,6 +1045,119 @@
       "bio": "https://www.tbilisiinternational.com/en/mrchevelta-sabcho-2/davit-sayvarelidze",
       "nino": false,
       "work": null
+    },
+    {
+      "id": "lindy-hume",
+      "name": [
+        "ლინდი ჰიუმი",
+        "Lindy Hume"
+      ],
+      "country": "AU",
+      "description": [
+        "ავსტრალიელი საოპერო რეჟისორი; ხელმძღვანელობდა West Australian Opera-ს, Opera Queensland-სა და რამდენიმე საერთაშორისო ფესტივალს.",
+        "Australian opera director, former artistic director of West Australian Opera, Opera Queensland and several major festivals.",
+        "Regista australiana, già direttrice artistica di West Australian Opera, Opera Queensland e importanti festival."
+      ],
+      "bio": "https://opera.org.au/artist/lindy-hume/",
+      "nino": true,
+      "work": [
+        "„კარმენი“, ახალი ზელანდია — ოკლენდი, ველინგტონი და კრაისტჩერჩი (2017).",
+        "Carmen, New Zealand — Auckland, Wellington and Christchurch (2017).",
+        "Carmen, Nuova Zelanda — Auckland, Wellington e Christchurch (2017)."
+      ],
+      "proof": "https://www.theatreview.org.nz/production/carmen-2/"
+    },
+    {
+      "id": "otto-schenk",
+      "name": [
+        "ოტო შენკი",
+        "Otto Schenk"
+      ],
+      "country": "AT",
+      "description": [
+        "ავსტრიელი მსახიობი და რეჟისორი (1930–2025); მეტროპოლიტენ ოპერაში 16 დადგმა განახორციელა, მათ შორის ვაგნერის „ბეჭდის“ ტეტრალოგია.",
+        "Austrian actor and director (1930–2025); created 16 Metropolitan Opera productions, including Wagner’s Ring cycle.",
+        "Attore e regista austriaco (1930–2025), autore di 16 produzioni al Metropolitan Opera, tra cui il ciclo dell’Anello."
+      ],
+      "bio": "https://www.metopera.org/information/memorial/otto-schenk/",
+      "nino": true,
+      "work": [
+        "„რიგოლეტო“, მეტროპოლიტენ ოპერა, ნიუ-იორკი — 2010.",
+        "Rigoletto, Metropolitan Opera, New York, 2010.",
+        "Rigoletto, Metropolitan Opera, New York, 2010."
+      ],
+      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=6866",
+      "photo": {
+        "src": "archive/creative-otto-schenk.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nestroy_2010_(06)_Otto_Schenk.jpg",
+        "author": "Manfred Werner (Tsui)",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "local": true
+      }
+    },
+    {
+      "id": "robert-carsen",
+      "name": [
+        "რობერტ კარსენი",
+        "Robert Carsen"
+      ],
+      "country": "CA",
+      "description": [
+        "კანადელი რეჟისორი და სცენოგრაფი; მრავალრიცხოვანი დადგმები აქვს პარიზის ეროვნულ ოპერასა და სხვა წამყვან თეატრებში.",
+        "Canadian director and stage designer with numerous productions at the Paris National Opera and other leading houses.",
+        "Regista e scenografo canadese, autore di numerose produzioni all’Opéra national de Paris e in altri grandi teatri."
+      ],
+      "bio": "https://www.operadeparis.fr/en/artists/robert-carsen",
+      "nino": true,
+      "work": [
+        "„ევგენი ონეგინი“, ჩიკაგოს ლირიკული ოპერა — 2008.",
+        "Eugene Onegin, Lyric Opera of Chicago, 2008.",
+        "Evgenij Onegin, Lyric Opera di Chicago, 2008."
+      ],
+      "proof": "https://www.concertonet.com/scripts/review.php?ID_review=4565"
+    },
+    {
+      "id": "luca-ronconi",
+      "name": [
+        "ლუკა რონკონი",
+        "Luca Ronconi"
+      ],
+      "country": "IT",
+      "description": [
+        "იტალიური თეატრის ავანგარდის გამორჩეული რეჟისორი; მოღვაწეობდა რომის თეატრსა და მილანის Piccolo Teatro-ში.",
+        "Major figure of Italian experimental theatre; worked at Teatro di Roma and Milan’s Piccolo Teatro.",
+        "Figura di rilievo dell’avanguardia teatrale italiana, attivo al Teatro di Roma e al Piccolo Teatro di Milano."
+      ],
+      "bio": "https://www.piccoloteatro.org/en/pages/luca-ronconi",
+      "nino": true,
+      "work": [
+        "„მოსე და ფარაონი“, ლა სკალა — 2003.",
+        "Moïse et Pharaon, La Scala, 2003.",
+        "Moïse et Pharaon, La Scala, 2003."
+      ],
+      "proof": "https://www.forumopera.com/v1/concerts/moise_milan_03.htm"
+    },
+    {
+      "id": "yannis-kokkos",
+      "name": [
+        "იანის კოკოსი",
+        "Yannis Kokkos"
+      ],
+      "country": "GR",
+      "description": [
+        "ბერძენი რეჟისორი, სცენოგრაფი და კოსტიუმების მხატვარი; თანამშრომლობდა ლა სკალასთან, პარიზის ოპერასა და კოვენტ-გარდენთან.",
+        "Greek director, set and costume designer; worked at La Scala, the Paris Opera and Covent Garden.",
+        "Regista, scenografo e costumista greco; ha collaborato con La Scala, l’Opéra di Parigi e il Covent Garden."
+      ],
+      "bio": "https://virtualmuseum.nationalopera.gr/en/virtual-exhibition/persons/kokkos-yannis-1427/",
+      "nino": true,
+      "work": [
+        "„იფიგენია ავლისში“, ლა სკალა — 2002.",
+        "Iphigénie en Aulide, La Scala, 2002.",
+        "Iphigénie en Aulide, La Scala, 2002."
+      ],
+      "proof": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
     }
   ],
   "collaborationSources": [
