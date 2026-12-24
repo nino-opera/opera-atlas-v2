@@ -1,6 +1,6 @@
-const prefix='opera-atlas-v2-shell-', version=prefix+'49';
+const prefix='opera-atlas-v2-shell-', version=prefix+'50';
 const base=new URL(self.registration.scope);
-const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41','app.js?v=42','app.js?v=43','app.js?v=44','app.js?v=45','conductors.html','directors.html','creative.css?v=2','creative.js?v=2','creative.js?v=3','productions.html','productions.css?v=1','productions.js?v=1','productions.css?v=2','productions.js?v=2','partners.html','partners.css?v=1','partners.js?v=1','partners.json','productions.json','creative-people.json','globe/archive.html','globe/places.js?v=2','globe/performances.json',
+const core=['./','archive/sources.json','nino-surguladze.html','events.html','houses.html','calendar.html','singers.html','style.css?v=41','app.js?v=41','app.js?v=42','app.js?v=43','app.js?v=44','app.js?v=45','conductors.html','directors.html','creative.css?v=2','creative.js?v=2','creative.js?v=3','productions.html','productions.css?v=1','productions.js?v=1','productions.css?v=2','productions.js?v=2','partners.html','partners.css?v=1','partners.js?v=1','partners.js?v=2','productions.js?v=3','partners.json?v=50','productions.json?v=50','partners.json','productions.json','creative-people.json','globe/archive.html','globe/places.js?v=2','globe/performances.json',
  'programme.json','data.json','singers.json','halls/credits.json','manifest.webmanifest','identity/atlas-192.png','identity/atlas-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(version);
@@ -29,7 +29,7 @@ self.addEventListener('fetch',e=>{
  if(req.method!=='GET'||u.origin!==base.origin||!u.pathname.startsWith(base.pathname)||req.headers.has('Range'))return;
  const path=u.pathname.slice(base.pathname.length);
  if(!/^(globe\/(?:archive\.html|places\.js|performances\.json)|[a-z0-9-]+\.html|app\.js|style\.css|(?:creative|productions|partners)\.(?:css|js)|productions\.json|partners\.json|creative-people\.json|manifest\.webmanifest|(?:halls\/credits|data|singers|programme|live-news)\.json|archive\/(?:sources\.json|[a-z0-9-]+\.(?:jpg|png|webp))|halls\/[a-z]+-\d+\.jpg|identity\/atlas-\d+\.png)?$/.test(path))return;
- if(!['app.js','style.css','creative.css','creative.js','productions.css','productions.js','partners.css','partners.js'].includes(path))u.search='';
+ if(!['app.js','style.css','creative.css','creative.js','productions.css','productions.js','partners.css','partners.js','partners.json','productions.json'].includes(path))u.search='';
  e.respondWith((async()=>{
   const cache=await caches.open(version);
   const old=await cache.match(u);
