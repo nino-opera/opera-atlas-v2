@@ -53,7 +53,12 @@
         "evidence": "cast",
         "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/alessandra-ruffini.webp",
+      "file": "https://www.accademiamilano.eu/masterclass-con-maestra-alessandra-ruffini/",
+      "author": "Accademia Milano"
+    }
   },
   {
     "id": "alexander-marev",
@@ -428,7 +433,12 @@
         "evidence": "cast",
         "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/christopher-tiesi.webp",
+      "file": "https://www.semperoper.de/fileadmin/semperoper/dokumente/publikationen/hefte/semper-magazin/Semper_2013-14/SO_SEMPER_No5_13-14.pdf#page=7",
+      "author": "Matthias Creutziger · Semperoper Dresden"
+    }
   },
   {
     "id": "christy-li",
@@ -443,7 +453,12 @@
         "role": "High Priestess",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/christy-li.webp",
+      "file": "https://operahongkong.org/li-sze-pui-christy/",
+      "author": "Opera Hong Kong"
+    }
   },
   {
     "id": "claudio-sgura",
@@ -499,7 +514,12 @@
         "role": "Captain",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/daniel-billings.webp",
+      "file": "https://www.guidestar.org/ViewEdoc.aspx?approved=True&eDocId=2817322#page=4",
+      "author": "Wolf Trap Opera"
+    }
   },
   {
     "id": "dario-russo",
@@ -977,7 +997,12 @@
         "role": "Lensky",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/frank-lopardo.webp",
+      "file": "https://www.gramilano.com/2015/04/frank-lopardo-answers-the-gramilano-questionnaire-singers-edition/",
+      "author": "Gramilano"
+    }
   },
   {
     "id": "genia-kuhmeier",
@@ -1187,7 +1212,12 @@
         "role": "Faust",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giuseppe-sabbatini.webp",
+      "file": "https://www.accademiamalibran.it/masterclasses/2012/Giuseppe%2BSABBATINI/canto-lirico5",
+      "author": "Accademia Malibran"
+    }
   },
   {
     "id": "gocha-datusani",
@@ -1572,7 +1602,12 @@
         "role": "Remendado",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/joseph-hu.webp",
+      "file": "https://archive.sfopera.com/sites/default/files/2025-01/SFO_PUB_01_SFO_2015_08_compressed.pdf#page=53",
+      "author": "San Francisco Opera"
+    }
   },
   {
     "id": "joyce-el-khoury",
@@ -1723,7 +1758,12 @@
         "role": "Mercédès",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/kristen-darragh.webp",
+      "file": "https://youthoperaaotearoa.co.nz/tutors/kristin-darragh/",
+      "author": "Youth Opera Aotearoa"
+    }
   },
   {
     "id": "kristina-mkhitaryan",
@@ -2149,7 +2189,12 @@
         "role": "Bass",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/michele-bianchini.webp",
+      "file": "https://catalogues.iksv.org/muzik_katalog_2001_high_res.pdf#page=94",
+      "author": "İstanbul Müzik Festivali · İKSV"
+    }
   },
   {
     "id": "michele-pertusi",
@@ -2736,7 +2781,12 @@
         "role": "Moralès",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/scott-sikon.webp",
+      "file": "https://www.kpbs.org/news/midday-edition/2019/02/01/not-all-drama-stage-san-diego-operas-rigoletto",
+      "author": "Karli Cadel · KPBS"
+    }
   },
   {
     "id": "silvia-dalla-benetta",
@@ -2860,7 +2910,12 @@
         "evidence": "cast",
         "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/stephen-mark-brown.webp",
+      "file": "https://stephenmarkbrown.com/",
+      "author": "Stephen Mark Brown"
+    }
   },
   {
     "id": "susanna-branchini",
