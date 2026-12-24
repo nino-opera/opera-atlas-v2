@@ -82,3 +82,4 @@ https://nino-opera.github.io/opera-atlas-v2/directors.html
 https://nino-opera.github.io/opera-atlas-v2/productions.html
 https://nino-opera.github.io/opera-atlas-v2/partners.html
 https://nino-opera.github.io/opera-atlas-v2/photo-chronology.html
+https://nino-opera.github.io/opera-atlas-v2/honours.html
