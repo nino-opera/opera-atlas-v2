@@ -43,10 +43,19 @@ for key,items in data('halls/credits.json').items():
 for row in data('singers.json')['singers']:
  src=(row.get('img') or {}).get('src','')
  if src.startswith('https://dspace.nplg.gov.ge/'):add(src,'portrait')
+for person in data('partners.json'):
+ photo=person.get('photo') or {}
+ if photo.get('src'):add(photo['src'],'portrait')
+ else:problems.append(('missing portrait',person['id']))
+ add(photo.get('file'),'portrait source')
+for group in data('creative-people.json').values():
+ if isinstance(group,list):
+  for person in group:
+   if isinstance(person,dict):add((person.get('photo') or {}).get('src'),'portrait')
 for path in local:
  if path.suffix in ('.jpg','.jpeg','.png','.webp') and path.is_file() and path.is_relative_to(root):
   try:
-   with Image.open(path) as im:im.verify()
+   with Image.open(path) as im:im.load()
   except Exception:problems.append(('unreadable',str(path)))
 app=Path('app.js').read_text()
 for target in json.loads(re.search('const tours=(.*);',app)[1]).values():add(target,'tour')

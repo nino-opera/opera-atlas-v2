@@ -1,5 +1,6 @@
 """Run python3 scripts/build_search.py from the repository root after catalogue changes."""
-import json, re, html
+import json, re, html, sys
+programme_only = "--programme-only" in sys.argv
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from urllib.parse import urljoin
@@ -141,6 +142,8 @@ for k,photos in json.loads(read('halls/credits.json')).items():
 urls=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
 files=[]
 for key,title in labels.items():
+ if programme_only and key not in ('events','calendar') and not key.startswith('house/'):
+  continue
  path=paths[key]
  canonical=urljoin(root,path)
  ET.SubElement(ET.SubElement(urls,'url'),'loc').text=canonical
@@ -168,6 +171,9 @@ for key,title in labels.items():
  out='index.html' if key=='home' else path
  Path(out).write_text(page.replace('@META@',meta),encoding='utf8')
  files.append(out)
+if programme_only:
+ print('Updated programme pages:',len(files))
+ sys.exit(0)
 ET.indent(urls)
 ET.ElementTree(urls).write('sitemap.xml',encoding='utf-8',xml_declaration=True)
 print(len(files), 'pages')

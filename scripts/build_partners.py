@@ -30,6 +30,11 @@ photos={
  'George Gagnidze':commons('George Gagnidze.jpg','Jorrjio'),
 }
 profiles={'Dmitri Hvorostovsky':'dmitri-hvorostovsky','Plácido Domingo':'placido-domingo','George Gagnidze':'george-gagnidze','Lado Ataneli':'lado-ataneli'}
+# Keep sourced portraits when the production list is rebuilt.
+previous = root/'partners.json'
+if previous.exists():
+ for entry in json.loads(previous.read_text()):
+  if entry.get('photo'):photos[entry['name'][1]]=entry['photo']
 partners={}
 for x in p:
  for c in x['cast']:

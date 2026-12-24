@@ -8,7 +8,7 @@ on:
     branches: [main]
   workflow_dispatch:
   push:
-    paths: ['scripts/sources.py', '.github/workflows/programme.yml']
+    paths: ['scripts/sources.py', 'scripts/build_search.py', '.github/workflows/programme.yml']
 permissions:
   contents: write
 jobs:
@@ -32,7 +32,7 @@ jobs:
       - run: |
           git config user.name "opera-atlas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python scripts/build_search.py
+          python scripts/build_search.py --programme-only
           python scripts/check_catalogue.py
           git add programme.json events.html calendar.html theatre-*.html
           git diff --cached --quiet || (git commit -m "Refresh performance dates from theatre listings" && git pull --rebase origin main && git push origin HEAD:main)
