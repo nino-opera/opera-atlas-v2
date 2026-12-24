@@ -12,7 +12,12 @@
         "role": "Il Re",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/abramo-rosalen.webp",
+      "file": "https://www.arena.it/en/artists/abramo-rosalen/",
+      "author": "Benedetta Pitscheider · arena.it"
+    }
   },
   {
     "id": "aigul-khismatullina",
@@ -27,7 +32,12 @@
         "role": "Gilda",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/aigul-khismatullina.webp",
+      "file": "https://www.pmf.or.jp/en/artist/artists/opera/2020-A11.html",
+      "author": "pmf.or.jp"
+    }
   },
   {
     "id": "alessandra-ruffini",
@@ -59,7 +69,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/alexander-marev.webp",
+      "file": "https://operawire.com/q-a-alexander-marev-on-performing-at-the-opera-de-liege-the-challenges-of-being-a-young-artists-dream-roles/",
+      "author": "operawire.com"
+    }
   },
   {
     "id": "alexander-robin-baker",
@@ -75,7 +90,12 @@
         "evidence": "cast",
         "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/alexander-robin-baker.webp",
+      "file": "https://www.opera-online.com/en/items/performers/alexander-robin-baker",
+      "author": "opera-online.com"
+    }
   },
   {
     "id": "amanda-roocroft",
@@ -90,7 +110,12 @@
         "role": "Tatyana",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/amanda-roocroft.webp",
+      "file": "https://www.rncm.ac.uk/people/amanda-roocroft/",
+      "author": "rncm.ac.uk"
+    }
   },
   {
     "id": "amelia-berry",
@@ -115,7 +140,12 @@
         "role": "Frasquita",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/amelia-berry.webp",
+      "file": "https://www.stateopera.com.au/about/cast-and-creatives/amelia-berry",
+      "author": "stateopera.com.au"
+    }
   },
   {
     "id": "andrea-silvestrelli",
@@ -130,7 +160,12 @@
         "role": "Sparafucile (29.09)",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/andrea-silvestrelli.webp",
+      "file": "https://ilglobo.com/news/le-mille-sfumature-di-andrea-silvestrelli-104382/",
+      "author": "ilglobo.com"
+    }
   },
   {
     "id": "anton-rositskiy",
@@ -146,7 +181,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/anton-rositskiy.webp",
+      "file": "https://www.operaliege.be/en/artists/anton-rositskiy/",
+      "author": "Daniil Rabovsky · operaliege.be"
+    }
   },
   {
     "id": "antonello-ceron",
@@ -162,7 +202,12 @@
         "evidence": "recorded",
         "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/antonello-ceron.webp",
+      "file": "https://www.opera-online.com/fr/items/performers/antonello-ceron",
+      "author": "opera-online.com"
+    }
   },
   {
     "id": "aquiles-machado",
@@ -177,7 +222,12 @@
         "role": "Radamès",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/aquiles-machado.webp",
+      "file": "https://www.montecatinioperafestival.it/en-us/curriculum-vitae-artisti-mof?PropertyID=4477&agentType=View",
+      "author": "montecatinioperafestival.it"
+    }
   },
   {
     "id": "arturo-chacon-cruz",
@@ -192,7 +242,12 @@
         "role": "Pollione",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/arturo-chacon-cruz.webp",
+      "file": "https://arturochaconcruz.com/life-and-career",
+      "author": "arturochaconcruz.com"
+    }
   },
   {
     "id": "ausrine-stundyte",
@@ -207,7 +262,12 @@
         "role": "Renata",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/ausrine-stundyte.webp",
+      "file": "https://www.osr.ch/en/about-the-osr/musicians/musicians/people/ausrine-stundyte",
+      "author": "Petra Baratova · osr.ch"
+    }
   },
   {
     "id": "barbara-di-castri",
@@ -224,7 +284,14 @@
         "date": "02, 12.12.2010",
         "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/barbara-di-castri.webp",
+      "author": "Barbara di Castri",
+      "file": "https://commons.wikimedia.org/wiki/File:Barbara_di_Castri_.jpg",
+      "lic": "CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   },
   {
     "id": "barbara-frittoli",
@@ -240,7 +307,12 @@
         "evidence": "recorded",
         "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/barbara-frittoli.webp",
+      "file": "https://www.samling.org.uk/news/spotlight-on-barbara-frittoli/",
+      "author": "samling.org.uk"
+    }
   },
   {
     "id": "burak-bilgili",
@@ -255,7 +327,12 @@
         "role": "Amonasro",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/burak-bilgili.webp",
+      "file": "https://www.aso.org/artists/detail/burak-bilgili",
+      "author": "aso.org"
+    }
   },
   {
     "id": "carmen-giannattasio",
@@ -270,7 +347,12 @@
         "role": "Norma",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/carmen-giannattasio.webp",
+      "file": "https://opera.org.au/artist/carmen-giannattasio/",
+      "author": "opera.org.au"
+    }
   },
   {
     "id": "catherine-wyn-rogers",
@@ -285,7 +367,12 @@
         "role": "Filipyevna",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/catherine-wyn-rogers.webp",
+      "file": "https://askonasholt.com/artist/catherine-wyn-rogers/discography/britten-the-rape-of-lucretia1",
+      "author": "askonasholt.com"
+    }
   },
   {
     "id": "christina-nassif",
@@ -300,7 +387,12 @@
         "role": "Soprano",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/christina-nassif.webp",
+      "file": "https://www.cristinanassif.com/interviews.asp",
+      "author": "cristinanassif.com"
+    }
   },
   {
     "id": "christine-schafer",
@@ -315,7 +407,12 @@
         "role": "Gilda (29.09)",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/christine-schafer.webp",
+      "file": "https://www.josedarioinnella.com/en/Profiles/V/Christine%2BSchafer",
+      "author": "josedarioinnella.com"
+    }
   },
   {
     "id": "christopher-tiesi",
@@ -361,7 +458,12 @@
         "role": "Rigoletto",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/claudio-sgura.webp",
+      "file": "https://www.arena.it/en/artists/claudio-sgura/",
+      "author": "Michele Massafra · arena.it"
+    }
   },
   {
     "id": "corinne-winters",
@@ -377,7 +479,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/corinne-winters.webp",
+      "file": "https://www.operadeparis.fr/en/artists/corinne-winters",
+      "author": "Olivia Kahler · operadeparis.fr"
+    }
   },
   {
     "id": "daniel-billings",
@@ -407,7 +514,12 @@
         "role": "Count Walter",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/dario-russo.webp",
+      "file": "https://www.coroimagovocis.it/sito/?page_id=2883",
+      "author": "coroimagovocis.it"
+    }
   },
   {
     "id": "dario-schmunck",
@@ -422,7 +534,12 @@
         "role": "Tenor",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/dario-schmunck.webp",
+      "file": "https://teatrocolon.org.ar/artista/dario-schmunck/",
+      "author": "teatrocolon.org.ar"
+    }
   },
   {
     "id": "dario-solari",
@@ -437,7 +554,12 @@
         "role": "Conte di Luna",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/dario-solari.webp",
+      "file": "https://truccomanagement.com/baritone-dario-solari/",
+      "author": "truccomanagement.com"
+    }
   },
   {
     "id": "darren-stokes",
@@ -452,7 +574,12 @@
         "role": "Zaretsky",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/darren-stokes.webp",
+      "file": "https://www.apollochorus.org/our-apollo-season/meet-our-messiah-2019-soloists/",
+      "author": "apollochorus.org"
+    }
   },
   {
     "id": "david-gvinianidze",
@@ -467,7 +594,14 @@
         "role": "Adagio duet",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/david-gvinianidze.webp",
+      "author": "Благотворительный фонд творческих инициатив «Таланты мира»",
+      "file": "https://commons.wikimedia.org/wiki/File:Gvinianidze.jpg",
+      "lic": "CC BY-SA 3.0",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
   },
   {
     "id": "deyan-vatchkov",
@@ -483,7 +617,12 @@
         "evidence": "cast",
         "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/deyan-vatchkov.webp",
+      "file": "https://www.operasofia.bg/en/staff/deyan-vachkov",
+      "author": "operasofia.bg"
+    }
   },
   {
     "id": "dimitris-tiliakos",
@@ -498,7 +637,12 @@
         "role": "Ruprecht",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/dimitris-tiliakos.webp",
+      "file": "https://classicalia-international.com/tiliakos/",
+      "author": "classicalia-international.com"
+    }
   },
   {
     "id": "dina-kuznetsova",
@@ -513,7 +657,12 @@
         "role": "Tatyana",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/dina-kuznetsova.webp",
+      "file": "https://www.dinakuznetsova.com/about.html",
+      "author": "dinakuznetsova.com"
+    }
   },
   {
     "id": "dmitri-hvorostovsky",
@@ -536,7 +685,7 @@
     ],
     "catalogue": "dmitri-hvorostovsky.html",
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hvorostovsky_(cropped).jpeg/500px-Hvorostovsky_(cropped).jpeg",
+      "src": "archive/partners/dmitri-hvorostovsky.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hvorostovsky_(cropped).jpeg",
       "author": "Kremlin.ru",
       "lic": "CC BY 4.0",
@@ -559,7 +708,12 @@
         "date": "08.2017",
         "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/elena-borin.webp",
+      "file": "https://www.arena.it/artisti/elena-borin/",
+      "author": "arena.it"
+    }
   },
   {
     "id": "elena-mosuc",
@@ -574,7 +728,12 @@
         "role": "Luisa",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/elena-mosuc.webp",
+      "file": "https://www.opera.hu/en/news/international-soprano-elena-mosuc-at-the-opera-house/",
+      "author": "opera.hu"
+    }
   },
   {
     "id": "elena-popovskaya",
@@ -589,7 +748,12 @@
         "role": "Renata",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/elena-popovskaya.webp",
+      "file": "https://prim.mariinsky.ru/en/company/persons/soloists_of_opera/popovskaya/",
+      "author": "prim.mariinsky.ru"
+    }
   },
   {
     "id": "elia-fabbian",
@@ -604,7 +768,12 @@
         "role": "Amonasro",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/elia-fabbian.webp",
+      "file": "https://liricainternational.com/elia-fabbian/",
+      "author": "liricainternational.com"
+    }
   },
   {
     "id": "emma-pearson",
@@ -629,7 +798,12 @@
         "role": "Micaëla",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/emma-pearson.webp",
+      "file": "https://opera.org.au/artist/emma-pearson/",
+      "author": "opera.org.au"
+    }
   },
   {
     "id": "eric-cutler",
@@ -651,7 +825,12 @@
         "role": "Aménophis",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/eric-cutler.webp",
+      "file": "https://ericcutler.com/about/",
+      "author": "ericcutler.com"
+    }
   },
   {
     "id": "erika-grimaldi",
@@ -668,7 +847,12 @@
         "date": "12.12.2010",
         "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/erika-grimaldi.webp",
+      "file": "https://www.ibermusica-artists.es/en/artists/57/erika-grimaldi",
+      "author": "ibermusica-artists.es"
+    }
   },
   {
     "id": "erwin-schrott",
@@ -686,7 +870,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Erwin_Schrott_(DFDB).JPG/500px-Erwin_Schrott_(DFDB).JPG",
+      "src": "archive/partners/erwin-schrott.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Erwin_Schrott_(DFDB).JPG",
       "author": "Dein Freund der Baum",
       "lic": "CC BY-SA 4.0",
@@ -713,7 +897,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/evgeny-stavinsky.webp",
+      "file": "https://www.tcbo.it/artisti/evgeny-stavinsky/",
+      "author": "tcbo.it"
+    }
   },
   {
     "id": "francesco-demuro",
@@ -728,7 +917,12 @@
         "role": "Roméo",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/francesco-demuro.webp",
+      "file": "https://www.operadeparis.fr/en/artists/francesco-demuro",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "francesco-meli",
@@ -743,7 +937,12 @@
         "role": "Duca di Mantova (29.09)",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/francesco-meli.webp",
+      "file": "https://www.arena.it/en/artists/francesco-meli/",
+      "author": "Stefano Guindani · arena.it"
+    }
   },
   {
     "id": "franco-vassallo",
@@ -758,7 +957,12 @@
         "role": "Comte de Luna",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/franco-vassallo.webp",
+      "file": "https://www.israel-opera.co.il/en/cast/%D7%A4%D7%A8%D7%A0%D7%A7%D7%95-%D7%95%D7%90%D7%A1%D7%90%D7%9C%D7%95/",
+      "author": "Domenico Gargarella · israel-opera.co.il"
+    }
   },
   {
     "id": "frank-lopardo",
@@ -789,7 +993,12 @@
         "evidence": "cast",
         "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/genia-kuhmeier.webp",
+      "file": "https://www.wiener-staatsoper.at/en/ensemble/detail/genia-kuehmeier/",
+      "author": "Johannes Ifkovits · wiener-staatsoper.at"
+    }
   },
   {
     "id": "george-andguladze",
@@ -809,7 +1018,12 @@
         "role": "Il Re",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/george-andguladze.webp",
+      "file": "https://georgeandguladze.com/biography/",
+      "author": "georgeandguladze.com"
+    }
   },
   {
     "id": "george-gagnidze",
@@ -829,7 +1043,7 @@
     ],
     "catalogue": "george-gagnidze.html",
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/George_Gagnidze.jpg/500px-George_Gagnidze.jpg",
+      "src": "archive/partners/george-gagnidze.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/George_Gagnidze.jpg",
       "author": "Jorrjio",
       "lic": "CC BY-SA 4.0",
@@ -850,7 +1064,12 @@
         "role": "Roméo",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giorgio-berrugi.webp",
+      "file": "https://www.operadeparis.fr/en/artists/giorgio-berrugi",
+      "author": "Alessandro Moggi / OnP · operadeparis.fr"
+    }
   },
   {
     "id": "giorgio-giuseppini",
@@ -866,7 +1085,12 @@
         "evidence": "recorded",
         "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giorgio-giuseppini.webp",
+      "file": "https://www.opera-online.com/en/items/performers/giorgio-giuseppini",
+      "author": "opera-online.com"
+    }
   },
   {
     "id": "giovanni-battista-parodi",
@@ -882,7 +1106,12 @@
         "evidence": "cast",
         "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giovanni-battista-parodi.webp",
+      "file": "https://www.operadeparis.fr/en/artists/giovanni-battista-parodi",
+      "author": "Simon Van Rompay · operadeparis.fr"
+    }
   },
   {
     "id": "giovanni-formisano",
@@ -897,7 +1126,12 @@
         "role": "Rigoletto quartet · Duke",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giovanni-formisano.webp",
+      "file": "https://www.bostonglobe.com/lifestyle/food-dining/2018/12/24/getting-salty-with-giovanni-formisano/MxNWaewXmn5QKkOkZbttHL/story.html",
+      "author": "bostonglobe.com"
+    }
   },
   {
     "id": "giuseppe-filianoti",
@@ -913,7 +1147,12 @@
         "evidence": "recorded",
         "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giuseppe-filianoti.webp",
+      "file": "https://teatrocolon.org.ar/artista/giuseppe-filianoti/",
+      "author": "teatrocolon.org.ar"
+    }
   },
   {
     "id": "giuseppe-gipali",
@@ -928,7 +1167,12 @@
         "role": "Manrique",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/giuseppe-gipali.webp",
+      "file": "https://www.puntoopera.net/portfolio/giuseppe-gipali/",
+      "author": "puntoopera.net"
+    }
   },
   {
     "id": "giuseppe-sabbatini",
@@ -958,7 +1202,12 @@
         "role": "Oroveso",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/gocha-datusani.webp",
+      "file": "https://archive.israel-opera.co.il/eng/?ArticleID=2430&CategoryID=263",
+      "author": "archive.israel-opera.co.il"
+    }
   },
   {
     "id": "guanqun-yu",
@@ -973,7 +1222,12 @@
         "role": "Leonora",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/guanqun-yu.webp",
+      "file": "https://opera.org.au/artist/guanqun-yu/",
+      "author": "opera.org.au"
+    }
   },
   {
     "id": "henry-ngan",
@@ -988,7 +1242,12 @@
         "role": "Messenger",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/henry-ngan.webp",
+      "file": "https://operahongkong.org/henry-ngan/",
+      "author": "operahongkong.org"
+    }
   },
   {
     "id": "hongni-wu",
@@ -1004,7 +1263,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/hongni-wu.webp",
+      "file": "https://imgartists.com/roster/hongni-wu-2/",
+      "author": "imgartists.com"
+    }
   },
   {
     "id": "ian-koziara",
@@ -1019,7 +1283,12 @@
         "role": "Lohengrin",
         "evidence": "upcoming"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/ian-koziara.webp",
+      "file": "https://www.operan.se/en/people/ian-koziara",
+      "author": "operan.se"
+    }
   },
   {
     "id": "iano-alibegashvili",
@@ -1034,7 +1303,12 @@
         "role": "Soprano",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/iano-alibegashvili.webp",
+      "file": "https://tk-iam.de/project/iano-tamar/",
+      "author": "tk-iam.de"
+    }
   },
   {
     "id": "igor-gnidii",
@@ -1050,7 +1324,12 @@
         "evidence": "cast",
         "source": "https://www.bno.no/eng/performances/2016/romeo-og-julie"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/igor-gnidii.webp",
+      "file": "https://www.operadeparis.fr/en/artists/igor-gnidii",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "ildar-abdrazakov",
@@ -1080,7 +1359,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Ildar_Abdrazakov.jpg/500px-Ildar_Abdrazakov.jpg",
+      "src": "archive/partners/ildar-abdrazakov.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ildar_Abdrazakov.jpg",
       "author": "Gil Zetbase",
       "lic": "CC BY-SA 4.0",
@@ -1101,7 +1380,12 @@
         "role": "Juliette",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/irina-lungu.webp",
+      "file": "https://opera.org.au/artist/irina-lungu/",
+      "author": "opera.org.au"
+    }
   },
   {
     "id": "iwona-sobotka",
@@ -1116,7 +1400,12 @@
         "role": "Aida",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/iwona-sobotka.webp",
+      "file": "https://opera.poznan.pl/en/iwona-sobotka",
+      "author": "opera.poznan.pl"
+    }
   },
   {
     "id": "james-benjamin-rodgers",
@@ -1141,7 +1430,12 @@
         "role": "Le Remendado",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/james-benjamin-rodgers.webp",
+      "file": "https://www.jamesbenjaminrodgers.com/",
+      "author": "jamesbenjaminrodgers.com"
+    }
   },
   {
     "id": "james-clayton",
@@ -1166,7 +1460,12 @@
         "role": "Escamillo",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/james-clayton.webp",
+      "file": "https://www.stateopera.com.au/about/cast-and-creatives/james-clayton",
+      "author": "stateopera.com.au"
+    }
   },
   {
     "id": "james-harrison",
@@ -1191,7 +1490,12 @@
         "role": "Moralès / Le Dancaïre",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/james-harrison.webp",
+      "file": "https://www.nzso.co.nz/about-us/artists/james-harrison",
+      "author": "nzso.co.nz"
+    }
   },
   {
     "id": "jana-kurucova",
@@ -1207,7 +1511,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/jana-kurucova.webp",
+      "file": "https://www.salzburger-landestheater.at/en/people/jana-kurucova-2-2-2-2.html",
+      "author": "salzburger-landestheater.at"
+    }
   },
   {
     "id": "jeff-mattsey",
@@ -1222,7 +1531,12 @@
         "role": "Dancaïre",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/jeff-mattsey.webp",
+      "file": "https://www.ensembleschools.com/tmcmusicart/staff/jeff-mattsey/",
+      "author": "ensembleschools.com"
+    }
   },
   {
     "id": "jiri-rajnis",
@@ -1238,7 +1552,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/jiri-rajnis.webp",
+      "file": "https://jirirajnis.com/biography/",
+      "author": "jirirajnis.com"
+    }
   },
   {
     "id": "joseph-hu",
@@ -1270,7 +1589,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/NLN_Joyce_El-Khoury.jpg/500px-NLN_Joyce_El-Khoury.jpg",
+      "src": "archive/partners/joyce-el-khoury.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/6/6b/NLN_Joyce_El-Khoury.jpg",
       "author": "Thomas Good / NLN",
       "lic": "CC BY-SA 3.0",
@@ -1293,7 +1612,12 @@
         "date": "02, 12.12.2010",
         "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/juan-francisco-gatell.webp",
+      "file": "https://juanfranciscogatell.com/bio",
+      "author": "juanfranciscogatell.com"
+    }
   },
   {
     "id": "julia-novikova",
@@ -1308,7 +1632,12 @@
         "role": "Gilda",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/julia-novikova.webp",
+      "file": "https://prim.mariinsky.ru/en/company/persons/soloists_of_opera/julia_novikova/",
+      "author": "prim.mariinsky.ru"
+    }
   },
   {
     "id": "katerina-hebelkova",
@@ -1324,7 +1653,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/katerina-hebelkova.webp",
+      "file": "https://www.narodni-divadlo.cz/en/profile/katerina-hebelkova-1606984",
+      "author": "narodni-divadlo.cz"
+    }
   },
   {
     "id": "keith-jameson",
@@ -1339,7 +1673,12 @@
         "role": "Triquet",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/keith-jameson.webp",
+      "file": "https://www.schmopera.com/scene/people/keith-jameson/",
+      "author": "schmopera.com"
+    }
   },
   {
     "id": "kevin-langan",
@@ -1354,7 +1693,12 @@
         "role": "Zuniga",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/kevin-langan.webp",
+      "file": "https://www.newamsterdamopera.org/kevin-langan-rocco",
+      "author": "newamsterdamopera.org"
+    }
   },
   {
     "id": "kristen-darragh",
@@ -1394,7 +1738,12 @@
         "role": "Giulietta",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/kristina-mkhitaryan.webp",
+      "file": "https://www.wiener-staatsoper.at/en/ensemble/detail/kristina-mkhitaryan/",
+      "author": "wiener-staatsoper.at"
+    }
   },
   {
     "id": "lado-ataneli",
@@ -1410,7 +1759,12 @@
         "evidence": "cast"
       }
     ],
-    "catalogue": "lado-ataneli.html"
+    "catalogue": "lado-ataneli.html",
+    "photo": {
+      "src": "archive/partners/lado-ataneli.webp",
+      "file": "https://ramart.jegy.hu/person/ataneli-lado-5015?lang=en",
+      "author": "ramart.jegy.hu"
+    }
   },
   {
     "id": "leigh-melrose",
@@ -1425,7 +1779,12 @@
         "role": "Ruprecht",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/leigh-melrose.webp",
+      "file": "https://www.operadeparis.fr/en/artists/leigh-melrose",
+      "author": "Chris Gloag · operadeparis.fr"
+    }
   },
   {
     "id": "leon-de-la-guardia",
@@ -1440,7 +1799,12 @@
         "role": "Messenger",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/leon-de-la-guardia.webp",
+      "file": "https://www.latercera.com/culto/2023/07/14/leon-de-la-guardia-la-historia-de-un-tenor-que-salto-de-villa-alemana-a-la-tierra-de-wagner/?outputType=base-amp-type",
+      "author": "latercera.com"
+    }
   },
   {
     "id": "leonardo-cortellazzi",
@@ -1455,7 +1819,12 @@
         "role": "Admeto",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/leonardo-cortellazzi.webp",
+      "file": "https://www.operadeparis.fr/en/artists/leonardo-cortellazzi",
+      "author": "Jesi Ferrari · operadeparis.fr"
+    }
   },
   {
     "id": "liang-li",
@@ -1470,7 +1839,12 @@
         "role": "Sparafucile",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/liang-li.webp",
+      "file": "https://www.staatsoper-stuttgart.de/haus/menschen/liang-li/",
+      "author": "staatsoper-stuttgart.de"
+    }
   },
   {
     "id": "lucie-kankova",
@@ -1486,7 +1860,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/lucie-kankova.webp",
+      "file": "https://www.lucie-kankova.cz/en/",
+      "author": "lucie-kankova.cz"
+    }
   },
   {
     "id": "maksim-aksenov",
@@ -1501,7 +1880,12 @@
         "role": "Lensky",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/maksim-aksenov.webp",
+      "file": "https://prim.mariinsky.ru/company/persons/soloists_of_opera/maxim_aksenov/",
+      "author": "prim.mariinsky.ru"
+    }
   },
   {
     "id": "marcelo-alvarez",
@@ -1516,7 +1900,12 @@
         "role": "Don Alvaro",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/marcelo-alvarez.webp",
+      "file": "https://www.operadeparis.fr/en/artists/marcelo-alvarez",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "marco-berti",
@@ -1533,7 +1922,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Marco_Berti_(7171691687)_(cropped).jpg/500px-Marco_Berti_(7171691687)_(cropped).jpg",
+      "src": "archive/partners/marco-berti.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marco_Berti_(7171691687)_(cropped).jpg",
       "author": "Yossi Zwecker / israeltourism",
       "lic": "CC BY 2.0",
@@ -1559,7 +1948,12 @@
         "role": "Fernand",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/marco-spotti.webp",
+      "file": "https://www.operadeparis.fr/en/artists/marco-spotti",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "maria-jose-siri",
@@ -1574,7 +1968,12 @@
         "role": "Donna Leonora",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/maria-jose-siri.webp",
+      "file": "https://www.arena.it/en/artists/maria-jose-siri/",
+      "author": "Michele Monasta · arena.it"
+    }
   },
   {
     "id": "maria-teresa-leva",
@@ -1589,7 +1988,12 @@
         "role": "Aida",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/maria-teresa-leva.webp",
+      "file": "https://opera.org.au/artist/maria-teresa-leva/",
+      "author": "opera.org.au"
+    }
   },
   {
     "id": "marie-plette",
@@ -1604,7 +2008,12 @@
         "role": "Mme Larina",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/marie-plette.webp",
+      "file": "https://www.seattleoperablog.com/2009/06/backstage-at-ring-chat-with-marie.html",
+      "author": "seattleoperablog.com"
+    }
   },
   {
     "id": "marina-rebeka",
@@ -1619,7 +2028,12 @@
         "role": "Juliette",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/marina-rebeka.webp",
+      "file": "https://www.operadeparis.fr/en/artists/marina-rebeka",
+      "author": "Tatyana Vlasova · operadeparis.fr"
+    }
   },
   {
     "id": "mariusz-kwiecien",
@@ -1634,7 +2048,12 @@
         "role": "Onegin",
         "evidence": "alternate"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/mariusz-kwiecien.webp",
+      "file": "https://teatrwielki.pl/en/people/mariusz-kwiecien",
+      "author": "teatrwielki.pl"
+    }
   },
   {
     "id": "markus-bruck",
@@ -1649,7 +2068,12 @@
         "role": "Rigoletto",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/markus-bruck.webp",
+      "file": "https://www.oper-leipzig.de/en/ensemble/person/markus-bruck/1692",
+      "author": "oper-leipzig.de"
+    }
   },
   {
     "id": "marta-calcaterra",
@@ -1664,7 +2088,12 @@
         "role": "High Priestess",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/marta-calcaterra.webp",
+      "file": "https://concertodautunno-cur.blogspot.com/2013/01/marta-calcaterra-soprano.html",
+      "author": "concertodautunno-cur.blogspot.com"
+    }
   },
   {
     "id": "massimiliano-pisapia",
@@ -1679,7 +2108,12 @@
         "role": "Duca",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/massimiliano-pisapia.webp",
+      "file": "https://www.wiener-staatsoper.at/ensemble/detail/massimiliano-pisapia/",
+      "author": "wiener-staatsoper.at"
+    }
   },
   {
     "id": "maurizio-muraro",
@@ -1695,7 +2129,12 @@
         "evidence": "recorded",
         "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/maurizio-muraro.webp",
+      "file": "https://www.hilbert.de/en/artists/singers/bass-2/maurizio-muraro/",
+      "author": "Studio Volpe · hilbert.de"
+    }
   },
   {
     "id": "michele-bianchini",
@@ -1737,7 +2176,12 @@
         "role": "Méphistophélès",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/michele-pertusi.webp",
+      "file": "https://www.operadeparis.fr/en/artists/michele-pertusi",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "monica-tarone",
@@ -1753,7 +2197,12 @@
         "evidence": "cast",
         "source": "https://www.olyrix.com/productions/714/iphigenie-en-aulide-par-yannis-kokkos/representations"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/monica-tarone.webp",
+      "file": "https://ilgiocodelleparti.it/monica-tarone/",
+      "author": "ilgiocodelleparti.it"
+    }
   },
   {
     "id": "nicola-alaimo",
@@ -1775,7 +2224,12 @@
         "role": "Pharaon",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/nicola-alaimo.webp",
+      "file": "https://www.operadeparis.fr/en/artists/nicola-alaimo",
+      "author": "Marco Borrelli · operadeparis.fr"
+    }
   },
   {
     "id": "nicolo-ceriani",
@@ -1792,7 +2246,12 @@
         "date": "08.2017",
         "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/nicolo-ceriani.webp",
+      "file": "https://www.arena.it/en/artists/nicolo-ceriani/",
+      "author": "arena.it"
+    }
   },
   {
     "id": "oleksandr-kyreiev",
@@ -1807,7 +2266,12 @@
         "role": "Rigoletto quartet · Rigoletto",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/oleksandr-kyreiev.webp",
+      "file": "https://concoursmontreal.ca/en/concurrents/oleksandr-kyreiev",
+      "author": "concoursmontreal.ca"
+    }
   },
   {
     "id": "olga-lisovskaya",
@@ -1822,7 +2286,12 @@
         "role": "Rigoletto quartet · Gilda",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/olga-lisovskaya.webp",
+      "file": "https://olgalisovskayasoprano.weebly.com/about.html",
+      "author": "olgalisovskayasoprano.weebly.com"
+    }
   },
   {
     "id": "olga-maslova",
@@ -1837,7 +2306,12 @@
         "role": "Elsa",
         "evidence": "upcoming"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/olga-maslova.webp",
+      "file": "https://www.arena.it/en/artists/olga-maslova/",
+      "author": "Mila Miller · arena.it"
+    }
   },
   {
     "id": "otar-jorjikia",
@@ -1852,7 +2326,12 @@
         "role": "Tenor",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/otar-jorjikia.webp",
+      "file": "https://teatrwielki.pl/en/people/otar-jorjikia",
+      "author": "teatrwielki.pl"
+    }
   },
   {
     "id": "paolo-antognetti",
@@ -1869,7 +2348,12 @@
         "date": "08.2017",
         "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/paolo-antognetti.webp",
+      "file": "https://www.puntoopera.net/portfolio/paolo-antognetti/",
+      "author": "puntoopera.net"
+    }
   },
   {
     "id": "paolo-battaglia",
@@ -1884,7 +2368,12 @@
         "role": "Brander",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/paolo-battaglia.webp",
+      "file": "https://www.puntoopera.net/portfolio/paolo-battaglia/",
+      "author": "puntoopera.net"
+    }
   },
   {
     "id": "paul-gay",
@@ -1899,7 +2388,12 @@
         "role": "Ramfis",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/paul-gay.webp",
+      "file": "https://www.operadeparis.fr/en/artists/paul-gay",
+      "author": "Marianne Rosenstiehl · operadeparis.fr"
+    }
   },
   {
     "id": "placido-domingo",
@@ -1917,7 +2411,7 @@
     ],
     "catalogue": "placido-domingo.html",
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg/500px-Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg",
+      "src": "archive/partners/placido-domingo.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Concierto_de_Pl%C3%A1cido_Domingo_(cropped).jpg",
       "author": "Fotografías – archimadrid.es",
       "lic": "CC BY-SA 2.0",
@@ -1938,7 +2432,12 @@
         "role": "Mercédès",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/priti-gandhi.webp",
+      "file": "https://mnopera.org/biography/priti-gandhi/",
+      "author": "mnopera.org"
+    }
   },
   {
     "id": "rachel-copeland",
@@ -1953,7 +2452,12 @@
         "role": "Frasquita",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/rachel-copeland.webp",
+      "file": "https://arts.psu.edu/directory/rachel-copeland",
+      "author": "arts.psu.edu"
+    }
   },
   {
     "id": "rafal-siwek",
@@ -1972,7 +2476,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Rafa%C5%82_Siwek.jpg/500px-Rafa%C5%82_Siwek.jpg",
+      "src": "archive/partners/rafal-siwek.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Rafa%C5%82_Siwek.jpg",
       "author": "Rafał Kubała",
       "lic": "CC BY-SA 4.0",
@@ -1993,7 +2497,12 @@
         "role": "Carmen duet",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/raul-melo.webp",
+      "file": "https://longbeachsymphony.org/musicians/raul-melo/",
+      "author": "longbeachsymphony.org"
+    }
   },
   {
     "id": "riccardo-massi",
@@ -2015,7 +2524,12 @@
         "role": "Manrico",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/riccardo-massi.webp",
+      "file": "https://www.rbo.org.uk/people/riccardo-massi",
+      "author": "rbo.org.uk"
+    }
   },
   {
     "id": "riccardo-zanellato",
@@ -2032,7 +2546,12 @@
         "date": "02, 12.12.2010",
         "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/riccardo-zanellato.webp",
+      "file": "https://www.arena.it/en/artists/riccardo-zanellato/",
+      "author": "arena.it"
+    }
   },
   {
     "id": "richard-leech",
@@ -2047,7 +2566,12 @@
         "role": "Don José",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/richard-leech.webp",
+      "file": "https://richardleech.com/biography/",
+      "author": "richardleech.com"
+    }
   },
   {
     "id": "roberta-mameli",
@@ -2062,7 +2586,12 @@
         "role": "Ismene",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/roberta-mameli.webp",
+      "file": "https://www.staatsoper-berlin.de/en/kuenstler/roberta-mameli.1694/",
+      "author": "staatsoper-berlin.de"
+    }
   },
   {
     "id": "roberta-mantegna",
@@ -2077,7 +2606,12 @@
         "role": "Léonore",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/roberta-mantegna.webp",
+      "file": "https://teatripiacenza.it/artist/roberta-mantegna/",
+      "author": "Fabrizio Sansoni · teatripiacenza.it"
+    }
   },
   {
     "id": "rolando-villazon",
@@ -2094,7 +2628,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Rolando_Villaz%C3%B3n_2014_(cropped).JPG/500px-Rolando_Villaz%C3%B3n_2014_(cropped).JPG",
+      "src": "archive/partners/rolando-villazon.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Rolando_Villaz%C3%B3n_2014_(cropped).JPG",
       "author": "BernardoStecchino",
       "lic": "CC BY-SA 3.0",
@@ -2117,7 +2651,12 @@
         "date": "08.2017",
         "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/rubens-pelizzari.webp",
+      "file": "https://www.olyrix.com/artistes/8654/rubens-pelizzari/lyricographie",
+      "author": "olyrix.com"
+    }
   },
   {
     "id": "ruggero-raimondi",
@@ -2132,7 +2671,12 @@
         "role": "Sparafucile",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/ruggero-raimondi.webp",
+      "file": "https://mikhailovsky.ru/en/theatre/company/guest/ruggero_raimondi/",
+      "author": "mikhailovsky.ru"
+    }
   },
   {
     "id": "saimir-pirgu",
@@ -2149,7 +2693,7 @@
       }
     ],
     "photo": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg/500px-15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg",
+      "src": "archive/partners/saimir-pirgu.webp",
       "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/15_08_07_SCALA_SAIMIR_PIGRU_02_139kk.jpg",
       "author": "Lohengrin222",
       "lic": "CC BY-SA 4.0",
@@ -2172,7 +2716,12 @@
         "date": "02, 12.12.2010",
         "source": "https://archiviostorico.operaroma.it/edizione_opera/moise-et-pharaon-2010-11/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/saverio-fiore.webp",
+      "file": "https://primafila-artists.com/singers/fiore",
+      "author": "primafila-artists.com"
+    }
   },
   {
     "id": "scott-sikon",
@@ -2204,7 +2753,12 @@
         "date": "02.02.2020",
         "source": "https://opmc.mc/concert/la-vie-eternelle/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/silvia-dalla-benetta.webp",
+      "file": "https://teatripiacenza.it/artist/silvia-dalla-benetta/",
+      "author": "teatripiacenza.it"
+    }
   },
   {
     "id": "simon-lim",
@@ -2219,7 +2773,12 @@
         "role": "Ramfis",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/simon-lim.webp",
+      "file": "https://www.arena.it/en/artists/simon-lim/",
+      "author": "arena.it"
+    }
   },
   {
     "id": "simone-piazzola",
@@ -2234,7 +2793,12 @@
         "role": "Don Carlo",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/simone-piazzola.webp",
+      "file": "https://www.operadeparis.fr/en/artists/simone-piazzola",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "sofia-janelidze",
@@ -2250,7 +2814,12 @@
         "evidence": "cast",
         "source": "https://www.operaliege.be/en/events/rusalka-2024/"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/sofia-janelidze.webp",
+      "file": "https://www.fondazionepergolesispontini.com/sofia-janelidze/?mo=10&yr=2026",
+      "author": "fondazionepergolesispontini.com"
+    }
   },
   {
     "id": "sonia-ganassi",
@@ -2265,7 +2834,12 @@
         "role": "Sinaïde",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/sonia-ganassi.webp",
+      "file": "https://www.rbo.org.uk/people/sonia-ganassi",
+      "author": "rbo.org.uk"
+    }
   },
   {
     "id": "stephen-mark-brown",
@@ -2303,7 +2877,12 @@
         "date": "08.2017",
         "source": "https://www.naxos.com/CatalogueDetail/?id=BAC148"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/susanna-branchini.webp",
+      "file": "https://www.opera-lyon.com/en/artists/susanna-branchini",
+      "author": "opera-lyon.com"
+    }
   },
   {
     "id": "svetla-vassileva",
@@ -2318,7 +2897,14 @@
         "role": "Tatyana",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/svetla-vassileva.webp",
+      "author": "Amadeo Turello",
+      "file": "https://commons.wikimedia.org/wiki/File:Svetla_Vassileva.jpg",
+      "lic": "CC BY-SA 2.0",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+    }
   },
   {
     "id": "talise-trevigne",
@@ -2333,7 +2919,12 @@
         "role": "Micaëla",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/talise-trevigne.webp",
+      "file": "https://www.israel-opera.co.il/en/cast/trevigne-talise-soprano/",
+      "author": "israel-opera.co.il"
+    }
   },
   {
     "id": "tom-randle",
@@ -2358,7 +2949,12 @@
         "role": "Don José",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/tom-randle.webp",
+      "file": "https://oxfordsong.org/artist/tom-randle",
+      "author": "oxfordsong.org"
+    }
   },
   {
     "id": "tomislav-muzek",
@@ -2374,7 +2970,12 @@
         "evidence": "recorded",
         "source": "https://www.operadis-opera-discography.org.uk/CLROMOIS.HTM"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/tomislav-muzek.webp",
+      "file": "https://www.hnk.hr/hr/biografija/tomislav-muzek/",
+      "author": "hnk.hr"
+    }
   },
   {
     "id": "tonia-langella",
@@ -2389,7 +2990,12 @@
         "role": "Inès",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/tonia-langella.webp",
+      "file": "https://www.opera-online.com/en/items/performers/tonia-langella",
+      "author": "opera-online.com"
+    }
   },
   {
     "id": "vasilij-ladjuk",
@@ -2404,7 +3010,12 @@
         "role": "Onegin",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/vasilij-ladjuk.webp",
+      "file": "https://opera-samara.ru/opernaya_truppa/solist303.html",
+      "author": "opera-samara.ru"
+    }
   },
   {
     "id": "vitalij-kowaljow",
@@ -2419,7 +3030,12 @@
         "role": "Gremin",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/vitalij-kowaljow.webp",
+      "file": "https://www.operadeparis.fr/en/artists/vitalij-kowaljow",
+      "author": "operadeparis.fr"
+    }
   },
   {
     "id": "vittorio-grigolo",
@@ -2434,7 +3050,12 @@
         "role": "Duca di Mantova",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/vittorio-grigolo.webp",
+      "file": "https://www.opera.hu/en/castandmembers/profile/vittorio-grigolo/2744/",
+      "author": "Ieva Ukanyte · opera.hu"
+    }
   },
   {
     "id": "wade-kernot",
@@ -2459,7 +3080,12 @@
         "role": "Zuniga",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/wade-kernot.webp",
+      "file": "https://www.oq.com.au/artist/wade-kernot/",
+      "author": "oq.com.au"
+    }
   },
   {
     "id": "wayne-tigges",
@@ -2474,7 +3100,12 @@
         "role": "Escamillo",
         "evidence": "cast"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/wayne-tigges.webp",
+      "file": "https://kcopera.org/cast/wayne-tigges/",
+      "author": "kcopera.org"
+    }
   },
   {
     "id": "olafur-sigurdarson",
@@ -2489,6 +3120,11 @@
         "role": "Telramund",
         "evidence": "upcoming"
       }
-    ]
+    ],
+    "photo": {
+      "src": "archive/partners/olafur-sigurdarson.webp",
+      "file": "https://www.narodni-divadlo.cz/en/profile/olafur-sigurdarson-1610721",
+      "author": "Karl Petersson · narodni-divadlo.cz"
+    }
   }
 ]

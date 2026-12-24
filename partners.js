@@ -34,10 +34,10 @@ function card(person,visible){
  const head=el('div',null,'partner-head'),names=el('div',null,'partner-name');
  if(person.photo){
   const ph=person.photo,link=anchor('',ph.file,true);link.className='partner-portrait';const im=el('img');im.alt=local(person.name);im.loading='lazy';im.decoding='async';
-  im.onerror=()=>{if(im.getAttribute('src')!==ph.original)im.src=ph.original;else link.hidden=true};im.src=ph.src;link.append(im);head.append(link);
+  im.onerror=()=>{if(ph.original&&im.getAttribute('src')!==ph.original)im.src=ph.original;else link.hidden=true};im.src=ph.src;link.append(im);head.append(link);
  }
  names.append(el('h2',local(person.name)));if(lang==='ka')names.append(el('span',person.name[1],'latin'));names.append(el('small',visible.length+' · '+w.projects));head.append(names);a.append(head);
- if(person.photo){const ph=person.photo;const cap=el('p',w.credit+': ','partner-credit');cap.append(anchor(ph.author,ph.file,true),document.createTextNode(' · '),anchor(ph.lic,ph.license,true));a.append(cap)}
+ if(person.photo){const ph=person.photo;const cap=el('p',w.credit+': ','partner-credit');cap.append(anchor(ph.author,ph.file,true));if(ph.lic&&ph.license)cap.append(document.createTextNode(' · '),anchor(ph.lic,ph.license,true));a.append(cap)}
  const list=el('div',null,'partner-engagements');visible.slice(0,2).forEach(z=>list.append(engagement(z)));a.append(list);
  if(visible.length>2){const more=el('details'),rest=el('div',null,'partner-engagements');more.append(el('summary',w.more+' · '+(visible.length-2)));visible.slice(2).forEach(z=>rest.append(engagement(z)));more.append(rest);a.append(more)}
  if(person.catalogue){const link=anchor(w.profile+' ↗',url(person.catalogue));link.className='profile-link';a.append(link)}return a
@@ -49,6 +49,6 @@ function render(){
  $('#partner-grid').replaceChildren(...rows.map(x=>card(x.a,x.visible)));$('#result').textContent=tr[lang].showing+' '+rows.length+' / '+data.length;$('#empty').hidden=!!rows.length;
  const u=new URLSearchParams({lang});for(const f of [search,project,period,sort])if(f.value)u.set(f.id,f.value);history.replaceState(null,'','?'+u+location.hash)
 }
-async function init(){const res=await Promise.all(['partners.json?v=50','productions.json?v=50'].map(x=>fetch(x,{cache:'reload'}).then(r=>{if(!r.ok)throw Error(x);return r.json()})));data=res[0];projects=new Map(res[1].map(p=>[p.id,p]));nav();for(const f of [search,project,period,sort])f.value=params.get(f.id)||'';render();if(location.hash)document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:'start'});search.addEventListener('input',render);for(const f of [project,period,sort])f.addEventListener('change',render);$('#reset').onclick=()=>{for(const f of [search,project,period,sort])f.value='';history.replaceState(null,'','?lang='+lang);render()};$$('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;try{localStorage.setItem('opera-language',lang)}catch{}nav();render()})}
+async function init(){const res=await Promise.all(['partners.json?v=52','productions.json?v=50'].map(x=>fetch(x,{cache:'reload'}).then(r=>{if(!r.ok)throw Error(x);return r.json()})));data=res[0];projects=new Map(res[1].map(p=>[p.id,p]));nav();for(const f of [search,project,period,sort])f.value=params.get(f.id)||'';render();if(location.hash)document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:'start'});search.addEventListener('input',render);for(const f of [project,period,sort])f.addEventListener('change',render);$('#reset').onclick=()=>{for(const f of [search,project,period,sort])f.value='';history.replaceState(null,'','?lang='+lang);render()};$$('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;try{localStorage.setItem('opera-language',lang)}catch{}nav();render()})}
 init().catch(e=>{console.error(e);$('#result').textContent=tr[lang].error});
 })();
