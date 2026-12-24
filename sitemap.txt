@@ -77,3 +77,5 @@ https://nino-opera.github.io/opera-atlas-v2/placido-domingo.html
 https://nino-opera.github.io/opera-atlas-v2/ettore-bastianini.html
 https://nino-opera.github.io/opera-atlas-v2/dietrich-fischer-dieskau.html
 https://nino-opera.github.io/opera-atlas-v2/cesare-siepi.html
+https://nino-opera.github.io/opera-atlas-v2/conductors.html
+https://nino-opera.github.io/opera-atlas-v2/directors.html

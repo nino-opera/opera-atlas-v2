@@ -1,4 +1,5 @@
 from pathlib import Path
+from urllib.parse import urljoin
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 from playwright.sync_api import sync_playwright
@@ -21,6 +22,7 @@ def check(browser, width, height, fallback=False):
         print(browser.browser_type.name,width,'gallery mode',grid.count())
         assert fallback or browser.browser_type.name=='webkit'
         assert grid.count()==30
+        assert p.locator('#catalogue [data-creative]').count()==2
         if fallback:
             assert p.evaluate(r"""performance.getEntriesByType('resource').every(e=>
                 !/\/(three[.]js|gsap[.]min[.]js|textures\/)/.test(e.name))""")
@@ -29,6 +31,7 @@ def check(browser, width, height, fallback=False):
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
+        assert p.locator('#creative-nav [data-creative]').count()==2
         assert p.locator('.sidebar-item:not([style*="display: none"])').count()==35
         assert p.evaluate('app.markers.filter(m=>m.opera.archive!=null).length===72')
         assert p.evaluate('app.arcs.length')==29
@@ -340,6 +343,37 @@ def check_public_maps():
         assert len(found)==len(expected) and set(found)==set(expected),name
         print(name,len(set(found)),'unique published URLs match repository')
 
+def check_creative(browser,width,height):
+    p=browser.new_page(viewport={'width':width,'height':height},has_touch=width<500)
+    errors=[];p.on('pageerror',lambda e:errors.append(str(e)))
+    # External image delivery is not a condition for the layout/filter test.
+    p.route('https://upload.wikimedia.org/**',lambda route:route.abort())
+    root=urljoin(base,'../')
+    for kind,total,collabs,photos in [('conductors',27,18,17),('directors',16,6,10)]:
+        p.goto(root+kind+'.html?lang=ka')
+        assert p.locator('.card:not([hidden])').count()==total
+        assert p.locator('.collaboration').count()==collabs
+        assert p.locator('.portrait img').count()==photos
+        p.locator('[data-mode=nino]').click()
+        assert p.locator('.card:not([hidden])').count()==collabs
+        p.locator('[data-mode=other]').click()
+        assert p.locator('.card:not([hidden])').count()==total-collabs
+        p.locator('[data-mode=all]').click()
+        p.locator('#country').select_option('GE')
+        assert p.locator('.card:not([hidden])').count()==(2 if kind=='conductors' else 1)
+        p.locator('#country').select_option('')
+        p.locator('[data-lang=en]').click()
+        assert p.locator('h1').inner_text()==('Great conductors' if kind=='conductors' else 'Great stage directors')
+        p.locator('#search').fill('Muti' if kind=='conductors' else 'Wilson')
+        assert p.locator('.card:not([hidden])').count()==1
+        p.locator('[data-lang=it]').click()
+        assert p.locator('h1').inner_text()==('Grandi direttori d’orchestra' if kind=='conductors' else 'Grandi registi d’opera')
+        p.locator('#search').fill('')
+        assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+        assert not errors,errors
+        print(kind,width,total,collabs,'catalogue filters, navigation and languages OK')
+    p.close()
+
 with sync_playwright() as pw:
     with pw.chromium.launch(args=['--enable-unsafe-swiftshader','--use-angle=swiftshader']) as b:
         if not os.environ.get("ATLAS_URL"):
@@ -354,6 +388,8 @@ with sync_playwright() as pw:
             print("Missing texture recovery options OK")
         check(b,1440,900)
         check(b,390,844)
+        check_creative(b,1440,900)
+        check_creative(b,390,844)
     with pw.webkit.launch() as b:
         check(b,390,844)
         check(b,320,568,True)

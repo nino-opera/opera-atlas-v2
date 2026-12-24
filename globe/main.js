@@ -1735,6 +1735,7 @@ class OperaAtlas {
     const archive=box.querySelector('#recovery-archive');
     archive.href='archive.html?lang='+this.currentLang+(archiveMode?'&city='+archiveIndex:'');
     archive.textContent=({ka:'ნინოს სრული არქივი',en:'Nino’s full archive',it:'Archivio completo di Nino'})[this.currentLang];
+    this.renderCreativeLinks();
     box.oncancel=e=>e.preventDefault();
     if(!box.open)box.showModal();
   }
@@ -1756,6 +1757,9 @@ class OperaAtlas {
     archive.href='archive.html?lang='+this.currentLang;
     archive.textContent=({ka:'ნინოს სრული არქივი',en:'Nino’s full archive',it:'Archivio completo di Nino'})[this.currentLang];
     grid.querySelector('header').append(archive);
+    for(const kind of ['conductors','directors']){
+      const link=document.createElement('a');link.dataset.creative=kind;grid.querySelector('header').append(link);
+    }
     for(const opera of OPERA_HOUSES){
       const card=document.createElement('button');
       const image=document.createElement('img');
@@ -1772,6 +1776,7 @@ class OperaAtlas {
       grid.append(card);
     }
     document.body.append(grid);
+    this.renderCreativeLinks();
   }
 
   loadPhotoCredits() {
@@ -3567,6 +3572,7 @@ class OperaAtlas {
     if(singers){singers.textContent={ka:'მომღერლები',en:'Singers',it:'Cantanti'}[this.currentLang];singers.onclick=()=>this.openSingers();}
     this.renderJourney();
     this.renderLightingControls();
+    this.renderCreativeLinks();
     const openLabel = t['sidebar.open'] || 'Open menu';
     if (this.sidebarToggle) this.sidebarToggle.setAttribute('aria-label', openLabel);
     if (this.sidebarClose) this.sidebarClose.setAttribute('aria-label', t['sidebar.close'] || 'Close menu');
@@ -3851,6 +3857,15 @@ class OperaAtlas {
       this.camera.updateProjectionMatrix();
     } else {
       this.camera.setViewOffset(width, height, this._viewOffset.x, this._viewOffset.y, width, height);
+    }
+  }
+
+  renderCreativeLinks(){
+    const labels={ka:['დირიჟორები','რეჟისორები'],en:['Conductors','Stage directors'],it:['Direttori d’orchestra','Registi']}[this.currentLang];
+    for(const a of document.querySelectorAll('[data-creative]')){
+      const kind=a.dataset.creative;
+      a.textContent=labels[kind==='conductors'?0:1];
+      a.href='../'+kind+'.html?lang='+this.currentLang;
     }
   }
 
