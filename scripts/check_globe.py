@@ -31,7 +31,35 @@ def check(browser, width, height, fallback=False):
     else:
         print(browser.browser_type.name,width,'3D mode')
         assert not fallback
-        assert p.locator('#creative-nav [data-creative]').count()==4
+        assert p.locator('#sidebar #creative-nav [data-creative]').count()==4
+        assert p.locator('#lighting-controls #creative-nav').count()==0
+        if width>=900:
+            assert p.locator('#desktop-glide').is_visible()
+            assert p.evaluate("app.glideMode==='normal'")
+            p.locator('#desktop-glide').click()
+            assert p.evaluate("app.glideMode==='strong'")
+            p.locator('#desktop-glide').click()
+            assert p.evaluate("app.glideMode==='off'")
+            p.locator('#desktop-glide').click()
+            assert p.evaluate("app.glideMode==='normal'")
+            assert p.evaluate("""async()=>{
+              const event=(x,t,type)=>({target:app.renderer.domElement,button:0,clientX:x,clientY:300,timeStamp:t,type});
+              const drag=()=>{app.onMouseDown(event(400,0,'mousedown'));app.onMouseMove(event(445,25,'mousemove'));app.onMouseMove(event(490,50,'mousemove'));app.onMouseUp(event(490,65,'mouseup'));};
+              drag(); if(!app.glide)return false;
+              const y=app.targetRotation.y;
+              await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+              if(app.targetRotation.y<=y)return false;
+              app.onMouseDown(event(490,100,'mousedown'));
+              if(app.glide)return false;
+              app.onMouseUp(event(490,105,'mouseup'));
+              app.setGlideMode('off');drag();if(app.glide)return false;
+              app.setGlideMode('strong');drag();if(!app.glide||app.glide.drag!==1.65)return false;
+              app.setGlideMode('normal');
+              app.reducedMotion=true;drag();if(!app.glide)return false;
+              app.reducedMotion=false;app.resetView();
+              return localStorage.getItem('atlas.glide')==='normal';
+            }""")
+            print('Desktop mouse inertia, modes and reduced-motion override OK',width)
         assert p.locator('.sidebar-item:not([style*="display: none"])').count()==35
         assert p.evaluate('app.markers.filter(m=>m.opera.archive!=null).length===72')
         assert p.evaluate('app.arcs.length')==29
@@ -96,7 +124,9 @@ def check(browser, width, height, fallback=False):
               return true;
             }""")
             print('Touch inertia, interruption, hold and pinch OK')
+            assert not p.locator('#creative-nav').is_visible()
             p.locator('#sidebar-toggle').tap()
+            assert p.locator('#creative-nav').is_visible()
             for mode in ['off','strong','normal']:
                 button=p.locator('[data-glide='+mode+']')
                 button.tap()

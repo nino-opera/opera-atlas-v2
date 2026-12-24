@@ -2725,6 +2725,7 @@ class OperaAtlas {
         </svg>
         <input type="text" class="sidebar-search" id="sidebar-search" placeholder="Search..." data-i18n-placeholder="sidebar.search">
       </div>
+      <nav id="creative-nav" aria-label="Opera Atlas"><a data-creative="conductors" href="../conductors.html?lang=ka">დირიჟორები</a><a data-creative="directors" href="../directors.html?lang=ka">რეჟისორები</a><a data-creative="productions" href="../productions.html?lang=ka">დადგმები</a><a data-creative="partners" href="../partners.html?lang=ka">პარტნიორები</a></nav>
       <div class="sidebar-list" id="sidebar-list"></div>
       <div class="glide-control" role="group" aria-labelledby="glide-label">
         <span id="glide-label"></span>
@@ -2745,20 +2746,20 @@ class OperaAtlas {
     this.sidebarSearch = document.getElementById('sidebar-search');
     this.sidebarClose = document.getElementById('sidebar-close');
 
-    this.glideMode=this.reducedMotion?'off':'normal';
+    this.glideMode='normal'; // Manual globe inertia is independent of the OS animation preference.
     try{
       const saved=localStorage.getItem('atlas.glide');
       if(['off','normal','strong'].includes(saved))this.glideMode=saved;
     }catch{}
     this.glideControl=document.querySelector('#glide-mode');
     this.glideControl.querySelectorAll('button').forEach(button=>{
-      button.onclick=()=>{
-        this.glide=null;
-        this.glideMode=button.dataset.glide;
-        this.renderGlideMode();
-        try{localStorage.setItem('atlas.glide',this.glideMode)}catch{}
-      };
+      button.onclick=()=>this.setGlideMode(button.dataset.glide);
     });
+    this.desktopGlide=document.querySelector('#desktop-glide');
+    this.desktopGlide.onclick=()=>{
+      const modes=['off','normal','strong'];
+      this.setGlideMode(modes[(modes.indexOf(this.glideMode)+1)%modes.length]);
+    };
     this.sidebarSearch.addEventListener('input', (e) => this.filterSidebar(e.target.value));
     this.sidebarClose.addEventListener('click', () => this.toggleSidebar());
 
@@ -2857,8 +2858,9 @@ class OperaAtlas {
     window.addEventListener('resize', this.onResize.bind(this));
 
     this.renderer.domElement.addEventListener('mousedown', this.onMouseDown.bind(this));
-    this.renderer.domElement.addEventListener('mousemove', this.onMouseMove.bind(this));
+    window.addEventListener('mousemove',event=>{if(event.target===this.renderer.domElement || this.mouseSample)this.onMouseMove(event);});
     window.addEventListener('mouseup', this.onMouseUp.bind(this));
+    window.addEventListener('blur',()=>{if(this.mouseSample){this.mouseSample=null;this.isDragging=false;this.renderer.domElement.style.cursor='grab';}});
 
     this.renderer.domElement.addEventListener('touchstart', this.onTouchStart.bind(this), { passive: false });
     this.renderer.domElement.addEventListener('touchmove', this.onTouchMove.bind(this), { passive: false });
@@ -2901,6 +2903,7 @@ class OperaAtlas {
 
   stopFlight() {
     this.touchSample=null;
+    this.mouseSample=null;
     this.glide=null;
     gsap.killTweensOf(this.targetRotation);
     gsap.killTweensOf(this,'targetZoom');
@@ -3034,8 +3037,10 @@ class OperaAtlas {
     if (event.target.closest('.sidebar, .marker-label, .info-panel, .header, .legend, .footer-info, .language-selector')) return;
     if (event.button !== 0) return;
     this.stopFlight();
+    Object.assign(this.targetRotation,this.currentRotation);
     this.gestureDistance = 0;
     this.isDragging = true;
+    this.mouseSample={time:event.timeStamp,x:0,y:0,interval:0};
     this.previousMouse.x = event.clientX;
     this.previousMouse.y = event.clientY;
     this.autoRotate = false;
@@ -3057,13 +3062,41 @@ class OperaAtlas {
     this.targetRotation.x += deltaY * 0.004;
     this.targetRotation.x = clamp(this.targetRotation.x, -Math.PI / 2 + 0.1, Math.PI / 2 - 0.1);
 
+    this.sampleGlide(this.mouseSample,deltaX,deltaY,event.timeStamp);
     this.previousMouse.x = event.clientX;
     this.previousMouse.y = event.clientY;
   }
 
-  onMouseUp() {
+  onMouseUp(event) {
+    if(event?.sourceCapabilities?.firesTouchEvents || !this.mouseSample)return;
+    const v=this.mouseSample;
+    this.mouseSample=null;
+    if(this.isDragging && event?.type==='mouseup')this.releaseGlide(v,event.timeStamp);
     this.isDragging = false;
     this.renderer.domElement.style.cursor = 'grab';
+  }
+
+  // Shared mouse/touch velocity sampling, in radians per second.
+  sampleGlide(v,deltaX,deltaY,time){
+    if(!v || !(deltaX||deltaY))return;
+    const dt=Math.max(8,time-v.time);
+    v.interval=v.interval?Math.min(dt,v.interval*.4+dt*.6):dt;
+    const weight=1-Math.exp(-dt/60);
+    v.x=lerp(v.x,deltaY*4/dt,weight);
+    v.y=lerp(v.y,deltaX*4/dt,weight);
+    v.time=time;
+  }
+
+  releaseGlide(v,time){
+    if(this.glideMode==='off' || !v || this.gestureDistance<=6)return;
+    const releaseWindow=clamp(v.interval*1.8,180,550);
+    const speed=Math.hypot(v.x,v.y);
+    if(speed>.025 && time-v.time<releaseWindow){
+      const strong=this.glideMode==='strong';
+      const boost=Math.min(1,this.gestureDistance/60);
+      const magnitude=Math.min(strong?3.6:2.8,speed*1.12+boost*.44);
+      this.glide={x:v.x*magnitude/speed,y:v.y*magnitude/speed,drag:strong?1.65:2.45};
+    }
   }
 
   onTouchStart(event) {
@@ -3112,15 +3145,7 @@ class OperaAtlas {
     this.targetRotation.x = clamp(this.targetRotation.x, -Math.PI / 2 + 0.1, Math.PI / 2 - 0.1);
 
     // Average the last few samples in radians per second, independent of touch rate.
-    const v=this.touchSample;
-    if(v && (deltaX||deltaY)){
-      const dt=Math.max(8,event.timeStamp-v.time);
-      v.interval=v.interval?Math.min(dt,v.interval*.4+dt*.6):dt;
-      const weight=1-Math.exp(-dt/60);
-      v.x=lerp(v.x,deltaY*4/dt,weight);
-      v.y=lerp(v.y,deltaX*4/dt,weight);
-      v.time=event.timeStamp;
-    }
+    this.sampleGlide(this.touchSample,deltaX,deltaY,event.timeStamp);
     this.previousMouse.x = event.touches[0].clientX;
     this.previousMouse.y = event.touches[0].clientY;
   }
@@ -3129,18 +3154,8 @@ class OperaAtlas {
     const v=this.touchSample;
     this.touchSample=null;
     if(this.gestureDistance>5)this.ignoreMouseUntil=performance.now()+450;
-    if(v && this.isDragging && this.glideMode!=='off' && event?.type==='touchend' &&
-       !event.touches.length && this.gestureDistance>6){
-      // Some phones deliver the release one slow frame after the last move.
-      const releaseWindow=clamp(v.interval*1.8,180,550);
-      const speed=Math.hypot(v.x,v.y);
-      if(speed>.025 && event.timeStamp-v.time<releaseWindow){
-        const strong=this.glideMode==='strong';
-        const boost=Math.min(1,this.gestureDistance/60);
-        const magnitude=Math.min(strong?3.6:2.8,speed*1.12+boost*.44);
-        this.glide={x:v.x*magnitude/speed,y:v.y*magnitude/speed,drag:strong?1.65:2.45};
-      }
-    }
+    if(this.isDragging && event?.type==='touchend' && !event.touches.length)
+      this.releaseGlide(v,event.timeStamp);
     this.isDragging = false;
     this.pinch = 0;
   }
@@ -3529,6 +3544,15 @@ class OperaAtlas {
     this.highlightSidebarItem(this.selectedMarker?.opera.id);
   }
 
+  setGlideMode(mode){
+    if(!['off','normal','strong'].includes(mode))return;
+    this.glide=null;
+    this.glideMode=mode;
+    if(mode==='off' && !this.isAnimating)Object.assign(this.targetRotation,this.currentRotation);
+    try{localStorage.setItem('atlas.glide',mode)}catch{}
+    this.renderGlideMode();
+  }
+
   renderGlideMode(){
     if(!this.glideControl)return;
     const text={
@@ -3541,6 +3565,11 @@ class OperaAtlas {
       const mode=button.dataset.glide;
       button.textContent=text[mode];
       button.setAttribute('aria-pressed',String(mode===this.glideMode));
+    }
+    if(this.desktopGlide){
+      this.desktopGlide.textContent=text.label+': '+text[this.glideMode];
+      this.desktopGlide.setAttribute('aria-pressed',String(this.glideMode!=='off'));
+      this.desktopGlide.title={ka:'ინერციის რეჟიმის შეცვლა (გამორთული / საშუალო / ძლიერი)',en:'Change inertia (Off / Normal / Strong)',it:'Cambia inerzia (Disattivata / Normale / Forte)'}[this.currentLang];
     }
   }
 
@@ -3680,7 +3709,7 @@ class OperaAtlas {
       v.y*=decay;
       if(Math.hypot(v.x,v.y)<.018)this.glide=null;
     }
-    const follow=this.reducedMotion?1:1-Math.exp(-(this.touchSample||v?22:6)*delta);
+    const follow=this.reducedMotion||this.isDragging&&this.glideMode==='off'?1:1-Math.exp(-(this.touchSample||this.mouseSample||v?22:6)*delta);
     this.currentRotation.x=lerp(this.currentRotation.x,this.targetRotation.x,follow);
     this.currentRotation.y=lerp(this.currentRotation.y,this.targetRotation.y,follow);
     this.currentZoom = lerp(this.currentZoom, this.targetZoom, this.reducedMotion ? 1 : 1-Math.exp(-6*delta));

@@ -529,7 +529,7 @@
     #glide-mode button[aria-pressed=true]{background:#f1cb86;color:#211608;border-color:#ffe1aa}
     #glide-mode button:focus-visible{outline:2px solid white;outline-offset:1px}
     @media(max-width:350px){#glide-mode button{font-size:12px}.glide-control{padding-inline:6px}}
-    @media (hover:hover) and (pointer:fine) and (min-width:900px){.glide-control{display:none}}
+    
     .sidebar-footer {
       display: flex;
       justify-content: space-between;
@@ -1259,10 +1259,10 @@
 #lighting-options button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 #solar-clock{font:500 12px/1.4 'DM Sans',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.05em;color:#f5dca5;background:#111217dd;border:1px solid #e8c17b40;padding:3px 9px;border-radius:7px}
 #solar-clock[hidden]{display:none}
-#creative-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;pointer-events:auto;background:#111217e8;border:1px solid #e8c17b45;border-radius:11px;padding:3px}
-#creative-nav a{color:#efd6a8;text-decoration:none;border-radius:7px;padding:7px 12px;min-height:36px;display:flex;align-items:center;justify-content:center;font:500 13px/1.3 'DM Sans','Noto Sans Georgian',sans-serif}
+#creative-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;flex:none;padding:6px 10px 9px;border-bottom:1px solid #e8c17b30}
+#creative-nav a{color:#efd6a8;text-decoration:none;border:1px solid #e8c17b35;border-radius:7px;padding:7px 4px;min-height:40px;display:flex;align-items:center;justify-content:center;text-align:center;font:500 13px/1.3 'DM Sans','Noto Sans Georgian',sans-serif;background:#201d1c}
 #creative-nav a:hover,#creative-nav a:focus-visible{background:#412f29;color:#fff3db}
-@media(max-width:520px){#creative-nav a{font-size:11px;padding:5px 7px;min-height:31px}}
+@media(max-height:500px){#creative-nav a{min-height:32px;padding-block:3px}.glide-control{padding-block:3px}#glide-mode button{min-height:34px}}
 
 @media (min-width:780px) and (min-aspect-ratio:11/10){#ui-overlay.sidebar-open:not(.sidebar-overlay) #lighting-controls{left:calc((100% + var(--sidebar-w))/2)}}
 @media(max-width:520px){#lighting-options button{font-size:12px;min-height:36px;padding:6px 11px}}
@@ -1280,6 +1280,8 @@
 }
 #ui-overlay .legend button:active{transform:scale(.96)}
 #ui-overlay .legend button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#ui-overlay .legend #desktop-glide{display:none;background:#201d1c;color:#ffe1a8;border:1px solid #ad884d88;font-size:12px;white-space:nowrap}
+@media(min-width:900px) and (hover:hover) and (pointer:fine){#ui-overlay .legend:not(.touring) #desktop-glide{display:flex}#ui-overlay .legend #desktop-glide[aria-pressed=true]{background:#473921;border-color:#c69c51}}
 #reset-view{min-width:44px;background:#1c1c21;color:#f6d99f;border:1px solid #ead09a36}
 #ui-overlay .legend button[aria-pressed=true]{background:#473921;color:#ffe5ad;border-color:#c69c51}
 @media(hover:hover){#ui-overlay .legend button:hover{filter:brightness(1.22)}}
@@ -1418,7 +1420,6 @@
       <div id="lighting-controls" role="group" aria-label="გლობუსის განათება">
         <div id="lighting-options"><button id="day" data-lighting="day" aria-pressed="true">დღე</button><button id="night" data-lighting="night" aria-pressed="false">ღამე</button><button id="real-time" data-lighting="live" aria-pressed="false">რეალური დრო</button></div>
         <time id="solar-clock" hidden></time>
-        <nav id="creative-nav" aria-label="Opera Atlas"><a data-creative="conductors" href="../conductors.html?lang=ka">დირიჟორები</a><a data-creative="directors" href="../directors.html?lang=ka">რეჟისორები</a><a data-creative="productions" href="../productions.html?lang=ka">დადგმები</a><a data-creative="partners" href="../partners.html?lang=ka">პარტნიორები</a></nav>
       </div>
     </header>
 
@@ -1430,6 +1431,7 @@
       <button id="open-singers" aria-haspopup="dialog" aria-controls="singer-directory">მომღერლები</button>
       <button id="world-bill" aria-haspopup="dialog" aria-controls="season">აფიშა</button>
       <button id="routes" aria-pressed="true" data-label="legend.arcs_toggle" data-i18n="legend.arcs">მარშრუტები</button>
+      <button id="desktop-glide" type="button" aria-pressed="true" title="ინერციის რეჟიმის შეცვლა">ინერცია: საშუალო</button>
       <button id="reset-view" aria-label="საწყის ხედზე დაბრუნება"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.4 10a9 9 0 1 1 .7 6"/><circle cx="12" cy="12" r="2"/></svg></button>
       <div class="legend-item">
         <div class="legend-marker" aria-hidden="true"></div>
@@ -1532,6 +1534,6 @@
     <figure><img id="large-photo" draggable="false" alt=""></figure>
     <div class="attribution" aria-live="polite"></div>
   </dialog>
-  <script defer src="./world.js?v=6"></script><script defer src="./places.js?v=2"></script><script defer src="./main.js?v=30"></script>
+  <script defer src="./world.js?v=6"></script><script defer src="./places.js?v=2"></script><script defer src="./main.js?v=31"></script>
 </body>
 </html>
