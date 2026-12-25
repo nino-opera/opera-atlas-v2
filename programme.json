@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798148498,
+ "updatedAt": 1798189158,
  "events": [
   {
    "h": "met",
@@ -171,16 +171,6 @@
    "seen": "2026-12-23"
   },
   {
-   "h": "oa",
-   "s": "2026-12-24",
-   "e": "2027-03-21",
-   "t": "Great Opera Hits",
-   "c": "",
-   "u": "https://opera.org.au/productions/great-opera-hits-sydney/",
-   "ticket": "https://opera.org.au/buy-tickets/purchase/55556/",
-   "seen": "2026-12-25"
-  },
-  {
    "h": "tbs",
    "s": "2026-12-25",
    "e": "2026-12-25",
@@ -288,6 +278,16 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2026/12/27/Katya-Grineva-Piano-0200PM",
    "time": "14:00",
+   "seen": "2026-12-25"
+  },
+  {
+   "h": "oa",
+   "s": "2026-12-27",
+   "e": "2027-03-21",
+   "t": "Great Opera Hits",
+   "c": "",
+   "u": "https://opera.org.au/productions/great-opera-hits-sydney/",
+   "ticket": "https://opera.org.au/buy-tickets/purchase/55556/",
    "seen": "2026-12-25"
   },
   {
