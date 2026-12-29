@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798536662,
+ "updatedAt": 1798575029,
  "events": [
   {
    "h": "met",
@@ -8,7 +8,7 @@
    "t": "La Bohème",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -53,7 +53,7 @@
    "t": "Otello",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/otello.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -62,7 +62,7 @@
    "t": "The Magic Flute",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -72,7 +72,7 @@
    "c": "Giuseppe Verdi",
    "u": "https://www.teatroreal.es/en/show/simon-boccanegra",
    "ticket": "https://tickets.teatroreal.es/selection/event/date?productId=10229518465354",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "orw",
@@ -81,7 +81,7 @@
    "t": "Thaïs",
    "c": "Jules Massenet",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -90,7 +90,7 @@
    "t": "The Nutcracker",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/the-nutcracker.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -361,7 +361,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -383,15 +383,6 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/nutcracker",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307845",
-   "seen": "2026-12-29"
-  },
-  {
-   "h": "roh",
-   "s": "2026-12-29",
-   "e": "2027-01-13",
-   "t": "The Nutcracker",
-   "c": "",
-   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
    "seen": "2026-12-29"
   },
   {
@@ -422,7 +413,16 @@
    "t": "The Magic Flute",
    "c": "",
    "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
+  },
+  {
+   "h": "roh",
+   "s": "2026-12-30",
+   "e": "2027-01-13",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -433,7 +433,7 @@
    "u": "https://www.opera.ge/geo/playbillinner/335/cast",
    "ticket": "https://tkt.ge/show/36415/jakomo-puchini-bohema",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -443,7 +443,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2026-12-30/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -452,7 +452,7 @@
    "t": "La Bohème on New Year's Eve",
    "c": "",
    "u": "https://opera.org.au/productions/la-boheme-nye/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -461,7 +461,7 @@
    "t": "The Opera Gala Concert NYE",
    "c": "",
    "u": "https://opera.org.au/productions/the-opera-gala-concert-2026/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -471,7 +471,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -481,7 +481,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-01/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -491,7 +491,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/la-boheme-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64129/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -501,7 +501,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-02/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -510,7 +510,7 @@
    "t": "Die Fleder­maus",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-03/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -519,7 +519,7 @@
    "t": "Geheimmission Zauberflöte",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2027-01-03/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -529,7 +529,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-04/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -539,7 +539,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-01-05/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -548,7 +548,7 @@
    "t": "Die Fleder­maus",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2027-01-06/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -557,7 +557,7 @@
    "t": "Geheimmission Zauberflöte",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/geheimmission-zauberfloete/2027-01-06/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -567,7 +567,7 @@
    "c": "Umberto Giordano",
    "u": "https://www.teatroreal.es/en/show/fedora",
    "ticket": "https://tickets.teatroreal.es/selection/event/date?productId=10229518465355",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -577,7 +577,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-07/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -587,7 +587,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/344/cast",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -597,7 +597,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-08/",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -607,7 +607,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/09/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -617,7 +617,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/09/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -627,7 +627,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/09/The-University-Glee-Club-of-New-York-Citys-263rd-Members-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "rgb",
@@ -636,7 +636,7 @@
    "t": "Polnische Hochzeit",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/polnische-hochzeit-2.html?ID_Vorstellung=4653&m=147&back=day-090127",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -646,7 +646,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/336/cast",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -655,7 +655,7 @@
    "t": "Fidelio",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-09/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -664,7 +664,7 @@
    "t": "Open Adult Ballet Class",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-01-09/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -674,7 +674,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/10/7th-New-York-Global-Music-Competition-Winners-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -684,7 +684,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/10/Attack-on-Titan--Symphony-from-Paradis-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -694,7 +694,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/10/Attack-on-Titan--Symphony-from-Paradis-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -704,7 +704,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/10/Elite-International-Music-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -714,7 +714,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/337/cast",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -723,7 +723,7 @@
    "t": "JUBILÄUMS­KONZERT",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/jubilaeumskonzert/2027-01-10/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -732,7 +732,7 @@
    "t": "Werther",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-10/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -741,7 +741,7 @@
    "t": "Workout in der Oper",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/workout-in-der-oper/2027-01-10/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -751,7 +751,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/11/On-the-Town-in-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -761,7 +761,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/11/SongStudio-Sondra-Radvanovsky-Master-Class-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -771,7 +771,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/11/The-Royal-Gala-Concert-2027-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -780,7 +780,7 @@
    "t": "Otello",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -790,7 +790,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-11/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -800,7 +800,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/12/On-the-Town-in-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -810,7 +810,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/12/SongStudio-Mary-Testa-Master-Class-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -820,7 +820,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/338/cast",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -830,7 +830,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-12/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -840,7 +840,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/13/ChamberFest-2027-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -850,7 +850,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/13/Mulaney-Takes-Manhattan-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -860,7 +860,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/13/SongStudio-Michael-Heaston-Master-Class-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -870,7 +870,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/the-magic-flute-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64128/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -880,7 +880,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/339/cast",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -890,7 +890,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/werther/2027-01-13/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -900,7 +900,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/340/cast",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -910,7 +910,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-14/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -920,7 +920,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/15/SongStudio-Anthony-Roth-Costanzo-Master-Class-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -930,7 +930,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/15/Ukrainian-Music-Competition-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -940,7 +940,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/341/cast",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -950,7 +950,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-15/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -960,7 +960,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/16/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -970,7 +970,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/16/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -980,7 +980,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/16/Musical-Explorers-Family-Concert-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -990,7 +990,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/16/Musical-Explorers-Family-Concert-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1000,7 +1000,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/16/The-18th-Annual-Performing-Arts-Educators-Invitational-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -1009,7 +1009,7 @@
    "t": "Il Trovatore",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/il-trovatore",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1019,7 +1019,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/342/cast",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1028,7 +1028,7 @@
    "t": "Chamber Music",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2027-01-16/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1037,7 +1037,7 @@
    "t": "Open Adult Ballet Class",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-01-16/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1046,7 +1046,7 @@
    "t": "The Bartered Bride",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/the-bartered-bride/2027-01-16/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1056,7 +1056,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/17/DCINY-Visions-of-Light-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1066,7 +1066,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/17/DIMA-Texas-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1076,7 +1076,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/17/Elite-International-Music-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1086,7 +1086,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/17/Magos-Herrera-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1096,7 +1096,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/17/Magos-Herrera-0500PM",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1106,7 +1106,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/17/SongStudio-Golden-Orbit-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1116,7 +1116,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/343/cast",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1126,7 +1126,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-17/",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1136,7 +1136,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/18/DCINY-The-Music-of-Sir-Karl-Jenkins-Celebrating-Jonathan-Griffith-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1146,7 +1146,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/18/YPCA-Showcase-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1156,7 +1156,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/fidelio/2027-01-18/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1166,7 +1166,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/19/American-Fellowship-Artist-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1176,7 +1176,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/19/The-Cleveland-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1186,7 +1186,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-19/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1196,7 +1196,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/20/Joy-in-Singing-International-Art-Song-Competition-Winners-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1206,7 +1206,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/20/The-Cleveland-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1216,7 +1216,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/20/Yulianna-Avdeeva-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1226,7 +1226,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-20/",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1236,7 +1236,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/21/The-Met-Orchestra-Chamber-Ensemble-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1246,7 +1246,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/21/When-Ravel-Meets-Gershwin-in-Manhattan-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1256,7 +1256,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-21/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1266,7 +1266,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/22/2027-World-Music-Laureates-Gala-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1276,7 +1276,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/22/Yoko-Shimomura-39th-Anniversary-Orchestra-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1287,7 +1287,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -1296,7 +1296,7 @@
    "t": "Les Pêcheurs de perles",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/les-pecheurs-de-perles.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1307,7 +1307,7 @@
    "u": "https://www.opera.ge/geo/playbillinner/345/cast",
    "ticket": "https://tkt.ge/show/36659/the-nutcracker",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1317,7 +1317,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-01-22/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1327,7 +1327,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/23/Arkadi-Dumikyan-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1337,7 +1337,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/23/Elite-International-Music-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1347,7 +1347,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/23/Misha-Quint-Cello-Inna-Faliks-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1357,7 +1357,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/346/cast",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1366,7 +1366,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-23/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1375,7 +1375,7 @@
    "t": "Impulse",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/impulse/2027-01-23/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1384,7 +1384,7 @@
    "t": "Open Adult Ballet Class",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-01-23/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1394,7 +1394,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Ana-Maria-Bottazzi-In-Memoriam-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1404,7 +1404,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Carnegie-Hall-Citywide-Naomi-Steele-MezzoSoprano-John-Arida-Piano-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1414,7 +1414,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Elite-International-Music-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1424,7 +1424,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/24/Festival-of-Orchestras-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1435,7 +1435,7 @@
    "u": "https://www.opera.ge/geo/playbillinner/347/cast",
    "ticket": "https://tkt.ge/show/36659/the-nutcracker",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1445,7 +1445,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-24/",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1455,7 +1455,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/25/The-Third-Concert-Star-International-Classical-Music-Competition-Final-Round-a-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "roh",
@@ -1464,7 +1464,7 @@
    "t": "Landmarks: Unmissable Ashton",
    "c": "",
    "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1474,7 +1474,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/26/Ars-Longa-China-Sound-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1485,7 +1485,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1495,7 +1495,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/recital/2027-01-26/",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -1504,7 +1504,7 @@
    "t": "Katia Kabanova",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/katia-kabanova",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1514,7 +1514,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-27/",
    "time": "17:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1524,7 +1524,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/28/Decoda-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1534,7 +1534,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/28/Ensemble-Connect-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -1543,7 +1543,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/don-giovanni",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1554,7 +1554,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1565,7 +1565,7 @@
    "u": "https://www.opera.ge/geo/playbillinner/348/cast",
    "ticket": "https://tkt.ge/show/36659/the-nutcracker",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1575,7 +1575,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-28/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1585,7 +1585,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/29/American-Symphony-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1595,7 +1595,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/29/The-Alice-Tully-Vocal-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -1605,7 +1605,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/the-elixir-of-love-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64125/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "orw",
@@ -1614,7 +1614,7 @@
    "t": "Lohengrin",
    "c": "Richard Wagner",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1625,7 +1625,7 @@
    "u": "https://www.opera.ge/geo/playbillinner/349/cast",
    "ticket": "https://tkt.ge/show/36659/the-nutcracker",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1634,7 +1634,7 @@
    "t": "Living Legacies",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-01-29/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1644,7 +1644,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/30/Elite-International-Music-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1654,7 +1654,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/30/Forestella-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1664,7 +1664,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/30/Hotchkiss-School-Young-Artist-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1675,7 +1675,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1685,7 +1685,7 @@
    "c": "პიოტრ ჩაიკოვსკი",
    "u": "https://www.opera.ge/geo/playbillinner/350/cast",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1694,7 +1694,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-giovanni/2027-01-30/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1704,7 +1704,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/31/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1714,7 +1714,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/31/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1724,7 +1724,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/01/31/Philip-Glass-The-90th-Birthday-Concert-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tbs",
@@ -1735,7 +1735,7 @@
    "u": "https://www.opera.ge/geo/playbillinner/351/cast",
    "ticket": "https://tkt.ge/show/36659/the-nutcracker",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1744,7 +1744,7 @@
    "t": "Don Carlos",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/don-carlos/2027-01-31/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1754,7 +1754,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/01/Fash-Fest-Celebrating-HFRs-20th-Anniversary-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1764,7 +1764,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/01/Voices-Unbound-Songs-of-Defiance-and-Joy-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1774,7 +1774,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-01/",
    "time": "18:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1784,7 +1784,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/02/The-Philadelphia-Orchestra-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1795,7 +1795,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1805,7 +1805,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/03/Rising-Artists-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "eno",
@@ -1814,7 +1814,7 @@
    "t": "La traviata",
    "c": "",
    "u": "https://www.eno.org/events/la-traviata/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -1823,7 +1823,7 @@
    "t": "Don Giovanni",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/don-giovanni.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1833,7 +1833,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/vienna-opera-ball/2027-02-03/",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1843,7 +1843,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/04/Junction-Trio-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1853,7 +1853,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/04/The-Met-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1864,7 +1864,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1873,7 +1873,7 @@
    "t": "Vienna Opera Ball",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/vienna-opera-ball/2027-02-04/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1883,7 +1883,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/05/Caroline-Shaw--Attacca-Quartet-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1893,7 +1893,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/05/Concert-of-Ukrainian-Music-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1903,7 +1903,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/05/The-New-York-Pops-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -1912,7 +1912,7 @@
    "t": "La Voix humaine & L’enfant et les sortilèges",
    "c": "",
    "u": "https://opera.org.au/productions/la-voix-lenfant-sydney/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1921,7 +1921,7 @@
    "t": "Die Zauber­flöte für Kinder",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-zauberfloete-fuer-kinder-1/2027-02-05/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1931,7 +1931,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/06/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1941,7 +1941,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/06/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1951,7 +1951,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/06/Mitsuko-Uchida-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -1962,7 +1962,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/edgar",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307839",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "rgb",
@@ -1971,7 +1971,7 @@
    "t": "Next to Normal",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/next-to-normal.html?ID_Vorstellung=4543&m=147&back=day-060227",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -1981,7 +1981,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-06/",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -1991,7 +1991,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/07/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2001,7 +2001,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/07/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2011,7 +2011,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/07/WorldStrides-Honors-Performance-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2021,7 +2021,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-07/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2031,7 +2031,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/08/Diana-Brekalo-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2041,7 +2041,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/08/Falsettos-10-Year-Anniversary-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2051,7 +2051,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/der-rosenkavalier/2027-02-08/",
    "time": "17:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2061,7 +2061,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/09/Gabriel-Kahane-Every-love-song-is-a-protest-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2071,7 +2071,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/09/Terra-String-Quartet-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2081,7 +2081,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Joe-De-Gregorio-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2091,7 +2091,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Jonathan-Tetelman--Nino-Surguladze-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2101,7 +2101,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/10/Juilliard-at-Zankel-Hall-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -2112,7 +2112,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/juditha-triumphans",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307844",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2122,7 +2122,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-10/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2132,7 +2132,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Danish-String-Quartet-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2142,7 +2142,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Estefan-Iatcekiw-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2152,7 +2152,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Open-Working-Rehearsal-Orchestra-of-St-Lukes-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2162,7 +2162,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/11/Orchestra-of-St-Lukes-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -2171,7 +2171,7 @@
    "t": "Werther",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/werther",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -2182,7 +2182,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/juditha-triumphans",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307844",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2192,7 +2192,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/living-legacies/2027-02-11/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2202,7 +2202,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/12/An-Evening-with-Gregory-Porter-14th-Anniversary-Valentines-Show-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2212,7 +2212,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/12/Justina-La-Cour-and-Dornonville-Soloists-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2222,7 +2222,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/12/Kinan-Azmeh-0630PM",
    "time": "18:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2232,7 +2232,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/12/Kinan-Azmeh-0330PM",
    "time": "15:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "eno",
@@ -2241,7 +2241,7 @@
    "t": "AbracadOpera",
    "c": "",
    "u": "https://www.eno.org/events/abracadopera/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2250,7 +2250,7 @@
    "t": "Der Rosen­kavalier",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/der-rosenkavalier/2027-02-12/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2260,7 +2260,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2270,7 +2270,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2280,7 +2280,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Michigan-State-University-Wind-Symphony-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2290,7 +2290,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/13/Rumbo-Tumba-0500PM",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "eno",
@@ -2299,7 +2299,7 @@
    "t": "Breaking the Waves",
    "c": "",
    "u": "https://www.eno.org/events/breaking-the-waves/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -2309,7 +2309,7 @@
    "c": "Leoš Janáček",
    "u": "https://www.teatroreal.es/en/show/katia-kabanova",
    "ticket": "https://tickets.teatroreal.es/selection/event/date?productId=10229518465357",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2318,7 +2318,7 @@
    "t": "Matinee of the Opera Studio",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/studiokonzert/2027-02-13/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2327,7 +2327,7 @@
    "t": "Open Adult Ballet Class",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-02-13/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2336,7 +2336,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-02-13/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2346,7 +2346,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/14/DCINY-TUTTI-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2356,7 +2356,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/14/Elite-International-Music-Competition-Winners-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2366,7 +2366,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/14/Elite-International-Music-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2375,7 +2375,7 @@
    "t": "Matinee zu Ballo in maschera",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-ballo-in-maschera/2027-02-14/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2384,7 +2384,7 @@
    "t": "Turandot",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-14/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2394,7 +2394,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/15/Biola-University-Showcase-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2404,7 +2404,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/15/National-Youth-Chorus-and-National-Masterwork-Chorus-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2413,7 +2413,7 @@
    "t": "Der Rosen­kavalier",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/der-rosenkavalier/2027-02-15/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2423,7 +2423,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/16/Natasha-Pierre-and-the-Great-Comet-of-1812-in-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2433,7 +2433,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/16/Youngjin-Kim-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -2442,7 +2442,7 @@
    "t": "La bohème",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/la-boheme.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2451,7 +2451,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-02-16/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2461,7 +2461,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/17/Orchestra-of-St-Lukes-Chamber-Ensemble-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2471,7 +2471,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/17/Standard-Time-with-Michael-Feinstein-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2481,7 +2481,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-17/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2491,7 +2491,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/18/Festival-Chamber-Music-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2501,7 +2501,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/18/Maxim-Galkin-Celebrating-50-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2511,7 +2511,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/18/MinJung-Baek-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2520,7 +2520,7 @@
    "t": "Swan Lake",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/swan-lake/2027-02-18/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2529,7 +2529,7 @@
    "t": "Un ballo in maschera",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/un-ballo-in-maschera/2027-02-18/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2539,7 +2539,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/19/Munich-Philharmonic-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2549,7 +2549,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/19/Sound-Espressivo-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2559,7 +2559,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/der-rosenkavalier/2027-02-19/",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2569,7 +2569,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/20/Dream-Out-Loud-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2579,7 +2579,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/20/Elite-International-Music-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2589,7 +2589,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/20/Munich-Philharmonic-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2598,7 +2598,7 @@
    "t": "Chamber Music",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/chamber-music/2027-02-20/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2607,7 +2607,7 @@
    "t": "Open Adult Ballet Class",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-02-20/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2616,7 +2616,7 @@
    "t": "Turandot",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-20/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2626,7 +2626,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/21/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2636,7 +2636,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/21/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2646,7 +2646,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/21/The-Choir-Room-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2656,7 +2656,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/un-ballo-in-maschera/2027-02-21/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2666,7 +2666,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/22/EVERYDAY-RAPTURE-in-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2676,7 +2676,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/22/New-Artists-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2686,7 +2686,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/norma/2027-02-22/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2696,7 +2696,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/23/Ensemble-Connect-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2706,7 +2706,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/23/Monteverdi-Choir-and-Masaaki-Suzuki-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2716,7 +2716,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/turandot/2027-02-23/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2726,7 +2726,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/24/Character-Actors-Dining-Society-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2736,7 +2736,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/24/Jack-Swanson-Tenor-Bryan-Wagorn-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2746,7 +2746,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/24/The-Knights-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2756,7 +2756,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/un-ballo-in-maschera/2027-02-24/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2766,7 +2766,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/25/Estel-Vivo-Casanovas-Saxophone-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2776,7 +2776,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/26/Amazonas-2027-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2786,7 +2786,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/26/Ensemble-Connect-0630PM",
    "time": "18:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2796,7 +2796,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/26/Vienna-Philharmonic-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -2807,7 +2807,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2817,7 +2817,7 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/norma/2027-02-26/",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2827,7 +2827,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Catherine-Gregory-Flute-Ian-Rosenbaum-Percussion-Ariadne-Greif-Soprano-0500PM",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2837,7 +2837,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Elite-International-Music-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2847,7 +2847,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Elite-International-Music-Competition-Winners-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2857,7 +2857,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/27/Vienna-Philharmonic-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -2868,7 +2868,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2877,7 +2877,7 @@
    "t": "Impulse",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/impulse/2027-02-27/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2886,7 +2886,7 @@
    "t": "Open Adult Ballet Class",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/open-adult-ballet-class/2027-02-27/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2895,7 +2895,7 @@
    "t": "Un ballo in maschera",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/un-ballo-in-maschera/2027-02-27/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2905,7 +2905,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Carnegie-Hall-Citywide-The-Met-Orchestra-Chamber-Ensemble-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2915,7 +2915,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Elite-International-Music-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2925,7 +2925,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Nadine-Sierra-Soprano-Bryan-Wagorn-Piano-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2935,7 +2935,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/28/The-RCM-US-National-Celebration-of-Excellence-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2945,7 +2945,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/02/28/Vienna-Philharmonic-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -2956,7 +2956,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2965,7 +2965,7 @@
    "t": "Matinee zu Pique Dame",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/matinee-zu-pique-dame/2027-02-28/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2974,7 +2974,7 @@
    "t": "Norma",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/norma/2027-02-28/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -2983,7 +2983,7 @@
    "t": "Workout in der Oper",
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/workout-in-der-oper/2027-02-28/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -2993,7 +2993,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/01/Cagdas-Soylar-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3003,7 +3003,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/02/The-Met-Orchestra-Chamber-Ensemble-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3013,7 +3013,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/02/Vikingur-Olafsson-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3024,7 +3024,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3034,7 +3034,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/03/Vincero-Academy-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3045,7 +3045,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -3054,7 +3054,7 @@
    "t": "Giselle",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/giselle.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3064,7 +3064,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/04/A-Study-of-Serenades-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3074,7 +3074,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/04/Tibet-House-US-Annual-Benefit-Concert-Philip-Glass-and-Friends-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "eno",
@@ -3083,7 +3083,7 @@
    "t": "Trial by Jury & The Zoo",
    "c": "",
    "u": "https://www.eno.org/events/trial-by-jury-the-zoo/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3094,7 +3094,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3104,7 +3104,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/05/Billy-Childs-A-70th-Birthday-Celebration-0900PM",
    "time": "21:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3114,7 +3114,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/05/The-Dr-M-Jean-Greenlaw-Stetson-University-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3124,7 +3124,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/05/The-New-York-Pops-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "orw",
@@ -3133,7 +3133,7 @@
    "t": "Hubička",
    "c": "Bedřich Smetana",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3144,7 +3144,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3154,7 +3154,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/06/American-Allegro-Fine-Arts-Association-Annual-Young-Artist-Music-Competition-G-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3164,7 +3164,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/06/American-Allegro-Fine-Arts-Association-Annual-Young-Artist-Music-Competition-G-0530PM",
    "time": "17:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3174,7 +3174,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/06/Jlin-and-Third-Coast-Percussion-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3184,7 +3184,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/06/National-Youth-Choir-MultiGenerational-Choir-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3194,7 +3194,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/06/Premier-Performance-Invitational-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3204,7 +3204,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/06/esperanza-spalding-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3215,7 +3215,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "rgb",
@@ -3224,7 +3224,7 @@
    "t": "Kleiner Mann - was nun?",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/kleiner-mann-was-nun.html?ID_Vorstellung=4744&m=147&back=day-060327",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3234,7 +3234,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/07/Jaemin-Han-Cello-David-Fung-Piano-0500PM",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3244,7 +3244,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/07/Musical-Armenia-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3254,7 +3254,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/07/NY-Classical-Debut-Awards-Gala-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3264,7 +3264,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/07/New-England-Symphonic-Ensemble-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3274,7 +3274,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/07/New-York-Youth-Symphony-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3285,7 +3285,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3295,7 +3295,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/08/Carnegie-Mellon-University-Student-Showcase-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3305,7 +3305,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/08/Gloria-Estefan-and-Emily-Estefan-A-Night-of-Rhythm-and-Storytelling-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3315,7 +3315,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/09/2027-New-York-Wind-Band--Orchestra-Festival-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3325,7 +3325,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/09/Simple-Music-Ensemble-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -3334,7 +3334,7 @@
    "t": "Aida",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3345,7 +3345,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -3355,7 +3355,7 @@
    "c": "Manuel Busto",
    "u": "https://www.teatroreal.es/en/show/blood-wedding",
    "ticket": "https://tickets.teatroreal.es/selection/event/date?productId=10229518465358",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3365,7 +3365,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/10/The-16th-Kajikis-Artist-Show-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3375,7 +3375,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/10/The-Works-of-Tom-Waits-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -3386,7 +3386,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/la-traviata",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307841",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3396,7 +3396,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/11/Inna-Faliks-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3406,7 +3406,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/11/Orchestra-of-St-Lukes-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "eno",
@@ -3415,7 +3415,7 @@
    "t": "Relaxed Programme",
    "c": "",
    "u": "https://www.eno.org/events/relaxed-programme/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3425,7 +3425,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/12/Chamber-Orchestra-of-New-York-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3435,7 +3435,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/12/Les-Violons-du-Roy-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3445,7 +3445,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/12/SeongJin-Cho-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -3454,7 +3454,7 @@
    "t": "Manon",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3464,7 +3464,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/13/Crescendo-International-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3474,7 +3474,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/13/Gernika-Anabasa-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3484,7 +3484,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/13/Larchmont-Music-Academy-Honor-Students-Solo-and-Ensemble-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3494,7 +3494,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/13/London-Symphony-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3504,7 +3504,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/14/Elite-International-Music-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3514,7 +3514,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/14/London-Symphony-Orchestra-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3524,7 +3524,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/14/Manhattan-Concert-Productions-Symphonic-Series-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3534,7 +3534,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/14/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3544,7 +3544,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/15/National-Band--Orchestra-Fest-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3554,7 +3554,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/15/National-Concert-Chorus-National-Symphonic-Chorus-and-Navarro-College-Wind-Ens-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3564,7 +3564,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/15/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3574,7 +3574,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/16/A-St-Patricks-Eve-Celebration-with-Martin-Hayes-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3584,7 +3584,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/16/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -3603,7 +3603,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/17/SSP-Sea-to-Sky-International-Piano-Music-Festival-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3613,7 +3613,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/18/American-Composers-Orchestra-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3623,7 +3623,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/18/Anna-Geniushene-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3633,7 +3633,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/18/Das-Rheingold-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3643,7 +3643,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/19/Die-Walkure-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3653,7 +3653,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/19/Musicians-From-Marlboro-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3663,7 +3663,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/20/Emanuel-Ax-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3673,7 +3673,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/20/Music-Fest-Rising-Talents-Festival-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3683,7 +3683,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/20/Music-Fest-Rising-Talents-Festival-0530PM",
    "time": "17:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3693,7 +3693,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/21/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3703,7 +3703,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/21/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3713,7 +3713,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/21/Nathan-Carter-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3723,7 +3723,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/21/Siegfried-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -3732,7 +3732,7 @@
    "t": "Eric and Dominique Laffont Competition",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3742,7 +3742,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/22/Flute-Reimagined-Nikka-Gershman-and-Polina-Osetinskaya-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3752,7 +3752,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/22/The-Lisa-Hilton-Quintet-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -3762,7 +3762,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/eucalyptus-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64122/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3772,7 +3772,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/23/AdaMa-Quartet-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3782,7 +3782,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/23/Gotterdammerung-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3792,7 +3792,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/23/Quatuor-Ebene-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -3801,7 +3801,7 @@
    "t": "L’Elisir d’amore",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/lelisir-damore",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3811,7 +3811,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/24/Masabane-Cecilia-Rangwanasha-Soprano-Simon-Lepper-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3821,7 +3821,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/24/Quatuor-Ebene-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3831,7 +3831,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/24/Yunchan-Lim-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -3840,7 +3840,7 @@
    "t": "Der Rosenkavalier",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3850,7 +3850,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/25/National-Band--Orchestra-Festival-All-Day-1000AM",
    "time": "10:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3860,7 +3860,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/25/Quatuor-Ebene-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3870,7 +3870,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/25/Theotime-Langlois-de-Swarte-Violin-Justin-Taylor-Harpsichord-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3880,7 +3880,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/26/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3890,7 +3890,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/26/National-Band--Orchestra-Festival-All-Day-1000AM",
    "time": "10:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3900,7 +3900,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/27/NEPMTA-Honors-Recital-1100AM",
    "time": "11:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3910,7 +3910,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/27/NEPMTA-Honors-Recital-0430PM",
    "time": "16:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3920,7 +3920,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/27/Rostropovich-Centenary-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3930,7 +3930,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/28/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3940,7 +3940,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/28/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3950,7 +3950,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/28/New-England-Symphonic-Ensemble-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3960,7 +3960,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/29/Handel-and-K-Richters-Tamerlano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3970,7 +3970,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/29/Yonsei-Alumni-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3980,7 +3980,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/30/2027-Boston-University-Spotlight-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -3990,7 +3990,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/30/National-Concerts-Band--Orchestra-Fest-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4000,7 +4000,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/30/National-Treble-Chorus-and-The-Harker-School-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -4009,7 +4009,7 @@
    "t": "Anna Bolena",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/anna-bolena.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -4028,7 +4028,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/31/New-York-Invitational-Music-Festival-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4038,7 +4038,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/31/New-York-Invitational-Music-Festival-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4048,7 +4048,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/03/31/The-Sophia-Rosoff-Concert-Series-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -4058,7 +4058,7 @@
    "c": "Amilcare Ponchielli",
    "u": "https://www.teatroreal.es/en/show/gioconda",
    "ticket": "https://tickets.teatroreal.es/selection/event/date?productId=10229518465359",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4068,7 +4068,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/01/American-Symphony-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4078,7 +4078,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/01/Michelle-Chen-Kuo-and-Christopher-Kuo-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4088,7 +4088,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/02/Quatuor-Ebene-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4098,7 +4098,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/02/The-Philadelphia-Orchestra-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4108,7 +4108,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/02/Young-Maestro-International-Competition-Winners-Concert-Series-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -4119,7 +4119,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/salome",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307847",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4129,7 +4129,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/03/DCINY-Vocal-Colors-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4139,7 +4139,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Gaia-Music-Collective-0500PM",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4149,7 +4149,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Music-Fest-Rising-Talents-Festival-0530PM",
    "time": "17:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4159,7 +4159,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Music-Fest-Rising-Talents-Festival-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4169,7 +4169,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/03/New-England-Symphonic-Ensemble-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4179,7 +4179,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/03/Quatuor-Ebene-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4189,7 +4189,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Concert-Festival-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4199,7 +4199,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Instrumental-Music-Festival-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4209,7 +4209,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Manu-Delago-Max-ZT-0500PM",
    "time": "17:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4219,7 +4219,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/04/National-Youth-Choir-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4229,7 +4229,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/04/Quatuor-Ebene-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4239,7 +4239,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/05/Harmonic-Convergence-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4249,7 +4249,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/05/The-Met-Orchestra-Chamber-Ensemble-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4259,7 +4259,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/06/2027-New-York-International-Music-Festival---Afternoon-Adjudicated-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4269,7 +4269,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/06/2027-New-York-International-Music-Festival---Evening-Showcase-Concert-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4279,7 +4279,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/06/Carnegie-Hall-Medal-of-Excellence-Gala-0630PM",
    "time": "18:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4289,7 +4289,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/06/Israeli-Chamber-Project-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -4300,7 +4300,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/salome",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307847",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4310,7 +4310,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/07/Kavakos--Shaham--Power--Tamestit--Soltani--Weilerstein-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4320,7 +4320,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/07/New-York-Artists-Guild-Competition-Winners-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4330,7 +4330,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/07/Standard-Time-with-Michael-Feinstein-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -4349,7 +4349,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/08/Eastman-NYC-Debut-Solo-Piano-Competition-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4359,7 +4359,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/08/Igor-Levit-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4369,7 +4369,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/08/Il-Pomo-dOro-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -4378,7 +4378,7 @@
    "t": "La Scala Academy's Ballet School Show",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/la-scala-academy-s-ballet-school-show.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4388,7 +4388,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/09/Binghamton-University-State-University-of-New-York-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4398,7 +4398,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/09/David-Lang-before-and-after-nature-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4408,7 +4408,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/09/Igor-Levit-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -4419,7 +4419,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/salome",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307847",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -4429,7 +4429,7 @@
    "c": "Vincenzo Bellini",
    "u": "https://www.teatroreal.es/en/show/norma",
    "ticket": "https://tickets.teatroreal.es/selection/event/date?productId=10229523169924",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4439,7 +4439,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Crescendo-International-Competition-Winners-Recital-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4449,7 +4449,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Family-Weekend-Spring-Fest-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4459,7 +4459,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Igor-Levit-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4469,7 +4469,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Lyndon-Woodside-Oratorio-Solo-Competition-Finals-0130PM",
    "time": "13:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4479,7 +4479,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/10/Peter-Fletcher-Guitar-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "rgb",
@@ -4488,7 +4488,7 @@
    "t": "Les Contes d'Hoffmann",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/les-contes-dhoffmann.html?ID_Vorstellung=4567&m=147&back=day-100427",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4498,7 +4498,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Alaria-Chamber-Ensemble-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4508,7 +4508,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Concert-Festival-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4518,7 +4518,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Family-Weekend-Spring-Fest-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4528,7 +4528,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Igor-Levit-Piano-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4538,7 +4538,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/11/Instrumental-Music-Festival--National-Youth-Choir-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "orw",
@@ -4547,7 +4547,7 @@
    "t": "Roberto Devereux",
    "c": "Gaetano Donizetti",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -4558,7 +4558,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/salome",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307847",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4568,7 +4568,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/12/Ensemble-Connect-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4578,7 +4578,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/12/National-Band--Orchestra-Fest-1100AM",
    "time": "11:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4588,7 +4588,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/12/National-Masterwork-Chorus-and-National-Treble-Chorus-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4598,7 +4598,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/13/Boston-Symphony-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4608,7 +4608,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/13/Columbia-Players-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4618,7 +4618,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/13/Juilliard-at-Zankel-Hall-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4628,7 +4628,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/14/Boston-Symphony-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4638,7 +4638,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/14/James-Austin-Smith-Oboe-Shai-Wosner-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -4649,7 +4649,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/salome",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307847",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4659,7 +4659,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/15/Orchestra-of-St-Lukes-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4669,7 +4669,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/15/SunLy-Pierce-MezzoSoprano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4679,7 +4679,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/16/Lang-Lang-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4689,7 +4689,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/16/Rita-Dove-Author-and-Poet-Njioma-Chinyere-Grevious-Violin-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4699,7 +4699,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/17/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4709,7 +4709,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/17/National-Concert-Chorus-and-National-Masterwork-Chorus-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4719,7 +4719,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/17/National-Masterwork-Chorus-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4729,7 +4729,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/17/Orpheus-Chamber-Orchestra-Paul-Huang-Violin-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4739,7 +4739,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/17/Young-Maestro-International-Competition-Winners-Concert-Series-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -4750,7 +4750,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/salome",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307847",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -4759,7 +4759,7 @@
    "t": "The Rake's Progress",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/the-rake-s-progress.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4769,7 +4769,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Carnegie-Hall-Citywide-Chuanyuan-Liu-Countertenor-Tongyao-Li-Piano-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4779,7 +4779,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Carnegie-Hall-Citywide-David-Virelles-Piano-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4789,7 +4789,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Concert-Festival-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4799,7 +4799,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Elite-International-Music-Competition-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4809,7 +4809,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Harmonic-Convergence-Concert-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4819,7 +4819,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/Members-of-the-New-York-Piano-Society-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4829,7 +4829,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/18/New-England-Symphonic-Ensemble-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4839,7 +4839,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/19/Manhattan-Concert-Productions-Series-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4849,7 +4849,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/19/Sound-Espressivo-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4859,7 +4859,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/20/Juilliard-Orchestra-David-Robertson-Conductor-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4869,7 +4869,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/20/Marmen-Quartet-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4879,7 +4879,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/21/New-England-Symphonic-Ensemble-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4889,7 +4889,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/21/Sound-Espressivo-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4899,7 +4899,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/22/Claire-Wells-Violin-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4909,7 +4909,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/22/The-Cecilia-Chorus-of-New-York-with-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4919,7 +4919,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/23/Chopin-Academy-of-Music-Student-Recital-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4929,7 +4929,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/23/Maxim-Vengerov-Violin-Martha-Argerich-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4939,7 +4939,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/24/International-Young-Artists-Competition-Winners-0530PM",
    "time": "17:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4949,7 +4949,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/24/International-Young-Artists-Competition-Winners-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4959,7 +4959,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/24/Maxim-Vengerov-Violin-Martha-Argerich-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4969,7 +4969,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/25/Crescendo-International-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4979,7 +4979,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/25/International-Young-Artists-Competition-Winners-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -4989,7 +4989,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/25/Maxim-Vengerov-Violin-Martha-Argerich-Piano-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -5008,7 +5008,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/26/2026-Gerschen-Cohen-Violin-Recital-Tianyou-Ma-Violin-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5018,7 +5018,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/26/The-New-York-Pops-44th-Birthday-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5028,7 +5028,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/27/Harmonic-Convergence-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5038,7 +5038,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/27/Piotr-Anderszewski-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5048,7 +5048,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/27/Yuki-Ito-Cello-Megumi-Nakamura-Harp-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5058,7 +5058,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/28/Sheku-KannehMason-Cello-Benjamin-Grosvenor-Piano-with-Hilary-Hahn-Violin-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5068,7 +5068,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/28/The-Knights-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5078,7 +5078,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/28/The-Sophia-Rosoff-Concert-Series-2027-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5088,7 +5088,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/29/An-Evening-of-Music-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5098,7 +5098,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/29/Mannes-Sounds-Festival-Finale-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5108,7 +5108,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/29/The-Gerda-Lissner-Foundation-Vocal-Competition-Winners-Concert-2027-0630PM",
    "time": "18:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -5117,7 +5117,7 @@
    "t": "He who loves beauty",
    "c": "Benjamin Britten, Henry Purcell, John Dowland",
    "u": "https://www.teatroreal.es/en/show/he-who-loves-beauty",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5127,7 +5127,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/30/Golden-Key-Music-Festival-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5137,7 +5137,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/04/30/Yuja-Wang-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -5156,7 +5156,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Distinguished-Concerts-International-New-York-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5166,7 +5166,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Golden-Key-Music-Festival-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5176,7 +5176,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Golden-Key-Music-Festival-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5186,7 +5186,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/01/Jaehong-Park-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5196,7 +5196,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/01/National-Childrens-Chorus-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5206,7 +5206,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/02/The-English-Concert-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5216,7 +5216,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/02/The-Met-Orchestra-Chamber-Ensemble-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5226,7 +5226,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/03/New-York-Youth-Symphony-Chamber-Music-Program-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5236,7 +5236,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/03/Oratorio-Society-of-New-York-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -5245,7 +5245,7 @@
    "t": "Idomeneo",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/idomeneo",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5255,7 +5255,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/04/IBLA-Foundation-Winners-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5265,7 +5265,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/04/Stewart-Copeland-Police-Deranged-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -5274,7 +5274,7 @@
    "t": "Macbeth",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/macbeth.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -5293,7 +5293,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/05/Ensemble-Connect-Up-Close-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5303,7 +5303,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/05/Evgeny-Kissin-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5313,7 +5313,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/05/Orchestra-of-St-Lukes-Chamber-Ensemble-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oam",
@@ -5323,7 +5323,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/turandot-melbourne/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64041/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -5342,7 +5342,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/06/Lisa-Arnhold-Memorial-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5352,7 +5352,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/06/esperanza-spalding-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5362,7 +5362,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/07/Musicians-From-Marlboro-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5372,7 +5372,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/07/The-Choral-Society-and-Orchestra-of-Grace-Church-in-New-York-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5382,7 +5382,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/07/The-Westerlies-with-Sam-Amidon-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -5391,7 +5391,7 @@
    "t": "Gala Fracci",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/gala-fracci.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5401,7 +5401,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/08/George-Harris-Comedian-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5411,7 +5411,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/08/Golden-Key-Music-Festival-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5421,7 +5421,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/08/Golden-Key-Music-Festival-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5431,7 +5431,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/08/Musical-Explorers-Family-Concert-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5441,7 +5441,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/08/Musical-Explorers-Family-Concert-1200PM",
    "time": "12:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5451,7 +5451,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/08/The-Westerlies-with-Sam-Amidon-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5461,7 +5461,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/09/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5471,7 +5471,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/09/Carnegie-Hall-Citywide-Jazmine-Saunders-Soprano-Michal-Skowronek-Piano-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5481,7 +5481,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/09/Little-Mozarts-International-Competition-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5491,7 +5491,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/09/MidAmerica-Productions-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5501,7 +5501,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/09/Oxford-Philharmonic-Orchestra-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5511,7 +5511,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/10/Michel-Pascal-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5521,7 +5521,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/11/Egle-Uljas-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5531,7 +5531,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/11/Yunchan-Lim-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5541,7 +5541,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/12/Nikita-Galaktionov-Piano-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5551,7 +5551,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/13/Musical-Life-Competition-First-Place-Winners-Concert-with-Composers-in-Residen-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oam",
@@ -5561,7 +5561,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/the-magic-flute-melbourne/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64040/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5571,7 +5571,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/14/Chopin-Academy-of-Music-Student-Recital-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -5582,7 +5582,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5592,7 +5592,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Little-Mozarts-International-Competition-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5602,7 +5602,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Little-Mozarts-International-Competition-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5612,7 +5612,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Ringdown-and-Decoda-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5622,7 +5622,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/15/Zade-Dirani-Live-in-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "orw",
@@ -5631,7 +5631,7 @@
    "t": "Capriccio",
    "c": "Richard Strauss",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -5642,7 +5642,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5652,7 +5652,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/16/Apex-International-Music-Competition-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5662,7 +5662,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/16/Little-Mozarts-International-Competition-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5672,7 +5672,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/16/The-Metropolitan-Youth-Orchestra-of-New-York-Choral-and-Orchestral-Programs-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5682,7 +5682,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/16/The-Metropolitan-Youth-Orchestra-of-New-York-Choral-and-Orchestral-Programs-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5692,7 +5692,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/16/Winners-of-the-International-Young-Gifted-Musicians-Festival-The-Passion-of-Mu-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -5703,7 +5703,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -5722,7 +5722,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/17/Jessica-Vosk-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5732,7 +5732,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/17/Sejong-Soloists-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5742,7 +5742,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/17/Students-of-Bobby-Banks-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5752,7 +5752,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/18/Festival-Chamber-Music-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5762,7 +5762,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/18/The-Philadelphia-Orchestra-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5772,7 +5772,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/18/Young-Concert-Artists-2027-Season-Finale-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -5781,7 +5781,7 @@
    "t": "Tannhäuser",
    "c": "Richard Wagner",
    "u": "https://www.teatroreal.es/en/show/tannhauser",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5791,7 +5791,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/19/AGBU-Arts-Performing-Artists-in-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5801,7 +5801,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/19/Satochiki-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -5812,7 +5812,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5822,7 +5822,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/20/Queen-Teuta-Quartet-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -5831,7 +5831,7 @@
    "t": "Parsifal",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5841,7 +5841,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/21/Joyce-DiDonato-Master-Class-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5851,7 +5851,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/21/Rakesh-Chaurasia-Bansuri-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5861,7 +5861,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/21/The-Orchestra-Now-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5871,7 +5871,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/21/Young-Maestro-International-Competition-Winners-Concert-Series-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oam",
@@ -5881,7 +5881,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/the-drovers-wife-melbourne/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64042/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -5892,7 +5892,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5902,7 +5902,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/22/A-R-Rahman-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5912,7 +5912,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/22/Joyce-DiDonato-Master-Class-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5922,7 +5922,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/22/Little-Mozarts-International-Competition-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5932,7 +5932,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/22/Little-Mozarts-International-Competition-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -5943,7 +5943,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5953,7 +5953,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/AFAF-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5963,7 +5963,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Apex-International-Music-Competition-Winners-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5973,7 +5973,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Carnegie-Hall-Citywide-Soh-Daiko-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5983,7 +5983,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Carnegie-Hall-Citywide-The-Met-Orchestra-Chamber-Ensemble-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -5993,7 +5993,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Evgeny-Kissin-Piano-Maxim-Vengerov-Violin-Gautier-Capucon-Cello-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6003,7 +6003,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Joyce-DiDonato-Master-Class-0400PM",
    "time": "16:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6013,7 +6013,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/23/Kaushiki-Chakrabortys-SIFAR-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6024,7 +6024,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -6033,7 +6033,7 @@
    "t": "Don Quichotte",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/don-quichotte.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6043,7 +6043,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/24/Musical-Treasures-from-Bulgaria-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6053,7 +6053,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/25/Rutgers-University-Annual-Piano-Gala-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -6062,7 +6062,7 @@
    "t": "Diamond Jubilee: 60 Years at Lincoln Center",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6073,7 +6073,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6083,7 +6083,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/26/Huw-Montague-Rendall-Baritone-CarrieAnn-Matheson-Piano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6093,7 +6093,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/26/Standard-Time-with-Michael-Feinstein-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6104,7 +6104,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6114,7 +6114,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/27/Atlantida-Chamber-Orchestra-Manuel-Tevar-Conductor-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -6123,7 +6123,7 @@
    "t": "Dawson / Morau Double Bill",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/dawson-morau-double-bill.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6133,7 +6133,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/28/Chamber-Orchestra-of-New-York-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6143,7 +6143,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/28/Masterworks-Premiere-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6154,7 +6154,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "19:30",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6164,7 +6164,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/29/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6174,7 +6174,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/29/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6184,7 +6184,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/29/MidAmerica-Productions-Concert-Series-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6194,7 +6194,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/29/MidAmerica-Productions-Concert-Series-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6205,7 +6205,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/carmen",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/307837",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "rgb",
@@ -6214,7 +6214,7 @@
    "t": "Lempicka (EEA)",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/lempicka.html?ID_Vorstellung=4588&m=147&back=day-290527",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6224,7 +6224,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/30/Distinguished-Concerts-International-New-York-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6234,7 +6234,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/30/Little-Mozarts-International-Competition-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6244,7 +6244,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/30/Little-Mozarts-International-Competition-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6254,7 +6254,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/30/New-York-Youth-Symphony-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6264,7 +6264,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/31/American-Protege-Winners-Recital-0200PM",
    "time": "14:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6274,7 +6274,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/31/American-Protege-Winners-Recital-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6284,7 +6284,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/31/MidAmerica-Productions-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6294,7 +6294,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/05/31/MidAmerica-Productions-Concert-Series-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6304,7 +6304,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/01/Manhattan-Concert-Productions-Series-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6314,7 +6314,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/01/Nargiz-Aliyarova-Piano-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6324,7 +6324,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/01/Orchestra-of-St-Lukes-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -6343,7 +6343,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/02/Gulf-Coast-Steinway-Society-Competition-XII-Winners-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6353,7 +6353,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/03/Oklahoma-Youth-Orchestra-and-Tulsa-Youth-Symphony-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6363,7 +6363,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/03/The-Met-Orchestra-Chamber-Ensemble-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6373,7 +6373,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/04/Lindeblad-School-of-Music-Showcase-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6383,7 +6383,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/04/The-Philadelphia-Orchestra-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6393,7 +6393,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Baroque-To-Rock-featuring-Alexander-Markov-Violin-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6403,7 +6403,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Kristen-Henry-Soprano-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6413,7 +6413,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Lindeblad-School-of-Music-Showcase-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6423,7 +6423,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/05/Lullaby-Project-Celebration-Concert-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6433,7 +6433,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/06/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6443,7 +6443,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/06/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6453,7 +6453,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/06/MidAmerica-Productions-Concert-Series-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6463,7 +6463,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/06/MidAmerica-Productions-Concert-Series-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6473,7 +6473,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/07/Prima-Volta-Music-Competitions-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "onp",
@@ -6482,7 +6482,7 @@
    "t": "Roméo et Juliette",
    "c": "",
    "u": "https://www.operadeparis.fr/en/season-26-27/opera/romeo-et-juliette",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6492,7 +6492,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/08/2027-New-York-Sounds-of-Summer-Festival-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6502,7 +6502,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/08/Doorstep-Music-Recital-2027-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6512,7 +6512,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/08/Orchestra-of-St-Lukes-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6522,7 +6522,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/09/Scholastic-Art--Writing-Awards-National-Ceremony-0600PM",
    "time": "18:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6532,7 +6532,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/09/Tiffany-Brewer-Live-The-Esther-Experience-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6542,7 +6542,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/10/National-Orchestra-Invitational-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6552,7 +6552,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/10/Prima-Volta-Music-Competitions-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6562,7 +6562,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/10/The-Met-Orchestra-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "met",
@@ -6571,7 +6571,7 @@
    "t": "Symphony No. 8",
    "c": "",
    "u": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6581,7 +6581,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/11/Chopin-Society-of-Atlanta-Winners-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6591,7 +6591,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/11/InHarmony-Childrens--Youth-Festival-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6601,7 +6601,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/11/The-Met-Orchestra-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6611,7 +6611,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/12/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6621,7 +6621,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/12/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6631,7 +6631,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/12/National-Concerts-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6641,7 +6641,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/12/National-Concerts-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6651,7 +6651,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/12/The-Met-Orchestra-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6661,7 +6661,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/13/Apex-International-Music-Competition-Winners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6671,7 +6671,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/13/Distinguished-Concerts-International-New-York-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6681,7 +6681,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/13/MidAmerica-Productions-Concert-Series-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6691,7 +6691,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/13/Winners-of-the-International-Young-Gifted-Musicians-Festival-The-Passion-of-Mu-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6702,7 +6702,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -6721,7 +6721,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/14/Prima-Volta-Music-Competitions-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6731,7 +6731,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/14/Vienna-Royal-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6741,7 +6741,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/15/National-Concerts-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6751,7 +6751,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/15/Orchestra-of-St-Lukes-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6761,7 +6761,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/15/The-Chamber-Music-Center-of-New-York-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6772,7 +6772,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -6781,7 +6781,7 @@
    "t": "I puritani",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/i-puritani.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -6800,7 +6800,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/16/The-Sophia-Rosoff-Concert-Series-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6810,7 +6810,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/17/Carnegie-Hall-Citywide-Merz-Trio-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6820,7 +6820,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/17/New-York-Symphonic-Invitational-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6830,7 +6830,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/17/Serenade-Youth-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6840,7 +6840,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/18/Brian-Lam-Piano-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6850,7 +6850,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/18/The-Met-Orchestra-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "orw",
@@ -6859,7 +6859,7 @@
    "t": "Turandot",
    "c": "Giacomo Puccini",
    "u": "https://www.operaliege.be/programmation-2026-2027/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6870,7 +6870,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "wso",
@@ -6889,7 +6889,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/19/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6899,7 +6899,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/19/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6909,7 +6909,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/20/American-Protege-Winners-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6919,7 +6919,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/20/MidAmerica-Productions-Concert-Series-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6929,7 +6929,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/20/WorldStrides-Honors-Performance-0830PM",
    "time": "20:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -6940,7 +6940,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6950,7 +6950,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/21/Dallas-Piano-Academy-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6960,7 +6960,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/21/National-Concerts-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6970,7 +6970,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/22/Manhattan-Concert-Productions-Series-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6980,7 +6980,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/22/New-York-International-Music-Competition-Winners-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -6990,7 +6990,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/22/Orchestra-of-St-Lukes-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -7001,7 +7001,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7011,7 +7011,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/23/Kronos-Quartet-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7021,7 +7021,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/23/Lands-End-Ensemble-Celebrating-30-Years-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7031,7 +7031,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/24/Ztunes-Music-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7041,7 +7041,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/25/American-Protege-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7051,7 +7051,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/25/FINAL-FANTASY-40th-Anniversary-Distant-Worlds-Music-from-FINAL-FANTASY---Etern-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7061,7 +7061,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/26/FINAL-FANTASY-40th-Anniversary-Distant-Worlds-Music-from-FINAL-FANTASY---Etern-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7071,7 +7071,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/26/Patricia-F-Robinson-Music-Studio-Student-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7081,7 +7081,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/26/Prime-Music-Institute-Student-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "rgb",
@@ -7090,7 +7090,7 @@
    "t": "Powder Her Face",
    "c": "",
    "u": "https://www.staatstheater-regensburg.de/produktionen/powder-her-face.html?ID_Vorstellung=4607&m=147&back=day-260627",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7099,7 +7099,7 @@
    "t": "Nixon in China",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/nixon-in-china.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7109,7 +7109,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/27/MidAmerica-Productions-Concert-Series-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7119,7 +7119,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/27/New-York-International-Music-Concours-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7129,7 +7129,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/27/Veksler-Academy-of-Music--Dance-Honor-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -7140,7 +7140,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "15:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7150,7 +7150,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/28/Sound-Espressivo-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7160,7 +7160,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/29/Bergen-County-School-of-Music-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "reg",
@@ -7171,7 +7171,7 @@
    "u": "https://www.teatroregio.torino.it/en/opera-e-balletto-2026-2027/eugene-onegin",
    "time": "20:00",
    "ticket": "https://teatroregiotorino.vivaticket.it/eng/event/teatro-regio-di-torino/315270",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7181,7 +7181,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/30/Saori-Yuki-and-Sachiko-Yasuda-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7191,7 +7191,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/06/30/Sound-Espressivo-Gala-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7201,7 +7201,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/01/NY-Classical-Debut-Awards-Gala-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -7211,7 +7211,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/the-pirates-of-penzance-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64127/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7221,7 +7221,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/02/2027-TAGF-New-York-Young-Artists-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7231,7 +7231,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/03/Golden-Classical-Music-Awards-Ceremony-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7241,7 +7241,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/03/Golden-Classical-Music-Awards-Ceremony-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "tre",
@@ -7250,7 +7250,7 @@
    "t": "Il barbiere di Siviglia",
    "c": "Gioachino Rossini",
    "u": "https://www.teatroreal.es/en/show/il-barbiere-di-siviglia",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7260,7 +7260,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/06/Golden-Classical-Music-Awards-Ceremony-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7270,7 +7270,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/07/2027-Young-Pianists-Scholarships-Recital-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7280,7 +7280,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/08/Golden-Classical-Music-Awards-Ceremony-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7289,7 +7289,7 @@
    "t": "A Midsummer Night's Dream",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/a-midsummer-night-s-dream.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7299,7 +7299,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/09/Golden-Classical-Music-Awards-Ceremony-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7309,7 +7309,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/10/Golden-Classical-Music-Awards-Ceremony-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7319,7 +7319,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/10/Golden-Classical-Music-Awards-Ceremony-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7329,7 +7329,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/10/Phillip-Keveren-All-Nature-Sings-Oratorio-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -7339,7 +7339,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/faust-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64124/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7349,7 +7349,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/11/2027-Concordia-Music-Competition-Top-Honors-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7359,7 +7359,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/11/Concert-Artists-International-Winners-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7369,7 +7369,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/11/MercyMe-in-Concert-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7379,7 +7379,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/12/NY-Classical-Debut-Awards-Gala-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7389,7 +7389,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/13/Korean-American-Music-Festival-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7399,7 +7399,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/14/The-AVIMC-Winners-Recital-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7409,7 +7409,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/15/14th-GOCAA-International-Music-Competition-Awards-Ceremony-and-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7419,7 +7419,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/16/PREMIA-International-Young-Artists-Music-Festival-Prizewinners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7429,7 +7429,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/17/NYO-Jazz-0700PM",
    "time": "19:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7439,7 +7439,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/17/PREMIA-International-Young-Artists-Music-Festival-Prizewinners-Concert-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7449,7 +7449,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/17/The-Music-Studio-Atlanta-Recital-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7459,7 +7459,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/18/Hotchkiss-School-Young-Artist-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7469,7 +7469,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/18/National-Youth-Orchestra-of-the-United-States-of-America-0300PM",
    "time": "15:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7479,7 +7479,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/07/18/Washington-International-Rachmaninoff-Music-Competition-Winners-Recital-0730PM",
    "time": "19:30",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -7489,7 +7489,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/a-masked-ball-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64123/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oa",
@@ -7499,7 +7499,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/les-miserables-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/66308/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7508,7 +7508,7 @@
    "t": "Leonora",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/leonora.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7517,7 +7517,7 @@
    "t": "Homage to Béjart",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/homage-to-bejart.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7526,7 +7526,7 @@
    "t": "Il barbiere di Siviglia",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/il-barbiere-di-siviglia.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7536,7 +7536,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/10/09/The-Legend-of-Zelda-40th-Anniversary-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7546,7 +7546,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/10/10/The-Legend-of-Zelda-40th-Anniversary-Concert-0100PM",
    "time": "13:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "car",
@@ -7556,7 +7556,7 @@
    "c": "",
    "u": "https://www.carnegiehall.org/Calendar/2027/10/10/The-Legend-of-Zelda-40th-Anniversary-Concert-0800PM",
    "time": "20:00",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7565,7 +7565,7 @@
    "t": "Dido and Æneas",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/opera/dido-and-aeneas.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oam",
@@ -7575,7 +7575,7 @@
    "c": "",
    "u": "https://opera.org.au/productions/tannhauser-melbourne/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64043/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "sca",
@@ -7584,7 +7584,7 @@
    "t": "Paquita",
    "c": "",
    "u": "https://www.teatroallascala.org/en/season/2026-2027/ballet/paquita.html",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   },
   {
    "h": "oam",
@@ -7593,24 +7593,24 @@
    "t": "Beethoven Symphony No.9",
    "c": "",
    "u": "https://opera.org.au/productions/beethoven-symphony-no-9-melbourne/",
-   "seen": "2026-12-29"
+   "seen": "2026-12-30"
   }
  ],
  "checked": {
-  "met": "2026-12-29",
-  "roh": "2026-12-29",
-  "eno": "2026-12-29",
-  "wso": "2026-12-29",
-  "sca": "2026-12-29",
-  "reg": "2026-12-29",
-  "tbs": "2026-12-29",
-  "rgb": "2026-12-29",
-  "tre": "2026-12-29",
-  "orw": "2026-12-29",
-  "oam": "2026-12-29",
-  "oa": "2026-12-29",
-  "car": "2026-12-29",
-  "onp": "2026-12-29"
+  "met": "2026-12-30",
+  "roh": "2026-12-30",
+  "eno": "2026-12-30",
+  "wso": "2026-12-30",
+  "sca": "2026-12-30",
+  "reg": "2026-12-30",
+  "tbs": "2026-12-30",
+  "rgb": "2026-12-30",
+  "tre": "2026-12-30",
+  "orw": "2026-12-30",
+  "oam": "2026-12-30",
+  "oa": "2026-12-30",
+  "car": "2026-12-30",
+  "onp": "2026-12-30"
  },
  "links": {
   "met": "https://operawire.com/lisette-orospesa-asmik-grigorian-lise-davidsen-rolando-villazon-michael-fabiano-brian-jagde-ailyn-perez-aigul-akhmetshina-star-in-metropolitan-operas-2026-27-season/",
