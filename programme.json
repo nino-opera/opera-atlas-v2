@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798578737,
+ "updatedAt": 1798613441,
  "events": [
   {
    "h": "met",
@@ -354,16 +354,6 @@
    "seen": "2026-12-28"
   },
   {
-   "h": "oam",
-   "s": "2026-12-29",
-   "e": "2027-01-17",
-   "t": "My Fair Lady",
-   "c": "",
-   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
-   "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
-   "seen": "2026-12-30"
-  },
-  {
    "h": "reg",
    "s": "2026-12-29",
    "e": "2026-12-29",
@@ -405,6 +395,16 @@
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-29/",
    "time": "19:00",
    "seen": "2026-12-29"
+  },
+  {
+   "h": "oam",
+   "s": "2026-12-30",
+   "e": "2027-01-17",
+   "t": "My Fair Lady",
+   "c": "",
+   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
+   "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
+   "seen": "2026-12-30"
   },
   {
    "h": "roh",
