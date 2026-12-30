@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798622292,
+ "updatedAt": 1798659895,
  "events": [
   {
    "h": "met",
@@ -407,24 +407,6 @@
    "seen": "2026-12-30"
   },
   {
-   "h": "roh",
-   "s": "2026-12-30",
-   "e": "2027-02-17",
-   "t": "The Magic Flute",
-   "c": "",
-   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
-   "seen": "2026-12-30"
-  },
-  {
-   "h": "roh",
-   "s": "2026-12-30",
-   "e": "2027-01-13",
-   "t": "The Nutcracker",
-   "c": "",
-   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
-   "seen": "2026-12-30"
-  },
-  {
    "h": "tbs",
    "s": "2026-12-30",
    "e": "2026-12-30",
@@ -464,6 +446,15 @@
    "seen": "2026-12-30"
   },
   {
+   "h": "roh",
+   "s": "2026-12-31",
+   "e": "2027-01-13",
+   "t": "The Nutcracker",
+   "c": "",
+   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
+   "seen": "2026-12-30"
+  },
+  {
    "h": "wso",
    "s": "2026-12-31",
    "e": "2026-12-31",
@@ -471,6 +462,15 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/",
    "time": "18:00",
+   "seen": "2026-12-30"
+  },
+  {
+   "h": "roh",
+   "s": "2027-01-01",
+   "e": "2027-02-17",
+   "t": "The Magic Flute",
+   "c": "",
+   "u": "https://www.rbo.org.uk/tickets-and-events?venue=main-stage",
    "seen": "2026-12-30"
   },
   {
