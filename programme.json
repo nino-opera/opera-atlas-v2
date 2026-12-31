@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798663598,
+ "updatedAt": 1798699887,
  "events": [
   {
    "h": "met",
@@ -397,16 +397,6 @@
    "seen": "2026-12-29"
   },
   {
-   "h": "oam",
-   "s": "2026-12-30",
-   "e": "2027-01-17",
-   "t": "My Fair Lady",
-   "c": "",
-   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
-   "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
-   "seen": "2026-12-31"
-  },
-  {
    "h": "tbs",
    "s": "2026-12-30",
    "e": "2026-12-30",
@@ -462,6 +452,16 @@
    "c": "",
    "u": "https://www.wiener-staatsoper.at/en/calendar/detail/die-fledermaus/2026-12-31/",
    "time": "18:00",
+   "seen": "2026-12-31"
+  },
+  {
+   "h": "oam",
+   "s": "2027-01-01",
+   "e": "2027-01-17",
+   "t": "My Fair Lady",
+   "c": "",
+   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
+   "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
    "seen": "2026-12-31"
   },
   {
