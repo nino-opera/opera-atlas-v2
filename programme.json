@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798838421,
+ "updatedAt": 1798872443,
  "events": [
   {
    "h": "met",
@@ -436,16 +436,6 @@
    "seen": "2026-12-31"
   },
   {
-   "h": "oam",
-   "s": "2027-01-01",
-   "e": "2027-01-17",
-   "t": "My Fair Lady",
-   "c": "",
-   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
-   "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
-   "seen": "2027-01-02"
-  },
-  {
    "h": "wso",
    "s": "2027-01-01",
    "e": "2027-01-01",
@@ -463,6 +453,16 @@
    "c": "",
    "u": "https://opera.org.au/productions/la-boheme-sydney/",
    "ticket": "https://opera.org.au/buy-tickets/purchase/64129/",
+   "seen": "2027-01-02"
+  },
+  {
+   "h": "oam",
+   "s": "2027-01-02",
+   "e": "2027-01-17",
+   "t": "My Fair Lady",
+   "c": "",
+   "u": "https://opera.org.au/productions/my-fair-lady-melbourne/",
+   "ticket": "https://opera.org.au/buy-tickets/purchase/61581/",
    "seen": "2027-01-02"
   },
   {
